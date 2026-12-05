@@ -1,0 +1,16 @@
+{
+  "derniere_verification": "2026-12-05",
+  "derniere_collecte_avis": null,
+  "message_tableau_id": null,
+  "biais": {
+    "USD": {"biais": "Neutre", "date": "2026-12-05"},
+    "EUR": {"biais": "Faiblement baissier", "date": "2026-12-05"},
+    "GBP": {"biais": "Neutre", "date": "2026-12-05"},
+    "JPY": {"biais": "Haussier", "date": "2026-12-05"},
+    "CHF": {"biais": "Neutre", "date": "2026-12-05"},
+    "CAD": {"biais": "Faiblement haussier", "date": "2026-12-05"},
+    "AUD": {"biais": "Faiblement baissier", "date": "2026-12-05"},
+    "NZD": {"biais": "Faiblement baissier", "date": "2026-12-05"}
+  },
+  "avis": {}
+}
