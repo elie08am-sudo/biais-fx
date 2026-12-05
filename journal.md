@@ -1,0 +1,18 @@
+# Journal des passages
+
+## Samedi 05/12/2026, 22:51 (Paris) : samedi soir, revue complète (version_consigne 3)
+- Fenêtre des faits : du 28/11 au 05/12 (revue des 7 derniers jours). Marchés fermés.
+- Faits retenus :
+  - USD : emploi de novembre à −6 000 (environ +90 000 attendus), révisions de −78 000 ; ISM manufacturier (55,4) et services (55,8) au-dessus des attentes ; hausse de la Fed le 09/12 donnée à 94,6 %.
+  - EUR : inflation flash à 3,7 % (3,9 % attendu) ; chômage à 6,6 % (6,5 % attendu) ; Lane et Stournaras favorables à +25 pb en décembre.
+  - GBP : PMI services à 53,3 (52,0 attendu) ; discours restrictif de Breeden ; Nationwide à −0,2 % sur le mois.
+  - JPY : Ueda favorable à de nouvelles hausses puis nuance le signal pour décembre ; avertissement de Katayama après son appel avec Bessent.
+  - CHF : inflation à 1,4 % (conforme) ; PIB du T3 à −0,1 % (+0,2 % attendu) ; KOF à 106,1, sous les attentes.
+  - CAD : emploi à +24 000 (au-dessus du consensus), chômage à 6,4 % ; PIB du T3 à 2,2 % annualisé (1,5 % attendu).
+  - AUD : PIB du T3 à +0,3 % sur le trimestre (environ 0,6 % attendu) ; PMI manufacturier chinois à 49,4.
+  - NZD : enchère laitière GDT à −3,6 % ; parlement sans majorité après les résultats définitifs.
+- Avis : collecte complète du 05/12 réutilisée (51 avis, au moins 5 organisations par devise), aucun nouvel avis.
+- Changements : aucun. Les 8 biais sont confirmés après réévaluation.
+- Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD.
+- Sources inaccessibles : pages de presse BCE (chargement JavaScript), calendrier Eurostat (404), OFS, pages actualités BoE et BoJ (vides), rbnz.govt.nz (403), calendrier Stats NZ, Bloomberg, Morningstar, cbc.ca, thenewdaily.com.au (403).
+- Envois Discord : tableau modifié ; 8 salons de devise créés (premiers messages permanents). Aucune alerte. Aucun échec.
