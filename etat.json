@@ -1,16 +1,81 @@
 {
   "derniere_verification": "2026-12-05",
-  "derniere_collecte_avis": null,
+  "derniere_collecte_avis": "2026-12-05",
   "message_tableau_id": null,
   "biais": {
-    "USD": {"biais": "Neutre", "date": "2026-12-05"},
-    "EUR": {"biais": "Faiblement baissier", "date": "2026-12-05"},
-    "GBP": {"biais": "Neutre", "date": "2026-12-05"},
-    "JPY": {"biais": "Haussier", "date": "2026-12-05"},
-    "CHF": {"biais": "Neutre", "date": "2026-12-05"},
-    "CAD": {"biais": "Faiblement haussier", "date": "2026-12-05"},
-    "AUD": {"biais": "Faiblement baissier", "date": "2026-12-05"},
-    "NZD": {"biais": "Faiblement baissier", "date": "2026-12-05"}
+    "USD": {
+      "biais": "Neutre",
+      "date": "2026-12-05"
+    },
+    "EUR": {
+      "biais": "Faiblement baissier",
+      "date": "2026-12-05"
+    },
+    "GBP": {
+      "biais": "Neutre",
+      "date": "2026-12-05"
+    },
+    "JPY": {
+      "biais": "Haussier",
+      "date": "2026-12-05"
+    },
+    "CHF": {
+      "biais": "Neutre",
+      "date": "2026-12-05"
+    },
+    "CAD": {
+      "biais": "Faiblement haussier",
+      "date": "2026-12-05"
+    },
+    "AUD": {
+      "biais": "Faiblement baissier",
+      "date": "2026-12-05"
+    },
+    "NZD": {
+      "biais": "Faiblement baissier",
+      "date": "2026-12-05"
+    }
   },
-  "avis": {}
+  "avis": {
+    "EUR": {
+      "haussier": 0,
+      "neutre": 1,
+      "baissier": 4
+    },
+    "CHF": {
+      "haussier": 1,
+      "neutre": 2,
+      "baissier": 2
+    },
+    "USD": {
+      "haussier": 4,
+      "neutre": 1,
+      "baissier": 3
+    },
+    "CAD": {
+      "haussier": 5,
+      "neutre": 2,
+      "baissier": 0
+    },
+    "GBP": {
+      "haussier": 2,
+      "neutre": 4,
+      "baissier": 0
+    },
+    "JPY": {
+      "haussier": 4,
+      "neutre": 2,
+      "baissier": 1
+    },
+    "AUD": {
+      "haussier": 2,
+      "neutre": 3,
+      "baissier": 2
+    },
+    "NZD": {
+      "haussier": 1,
+      "neutre": 2,
+      "baissier": 3
+    }
+  }
 }
