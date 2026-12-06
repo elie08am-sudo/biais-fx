@@ -1,7 +1,7 @@
 {
-  "derniere_verification": "2026-12-06T07:17+01:00",
+  "derniere_verification": "2026-12-06T11:21+01:00",
   "derniere_collecte_avis": "2026-12-05",
-  "message_tableau_id": "1578882859907686421",
+  "message_tableau_id": "1579080581051064320",
   "biais": {
     "USD": {
       "biais": "Neutre",
@@ -80,15 +80,25 @@
   },
   "version_consigne": 3,
   "messages": {
-    "TABLEAU": "1578882859907686421",
-    "USD": "1578891724045156575",
-    "EUR": "1578891725433339995",
-    "GBP": "1578891726708285501",
-    "JPY": "1578891728444723281",
-    "CHF": "1578891730348933291",
-    "CAD": "1578891731557028041",
-    "AUD": "1578891732727234561",
-    "NZD": "1578891739500912811"
+    "TABLEAU": "1579080581051064320",
+    "USD": "1579080583328309270",
+    "EUR": "1579080585962459260",
+    "GBP": "1579080587980054599",
+    "JPY": "1579080590668595262",
+    "CHF": "1579080592908230709",
+    "CAD": "1579080595231735929",
+    "AUD": "1579080597429551116",
+    "NZD": "1579080599514386564"
   },
-  "alertes_en_attente": []
+  "alertes_en_attente": [],
+  "probabilites_taux": {
+    "Fed": {
+      "reunion": "2026-12-09",
+      "issue": "hausse 25 pb",
+      "probabilite": 94.6,
+      "date": "2026-12-05",
+      "source": "CME FedWatch via primerates.com",
+      "precedente": 92.5
+    }
+  }
 }

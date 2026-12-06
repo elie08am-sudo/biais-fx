@@ -27,3 +27,13 @@
 - Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (inchangé depuis la revue du 05/12 ; NZD : fait du 06/12 non confirmé par une deuxième source).
 - Sources inaccessibles : aucune nouvelle ; la recherche web renvoie peu de résultats datés du week-end.
 - Envois Discord : tableau et 8 salons modifiés (PATCH, 200). Aucune alerte. Aucun échec.
+
+## Dimanche 06/12/2026, 11:21 (Paris) : dimanche matin, passage léger
+- Fenêtre des faits : du 06/12 07:17 au 06/12 11:21. Marchés fermés (ouverture dimanche vers 23:00).
+- Faits retenus : aucun fait nouveau (recherches : actualité forex du week-end, coalition néo-zélandaise, commerce chinois de novembre pas encore publié, FedWatch, Japon).
+- Avis : pas de collecte (passage léger).
+- Changements : aucun.
+- Probabilités de taux : Fed 09/12, hausse de 25 pb à 94,6 % (CME FedWatch via primerates.com, 05/12), désormais enregistrée dans etat.json.
+- Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (NZD : départ de Willis du 06/12 toujours confirmé par une seule source, 1News).
+- Sources inaccessibles : aucune nouvelle ; la recherche web renvoie peu de résultats datés du week-end.
+- Envois Discord : nouveau message (POST silencieux, 200) puis suppression de l'ancien (204) dans le tableau et les 8 salons, selon la consigne de remplacement. Aucune alerte. Aucun échec.
