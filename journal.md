@@ -16,3 +16,14 @@
 - Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD.
 - Sources inaccessibles : pages de presse BCE (chargement JavaScript), calendrier Eurostat (404), OFS, pages actualités BoE et BoJ (vides), rbnz.govt.nz (403), calendrier Stats NZ, Bloomberg, Morningstar, cbc.ca, thenewdaily.com.au (403).
 - Envois Discord : tableau modifié ; 8 salons de devise créés (premiers messages permanents). Aucune alerte. Aucun échec.
+
+## Dimanche 06/12/2026, 07:17 (Paris) : dimanche matin, passage léger
+- Fenêtre des faits : du 05/12 22:51 au 06/12 07:17. Marchés fermés (ouverture dimanche vers 23:00).
+- Faits retenus :
+  - NZD : 06/12, cinq ministres sortants dont Willis (Finances) ; Luxon assure l'intérim des Finances, gouvernement en affaires courantes, négociations de coalition en cours (1News, une seule source, annonce gouvernementale non retrouvée sur une page officielle).
+  - Aucun autre fait nouveau trouvé pour les autres devises.
+- Avis : pas de collecte (passage léger).
+- Changements : aucun.
+- Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (inchangé depuis la revue du 05/12 ; NZD : fait du 06/12 non confirmé par une deuxième source).
+- Sources inaccessibles : aucune nouvelle ; la recherche web renvoie peu de résultats datés du week-end.
+- Envois Discord : tableau et 8 salons modifiés (PATCH, 200). Aucune alerte. Aucun échec.
