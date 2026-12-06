@@ -37,3 +37,14 @@
 - Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (NZD : départ de Willis du 06/12 toujours confirmé par une seule source, 1News).
 - Sources inaccessibles : aucune nouvelle ; la recherche web renvoie peu de résultats datés du week-end.
 - Envois Discord : nouveau message (POST silencieux, 200) puis suppression de l'ancien (204) dans le tableau et les 8 salons, selon la consigne de remplacement. Aucune alerte. Aucun échec.
+
+## Dimanche 06/12/2026, 22:17 (Paris) : dimanche soir, nouvelles du week-end et agenda
+- Fenêtre des faits : du 06/12 11:21 au 06/12 22:17. Marchés fermés (ouverture dimanche vers 23:00).
+- Faits retenus : aucun fait nouveau (recherches : actualité forex du week-end, intervention sur le yen, coalition néo-zélandaise, commerce chinois de novembre, qui sera publié le 08/12).
+- Avis : pas de collecte (dimanche soir).
+- Changements : aucun.
+- Agenda de la semaine ajouté aux salons (Newsquawk et Pound Sterling Live, 04/12) : RBA mar 08/12 04:30, RBNZ mer 09/12 02:00, BoC mer 15:45, Fed mer 20:00, BNS jeu 10/12 09:30, CPI américain jeu 14:30, PIB britannique ven 11/12 08:00, commerce chinois mar 08/12, inflation chinoise mer 09/12, vote du Sénat français sur le budget mer 09/12, date limite du financement fédéral américain ven 11/12.
+- Probabilités de taux enregistrées : RBA statu quo 99,6 %, RBNZ hausse 88 %, BoC hausse 92 % (Newsquawk, 04/12) ; BoE 17/12 hausse 83 % (Pound Sterling Live, 04/12) ; Fed inchangée (94,6 %, 05/12).
+- Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (inchangé).
+- Sources inaccessibles : aucune nouvelle ; aucun résultat daté du week-end dans la recherche web.
+- Envois Discord : nouveau message (POST silencieux, 200) puis suppression de l'ancien (204) dans le tableau et les 8 salons. Aucune alerte. Aucun échec. DISCORD_ROLE absent : aucune mention.

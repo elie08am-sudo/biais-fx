@@ -1,7 +1,7 @@
 {
-  "derniere_verification": "2026-12-06T11:21+01:00",
+  "derniere_verification": "2026-12-06T22:17+01:00",
   "derniere_collecte_avis": "2026-12-05",
-  "message_tableau_id": "1579080581051064320",
+  "message_tableau_id": "1579245849161113641",
   "biais": {
     "USD": {
       "biais": "Neutre",
@@ -80,15 +80,15 @@
   },
   "version_consigne": 3,
   "messages": {
-    "TABLEAU": "1579080581051064320",
-    "USD": "1579080583328309270",
-    "EUR": "1579080585962459260",
-    "GBP": "1579080587980054599",
-    "JPY": "1579080590668595262",
-    "CHF": "1579080592908230709",
-    "CAD": "1579080595231735929",
-    "AUD": "1579080597429551116",
-    "NZD": "1579080599514386564"
+    "TABLEAU": "1579245849161113641",
+    "USD": "1579245854324424775",
+    "EUR": "1579245856660389941",
+    "GBP": "1579245858841432156",
+    "JPY": "1579245860955496449",
+    "CHF": "1579245863610622005",
+    "CAD": "1579245866072416409",
+    "AUD": "1579245868119228453",
+    "NZD": "1579245870434484467"
   },
   "alertes_en_attente": [],
   "probabilites_taux": {
@@ -99,6 +99,34 @@
       "date": "2026-12-05",
       "source": "CME FedWatch via primerates.com",
       "precedente": 92.5
+    },
+    "RBA": {
+      "reunion": "2026-12-08",
+      "issue": "statu quo à 4,85 %",
+      "probabilite": 99.6,
+      "date": "2026-12-04",
+      "source": "Newsquawk"
+    },
+    "RBNZ": {
+      "reunion": "2026-12-09",
+      "issue": "hausse 25 pb à 3,00 %",
+      "probabilite": 88,
+      "date": "2026-12-04",
+      "source": "Newsquawk"
+    },
+    "BoC": {
+      "reunion": "2026-12-09",
+      "issue": "hausse 25 pb à 2,75 %",
+      "probabilite": 92,
+      "date": "2026-12-04",
+      "source": "Newsquawk / Pound Sterling Live"
+    },
+    "BoE": {
+      "reunion": "2026-12-17",
+      "issue": "hausse 25 pb",
+      "probabilite": 83,
+      "date": "2026-12-04",
+      "source": "Pound Sterling Live"
     }
   }
 }
