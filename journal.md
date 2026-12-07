@@ -86,3 +86,16 @@
 - Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (raisons inchangées).
 - Sources inaccessibles : aucune nouvelle tentative.
 - Envois Discord : POST 200 puis DELETE 204 dans le tableau (avec mention) et les 8 salons (silencieux). Aucune alerte. Aucun échec.
+
+## Lundi 07/12/2026, 14:29 (Paris) : lancement manuel, faits depuis la dernière vérification
+- Fenêtre des faits : du 07/12 10:15 au 07/12 14:29. Marchés ouverts.
+- Faits retenus :
+  - EUR : 07/12, PIB du T3 de la zone euro confirmé à +0,4 % t/t et +1,3 % a/a, sans révision ; emploi stable (Eurostat, communiqué 2-07122026-ap). Aucun consensus cité par la presse : non ajouté à surprises.csv.
+  - Écartés : appel de Trump à une forte baisse des taux (dimanche, avant la fenêtre, non officiel) ; production des services de la zone euro (+0,2 %, sans consensus) ; Sentix de décembre introuvable ; publications de la BoJ du 07/12 (statistiques seulement) ; fin des discussions Tesla-SpaceX (hors périmètre).
+- Avis : pas de collecte (aucun fait important). Décomptes sur 7 jours inchangés.
+- Changements : aucun.
+- Taux : aucun nouveau relevé (rateprobability.com refuse l'accès, 403 ; aucune probabilité datée trouvée par recherche). probabilites.csv renommé taux.csv, colonne « pb_6_mois » ajoutée (vide : aucune valeur sourcée). Pas d'image taux_ ni chemin_taux (pas de valeur « avant » ; salon taux absent).
+- Images : biais.png et avis_ (8 devises) ; aucun échec QuickChart.
+- Devises en vérification incomplète : GBP (page actualités BoE illisible), JPY (hausse de décembre rapportée par Kyodo, non confirmée par la BoJ), CHF (pages OFS non vérifiées), NZD (rbnz.govt.nz 403). EUR redevient complète (Eurostat accessible).
+- Sources inaccessibles : rateprobability.com (403), rbnz.govt.nz (403), page actualités BoE (aucun résultat affiché).
+- Envois Discord : POST 200 puis DELETE 204 dans le tableau (avec mention) et les 8 salons (mention dans EUR, silencieux ailleurs). Aucune alerte. Aucun échec. Salons TAUX, AGENDA et POSITIONNEMENT absents (variables non définies).
