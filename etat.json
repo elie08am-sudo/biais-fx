@@ -1,61 +1,58 @@
 {
-  "derniere_verification": "2026-12-07T22:17+01:00",
-  "derniere_collecte_avis": "2026-12-05",
-  "message_tableau_id": "1579608996120232046",
+  "derniere_verification": "2026-12-08T00:33+01:00",
+  "derniere_collecte_avis": "2026-12-08",
   "biais": {
     "USD": {
-      "biais": "Neutre",
-      "date": "2026-12-05"
+      "niveau": "Neutre",
+      "score": 0,
+      "depuis": "2026-12-05"
     },
     "EUR": {
-      "biais": "Faiblement baissier",
-      "date": "2026-12-05"
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-05"
     },
     "GBP": {
-      "biais": "Neutre",
-      "date": "2026-12-05"
+      "niveau": "Neutre",
+      "score": 0,
+      "depuis": "2026-12-05"
     },
     "JPY": {
-      "biais": "Haussier",
-      "date": "2026-12-05"
+      "niveau": "Haussier",
+      "score": 2,
+      "depuis": "2026-12-05"
     },
     "CHF": {
-      "biais": "Neutre",
-      "date": "2026-12-05"
+      "niveau": "Neutre",
+      "score": 0,
+      "depuis": "2026-12-05"
     },
     "CAD": {
-      "biais": "Faiblement haussier",
-      "date": "2026-12-05"
+      "niveau": "Faiblement haussier",
+      "score": 1,
+      "depuis": "2026-12-05"
     },
     "AUD": {
-      "biais": "Faiblement baissier",
-      "date": "2026-12-05"
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-05"
     },
     "NZD": {
-      "biais": "Faiblement baissier",
-      "date": "2026-12-05"
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-05"
     }
   },
   "avis": {
-    "EUR": {
-      "haussier": 0,
-      "neutre": 1,
-      "baissier": 4
-    },
-    "CHF": {
-      "haussier": 1,
-      "neutre": 2,
-      "baissier": 2
-    },
     "USD": {
       "haussier": 4,
       "neutre": 1,
-      "baissier": 3
+      "baissier": 5
     },
-    "CAD": {
-      "haussier": 4,
+    "EUR": {
+      "haussier": 0,
       "neutre": 2,
-      "baissier": 0
+      "baissier": 4
     },
     "GBP": {
       "haussier": 2,
@@ -67,29 +64,28 @@
       "neutre": 2,
       "baissier": 1
     },
-    "AUD": {
-      "haussier": 2,
-      "neutre": 3,
+    "CHF": {
+      "haussier": 1,
+      "neutre": 2,
       "baissier": 2
+    },
+    "CAD": {
+      "haussier": 4,
+      "neutre": 2,
+      "baissier": 1
+    },
+    "AUD": {
+      "haussier": 1,
+      "neutre": 5,
+      "baissier": 1
     },
     "NZD": {
       "haussier": 1,
-      "neutre": 2,
-      "baissier": 3
+      "neutre": 1,
+      "baissier": 4
     }
   },
-  "version_consigne": 3,
-  "messages": {
-    "TABLEAU": "1579608996120232046",
-    "USD": "1579609003812716605",
-    "EUR": "1579609011328913580",
-    "GBP": "1579609019633500261",
-    "JPY": "1579609026331676673",
-    "CHF": "1579609034212905023",
-    "CAD": "1579609043075596288",
-    "AUD": "1579609051082522676",
-    "NZD": "1579609072754499728"
-  },
+  "version_consigne": 4,
   "alertes_en_attente": [],
   "probabilites_taux": {
     "Fed": {
@@ -129,9 +125,11 @@
     "BoE": {
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
-      "probabilite": 83,
-      "date": "2026-12-04",
-      "source": "Pound Sterling Live"
+      "probabilite": 85,
+      "date": "2026-12-07",
+      "source": "Pound Sterling Live",
+      "precedente": 83,
+      "date_precedente": "2026-12-04"
     },
     "BNS": {
       "reunion": "2026-12-10",
@@ -152,9 +150,25 @@
     "BoJ": {
       "reunion": "2026-12-18",
       "issue": "hausse 25 pb",
-      "probabilite": 74,
-      "date": "2026-11-27",
-      "source": "investingLive"
+      "probabilite": 85,
+      "date": "2026-12-07",
+      "source": "Danske Bank (« plus de 85 % »)",
+      "precedente": 74,
+      "date_precedente": "2026-11-27"
     }
-  }
+  },
+  "messages_discord": {
+    "TABLEAU": "1579641688937332909",
+    "USD": "1579641702384144498",
+    "EUR": "1579641716233740348",
+    "GBP": "1579641728737087529",
+    "JPY": "1579641741126926406",
+    "CHF": "1579641753755979947",
+    "CAD": "1579641766502731779",
+    "AUD": "1579641779500617818",
+    "NZD": "1579641792821723229",
+    "TAUX": "1579641806092771393",
+    "AGENDA": "1579641822182117498"
+  },
+  "webhooks_morts": {}
 }

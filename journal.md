@@ -123,3 +123,24 @@
 - Devises en vérification incomplète : GBP, JPY, CHF, NZD (raisons inchangées).
 - Sources inaccessibles : rateprobability.com (403).
 - Envois Discord : POST 200 puis DELETE 204 dans le tableau (mention) et les 8 salons (mention dans USD, silencieux ailleurs). Aucune alerte. Aucun échec. Salons TAUX, AGENDA et POSITIONNEMENT absents (variables non définies).
+
+## Mardi 08/12/2026, 00:30 (Paris) : lancement manuel, migration vers version_consigne 4 et revue complète
+- Fenêtre des faits : du 07/12 22:17 au 08/12 00:30 (revue des 7 derniers jours en plus, faits déjà détaillés dans les entrées du 05/12 au 07/12). Marchés ouverts.
+- Migration : etat.json passé au format v4 (biais avec niveau, score et depuis ; identifiants Discord copiés sous messages_discord ; ancien message_tableau_id retiré, déjà présent sous TABLEAU).
+- Faits retenus dans la fenêtre : aucun. Seulement des avant-papiers sur la RBA (décision ce matin à 04:30), qui ne sont pas des faits. Écartés : chute du bitcoin et repli du Nasdaq (mouvements de prix seuls ; ils renseignent le climat de risque, sans être une raison en eux-mêmes), fin des discussions Tesla-SpaceX (hors périmètre).
+- Avis : collecte complète (10 nouveaux avis : ING ×4, Commonwealth Bank, OCBC, Société Générale, Investec, MUFG sur le CAD, Westpac). Fenêtre du 01/12 au 08/12 ; avis du 29-30/11 sortis du décompte ; une voix par organisation (la plus récente). Décomptes : USD 4/1/5, EUR 0/2/4, GBP 2/4/0, JPY 4/2/1, CHF 1/2/2, CAD 4/2/1, AUD 1/5/1, NZD 1/1/4 (haussiers/neutres/baissiers). Au moins 5 organisations par devise.
+- Taux, nouveaux relevés : BoE 17/12 hausse 85 % (Pound Sterling Live 07/12) ; BoJ 18/12 hausse « plus de 85 % » (Danske 07/12) ; RBA statu quo 97 % (ASX du 02/12 via investingLive) ; RBNZ +65 pb d'ici juin (ING 07/12). Fed, BCE, BNS, BoC inchangées. rateprobability.com toujours en 403.
+- Avocat du diable (revue complète, chaque biais réévalué) :
+  - USD (Neutre) : pour, hausse Fed et refuge en climat de peur, achats de précaution avant la Fed (ING) ; contre, emploi faible, une seule hausse en 2027 selon CBA/TD contre deux pricées, asymétrie vers une inflation plus faible (OCBC). Pricé : hausse de décembre quasi totale. Avis 4/5 partagés → Neutre maintenu.
+  - EUR (Faiblement baissier) : pour, croissance qui tient, rebond possible si la Fed déçoit ; contre, hausse BCE pricée sans suite attendue en 2027, commandes allemandes très faibles, risque français. Majorité baissière → maintenu.
+  - GBP (Neutre) : pour, services solides, Investec voit deux hausses ; contre, hausse déjà pricée à 85 %, embauches en baisse (KPMG/REC). PIB vendredi décisif → maintenu.
+  - JPY (Haussier) : pour, menace d'intervention coordonnée avec Washington, hausse BoJ, climat de risque négatif ; contre, écart de taux toujours très défavorable, hausse BoJ déjà pricée (Commerzbank), ING vendeur. Degré discuté : le moteur de taux ne penche pas pour le yen, mais intervention + refuge + majorité d'avis haussiers justifient de garder Haussier ; à surveiller (Fed mercredi).
+  - CHF (Neutre) : pour, refuge ; contre, écart de taux avec la BCE qui s'élargit, BNS immobile. Avis partagés → maintenu.
+  - CAD (Faiblement haussier) : pour, emploi et PIB au-dessus des attentes, hausse BoC, pétrole ; contre, échéance des droits de douane du 01/01 (MUFG), sensibilité au risque. Majorité haussière → maintenu.
+  - AUD (Faiblement baissier) : pour, inflation haute, RBA qui pourrait contester les baisses pricées (ING) ; contre, pause RBA et baisses pricées pour 2027 face à une Fed qui monte, PIB décevant, climat de risque négatif. Contre la majorité neutre des avis : justifié par l'écart de taux et le climat de marché ; décision RBA à venir (une attente ne change rien) → maintenu.
+  - NZD (Faiblement baissier) : pour, hausse RBNZ, rebond possible des Bourses ; contre, hausse pricée avec risque de ton prudent (ING, BNZ, TD), GDT en baisse, gouvernement pas encore formé. Majorité baissière → maintenu.
+- Changements : aucun.
+- Devises en vérification incomplète : GBP (page BoE illisible), JPY (hausse BoJ rapportée par Kyodo, non confirmée), CHF (OFS non vérifié), NZD (rbnz.govt.nz 403).
+- Sources inaccessibles : rateprobability.com (403). Pages officielles en échec non retentées.
+- Scripts : donnees.py bce OK (dernier fixing 07/12).
+- Envois Discord (publier.py, code 0) : tableau (mention), 8 salons de devise (silencieux), #taux et #agenda (silencieux, premiers envois réussis). Aucune alerte. Aucun échec.
