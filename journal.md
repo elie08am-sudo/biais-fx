@@ -48,3 +48,16 @@
 - Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (inchangé).
 - Sources inaccessibles : aucune nouvelle ; aucun résultat daté du week-end dans la recherche web.
 - Envois Discord : nouveau message (POST silencieux, 200) puis suppression de l'ancien (204) dans le tableau et les 8 salons. Aucune alerte. Aucun échec. DISCORD_ROLE absent : aucune mention.
+
+## Lundi 07/12/2026, 07:20 (Paris) : lundi matin, faits de la nuit (Asie-Pacifique) et du week-end
+- Fenêtre des faits : du 06/12 22:17 au 07/12 07:20. Marchés ouverts.
+- Faits retenus :
+  - NZD : 07/12, Luxon dément la lenteur des négociations de coalition, dit qu'elles s'accélèrent et vise un accord avant Noël ; aucun accord (1News, RNZ : via presse).
+  - JPY (signalé en retard) : 06/12 vers 10 h, Kyodo relayé par Reuters : la BoJ a informé le gouvernement qu'elle prévoit une hausse à 1,5 % les 17-18/12 ; non confirmé par la BoJ. Publié avant la fenêtre mais manqué par les passages des 06/12 11:21 et 22:17.
+  - Écartés : attaques de pétroliers au large de Fujairah (04 et 05/12, avant la fenêtre ; hausse du Brent à l'ouverture = mouvement de prix) ; propos de Moulin (BCE) et de Trump sur la Fed (date non vérifiée) ; Daiwa sur la BoJ (avis).
+- Avis : pas de collecte (aucun fait important nouveau).
+- Changements : aucun.
+- Probabilités de taux : inchangées (aucune nouvelle valeur datée et sourcée ; pas de valorisation trouvée pour la BoJ).
+- Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD.
+- Sources inaccessibles : pas de nouvelle tentative sur les pages officielles déjà en échec (BCE, Eurostat, OFS, BoE, BoJ, RBNZ) ; recherche web et investingLive utilisés.
+- Envois Discord : nouveau message silencieux (POST 200) puis suppression de l'ancien (204) dans le tableau et les 8 salons. Aucune alerte. Aucun échec. DISCORD_ROLE absent : aucune mention.
