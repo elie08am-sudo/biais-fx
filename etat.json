@@ -1,7 +1,7 @@
 {
-  "derniere_verification": "2026-12-07T15:07+01:00",
+  "derniere_verification": "2026-12-07T22:17+01:00",
   "derniere_collecte_avis": "2026-12-05",
-  "message_tableau_id": "1579500069277933651",
+  "message_tableau_id": "1579608996120232046",
   "biais": {
     "USD": {
       "biais": "Neutre",
@@ -80,25 +80,26 @@
   },
   "version_consigne": 3,
   "messages": {
-    "TABLEAU": "1579500069277933651",
-    "USD": "1579500074768273499",
-    "EUR": "1579500080589836298",
-    "GBP": "1579500085845295114",
-    "JPY": "1579500091453087845",
-    "CHF": "1579500099757674516",
-    "CAD": "1579500106904899686",
-    "AUD": "1579500113464922284",
-    "NZD": "1579500120045518952"
+    "TABLEAU": "1579608996120232046",
+    "USD": "1579609003812716605",
+    "EUR": "1579609011328913580",
+    "GBP": "1579609019633500261",
+    "JPY": "1579609026331676673",
+    "CHF": "1579609034212905023",
+    "CAD": "1579609043075596288",
+    "AUD": "1579609051082522676",
+    "NZD": "1579609072754499728"
   },
   "alertes_en_attente": [],
   "probabilites_taux": {
     "Fed": {
       "reunion": "2026-12-09",
       "issue": "hausse 25 pb",
-      "probabilite": 94.6,
-      "date": "2026-12-05",
-      "source": "CME FedWatch via primerates.com",
-      "precedente": 92.5
+      "probabilite": 94.9,
+      "date": "2026-12-07",
+      "source": "CNBC citant CME FedWatch",
+      "precedente": 94.6,
+      "date_precedente": "2026-12-05"
     },
     "RBA": {
       "reunion": "2026-12-08",
@@ -110,16 +111,20 @@
     "RBNZ": {
       "reunion": "2026-12-09",
       "issue": "hausse 25 pb à 3,00 %",
-      "probabilite": 88,
-      "date": "2026-12-04",
-      "source": "Newsquawk"
+      "probabilite": 92,
+      "date": "2026-12-07",
+      "source": "investingLive",
+      "precedente": 88,
+      "date_precedente": "2026-12-04"
     },
     "BoC": {
       "reunion": "2026-12-09",
       "issue": "hausse 25 pb à 2,75 %",
-      "probabilite": 92,
-      "date": "2026-12-04",
-      "source": "Newsquawk / Pound Sterling Live"
+      "probabilite": 93,
+      "date": "2026-12-07",
+      "source": "investingLive",
+      "precedente": 92,
+      "date_precedente": "2026-12-04"
     },
     "BoE": {
       "reunion": "2026-12-17",
@@ -127,6 +132,29 @@
       "probabilite": 83,
       "date": "2026-12-04",
       "source": "Pound Sterling Live"
+    },
+    "BNS": {
+      "reunion": "2026-12-10",
+      "issue": "statu quo à 0 %",
+      "probabilite": 77,
+      "date": "2026-12-07",
+      "source": "investingLive",
+      "precedente": 65,
+      "date_precedente": "2026-11-27"
+    },
+    "BCE": {
+      "reunion": "2026-12-17",
+      "issue": "hausse 25 pb",
+      "probabilite": 95,
+      "date": "2026-11-27",
+      "source": "investingLive"
+    },
+    "BoJ": {
+      "reunion": "2026-12-18",
+      "issue": "hausse 25 pb",
+      "probabilite": 74,
+      "date": "2026-11-27",
+      "source": "investingLive"
     }
   }
 }

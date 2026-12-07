@@ -4,3 +4,15 @@ date_releve,banque,date_reunion,issue,probabilite,pb_6_mois,source
 2026-12-04,BoC,2026-12-09,"hausse 25 pb à 2,75 %",92,,Newsquawk / Pound Sterling Live
 2026-12-04,BoE,2026-12-17,hausse 25 pb,83,,Pound Sterling Live
 2026-12-05,Fed,2026-12-09,hausse 25 pb,94.6,,CME FedWatch via primerates.com
+2026-11-27,Fed,2026-12-09,hausse 25 pb,99,,investingLive (27/11 11:28 GMT)
+2026-11-27,BCE,2026-12-17,hausse 25 pb,95,,investingLive (27/11 11:28 GMT)
+2026-11-27,BoE,2026-12-17,hausse 25 pb,95,,investingLive (27/11 11:28 GMT)
+2026-11-27,BoJ,2026-12-18,hausse 25 pb,74,,investingLive (27/11 11:28 GMT)
+2026-11-27,BNS,2026-12-10,statu quo,65,,investingLive (27/11 11:28 GMT)
+2026-11-27,BoC,2026-12-09,hausse 25 pb,81,,investingLive (27/11 11:28 GMT)
+2026-11-27,RBA,2026-12-08,statu quo,100,,investingLive (27/11 11:28 GMT)
+2026-11-27,RBNZ,2026-12-09,hausse 25 pb,84,,investingLive (27/11 11:28 GMT)
+2026-12-07,Fed,2026-12-09,hausse 25 pb,94.9,79,"CNBC citant CME FedWatch ; pb : investingLive (hausses d'ici juin 2027)"
+2026-12-07,BoC,2026-12-09,"hausse 25 pb à 2,75 %",93,61,"investingLive 07/12 (pb : hausses d'ici juin 2027)"
+2026-12-07,RBNZ,2026-12-09,"hausse 25 pb à 3,00 %",92,,investingLive 07/12
+2026-12-07,BNS,2026-12-10,statu quo à 0 %,77,,investingLive 07/12

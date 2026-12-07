@@ -110,3 +110,16 @@
 - Devises en vérification incomplète : GBP, JPY, CHF, NZD (raisons inchangées).
 - Sources inaccessibles : rateprobability.com (403).
 - Envois Discord : POST 200 puis DELETE 204 dans le tableau (avec mention) et les 8 salons (silencieux). Aucune alerte. Aucun échec. Salons TAUX, AGENDA et POSITIONNEMENT absents (variables non définies).
+
+## Lundi 07/12/2026, 22:17 (Paris) : passage du soir (faits de la journée Europe / Amérique du Nord)
+- Fenêtre des faits : du 07/12 15:07 au 07/12 22:17. Marchés ouverts.
+- Faits retenus :
+  - USD : 07/12, enquête de la Fed de New York sur les anticipations des ménages (novembre) : inflation à un an 3,5 % (3,9 % avant), à trois ans 3,2 % (3,3 %), à cinq ans 3,0 % (inchangé). Pas de consensus : non ajouté à surprises.csv. Ne change pas le biais.
+  - Écartés : discours de Bailey (09:15 GMT, avant la fenêtre, sur la tokenisation, sans message sur les taux, via presse) ; propos attribués à « Brunnermeier (BCE) » (fonction non vérifiable) ; Statistique Canada (ventes de détail par produit de septembre, données anciennes) ; avis Scotiabank (EUR) et TD Securities (CAD) du 07/12 (pas de collecte hors fait important).
+- Avis : pas de collecte. Décomptes sur 7 jours inchangés.
+- Changements : aucun.
+- Taux : nouveaux relevés du 07/12 : Fed 94,9 % hausse (CNBC citant FedWatch, 79 pb d'ici juin selon investingLive), BoC 93 % hausse (61 pb d'ici juin), RBNZ 92 % hausse, BNS 77 % statu quo (investingLive). Ajout des relevés datés du 27/11 (investingLive) pour les 8 banques. rateprobability.com toujours en 403.
+- Images : biais.png, taux_USD/CAD/NZD (comparaison au relevé du 04-05/12, pas de relevé à 24 h), avis_ (8 devises). Aucun échec QuickChart. chemin_taux.png non produit (salon TAUX absent).
+- Devises en vérification incomplète : GBP, JPY, CHF, NZD (raisons inchangées).
+- Sources inaccessibles : rateprobability.com (403).
+- Envois Discord : POST 200 puis DELETE 204 dans le tableau (mention) et les 8 salons (mention dans USD, silencieux ailleurs). Aucune alerte. Aucun échec. Salons TAUX, AGENDA et POSITIONNEMENT absents (variables non définies).
