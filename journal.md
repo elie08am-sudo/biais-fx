@@ -75,3 +75,14 @@
 - Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (raisons inchangées ; pages officielles non retentées).
 - Sources inaccessibles : aucune nouvelle tentative ; page presse Destatis en anglais sans liste (communiqué allemand utilisé).
 - Envois Discord : nouveau message (POST 200) puis suppression de l'ancien (204) dans le tableau (avec mention) et les 8 salons (mention dans EUR, silencieux ailleurs). Aucune alerte. Aucun échec. DISCORD_ROLE désormais présent.
+
+## Lundi 07/12/2026, 10:15 (Paris) : lancement manuel, faits depuis la dernière vérification
+- Fenêtre des faits : du 07/12 10:01 au 07/12 10:15 (13 minutes). Marchés ouverts.
+- Faits retenus : aucun (recherches web générales ; Sentix zone euro prévu à 10:30, placé dans « À venir »).
+- Avis : pas de collecte. Décomptes recalculés depuis avis.csv (CAD : 4 haussiers et non 5 comme indiqué dans etat.json).
+- Changements : aucun.
+- Probabilités de taux : aucun nouveau relevé. Pas d'image taux_ : aucune valeur « avant » datée dans probabilites.csv (la valeur Fed à 92,5 % n'a pas de date).
+- Images : biais.png et avis_ (8 devises), aucun échec QuickChart. Les images consensus_ et taux_ du passage précédent ne sont plus produites (consigne : avis_<DEVISE>.png).
+- Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (raisons inchangées).
+- Sources inaccessibles : aucune nouvelle tentative.
+- Envois Discord : POST 200 puis DELETE 204 dans le tableau (avec mention) et les 8 salons (silencieux). Aucune alerte. Aucun échec.
