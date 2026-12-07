@@ -61,3 +61,17 @@
 - Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD.
 - Sources inaccessibles : pas de nouvelle tentative sur les pages officielles déjà en échec (BCE, Eurostat, OFS, BoE, BoJ, RBNZ) ; recherche web et investingLive utilisés.
 - Envois Discord : nouveau message silencieux (POST 200) puis suppression de l'ancien (204) dans le tableau et les 8 salons. Aucune alerte. Aucun échec. DISCORD_ROLE absent : aucune mention.
+
+## Lundi 07/12/2026, 10:01 (Paris) : lancement manuel, faits depuis la dernière vérification
+- Fenêtre des faits : du 07/12 07:20 au 07/12 10:01. Marchés ouverts.
+- Faits retenus :
+  - EUR : 07/12 08:00, commandes industrielles allemandes d'octobre à −3,1 % sur le mois (+1,0 % attendu, dpa-AFX), septembre révisé à +4,9 % (au lieu de +4,4 %) ; hors grands contrats −5,9 % (Destatis, communiqué n° 423). Conforte le biais faiblement baissier, sans le changer.
+  - Écartés : indice Lloyds des prix immobiliers britanniques (+0,2 % en novembre, pas de consensus cité) ; achats d'or de la Chine en novembre (sans effet sur les 8 devises).
+- Avis : pas de collecte (fait de second rang).
+- Changements : aucun.
+- Fichiers créés : probabilites.csv (5 relevés déjà enregistrés dans etat.json, datés et sourcés) et surprises.csv (première entrée : commandes allemandes, « plus faible »). Les surprises antérieures au 07/12 n'y figurent pas.
+- Probabilités de taux : inchangées (aucun nouveau relevé).
+- Images : biais.png, taux_ (USD, GBP, CAD, AUD, NZD), consensus_ (8 devises) ; aucun échec QuickChart.
+- Devises en vérification incomplète : EUR, GBP, JPY, CHF, NZD (raisons inchangées ; pages officielles non retentées).
+- Sources inaccessibles : aucune nouvelle tentative ; page presse Destatis en anglais sans liste (communiqué allemand utilisé).
+- Envois Discord : nouveau message (POST 200) puis suppression de l'ancien (204) dans le tableau (avec mention) et les 8 salons (mention dans EUR, silencieux ailleurs). Aucune alerte. Aucun échec. DISCORD_ROLE désormais présent.
