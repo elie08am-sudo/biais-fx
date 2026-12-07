@@ -99,3 +99,14 @@
 - Devises en vérification incomplète : GBP (page actualités BoE illisible), JPY (hausse de décembre rapportée par Kyodo, non confirmée par la BoJ), CHF (pages OFS non vérifiées), NZD (rbnz.govt.nz 403). EUR redevient complète (Eurostat accessible).
 - Sources inaccessibles : rateprobability.com (403), rbnz.govt.nz (403), page actualités BoE (aucun résultat affiché).
 - Envois Discord : POST 200 puis DELETE 204 dans le tableau (avec mention) et les 8 salons (mention dans EUR, silencieux ailleurs). Aucune alerte. Aucun échec. Salons TAUX, AGENDA et POSITIONNEMENT absents (variables non définies).
+
+## Lundi 07/12/2026, 15:07 (Paris) : lancement manuel, faits depuis la dernière vérification
+- Fenêtre des faits : du 07/12 14:29 au 07/12 15:07 (38 minutes). Marchés ouverts.
+- Faits retenus : aucun (recherches web générales et FedWatch ; aucun résultat daté de la fenêtre).
+- Avis : pas de collecte. Décomptes sur 7 jours (depuis le 30/11) inchangés.
+- Changements : aucun.
+- Taux : aucun nouveau relevé (rateprobability.com toujours en 403 ; FedWatch du 03/12 trouvé via un site secondaire, plus ancien que le relevé du 05/12, non ajouté). Pas d'image taux_ ni chemin_taux.
+- Images : biais.png et avis_ (8 devises) ; aucun échec QuickChart.
+- Devises en vérification incomplète : GBP, JPY, CHF, NZD (raisons inchangées).
+- Sources inaccessibles : rateprobability.com (403).
+- Envois Discord : POST 200 puis DELETE 204 dans le tableau (avec mention) et les 8 salons (silencieux). Aucune alerte. Aucun échec. Salons TAUX, AGENDA et POSITIONNEMENT absents (variables non définies).
