@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-08T09:00+01:00",
+  "derniere_verification": "2026-12-08T22:40+01:00",
   "derniere_collecte_avis": "2026-12-08",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Fed mercredi et inflation jeudi : hausse pricée à 95 %, risque dans les deux sens selon les projections 2027.",
-        "le": "2026-12-08 08:55"
+        "resume": "Fed demain : hausse pricée à 95 % ; tout dépend des projections 2027 (85 pb pricés d'ici fin 2027 selon investingLive).",
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "Fed et inflation de la semaine (thème propre)",
@@ -36,7 +36,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "Production allemande très faible, mais l'euro n'a presque pas réagi ; une Fed moins dure pourrait l'aider.",
-        "le": "2026-12-08 08:55"
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "croissance allemande et BCE (thème propre)",
@@ -57,7 +57,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "PIB de vendredi décisif ; BoE le 17/12 déjà pricée.",
-        "le": "2026-12-08 08:55"
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "BoE et PIB (thème propre)",
@@ -78,7 +78,7 @@
       "court_terme": {
         "penche": "hausse",
         "resume": "Menace d'intervention autour de 160 et Fed déjà très pricée : risque penché vers un yen plus fort.",
-        "le": "2026-12-08 08:55"
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -99,7 +99,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "BNS jeudi, statu quo attendu.",
-        "le": "2026-12-08 08:55"
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Hausse BoC demain pricée à 80-93 % ; risque commercial en face.",
-        "le": "2026-12-08 08:55"
+        "resume": "BoC demain, hausse déjà pricée ; excédent commercial un peu faible, pétrole soutenu par l'Iran.",
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "pétrole",
@@ -141,7 +141,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "RBA conforme ce matin ; dépend du climat de risque et de la Fed.",
-        "le": "2026-12-08 08:55"
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "RBNZ demain : hausse pricée à 92 % ; une attente ne change rien avant le résultat.",
-        "le": "2026-12-08 08:55"
+        "resume": "RBNZ cette nuit : hausse pricée à plus de 85 % ; risque d'un ton prudent (TD).",
+        "le": "2026-12-08 22:30"
       },
       "moteur": {
         "nom": "RBNZ de demain (thème propre)",
@@ -235,11 +235,11 @@
     "RBNZ": {
       "reunion": "2026-12-09",
       "issue": "hausse 25 pb à 3,00 %",
-      "probabilite": 92,
-      "date": "2026-12-07",
-      "source": "investingLive",
-      "precedente": 88,
-      "date_precedente": "2026-12-04"
+      "probabilite": 85,
+      "date": "2026-12-08",
+      "source": "investingLive citant ANZ (« plus de 85 % »)",
+      "precedente": 92,
+      "date_precedente": "2026-12-07"
     },
     "BoC": {
       "reunion": "2026-12-09",
@@ -287,55 +287,55 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1579768733398999180"
+      "1579970932670206152"
     ],
     "USD": [
-      "1579768751593623553",
-      "1579768755180011571",
-      "1579768759101431830"
+      "1579970951825727702",
+      "1579970955546202443",
+      "1579970959891501157"
     ],
     "EUR": [
-      "1579768773479505972",
-      "1579768778525511801",
-      "1579768783482912778"
+      "1579970980405584074",
+      "1579970984419659958",
+      "1579970988551053463"
     ],
     "GBP": [
-      "1579768797177323521",
-      "1579768800692273215",
-      "1579768805062873150"
+      "1579971006741614774",
+      "1579971010562760705",
+      "1579971014518120610"
     ],
     "JPY": [
-      "1579768817771483177",
-      "1579768821219328094",
-      "1579768826822918144"
+      "1579971034646454396",
+      "1579971039100797008",
+      "1579971043395637328"
     ],
     "CHF": [
-      "1579768841381351435",
-      "1579768845063815221",
-      "1579768849312649306"
+      "1579971061511102596",
+      "1579971065147433084",
+      "1579971069874278562"
     ],
     "CAD": [
-      "1579768863233540187",
-      "1579768866618347573",
-      "1579768870909124611"
+      "1579971089831034972",
+      "1579971093232484525",
+      "1579971097577914590"
     ],
     "AUD": [
-      "1579768883597021215",
-      "1579768887564574823",
-      "1579768891956265022"
+      "1579971116544434277",
+      "1579971120562700299",
+      "1579971126677733376"
     ],
     "NZD": [
-      "1579768905717649499",
-      "1579768909219897505",
-      "1579768913225453679"
+      "1579971145422213182",
+      "1579971149385965580",
+      "1579971153571614744"
     ],
     "TAUX": [
-      "1579768919655317518"
+      "1579971166284681247"
     ],
     "AGENDA": [
       "1579768926068412548"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-08 08:56"
+  "dernier_enregistrement": "2026-12-08 22:20"
 }

@@ -189,3 +189,21 @@
 - Devises en vérification incomplète : GBP (page BoE), JPY (hausse BoJ non confirmée officiellement), CHF (OFS), NZD (rbnz.govt.nz 403).
 - Scripts : bce OK (fixing 07/12), moteurs OK, surprises OK.
 - Envois Discord (publier.py, code 0) : tableau (mention), 8 salons (mention dans EUR), #taux et #agenda silencieux ; #global ignoré (DISCORD_GLOBAL absente). Une image QuickChart en échec (HTTP 400, salon USD, texte de secours utilisé). Aucune alerte.
+
+## Mardi 08/12/2026, 22:17 (Paris) : passage du soir (faits de la journée Europe / Amérique du Nord)
+- Fenêtre des faits : du 08/12 09:00 au 08/12 22:30. Marchés ouverts.
+- Faits retenus :
+  - USD : balance commerciale d'octobre −120,3 Md$ (−119,4 attendu, conforme) ; adjudication à 10 ans à 4,977 % ; 10 ans à 5,02 % ([investingLive, wrap](https://investinglive.com/news/investinglive-americas-market-news-wrap-us-trade-deficit-swells/)). Aperçu FOMC : environ 85 pb de hausses pricés d'ici fin 2027 (hausse de décembre comprise), 93 économistes sur 93 attendent +25 pb (sondage Reuters), projections attendues avec une seule hausse après décembre ; risque de dissidences pour 50 pb (Waller) ([investingLive, FOMC preview](https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/)). Chiffre « 107 % » de cet article non retenu (hors de 0-100 %).
+  - CAD : excédent commercial d'octobre 4,5 Md$ CAD ([Statistique Canada](https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208a-eng.htm)), 4,95 attendu (investingLive) : plus faible, écart modeste. Pétrole WTI ≈ 82,3 $ (+0,9 %) sur nouvelles sanctions américaines contre le transport de pétrole iranien et mines dans le détroit d'Ormuz ([investingLive](https://investinglive.com/commodities/crude-oil-settles-at-82-29-buyers-still-have-work-to-do/)).
+  - NZD : RBNZ cette nuit 02:00, hausse à 3 % pricée à « plus de 85 % » (ANZ), environ 40 % de chances d'un OCR à 3,75 % fin 2027 ; TD craint un chemin sous les paris du marché ([investingLive](https://investinglive.com/central-banks/rbnz-set-to-hike-to-3-today-three-questions-that-will-decide-the-kiwi-s-next-move/)).
+  - Marché (contexte seulement, pas une raison) : JPY et CHF vendus sur les écarts de taux courts, GBP en tête (investingLive).
+  - Rien de daté dans la fenêtre pour EUR (hors production allemande déjà notée), GBP, JPY (aucun propos officiel), CHF, AUD. ZEW de décembre prévu le 15/12, pas encore publié.
+- Avocat du diable : aucun fait nouveau important ; arguments de la revue de 08:51 inchangés. USD : risque des projections 2027 dans les deux sens. CAD : excédent faible et pétrole se compensent, BoC demain décisive. NZD : hausse pricée, risque d'un ton prudent ; une attente ne change rien.
+- Changements : aucun (stabilité, pas de fait majeur).
+- Avis : pas de collecte (aucun fait important).
+- Taux : Fed 95 % (CoinDesk/FedWatch, 08/12) réenregistré ; RBNZ « plus de 85 % » (ANZ, 08/12) noté dans etat.json et le salon. FedWatch (503) et rateprobability.com (403) inaccessibles.
+- Surprises : 2 lignes ajoutées (USD conforme, CAD plus faible).
+- Devises en vérification incomplète : GBP, JPY, CHF, NZD (mêmes raisons que le matin).
+- Sources : statcan.gc.ca Le Quotidien ✅ ; investinglive.com (accueil, rubrique news) ✅ ; cmegroup.com FedWatch ⛔ 503 ; rateprobability.com/boe ⛔ 403.
+- Scripts : bce OK (fixing 08/12), moteurs OK (CHF : taux US 2 ans moyen inverse ; AUD : VIX moyen, taux US 2 ans fort sur 20 j ; autres sans moteur net).
+- Envois Discord (publier.py, code 0) : tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente) ; une image QuickChart en échec (HTTP 400, texte de secours). Pas d'agenda le soir. Aucune alerte.
