@@ -21,6 +21,23 @@ Un mouvement attendu est déjà dans le prix ; seule la surprise fait bouger la 
 
 Chaque conclusion suit donc la chaîne : **pricé → ce qui surprendrait dans chaque sens → de quel côté penche le déséquilibre**. Les banques concluent en « risques penchés à la hausse ou à la baisse » plutôt qu'en certitude : ING écrit par exemple « surtout des risques baissiers pour EUR/USD cette semaine ». Source : [ING, FX Daily](https://think.ing.com/articles/fx-daily-new-central-bank-calls-unchanged-eur-usd-view).
 
+## 2 bis. Deux couches : le fond et le court terme
+
+Les banques séparent leurs vues de fond (prévisions trimestrielles, notes mensuelles) de leurs vues tactiques (notes quotidiennes et hebdomadaires, comme les FX Daily d'ING). Le bot fait de même, en deux couches :
+
+- **Le fond (1 à 3 mois)** : le cycle de la banque centrale et l'écart entre ce qu'elle dit et ce que le marché price sur 6 à 12 mois ; la tendance des données sur 3 à 6 mois, révisions comprises ; le régime de risque ; les matières premières et les termes de l'échange ; la politique et le budget ; le positionnement. Il change rarement.
+- **Le court terme (1 à 14 jours)** : les faits nouveaux, les rendez-vous à venir dans l'ordre, ce qui est pricé avant chacun, ce qui surprendrait, et de quel côté penche le risque.
+
+**Règle de combinaison** (*convention personnelle*) : le biais = le score du fond, ajusté d'un cran au plus par le court terme (+1 si le risque penche à la hausse, -1 s'il penche à la baisse, 0 s'il est équilibré). Exemple : fond baissier (-2) et risque de rebond à court terme (tout le monde est déjà vendeur avant un rendez-vous) donnent Faiblement baissier (-1). Le court terme seul ne fait jamais changer de camp : seul un fait nouveau qui change le fond le peut.
+
+**Habitudes de raisonnement des économistes de marché**, tirées de notes publiées (par exemple Stephen Innes et Marc Chandler, notes du 7 décembre 2026 sur investing.com, et les FX Daily d'ING) :
+- **« Hawkish » n'est pas « plus hawkish que ce qui est pricé ».** Une banque centrale ferme ne soutient sa devise que si elle va au-delà de ce que le marché a déjà intégré.
+- **Ce que le marché possède déjà.** Si les fonds sont déjà massivement acheteurs, une bonne nouvelle rapporte peu et une mauvaise coûte cher.
+- **La tendance avant le chiffre isolé.** Une révision des mois précédents ou la moyenne sur 3 à 6 mois peut compter plus que le chiffre du mois. La qualité de la donnée compte aussi (taux de réponse faible, effets saisonniers).
+- **La chaîne des rendez-vous.** Chaque événement change la lecture du suivant (par exemple une décision de banque centrale suivie d'un chiffre d'inflation).
+- **Les signaux croisés.** Une hausse des taux courts accompagnée d'une baisse des taux longs et de Bourses nerveuses n'a pas le même sens qu'une hausse de taux portée par la croissance.
+- **Quel côté de la paire bouge ?** Une paire peut monter parce qu'une devise est forte ou parce que l'autre est faible ; le remède et le biais ne sont pas les mêmes.
+
 ## 3. Les moteurs, dans l'ordre où on les examine
 
 L'ordre ci-dessous reprend les ingrédients récurrents des notes FX d'ING (pricing des banques centrales, rendez-vous de la semaine, positionnement, écart de taux courts). L'ordre exact est une *convention personnelle*. **Le poids de chaque moteur dépend de la devise** : lis sa fiche `connaissances/devises/<DEVISE>.md` (moteurs classés). Ne réduis jamais une devise aux seuls taux.
@@ -36,11 +53,41 @@ L'ordre ci-dessous reprend les ingrédients récurrents des notes FX d'ING (pric
 7. **Interventions et verbal des autorités** (Japon, Suisse) : voir les fiches JPY et CHF.
 8. **Calendrier** : jours fériés, fin d'année, fin d'exercice japonais (rapatriements), publications reportées.
 
+## 3 bis. Identifier le moteur dominant du moment
+
+Les moteurs n'ont pas tous le même poids, et ce poids change avec le temps. ING le montre avec les « bêtas glissants » de son modèle EUR/USD : l'écart de taux à 2 ans était le moteur le plus important d'EUR/USD fin 2021, puis son coefficient est tombé presque à zéro, le climat de risque retenant la paire ([ING, 2023](https://think.ing.com/articles/heres-why-eur-usd-is-not-trading-higher-on-the-fed-repricing)).
+
+Le bot fait une version simple de ce suivi : `scripts/donnees.py moteurs` calcule, pour chaque devise face aux 7 autres, la corrélation glissante (60 jours, et 20 jours pour voir un changement) avec le taux américain à 2 ans, la Bourse américaine, le VIX et le pétrole. Seuils *convention personnelle* : lien fort si |r| ≥ 0,6, moyen si ≥ 0,4, sinon aucun moteur de marché ne domine.
+
+Limites à garder en tête :
+- une corrélation n'est pas une cause : c'est un indice de ce que le marché regarde, à croiser avec les faits ;
+- l'effet de panier peut créer de faux liens (voir `CONSIGNE.md`, étape 7) ;
+- les taux à 2 ans des autres pays ne sont pas encore inclus (pas de source quotidienne gratuite pour tous) : les écarts de taux propres à chaque devise restent jugés à partir des probabilités de taux et des faits ;
+- les moteurs propres à une devise (budget, élection, intervention, enchères laitières, minerai de fer) ne sont pas dans le calcul : c'est à Claude de les repérer dans l'actualité.
+
 **Valorisation courte (à venir, pas encore automatisée).** ING suit un « modèle de juste valeur à court terme » fondé notamment sur l'écart de swaps à 2 ans, et montre que ce lien peut devenir quasi nul ([ING, 2023](https://think.ing.com/articles/heres-why-eur-usd-is-not-trading-higher-on-the-fed-repricing)). Si tu cites un écart de valorisation trouvé dans une note de banque, cite aussi la force du lien quand elle est donnée.
 
 ## 4. Le test de l'avocat du diable (obligatoire)
 
-Pour chaque devise, avant de décider, écris dans `journal.md` le meilleur argument haussier et le meilleur argument baissier, puis pourquoi ta décision l'emporte. Le paragraphe Discord doit permettre de répondre à « pourquoi pas haussier ? » et à « pourquoi pas baissier ? ». *Convention personnelle.*
+Pour chaque devise, avant de décider, écris dans `journal.md` le meilleur argument haussier et le meilleur argument baissier, puis pourquoi ta décision l'emporte. Le message Discord doit permettre de répondre à « pourquoi pas plus haut ? » et à « pourquoi pas plus bas ? » (champs `pas_plus_haut` et `pas_plus_bas`), et aux objections les plus fortes. *Convention personnelle.*
+
+## 4 bis. Le poids des points, et pourquoi certains comptent peu
+
+*Grille de convention personnelle, construite sur le principe de la section 2 (ce qui est pricé contre ce qui surprendrait).*
+
+**Poids d'un point haussier ou baissier :**
+- **fort** : peut à lui seul faire bouger la devise sur 7 à 14 jours. Une surprise ou un changement de ton d'une banque centrale, un écart net entre ce qu'elle annonce et ce que price le marché, une donnée majeure nettement hors consensus, un choc de risque, ou le moteur dominant avec un lien fort ;
+- **moyen** : va dans le sens indiqué, mais il est en partie pricé, ou son lien avec la devise est moyen ;
+- **faible** : réel, mais secondaire pour cet horizon.
+
+**Raisons pour lesquelles un fait compte peu** (champ `pourquoi`, dit simplement) :
+1. **déjà dans les prix** : l'événement est attendu à plus de 80 % environ ; une décision attendue fait peu bouger la devise (Fed, IFDP 2017, section 2) ;
+2. **conforme aux attentes** : la donnée est sortie au niveau du consensus ;
+3. **déjà digéré** : le fait a plus d'une semaine et le marché a déjà réagi ;
+4. **trop lointain** : son effet se joue au-delà de 14 jours ; il nourrit le fond, pas le court terme ;
+5. **touche les deux côtés** : il joue autant sur l'autre devise de la paire ou sur tout le panier ;
+6. **écrasé par plus fort** : un autre point, plus fort, va en sens inverse ;
+7. **opinion seule** : un avis sans chiffre ni fait nouveau, ou une seule source.
 
 ## 5. Stabilité (anti-bruit)
 

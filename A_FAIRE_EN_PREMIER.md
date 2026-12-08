@@ -4,13 +4,13 @@ Compte environ 20 minutes. Fais les étapes dans l'ordre.
 
 ## 1. Discord
 
-1. Si ce n'est pas fait, crée les salons `taux`, `agenda` et `positionnement`, et un webhook pour chacun (**Paramètres du serveur → Intégrations → Webhooks → Nouveau webhook**, choisis le salon, **Copier l'URL**).
+1. Si ce n'est pas fait, crée les salons `taux`, `agenda`, `positionnement` et `global`, et un webhook pour chacun (**Paramètres du serveur → Intégrations → Webhooks → Nouveau webhook**, choisis le salon, **Copier l'URL**).
 2. **Paramètres du serveur → Rôles → Trader-Fonda** : « Autoriser tout le monde à @mentionner ce rôle » doit être activé, et tu dois avoir ce rôle.
 3. Notifications : `#alertes` et `#tableau` sur « Tous les messages » ; les autres salons sur « Seulement les @mentions » (pas en sourdine).
 
 ## 2. Environnement Claude `biais-fx`
 
-claude.ai/code → **New** → bouton nuage `biais-fx` → icône de réglages → **Environment variables**. Tu dois avoir ces 14 lignes, chacune avec sa vraie valeur :
+claude.ai/code → **New** → bouton nuage `biais-fx` → icône de réglages → **Environment variables**. Tu dois avoir ces 15 lignes, chacune avec sa vraie valeur :
 
 ```
 DISCORD_TABLEAU=…
@@ -26,6 +26,7 @@ DISCORD_NZD=…
 DISCORD_TAUX=…
 DISCORD_AGENDA=…
 DISCORD_POSITIONNEMENT=…
+DISCORD_GLOBAL=…
 DISCORD_ROLE=…   (le numéro du rôle, sans espace)
 ```
 **Save changes** (si on te le demande : **Sign in again**, puis recommence). Ne montre jamais cette fenêtre en capture.

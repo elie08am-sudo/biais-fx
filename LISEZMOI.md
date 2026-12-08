@@ -24,13 +24,15 @@ Ce dépôt est la mémoire et le mode d'emploi d'une tâche planifiée Claude qu
 | `scripts/donnees.py` | Taux BCE, performance de la semaine, bilan, positionnement CFTC |
 | `etat.json` | Biais actuels, identifiants des messages Discord, alertes en attente |
 | `historique.csv` | Chaque changement de biais, avec sa raison et sa source |
-| `avis.csv`, `surprises.csv`, `taux.csv` | Avis d'analystes, surprises de données, probabilités de taux |
+| `avis.csv`, `surprises.csv`, `taux.csv` | Avis d'analystes, surprises de données, probabilités de taux (une ligne par jour, enregistrée par le script) |
+| `arguments.csv` | Chaque point haussier, baissier ou neutre et chaque objection, à chaque passage |
+| `releves/` | Copie complète de ce qui a été publié à chaque passage |
 | `performance.csv`, `positionnement.csv` | Résultats de la semaine, positionnement CFTC (écrits par les scripts) |
 | `journal.md`, `bilans/` | Le raisonnement de chaque passage, et un bilan chaque mois |
 
 ## Les salons Discord
 
-`#tableau` (le tableau des biais), `#alertes` (changements de camp, avec mention), un salon par devise, `#taux`, `#agenda`, `#positionnement`.
+`#tableau` (le tableau des biais), `#alertes` (changements de camp, avec mention), `#global` (les thèmes du moment), un salon par devise (fond sur 1-3 mois, puis court terme), `#taux`, `#agenda`, `#positionnement`.
 
 ## Ce que ce bot n'est pas
 

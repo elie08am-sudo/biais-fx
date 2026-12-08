@@ -5,6 +5,8 @@ Usage :
     python scripts/donnees.py performance   # le samedi : performance de la semaine -> performance.csv
     python scripts/donnees.py bilan         # biais contre résultats, et contre une référence naïve
     python scripts/donnees.py cftc          # positionnement CFTC -> positionnement.csv
+    python scripts/donnees.py moteurs       # quel moteur de marché domine chaque devise en ce moment
+    python scripts/donnees.py surprises     # tendance des surprises de données sur 30 et 90 jours
 
 Chaque commande affiche un résumé JSON sur la dernière ligne. En cas d'échec, elle s'arrête
 avec un message clair et un code non nul : ne jamais inventer les chiffres manquants.
@@ -167,6 +169,154 @@ def cmd_bilan():
     }, ensure_ascii=False))
 
 
+# ---------------------------------------------------------------- surprises
+
+def cmd_surprises():
+    """Solde des surprises par devise (plus fortes moins plus faibles), sur 30 et 90 jours.
+
+    Version simple, non pondérée, d'un indice de surprises : chaque donnée compte pour 1,
+    quelle que soit son importance. Sert au contexte de fond (tendance), pas à un signal.
+    """
+    fichier = chemin("surprises.csv")
+    if not os.path.exists(fichier):
+        erreur("surprises.csv n'existe pas encore")
+    aujourd_hui = dt.date.today()
+    res = {d: {"30j": {"plus_fortes": 0, "conformes": 0, "plus_faibles": 0},
+               "90j": {"plus_fortes": 0, "conformes": 0, "plus_faibles": 0}} for d in DEVISES}
+    with open(fichier, encoding="utf-8", newline="") as f:
+        for l in csv.DictReader(f):
+            try:
+                jour = dt.date.fromisoformat(l["date"][:10])
+            except (KeyError, ValueError):
+                continue
+            dev, sens = l.get("devise"), (l.get("sens") or "").strip().lower()
+            if dev not in res:
+                continue
+            cle = {"plus forte": "plus_fortes", "plus faible": "plus_faibles", "conforme": "conformes"}.get(sens)
+            if not cle:
+                continue
+            age = (aujourd_hui - jour).days
+            for fenetre, jours_max in (("30j", 30), ("90j", 90)):
+                if 0 <= age <= jours_max:
+                    res[dev][fenetre][cle] += 1
+    for d in DEVISES:
+        for fen in ("30j", "90j"):
+            b = res[d][fen]
+            b["solde"] = b["plus_fortes"] - b["plus_faibles"]
+    print(json.dumps({"date": aujourd_hui.isoformat(), "devises": res}, ensure_ascii=False))
+
+
+# ---------------------------------------------------------------- moteurs
+
+# Séries quotidiennes gratuites de la Fed de Saint-Louis (FRED), sans clé.
+MOTEURS_FRED = {
+    "taux US 2 ans": "DGS2",          # attentes de politique monétaire américaine
+    "Bourse US (S&P 500)": "SP500",   # appétit pour le risque
+    "peur (VIX)": "VIXCLS",           # aversion au risque
+    "pétrole (WTI)": "DCOILWTICO",    # matières premières énergie
+}
+URL_FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={}"
+
+
+def lire_fred(code):
+    texte = telecharger(URL_FRED.format(code)).decode("utf-8")
+    serie = {}
+    for ligne in texte.strip().splitlines()[1:]:
+        morceaux = ligne.split(",")
+        if len(morceaux) != 2 or morceaux[1] in (".", ""):
+            continue
+        try:
+            serie[dt.date.fromisoformat(morceaux[0])] = float(morceaux[1])
+        except ValueError:
+            continue
+    if not serie:
+        raise RuntimeError(f"série FRED {code} vide")
+    return serie
+
+
+def correlation(x, y):
+    n = len(x)
+    if n < 10:
+        return None
+    mx, my = sum(x) / n, sum(y) / n
+    cov = sum((a - mx) * (b - my) for a, b in zip(x, y))
+    vx = sum((a - mx) ** 2 for a in x)
+    vy = sum((b - my) ** 2 for b in y)
+    if vx == 0 or vy == 0:
+        return None
+    return cov / (vx * vy) ** 0.5
+
+
+def cmd_moteurs():
+    """Corrélation glissante entre chaque devise (face aux 7 autres) et quelques moteurs de marché.
+
+    Variations sur 2 jours ouvrés, pour atténuer le décalage d'heure entre le fixing BCE (vers 14 h 10)
+    et la clôture américaine. Fenêtre longue de 60 jours, fenêtre courte de 20 jours pour voir si le
+    moteur dominant est en train de changer. Une corrélation n'est pas une cause : c'est un indice
+    de ce que le marché regarde en ce moment, à croiser avec les faits.
+    """
+    taux = lire_bce()
+    jours = sorted(taux)
+    series = {}
+    echecs = []
+    for nom, code in MOTEURS_FRED.items():
+        try:
+            series[nom] = lire_fred(code)
+        except RuntimeError as e:
+            echecs.append(f"{nom} : {e}")
+    if not series:
+        erreur("aucune série de moteurs disponible (FRED inaccessible ?)")
+
+    def derniere_valeur(serie, jour):
+        for k in range(0, 6):
+            j = jour - dt.timedelta(days=k)
+            if j in serie:
+                return serie[j]
+        return None
+
+    pas = 2
+    points = []  # (jour, perf devises, variations moteurs)
+    for i in range(pas, len(jours)):
+        d0, d1 = jours[i - pas], jours[i]
+        perf = variation_croisee(taux[d0], taux[d1])
+        var = {}
+        for nom, serie in series.items():
+            a, b = derniere_valeur(serie, d0), derniere_valeur(serie, d1)
+            if a is None or b is None:
+                continue
+            var[nom] = (b - a) if nom == "taux US 2 ans" else (b / a - 1) * 100
+        points.append((d1, perf, var))
+
+    resultat = {"date": jours[-1].isoformat(), "fenetres_jours": [60, 20], "devises": {}, "echecs": echecs}
+    for dev in DEVISES:
+        lignes = []
+        for nom in series:
+            for fenetre in (60, 20):
+                sous = [(p[1][dev], p[2][nom]) for p in points[-fenetre:] if nom in p[2]]
+                r = correlation([a for a, _ in sous], [b for _, b in sous])
+                if fenetre == 60:
+                    ligne = {"moteur": nom, "r_60j": None if r is None else round(r, 2)}
+                else:
+                    ligne["r_20j"] = None if r is None else round(r, 2)
+            lignes.append(ligne)
+        lignes.sort(key=lambda l: -abs(l["r_60j"] or 0))
+        top = lignes[0] if lignes else None
+        if top and top["r_60j"] is not None and abs(top["r_60j"]) >= 0.4:
+            force = "fort" if abs(top["r_60j"]) >= 0.6 else "moyen"
+            dominant = {"moteur": top["moteur"], "lien": force,
+                        "sens": "même sens" if top["r_60j"] > 0 else "sens inverse"}
+        else:
+            dominant = {"moteur": None, "lien": "faible",
+                        "sens": "aucun moteur de marché ne domine : regarder les thèmes propres à la devise"}
+        recent = max(lignes, key=lambda l: abs(l.get("r_20j") or 0)) if lignes else None
+        changement = None
+        if recent and top and recent["moteur"] != top["moteur"] and abs(recent.get("r_20j") or 0) >= 0.5 \
+                and abs(recent.get("r_20j") or 0) > abs(top["r_60j"] or 0) + 0.15:
+            changement = f"sur 20 jours, {recent['moteur']} prend le dessus (r = {recent['r_20j']})"
+        resultat["devises"][dev] = {"dominant": dominant, "changement": changement, "detail": lignes}
+    print(json.dumps(resultat, ensure_ascii=False))
+
+
 # ---------------------------------------------------------------- CFTC
 
 def cftc_api():
@@ -272,7 +422,8 @@ def cmd_cftc():
 
 
 if __name__ == "__main__":
-    commandes = {"bce": cmd_bce, "performance": cmd_performance, "bilan": cmd_bilan, "cftc": cmd_cftc}
+    commandes = {"bce": cmd_bce, "performance": cmd_performance, "bilan": cmd_bilan, "cftc": cmd_cftc,
+                 "moteurs": cmd_moteurs, "surprises": cmd_surprises}
     if len(sys.argv) != 2 or sys.argv[1] not in commandes:
-        erreur("usage : python scripts/donnees.py [bce|performance|bilan|cftc]")
+        erreur("usage : python scripts/donnees.py [bce|performance|bilan|cftc|moteurs|surprises]")
     commandes[sys.argv[1]]()

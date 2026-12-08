@@ -27,11 +27,11 @@ Si le bloc `routine-fire-payload` contient le mot `TEST` :
 
 1. Exécute `TZ=Europe/Paris date`. Toutes les dates et heures affichées sont à l'heure de Paris.
 2. Lis `etat.json`. S'il manque ou est illisible, reconstruis les biais à partir de la dernière ligne de chaque devise dans `historique.csv`. À défaut seulement, repars de : JPY Haussier ; CAD Faiblement haussier ; USD, GBP, CHF Neutre ; EUR, AUD, NZD Faiblement baissier (05/12/2026). Signale-le.
-3. **Migration (une seule fois).** Si `etat.json` ne contient pas `"version_consigne": 4` :
+3. **Migration (une seule fois).** Si `etat.json` ne contient pas `"version_consigne": 5` :
    - range les biais sous la forme `"biais": {"USD": {"niveau": "Neutre", "score": 0, "depuis": "2026-12-05"}, …}` ;
    - si d'anciens identifiants de messages Discord existent sous un autre nom, copie-les dans `"messages_discord": {"TABLEAU": "…", "USD": "…", …}` (clés en majuscules, comme les salons), pour que les anciens messages soient supprimés au prochain envoi ;
-   - fais une **revue complète** : faits des 7 derniers jours, avis pour les 8 devises, chaque biais réévalué sans privilégier l'ancien ;
-   - écris `"version_consigne": 4`.
+   - fais une **revue complète** : faits des 7 derniers jours, avis pour les 8 devises, **le fond de chaque devise** établi (étape 7 A), puis chaque biais réévalué sans privilégier l'ancien ;
+   - écris `"version_consigne": 5`.
 4. **Fenêtre des faits** : de `derniere_verification` (dans `etat.json`) à maintenant. Si elle dépasse 2 jours, dis-le en tête du compte rendu (passages manqués).
 5. **Statut du marché** : le forex ouvre le dimanche vers 23 h et ferme le vendredi vers 23 h (heure de Paris). Entre les deux : « marchés ouverts » ; sinon : « marchés fermés ». Du 24 au 26 décembre et du 31 décembre au 2 janvier : « liquidité réduite (fêtes) ».
 6. **Type de passage** (le cron tourne à 7 h 17 et 22 h 17) :
@@ -47,8 +47,10 @@ Si le bloc `routine-fire-payload` contient le mot `TEST` :
 
 Lance-les selon le type de passage. Si l'un échoue, continue sans ses chiffres et signale-le.
 - À chaque passage : `python scripts/donnees.py bce` (taux de référence BCE, variation de la veille).
+- Chaque matin (et à chaque revue complète) : `python scripts/donnees.py moteurs` (quel moteur de marché domine chaque devise : taux US à 2 ans, Bourse américaine, peur mesurée par le VIX, pétrole). Garde le résultat du matin pour le passage du soir.
 - Vendredi soir et samedi matin : `python scripts/donnees.py cftc` (positionnement).
 - Samedi matin : `python scripts/donnees.py performance`, puis `python scripts/donnees.py bilan`.
+- Samedi matin et lors d'une revue du fond : `python scripts/donnees.py surprises` (tendance des surprises de données sur 30 et 90 jours).
 
 Ces scripts écrivent eux-mêmes `performance.csv`, `positionnement.csv` et `donnees/bce_90j.xml`. Ne recalcule pas leurs chiffres à la main.
 
@@ -75,10 +77,22 @@ Ajoute chaque donnée publiée avec un consensus à `surprises.csv` (`date,devis
 - probabilité de chaque issue de la **prochaine réunion** (statu quo, hausse, baisse) ;
 - points de base de hausse (+) ou de baisse (-) pricés d'ici 6 mois.
 
-Sources dans l'ordre de `SOURCES.md` (rateprobability.com, puis CME FedWatch pour la Fed, puis probabilité citée par une banque ou une agence). Ajoute une ligne par issue à `taux.csv` (`date_releve,banque,reunion,issue,probabilite,pb_6_mois,source`). **Ne calcule et n'estime jamais une probabilité.** Sans source, n'ajoute rien et n'affiche rien.
+Sources dans l'ordre de `SOURCES.md` : **CME FedWatch** pour la Fed, **ASX RBA Rate Tracker** pour la RBA (sources officielles des bourses), **rateprobability.com** pour les autres, puis la probabilité citée par une banque ou une agence. **N'estime jamais une probabilité.** Une seule conversion est permise, celle de la méthode de CME : quand une source donne seulement les points de base pricés pour la réunion, probabilité = points pricés ÷ taille du pas (25 pb, sauf si la banque bouge autrement), et seulement si le résultat est entre 0 et 100 %. Écris alors dans `source` : « calcul : 20 pb ÷ 25 pb, d'après <source> ». Sans source, n'ajoute rien et n'affiche rien.
 
-- « Hier » = le relevé de `taux.csv` le plus proche d'il y a 24 heures ; « il y a 7 jours » = le plus proche d'il y a 7 jours. S'ils manquent, prends une valeur datée donnée par une source (FedWatch affiche celles d'il y a 1 jour et 1 semaine) ; sinon, laisse vide.
-- Si la date de la source a plus de 2 jours, écris sa date à côté du chiffre.
+**L'enregistrement est automatique.** Mets la valeur actuelle de chaque issue dans `publication.json` (bloc `taux` de la devise) : le script l'ajoute lui-même à `taux.csv`, une ligne par banque, réunion, issue et jour, avant tout envoi. Ne modifie pas `taux.csv` à la main, sauf pour le rattrapage ci-dessous. Garde exactement la même écriture des issues et de `reunion_iso` d'un passage à l'autre.
+
+Le graphique compare, pour chaque issue, la probabilité **actuelle**, celle d'il y a **1 jour**, **1 semaine** et **1 mois** (comme FedWatch) :
+- quand la source les affiche (FedWatch : « 1D », « 1W », « 1M »), recopie-les dans `1j`, `1s`, `1m` avec leurs dates dans `dates_iso` : le script les enregistre aussi ;
+- sinon, laisse-les absents : le script prend dans `taux.csv` le relevé le plus proche (1 jour : 1 à 4 jours avant ; 1 semaine : 5 à 9 jours ; 1 mois : 25 à 35 jours), en préférant la source officielle, puis le relevé du bot, puis la presse ;
+- il faut au moins une valeur passée pour qu'un graphique soit fait.
+
+**Rattrapage par la presse** (seulement lors d'une revue complète, ou le samedi matin, pour une banque dont une comparaison manque encore) : cherche des articles publiés **à la date visée** (veille, il y a une semaine, il y a un mois) qui donnent un chiffre pour **la même réunion et la même issue** (Reuters, Bloomberg, MarketWatch, investingLive, banques). Trois recherches au plus par banque et par passage. Pour chaque chiffre trouvé, ajoute une ligne à `taux.csv` avec `nature` = `presse`, la date de la cotation (la date de l'article si l'article ne précise pas), et dans `source` le média, le fournisseur cité (LSEG, Bloomberg, CME…) et le lien. Règles :
+- seulement un chiffre écrit (« 84 % », « 84 % de chances »), ou des points de base convertis par la règle ci-dessus ; « environ 80 % » se note 80 ; « probable » ou « largement attendu » ne se note pas ;
+- une probabilité pour l'ensemble « au moins une hausse d'ici mars » n'est pas celle de la réunion : ne la note pas ;
+- ne remplace jamais un relevé existant par une valeur de presse ;
+- ces valeurs sont approximatives (fournisseurs et heures différents) : le graphique les marque « presse ≈ ». Ne t'en sers pas pour dire qu'un mouvement de moins de 10 points a eu lieu.
+
+Si la date de la source a plus de 2 jours, écris sa date à côté du chiffre.
 
 ## 6. Les avis d'analystes
 
@@ -88,35 +102,68 @@ Où : recherche publique des banques (MUFG, ING, Scotiabank, CommBank, NAB, West
 
 Règles : au moins 5 organisations par devise, sinon dis-le ; une organisation = une voix, même reprise sur plusieurs sites ; avis publiés depuis 7 jours au plus, portant sur un mois au plus ; pas d'analyse technique, de publicité ni de texte sans argument ; pour un avis sur une paire, attribue-le à la devise visée par l'argument ; classe-le haussier, neutre ou baissier ; n'invente jamais un avis. Ajoute les nouveaux avis, sans doublon, à `avis.csv` (`date,devise,organisation,avis,argument,lien`). Les décomptes affichés portent sur les 7 derniers jours.
 
-## 7. Le biais
+## 7. Le biais : le fond, puis le court terme
 
-Applique `METHODE.md`. Pour chaque devise, écris d'abord **pour toi** (dans `journal.md`, pas sur Discord) :
+Applique `METHODE.md` (section 2 bis). Le biais se construit en deux couches, gardées séparément dans `etat.json` pour chaque devise :
+
+**A. Le fond (1 à 3 mois).** Revu le samedi matin, lors d'une revue complète, et après un grand événement (décision ou changement de ton d'une banque centrale, donnée majeure qui casse la tendance, choc politique, intervention). Les autres passages le relisent sans le changer. Il répond à : où en est le cycle de la banque centrale, et que price le marché sur 6 à 12 mois par rapport à ce qu'elle dit ? Quelle est la tendance des données sur 3 à 6 mois, révisions comprises (`donnees.py surprises`) ? Quel est le régime de risque, la situation des matières premières et des termes de l'échange, la politique et le budget ? Où en est le positionnement ? Note : `"fond": {"direction": "haussier|neutre|baissier", "score": -3..3, "resume": "une phrase", "revu_le": "date"}`.
+
+**B. Le court terme (1 à 14 jours).** À chaque passage : faits nouveaux depuis le dernier message ; rendez-vous à venir **dans l'ordre**, avec ce qui est pricé avant chacun et ce que chacun change pour le suivant ; ce qui surprendrait dans chaque sens ; de quel côté penche le risque. Note : `"court_terme": {"penche": "hausse|equilibre|baisse", "resume": "une phrase", "le": "date heure"}`.
+
+**C. La combinaison** (règle de `METHODE.md`) : le biais part du score du fond et ne s'en écarte que d'un cran au plus selon le court terme. Le court terme seul ne fait pas changer de camp : il faut qu'un fait nouveau change le fond.
+
+Avant de décider, identifie aussi **le moteur dominant du moment** (section 3 bis de `METHODE.md`) :
+- pars du résultat de `donnees.py moteurs` (lien fort, moyen ou faible, et changement récent) ;
+- vérifie qu'il est plausible avec la fiche de la devise. Attention à l'**effet de panier** : chaque devise est mesurée face aux 7 autres, donc un gros mouvement d'une autre devise peut créer un faux lien (par exemple l'euro qui semble suivre le pétrole parce que le dollar canadien bouge). Si le mécanisme n'existe pas dans la fiche, ne le retiens pas ;
+- croise avec les faits : si l'actualité montre clairement un autre moteur (une banque centrale qui surprend, une élection, une intervention), c'est lui qui domine, même si le calcul ne le voit pas encore ;
+- si aucun moteur de marché ne domine, cherche le thème propre à la devise (politique, budget, donnée locale) ;
+- note dans `etat.json`, pour la devise, `"moteur": {"nom": "...", "depuis": "date", "force": "fort/moyen/faible"}`. Si le moteur change, dis-le dans le message du salon.
+
+Puis écris **pour toi** (dans `journal.md`, pas sur Discord) :
 1. le meilleur argument haussier ;
 2. le meilleur argument baissier ;
 3. ce qui est déjà pricé, ce qui surprendrait dans chaque sens, et de quel côté penche le déséquilibre ;
 4. ta décision et pourquoi elle l'emporte sur l'argument contraire.
+
+**D. Les points pour défendre le biais** (ils deviennent le message du salon, voir `FORMATS.md`) :
+1. Passe en revue chaque moteur de `METHODE.md` (section 3) pour la devise. Pour chacun, demande-toi : y a-t-il un fait récent et sourcé ? Pousse-t-il la devise à la hausse, à la baisse, ou compte-t-il peu ?
+2. Range chaque fait dans **haussiers**, **baissiers** ou **compte peu**, avec un `poids` (fort, moyen, faible) ou un `pourquoi`, selon la grille de `METHODE.md` (section 4 bis). Un même fait ne va que dans une catégorie.
+3. Vérifie que la décision suit les poids : si les points forts sont d'un seul côté et que le biais est neutre, ou l'inverse, c'est que le poids ou le biais est faux. Corrige l'un ou l'autre et note-le dans `journal.md`.
+4. Écris `pas_plus_haut` et `pas_plus_bas` : ce qui manque pour monter d'un cran, ce qui empêche de baisser d'un cran.
+5. Écris au moins deux **objections**, les plus difficiles possibles : le meilleur argument du camp opposé (celui de l'avocat du diable), l'avis des analystes qui pensent l'inverse (`avis.csv`), et les pièges classiques de `connaissances/QUESTIONS.md` (« la banque centrale monte, donc la devise doit monter », « tout le monde est acheteur »…). La réponse commence par un fait sourcé. Si tu n'arrives pas à répondre à une objection, c'est que le biais est trop fort : baisse-le d'un cran ou fais-en un point baissier fort.
 
 Puis applique les règles de stabilité de `METHODE.md`. Mets à jour `etat.json` (`biais`, `depuis` en cas de changement) et ajoute chaque changement à `historique.csv` (`date,devise,ancien,nouveau,raison,source`).
 
 ## 8. Rédaction
 
 Écris `sortie/publication.json` en suivant **exactement** le schéma de `FORMATS.md`. Points essentiels :
+- salon `global` (si la variable existe) : les 3 à 5 thèmes du moment qui touchent plusieurs devises, et ce qui a changé depuis le passage précédent ;
 - tableau : bloc de code sans justification, ordre fixe USD à NZD ;
 - alertes : seulement les changements de camp (haussier, neutre, baissier) ;
-- salon de chaque devise : pastille, titre, ligne de mise à jour, **un paragraphe sans chiffres**, puis quelques lignes courtes ;
+- salon de chaque devise : **les champs** du bloc `devises.<DEV>` (points, pourquoi, objections…) ; le script construit le message ;
 - `mention: true` seulement là où `FORMATS.md` le prévoit ;
 - 2000 caractères au plus par message, liens masqués au nom de l'organisation (`[ING](<lien>)`), aucune longue adresse en clair ;
 - résume avec tes mots, ne recopie pas les articles.
 
+## 8 bis. Relecture anti-erreur (obligatoire)
+
+Avant de publier, relis chaque message comme un contradicteur :
+1. Pour chaque devise, vérifie que chaque point et chaque réponse d'objection a sa source et sa date, et que `resume`, `fond`, `nouveau` et `changement` ne disent rien qui ne soit pas dans un point sourcé. Pour `global`, liste dans `affirmations` **chaque affirmation de marché** du message : ce que price le marché, ce que font les fonds ou le positionnement, ce qu'a dit ou décidé une banque centrale, chaque donnée et son consensus, chaque mouvement de marché cité. Pour chacune : le texte, la source (nom et lien) et la date de la source.
+2. Si tu ne trouves pas de source datée pour une affirmation, **retire-la du message**. Ne la reformule pas en plus vague pour la garder.
+3. Vérifie que les points et les objections ne contredisent ni le fond, ni les chiffres de la ligne Taux, ni les faits de `journal.md`.
+4. Vérifie que rien de prévu n'est présenté comme déjà arrivé, et qu'aucun fait ancien n'est présenté comme nouveau.
+
+Le script refuse de publier (code 3) si une affirmation ou un point n'a pas de source ou de date, s'il manque une catégorie de points, un poids, un « pourquoi » ou une des deux objections : il liste ce qui manque. Corrige, puis relance.
+
 ## 9. Publication
 
-Exécute `python scripts/publier.py`. Il fabrique les graphiques, publie, supprime les anciens messages, garde les alertes non envoyées et affiche un résumé **sans aucune adresse**. Code de sortie 2 = au moins un échec : recopie la liste des échecs en tête du compte rendu. Si un webhook est déclaré refusé ou supprimé, dis qu'il faut le recréer et remplacer sa variable.
+Exécute `python scripts/publier.py`. Il **enregistre d'abord** les probabilités (`taux.csv`), chaque point et chaque objection (`arguments.csv`) et une copie complète du passage (`releves/<année>/<mois>/`), puis il fabrique les graphiques, publie, supprime les anciens messages, garde les alertes non envoyées et affiche un résumé **sans aucune adresse**. Code de sortie 2 = au moins un échec : recopie la liste des échecs en tête du compte rendu. Si un webhook est déclaré refusé ou supprimé, dis qu'il faut le recréer et remplacer sa variable.
 
 ## 10. Sauvegarde
 
 1. Mets `derniere_verification` à l'heure actuelle dans `etat.json` (et `derniere_collecte_avis` si tu as collecté).
 2. Ajoute à `journal.md` une entrée : jour, date, heure, type de passage, faits retenus (avec liens), arguments pour et contre par devise, décisions, devises incomplètes, sources inaccessibles, résumé des envois. Garde seulement les 60 derniers jours dans `journal.md` ; déplace les plus anciennes entrées dans `archives/journal-<année>-<mois>.md`.
-3. `git pull --rebase origin main`, puis commit et push sur `main`. Ne commite jamais `sortie/` ni d'image. Si le push échoue, réessaie une fois et signale-le en tête du compte rendu.
+3. `git add -A`, `git pull --rebase origin main`, puis commit et push sur `main`. Vérifie que `taux.csv`, `arguments.csv`, `releves/`, `avis.csv`, `surprises.csv`, `historique.csv`, `etat.json` et `journal.md` sont bien dans le commit : **une donnée non poussée est perdue au passage suivant**, car chaque passage repart d'une copie neuve du dépôt. Ne commite jamais `sortie/` ni d'image. Si le push échoue, réessaie une fois et signale-le en tête du compte rendu.
 
 ## 11. Le samedi matin : performance et bilan
 
@@ -126,4 +173,4 @@ Exécute `python scripts/publier.py`. Il fabrique les graphiques, publie, suppri
 
 ## 12. Compte rendu final
 
-Commence par les problèmes (scripts en échec, envois ratés, push raté, passages manqués). Puis : biais changés et pourquoi, devises en vérification incomplète, sources inaccessibles, et ce qu'a publié le script.
+Commence par les problèmes (scripts en échec, envois ratés, push raté, passages manqués). Puis la ligne « enregistré : … » du script. Puis : biais changés et pourquoi, devises en vérification incomplète, sources inaccessibles, et ce qu'a publié le script.
