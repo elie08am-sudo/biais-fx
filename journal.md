@@ -144,3 +144,23 @@
 - Sources inaccessibles : rateprobability.com (403). Pages officielles en échec non retentées.
 - Scripts : donnees.py bce OK (dernier fixing 07/12).
 - Envois Discord (publier.py, code 0) : tableau (mention), 8 salons de devise (silencieux), #taux et #agenda (silencieux, premiers envois réussis). Aucune alerte. Aucun échec.
+
+## Mardi 08/12/2026, 07:17 (Paris) : mardi matin, faits de la nuit (Asie-Pacifique)
+- Fenêtre des faits : du 08/12 00:33 au 08/12 07:40. Marchés ouverts.
+- Faits retenus :
+  - AUD : 08/12 04:30, la RBA laisse son taux à 4,85 %, à l'unanimité (6-3 en novembre) ; inflation au-dessus de 3 % la majeure partie de 2027, chômage qui monte plus que prévu, conditions financières à garder restrictives « pour un temps », pas de biais de resserrement dans le communiqué ([RBA, mr-26-33](https://www.rba.gov.au/media-releases/2026/mr-26-33.html)). Conforme aux attentes (statu quo pricé à 97 %). En conférence, Bullock juge que « le travail n'est pas fini » et reste ouverte à d'autres hausses ([SBS, live](https://www.sbs.com.au/news/live-blog/rba-december-2026-interest-rates-decision-live/68mnpoxct)). NAB : conditions des entreprises à −11 (−2 avant), pas de consensus. Goldman avance sa première baisse attendue à août 2027 (avis, non collecté).
+  - Chine (AUD) : novembre, exportations +30,2 % a/a (30,5 % attendu), importations +41,8 % (40 % attendu), excédent 117,5 Md$ (≈122 attendu) ([investingLive](https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/)).
+  - JPY : PIB du T3 révisé à −0,2 % t/t (0,0 % attendu ; −0,8 % annualisé contre −0,1 % en première estimation) ; dépenses des ménages d'octobre −1,4 % a/a (−2,1 % attendu) ; salaires réels +0,9 % ; balance courante d'octobre ≈1 900 Md¥ (≈2 800 attendu) ([investingLive](https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/)). Selon les analystes cités, ne change pas le pricing de la hausse BoJ. Deux lignes ajoutées à surprises.csv.
+  - GBP : dépenses par carte de novembre +2,6 %, sous l'inflation (titre investingLive, sans consensus) ; BRC de novembre non trouvé.
+  - Écartés : aucun propos officiel japonais daté du 08/12 sur le yen ; aucune nouvelle NZ datée de la fenêtre ; recul des valeurs technologiques (mouvement de prix, contexte de risque seulement).
+- Avocat du diable :
+  - AUD (Faiblement baissier) : pour, inflation trop haute, Bullock ouverte à d'autres hausses, importations chinoises fortes ; contre, statu quo unanime sans biais de resserrement, chômage en hausse, NAB en chute, Fed qui monte pendant que la RBA attend, climat de risque fragile. Pricé : statu quo à 97 %, donc aucune surprise. Décision : maintenu ; contre la majorité neutre des avis, justifié par l'écart de politique avec la Fed et la conjoncture qui se dégrade.
+  - JPY (Haussier) : PIB faible mais sans effet attendu sur la BoJ ; moteurs (intervention, refuge, hausse BoJ) inchangés → maintenu.
+  - Autres devises : aucun fait nouveau important ; biais et arguments de la revue du 08/12 00:30 inchangés.
+- Avis : pas de collecte (RBA conforme, aucun fait changeant le tableau). Décomptes sur 7 jours inchangés.
+- Changements : aucun.
+- Taux : aucun nouveau relevé (pas de probabilité sourcée pour la RBA en février ; rbaratewatch.com écarté, taux affiché incohérent). Salon taux : valeurs du 07/12 avec leur date, 7 j comparé au relevé du 27/11.
+- Devises en vérification incomplète : GBP (page BoE), JPY (hausse BoJ non confirmée officiellement), CHF (OFS), NZD (rbnz.govt.nz 403).
+- Sources : rba.gov.au/media-releases ✅ (communiqué lisible). Pages déjà en échec non retentées.
+- Scripts : donnees.py bce OK (dernier fixing 07/12).
+- Envois Discord (publier.py, code 0) : tableau (mention), 8 salons (mention dans AUD, silencieux ailleurs), #taux et #agenda (silencieux). Aucune alerte. Aucun échec.
