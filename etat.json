@@ -1,46 +1,174 @@
 {
-  "derniere_verification": "2026-12-08T07:40+01:00",
+  "derniere_verification": "2026-12-08T09:00+01:00",
   "derniere_collecte_avis": "2026-12-08",
   "biais": {
     "USD": {
       "niveau": "Neutre",
       "score": 0,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "neutre",
+        "score": 0,
+        "resume": "La Fed monte mais deux hausses 2027 déjà pricées, emploi qui faiblit, refuge en cas de peur.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Fed mercredi et inflation jeudi : hausse pricée à 95 %, risque dans les deux sens selon les projections 2027.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "Fed et inflation de la semaine (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     },
     "EUR": {
       "niveau": "Faiblement baissier",
       "score": -1,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "Hausse BCE pricée sans suite en 2027, industrie allemande en recul, risque budgétaire français.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Production allemande très faible, mais l'euro n'a presque pas réagi ; une Fed moins dure pourrait l'aider.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "croissance allemande et BCE (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     },
     "GBP": {
       "niveau": "Neutre",
       "score": 0,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "neutre",
+        "score": 0,
+        "resume": "BoE qui monte mais hausse déjà pricée à 85 %, emploi qui ralentit.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "PIB de vendredi décisif ; BoE le 17/12 déjà pricée.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "BoE et PIB (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     },
     "JPY": {
       "niveau": "Haussier",
       "score": 2,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "haussier",
+        "score": 1,
+        "resume": "BoJ qui monte et menace d'intervention, contre un écart de taux avec les États-Unis toujours très large.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "hausse",
+        "resume": "Menace d'intervention autour de 160 et Fed déjà très pricée : risque penché vers un yen plus fort.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "taux US 2 ans et menace d'intervention",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
     },
     "CHF": {
       "niveau": "Neutre",
       "score": 0,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "neutre",
+        "score": 0,
+        "resume": "Refuge d'un côté, BNS à 0 % et écart de taux avec la BCE qui se creuse de l'autre.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "BNS jeudi, statu quo attendu.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "taux US 2 ans (sens inverse)",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
     },
     "CAD": {
       "niveau": "Faiblement haussier",
       "score": 1,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "haussier",
+        "score": 1,
+        "resume": "Données canadiennes solides et BoC qui monte, mais échéance des droits de douane américains au 1er janvier.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Hausse BoC demain pricée à 80-93 % ; risque commercial en face.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "pétrole",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
     },
     "AUD": {
       "niveau": "Faiblement baissier",
       "score": -1,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "RBA en pause face à une Fed qui monte, croissance molle et chômage en hausse.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "RBA conforme ce matin ; dépend du climat de risque et de la Fed.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "peur sur les marchés (VIX, sens inverse)",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
     },
     "NZD": {
       "niveau": "Faiblement baissier",
       "score": -1,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "Hausse RBNZ pricée, ton prudent attendu, prix laitiers en baisse, gouvernement pas encore formé.",
+        "revu_le": "2026-12-08"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "RBNZ demain : hausse pricée à 92 % ; une attente ne change rien avant le résultat.",
+        "le": "2026-12-08 08:55"
+      },
+      "moteur": {
+        "nom": "RBNZ de demain (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     }
   },
   "avis": {
@@ -85,17 +213,17 @@
       "baissier": 4
     }
   },
-  "version_consigne": 4,
+  "version_consigne": 5,
   "alertes_en_attente": [],
   "probabilites_taux": {
     "Fed": {
       "reunion": "2026-12-09",
       "issue": "hausse 25 pb",
-      "probabilite": 94.9,
-      "date": "2026-12-07",
-      "source": "CNBC citant CME FedWatch",
-      "precedente": 94.6,
-      "date_precedente": "2026-12-05"
+      "probabilite": 95,
+      "date": "2026-12-08",
+      "source": "CoinDesk citant CME FedWatch",
+      "precedente": 94.9,
+      "date_precedente": "2026-12-07"
     },
     "RBA": {
       "reunion": "2026-12-08",
@@ -158,17 +286,56 @@
     }
   },
   "messages_discord": {
-    "TABLEAU": "1579744713916031009",
-    "USD": "1579744727824343165",
-    "EUR": "1579744742445686815",
-    "GBP": "1579744755745820703",
-    "JPY": "1579744769205207051",
-    "CHF": "1579744782811398154",
-    "CAD": "1579744797470760961",
-    "AUD": "1579744810842067044",
-    "NZD": "1579744825954017290",
-    "TAUX": "1579744840000733264",
-    "AGENDA": "1579744854609764506"
+    "TABLEAU": [
+      "1579768733398999180"
+    ],
+    "USD": [
+      "1579768751593623553",
+      "1579768755180011571",
+      "1579768759101431830"
+    ],
+    "EUR": [
+      "1579768773479505972",
+      "1579768778525511801",
+      "1579768783482912778"
+    ],
+    "GBP": [
+      "1579768797177323521",
+      "1579768800692273215",
+      "1579768805062873150"
+    ],
+    "JPY": [
+      "1579768817771483177",
+      "1579768821219328094",
+      "1579768826822918144"
+    ],
+    "CHF": [
+      "1579768841381351435",
+      "1579768845063815221",
+      "1579768849312649306"
+    ],
+    "CAD": [
+      "1579768863233540187",
+      "1579768866618347573",
+      "1579768870909124611"
+    ],
+    "AUD": [
+      "1579768883597021215",
+      "1579768887564574823",
+      "1579768891956265022"
+    ],
+    "NZD": [
+      "1579768905717649499",
+      "1579768909219897505",
+      "1579768913225453679"
+    ],
+    "TAUX": [
+      "1579768919655317518"
+    ],
+    "AGENDA": [
+      "1579768926068412548"
+    ]
   },
-  "webhooks_morts": {}
+  "webhooks_morts": {},
+  "dernier_enregistrement": "2026-12-08 08:56"
 }

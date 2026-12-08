@@ -164,3 +164,28 @@
 - Sources : rba.gov.au/media-releases ✅ (communiqué lisible). Pages déjà en échec non retentées.
 - Scripts : donnees.py bce OK (dernier fixing 07/12).
 - Envois Discord (publier.py, code 0) : tableau (mention), 8 salons (mention dans AUD, silencieux ailleurs), #taux et #agenda (silencieux). Aucune alerte. Aucun échec.
+
+## Mardi 08/12/2026, 08:51 (Paris) : lancement manuel, migration vers version_consigne 5 et revue complète
+- Fenêtre des faits : du 08/12 07:40 au 08/12 09:00 (revue des 7 derniers jours en plus, faits déjà détaillés dans les entrées du 05/12 au 08/12 07:17). Marchés ouverts.
+- Migration v5 : etat.json enrichi pour chaque devise de « fond », « court_terme » et « moteur » ; version_consigne 5. Biais et identifiants Discord déjà au bon format. En-tête de taux.csv aligné sur le script (date_reunion → reunion, colonne nature ajoutée, vide = relevé) : sans cela, publier.py plantait sur l'ancien en-tête.
+- Faits retenus :
+  - EUR : 08/12 08:00, production industrielle allemande d'octobre −2,8 % sur le mois ([Destatis n° 426](https://www.destatis.de/EN/Press/2026/12/PE26_426_421.html)), −0,2 % attendu ([TMGM](https://www.tmgm.com/en-in/analysis/market-news/article/28-germanys-industrial-production-falls-faster-than-expected-in-october-202612080702)). Euro presque sans réaction selon la presse. Ajouté à surprises.csv.
+  - USD : 08/12, hausse de la Fed du 09/12 donnée à environ 95 % par FedWatch, et deux hausses pricées en 2027 (trois avant l'emploi) ([CoinDesk](https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test)).
+  - Écartés : « presque 90 % » pour la BoE (FXStreet, bloqué, chiffre approximatif), propos de Greene (FXStreet, non vérifiable), salaires japonais d'octobre (déjà notés à 07:17), aucune intervention japonaise effective.
+- Moteurs (donnees.py moteurs, 07/12) : CHF taux US 2 ans (moyen, inverse) ; AUD VIX (moyen, inverse) ; JPY : le taux US 2 ans prend le dessus sur 20 j (r = −0,51) ; CAD pétrole fort sur 20 j (0,65), moyen sur 60 j, retenu (mécanisme dans la fiche) ; USD, EUR, GBP, NZD : aucun moteur de marché, thèmes propres (banques centrales de la semaine, croissance allemande).
+- Surprises (donnees.py surprises) : trop peu de lignes pour une tendance (EUR −1, JPY 0 sur 30 j).
+- Avocat du diable (fond réévalué sans privilégier l'ancien) :
+  - USD (Neutre, fond 0) : pour, Fed qui monte, refuge ; contre, emploi −6 000 et révisions, deux hausses 2027 pricées contre une selon CBA. Hausse pricée à 95 %. Avis 4/1/5. Maintenu.
+  - EUR (Faiblement baissier, fond −1) : pour, Fed qui pourrait décevoir, euro qui résiste aux mauvais chiffres ; contre, commandes −3,1 % puis production −2,8 %, pas de hausse BCE en 2027, risque français. Pas −2 : l'euro n'a pas réagi et la Fed est un risque pour le dollar. Maintenu.
+  - GBP (Neutre, 0) : pour, Investec/Pantheon, services ; contre, hausse pricée à 85 %, Ofgem et emploi (MUFG). PIB vendredi. Maintenu.
+  - JPY (Haussier : fond +1, court terme hausse) : pour, menace d'intervention, hausse BoJ, majorité d'avis ; contre, écart de taux, ING vendeur, PIB révisé en baisse. Maintenu.
+  - CHF (Neutre, 0) : refuge contre écart de taux avec la BCE ; BNS jeudi en statu quo attendu. Maintenu.
+  - CAD (Faiblement haussier, +1) : pour, emploi et PIB, hausse BoC ; contre, droits de douane du 01/01 (MUFG), hausse déjà pricée (80 à 93 %, sources divergentes). Maintenu.
+  - AUD (Faiblement baissier, −1) : pour, inflation > 3 %, Bullock ouverte à des hausses ; contre, statu quo sans biais de resserrement, chômage en hausse, Fed qui monte. Contre la majorité neutre (5/7), justifié et dit en objection. Maintenu.
+  - NZD (Faiblement baissier, −1) : pour, hausse RBNZ, HSBC ; contre, hausse pricée à 92 %, ton prudent attendu (ING, BNZ, TD). Une attente ne change rien. Maintenu.
+- Changements : aucun.
+- Avis : collecte complète du 08/12 00:30 réutilisée (moins de 9 h) ; décomptes 7 j inchangés, au moins 5 organisations par devise.
+- Taux : nouveau relevé Fed 95 % (CoinDesk citant FedWatch, 08/12). Autres banques : dernières valeurs datées affichées avec leur date. BoC : sources contradictoires (FinScans 80 %, investingLive 93 %, 07/12). Rattrapage presse non fait (budget du passage). rateprobability.com et ASX (page sans données) inaccessibles.
+- Devises en vérification incomplète : GBP (page BoE), JPY (hausse BoJ non confirmée officiellement), CHF (OFS), NZD (rbnz.govt.nz 403).
+- Scripts : bce OK (fixing 07/12), moteurs OK, surprises OK.
+- Envois Discord (publier.py, code 0) : tableau (mention), 8 salons (mention dans EUR), #taux et #agenda silencieux ; #global ignoré (DISCORD_GLOBAL absente). Une image QuickChart en échec (HTTP 400, salon USD, texte de secours utilisé). Aucune alerte.
