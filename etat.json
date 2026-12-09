@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-09T07:45+01:00",
+  "derniere_verification": "2026-12-09T22:35+01:00",
   "derniere_collecte_avis": "2026-12-08",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Fed demain : hausse pricée à 95 % ; tout dépend des projections 2027 (85 pb pricés d'ici fin 2027 selon investingLive).",
-        "le": "2026-12-09 07:40"
+        "resume": "Fed +25 pb, médiane 2027 à 4,6 % (deux hausses), proche de ce qui était pricé ; inflation jeudi 14:30 décisive.",
+        "le": "2026-12-09 22:30"
       },
       "moteur": {
         "nom": "Fed et inflation de la semaine (thème propre)",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "Kihara durcit le ton (« grand sens de l'urgence ») avec USD/JPY vers 161 ; Fed ce soir.",
-        "le": "2026-12-09 07:40"
+        "resume": "USD/JPY au-dessus de 161,50 après la Fed : risque d'intervention accru ; BoJ le 18/12.",
+        "le": "2026-12-09 22:30"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -98,8 +98,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BNS jeudi, statu quo attendu.",
-        "le": "2026-12-08 22:30"
+        "resume": "BNS demain 09:30, statu quo attendu à 77 %.",
+        "le": "2026-12-09 22:30"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -108,23 +108,23 @@
       }
     },
     "CAD": {
-      "niveau": "Faiblement haussier",
-      "score": 1,
-      "depuis": "2026-12-05",
+      "niveau": "Neutre",
+      "score": 0,
+      "depuis": "2026-12-09",
       "fond": {
-        "direction": "haussier",
-        "score": 1,
-        "resume": "Données canadiennes solides et BoC qui monte, mais échéance des droits de douane américains au 1er janvier.",
-        "revu_le": "2026-12-08"
+        "direction": "neutre",
+        "score": 0,
+        "resume": "BoC à 2,75 %, jugé « neutre », sans signal de nouvelle hausse ; données solides contre échéance douanière du 1er janvier.",
+        "revu_le": "2026-12-09"
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BoC demain, hausse déjà pricée ; excédent commercial un peu faible, pétrole soutenu par l'Iran.",
-        "le": "2026-12-09 07:40"
+        "resume": "Paris de hausse BoC en baisse (janvier 5,7 pb) ; plus de rendez-vous canadien majeur avant le 01/01.",
+        "le": "2026-12-09 22:30"
       },
       "moteur": {
-        "nom": "pétrole",
-        "depuis": "2026-12-08",
+        "nom": "BoC et droits de douane (thème propre), pétrole",
+        "depuis": "2026-12-09",
         "force": "moyen"
       }
     },
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "RBA conforme ce matin ; dépend du climat de risque et de la Fed.",
-        "le": "2026-12-08 22:30"
+        "resume": "Fed qui monte et Bourse US en baisse (-0,8 %) ; inflation US jeudi.",
+        "le": "2026-12-09 22:30"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "RBNZ conforme, ton « calibré » ; NZD a rendu une partie de son gain ; dépend de la Fed ce soir.",
-        "le": "2026-12-09 07:40"
+        "resume": "Après la RBNZ, dépend du climat de risque et de l'inflation US ; GDT le 15/12.",
+        "le": "2026-12-09 22:30"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -286,55 +286,55 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1580106852815872010"
+      "1580333633653309581"
     ],
     "USD": [
-      "1580106870943784961",
-      "1580106874513268867",
-      "1580106879491903559"
+      "1580333647377203262",
+      "1580333651110002819",
+      "1580333655903961138"
     ],
     "EUR": [
-      "1580106898626183341",
-      "1580106902409453591",
-      "1580106907589550151"
+      "1580333676657377375",
+      "1580333680432382138",
+      "1580333685020958743"
     ],
     "GBP": [
-      "1580106928359743539",
-      "1580106933791359068",
-      "1580106938686111884"
+      "1580333704620941323",
+      "1580333708827828295",
+      "1580333713051353108"
     ],
     "JPY": [
-      "1580106957229137941",
-      "1580106960852750570",
-      "1580106965399511080"
+      "1580333733976735855",
+      "1580333737965789398",
+      "1580333742411743283"
     ],
     "CHF": [
-      "1580106984408227943",
-      "1580106988547866665",
-      "1580106995439112413"
+      "1580333762947063819",
+      "1580333766713282721",
+      "1580333774879588586"
     ],
     "CAD": [
-      "1580107012895936513",
-      "1580107016213372942",
-      "1580107020701278349"
+      "1580333793670078715",
+      "1580333797637882012",
+      "1580333802516123663"
     ],
     "AUD": [
-      "1580107040049725472",
-      "1580107044122394705",
-      "1580107048421433386"
+      "1580333821897998418",
+      "1580333825995579575",
+      "1580333830643126272"
     ],
     "NZD": [
-      "1580107067245592617",
-      "1580107070886117457",
-      "1580107074975563879"
+      "1580333851102941285",
+      "1580333855582326937",
+      "1580333860934393886"
     ],
     "TAUX": [
-      "1580107086900101121"
+      "1580333875903860737"
     ],
     "AGENDA": [
       "1580107094898511882"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-09 07:20"
+  "dernier_enregistrement": "2026-12-09 22:21"
 }

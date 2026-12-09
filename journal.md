@@ -228,3 +228,23 @@
 - Sources : investinglive.com ✅ ; brecorder.com ✅ ; cmegroup.com FedWatch ⛔ 503.
 - Scripts : bce OK (fixing 08/12), moteurs OK.
 - Envois Discord (publier.py, résumé « tous les envois ont réussi ») : tableau (mention), 8 salons (mention JPY et NZD), #taux silencieux, #agenda (mention) ; #global ignoré (DISCORD_GLOBAL absente) ; une image QuickChart en échec (HTTP 400, texte de secours). Aucune alerte.
+
+## Mercredi 09/12/2026, 22:17 (Paris) : passage du soir (faits de la journée Europe / Amérique du Nord)
+
+- Fenêtre : 09/12 07:45 → 22:35. Marchés ouverts. Aucun passage manqué.
+- Faits retenus :
+  - Fed : +25 pb à 4-4,25 %, vote 12-0 ([communiqué](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)). Projections : médiane fin 2027 4,6 % contre 4,1 % en septembre (deux hausses), PCE sous-jacent 2027 2,7 % (2,5 %), chômage 4,2 % ([Fed, SEP](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm)). 17 sur 18 voient au moins deux hausses ([Yahoo Finance](https://finance.yahoo.com/economy/policy/article/the-fed-is-all-but-certain-to-raise-rates-today-the-bigger-questions-how-many-more-hikes-are-coming-and-what-will-warsh-say-131237317.html)). Warsh : inflation « ne se détériore pas », envisage d'arrêter le dot plot en 2027 ; S&P 500 −0,8 % ([CNBC](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)). Pricé avant : ≈85 pb d'ici fin 2027 (investingLive 08/12) → dots ≈ conformes.
+  - BoC : +25 pb à 2,75 % (conforme, ≈22 pb pricés), phrase sur d'éventuelles nouvelles hausses retirée, Macklem « le neutre est un bon endroit » ([BoC](https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/) ; [CMT/Bloomberg](https://www.canadianmortgagetrends.com/2026/12/bank-of-canada-delivers-second-consecutive-rate-hike/) ; [FX Leaders](https://www.fxleaders.com/news/2026/12/09/boc-turns-neutral-sending-usd-cad-up-will-fed-rate-decision-repeat-scenario/)). OIS janvier 10,5 → 5,7 pb, 12 mois 52 → 44 pb, CAD 2e plus faible ([ActionForex](https://www.actionforex.com/action-insight/market-overview/663627-cad-softens-despite-boc-hike-calm-markets-await-feds-2027-rate-outlook/)). Taux 2 ans canadien −11 pb.
+  - JPY : USD/JPY au-dessus de 161,50 après la Fed ([TMGM](https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-weakens-usd-jpy-tops-16150-as-fed-eyes-two-2027-hikes-202612091930)) ; aucune intervention ni nouveau propos officiel trouvé.
+  - Non retenus : vote du Sénat français sur le budget (résultat introuvable) ; réaction du dollar après la conférence (une seule source, FX.co) ; probabilités Fed de janvier (seulement marchés de prédiction, hors SOURCES).
+- Avocat du diable :
+  - CAD (→ Neutre, fond revu 0) : pour, croissance révisée en hausse, emploi de novembre, pétrole ; contre, BoC qui s'arrête (pilier haussier du fond disparu), paris en baisse, droits de douane au 01/01. Pricé : hausse ; surprise : ton neutre → baisse du CAD. Décision Neutre plutôt que Faiblement baissier : la BoC s'arrête sans parler de baisse et les données restent solides ; le court terme seul ne fait pas passer baissier.
+  - USD (Neutre) : pour, dots plus durs qu'en septembre, Bourse en baisse ; contre, dots ≈ pricing, Warsh peu engagé. Pas de surprise nette → maintenu ; l'inflation de jeudi tranchera.
+  - JPY (Haussier) : contre, yen encore plus faible après la Fed (écart de taux) ; pour, zone d'intervention, BoJ le 18/12. Dots conformes au pricing = pas une vraie surprise contraire → maintenu.
+  - AUD, NZD (Faiblement baissier) : Fed qui monte et Bourse en baisse confirment ; maintenus. EUR, GBP, CHF : rien de nouveau, maintenus.
+- Changements : CAD Faiblement haussier → Neutre (alerte envoyée).
+- Avis : BMO (CAD, baissier, 09/12) ajouté. CAD 7 j : 4 haussiers · 1 neutre · 2 baissiers.
+- Taux : BoC 27/01 hausse 23 % / statu quo 77 % (calcul 5,7 pb ÷ 25 pb, ActionForex) ; RBNZ 10/02 50 % reconduit (même source 09/12). Fed 27/01 : rien de sourcé (FedWatch 503).
+- Scripts : bce OK (fixing 09/12) ; moteurs non relancé (passage du soir, résultat du 08/12 conservé).
+- Devises en vérification incomplète : GBP, JPY, CHF, NZD (inchangé). Sources : federalreserve.gov ✅ (flux RSS et pages) ; bankofcanada.ca ✅ ; cmegroup.com FedWatch ⛔ 503 ; actionforex.com ✅ ; fxleaders.com ✅.
+- Envois (publier.py) : alerte CAD, tableau (mention), 8 salons (mention USD et CAD), #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). « Tous les envois ont réussi. »
