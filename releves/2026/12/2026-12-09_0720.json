@@ -1,0 +1,837 @@
+{
+ "horodatage_court": "mer. 09/12 07:17",
+ "statut_marche": "marchés ouverts",
+ "alertes": [],
+ "global": {
+  "mention": false,
+  "texte": "**Thèmes du moment** · mer. 09/12 07:17\n1. **Journée des banques centrales** : BoC à 15:45 et Fed à 20:00. Les deux hausses sont presque entièrement attendues : c'est ce qu'elles annoncent pour 2027 qui comptera.\n2. **Fed : les projections avant tout** : le marché attend environ 85 pb de hausses d'ici fin 2027, hausse d'aujourd'hui comprise ; des projections plus basses décevraient les acheteurs de dollar.\n3. **Yen sous 161 par dollar** : Tokyo dit surveiller le change « avec un grand sens de l'urgence », zone où le Japon était intervenu en 2024.\n4. **Golfe et pétrole** : nouvelles attaques signalées près d'Ormuz et à Riyad, pétrole autour de 82 $ (WTI).\n**Ce qui a changé depuis hier soir :** la RBNZ a monté son taux à 3 % comme prévu et relevé son chemin de taux, mais a insisté sur des hausses graduelles ; le NZD a rendu une partie de ses gains.",
+  "affirmations": [
+   {
+    "texte": "BoC et Fed aujourd'hui, hausses attendues",
+    "source": "investingLive, https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+    "date": "2026-12-09"
+   },
+   {
+    "texte": "environ 85 pb de hausses Fed pricés d'ici fin 2027, hausse de décembre comprise",
+    "source": "investingLive, https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
+    "date": "2026-12-08"
+   },
+   {
+    "texte": "des projections Fed sous le pricing pourraient décevoir les acheteurs de dollar",
+    "source": "investingLive, https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+    "date": "2026-12-09"
+   },
+   {
+    "texte": "USD/JPY vers 160,95 ; Kihara surveille le change avec un grand sens de l'urgence ; zone d'intervention de 2024",
+    "source": "investingLive, https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+    "date": "2026-12-09"
+   },
+   {
+    "texte": "attaques signalées à Riyad et près d'Ormuz, WTI vers 82 $",
+    "source": "investingLive, https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+    "date": "2026-12-09"
+   },
+   {
+    "texte": "RBNZ +25 pb à 3 %, chemin de taux relevé (sommet 3,5 %), hausses graduelles",
+    "source": "investingLive, https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/ ; Business Recorder, https://www.brecorder.com/news/40452783/new-zealand-central-bank-raises-cash-rate-flags-steeper-hiking-path",
+    "date": "2026-12-09"
+   },
+   {
+    "texte": "NZD rend une partie de ses gains après les propos de Silk",
+    "source": "investingLive, https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/",
+    "date": "2026-12-09"
+   }
+  ]
+ },
+ "tableau": {
+  "mention": true,
+  "texte": "Biais FX 7-14 j\nMis à jour : mer. 09/12 07:17 · marchés ouverts\nDevise | Biais               | Fond     | Depuis | Prochain rendez-vous\nUSD    | Neutre              | neutre   | 05/12  | ! mer 09/12 20:00 Fed\nEUR    | Faiblement baissier | baissier | 05/12  | jeu 17/12 BCE\nGBP    | Neutre              | neutre   | 05/12  | ven 11/12 08:00 PIB\nJPY    | Haussier            | haussier | 05/12  | ven 18/12 BoJ\nCHF    | Neutre              | neutre   | 05/12  | ! jeu 10/12 09:30 BNS\nCAD    | Faiblement haussier | haussier | 05/12  | ! mer 09/12 15:45 BoC\nAUD    | Faiblement baissier | baissier | 05/12  | ! mer 09/12 20:00 Fed\nNZD    | Faiblement baissier | baissier | 05/12  | ! mer 09/12 20:00 Fed\nVérification : incomplète pour GBP, JPY, CHF, NZD\nFiabilité non démontrée.",
+  "biais": {
+   "USD": 0,
+   "EUR": -1,
+   "GBP": 0,
+   "JPY": 2,
+   "CHF": 0,
+   "CAD": 1,
+   "AUD": -1,
+   "NZD": -1
+  }
+ },
+ "devises": {
+  "USD": {
+   "mention": false,
+   "niveau": "Neutre",
+   "depuis": "05/12",
+   "resume": "La hausse de la Fed de ce soir est déjà presque entièrement attendue : le dollar bougera surtout selon ce que la Fed annonce pour 2027, et les analystes sont partagés.",
+   "fond": "neutre · la Fed monte, mais le marché attend déjà deux hausses en 2027 et l'emploi faiblit",
+   "moteur": "aucun moteur de marché net (calcul du 08/12) : thème propre, la Fed de ce soir et l'inflation de jeudi · lien faible",
+   "changement": "",
+   "nouveau": "",
+   "haussiers": [
+    {
+     "point": "La Fed resserre et la hausse du dollar devrait durer jusqu'au début 2027 selon MUFG",
+     "poids": "moyen",
+     "source": "MUFG",
+     "lien": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/",
+     "date": "2026-12-04"
+    },
+    {
+     "point": "En période de peur sur les marchés, les investisseurs achètent du dollar par précaution",
+     "poids": "moyen",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-risk-off-wave-can-overshadow-payrolls",
+     "date": "2026-12-04"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "L'emploi a reculé en novembre (-6 000) avec de fortes révisions à la baisse : moins de raisons de monter vite en 2027",
+     "poids": "moyen",
+     "source": "MarketPulse",
+     "lien": "https://www.actionforex.com/contributors/fundamental-analysis/663134-us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/",
+     "date": "2026-12-04"
+    },
+    {
+     "point": "Le marché attend environ 85 pb de hausses d'ici fin 2027 ; si les projections de la Fed en montrent moins, le dollar peut reculer",
+     "poids": "moyen",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
+     "date": "2026-12-08"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "La hausse de 25 pb de mercredi",
+     "pourquoi": "déjà dans les prix (environ 95 %)",
+     "source": "CoinDesk citant CME FedWatch",
+     "lien": "https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test",
+     "date": "2026-12-08"
+    },
+    {
+     "point": "Déficit commercial d'octobre à peine plus large que prévu (-120,3 Md$)",
+     "pourquoi": "presque conforme aux attentes",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/news/investinglive-americas-market-news-wrap-us-trade-deficit-swells/",
+     "date": "2026-12-08"
+    }
+   ],
+   "pas_plus_haut": "la hausse de mercredi est déjà payée et l'emploi faiblit : il faudrait une Fed qui promette plus de hausses que ce que le marché attend déjà.",
+   "pas_plus_bas": "la Fed monte encore ses taux et le dollar sert de refuge quand les marchés ont peur.",
+   "changerait": {
+    "hausse": "ce soir 20:00 : la Fed annonce plus de hausses en 2027 que prévu, ou inflation de jeudi au-dessus des attentes",
+    "baisse": "ce soir 20:00 : la Fed n'annonce qu'une hausse en 2027, ou inflation de jeudi plus faible que prévu"
+   },
+   "taux_ligne": "Fed 09/12 · hausse 25 pb : 95 % (CoinDesk citant FedWatch, 08/12) · environ 79 pb de hausses pricés d'ici juin (investingLive, 07/12)",
+   "a_venir": "mer. 09/12 20:00 décision de la Fed · jeu. 10/12 14:30 inflation de novembre · ven. 11/12 date limite du financement fédéral",
+   "avis_ligne": "4 haussiers · 1 neutre · 5 baissiers · [MUFG](<https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/>) · [Commonwealth Bank](<https://www.poundsterlinglive.com/eurusd/24005-euro-to-dollar-week-ahead-forecast-under-pressure-fed-week>)",
+   "objections": [
+    {
+     "question": "La Fed monte ses taux, donc le dollar doit monter",
+     "reponse": "la hausse est attendue à environ 95 % : elle est déjà dans le prix ; une décision attendue fait peu bouger la devise.",
+     "source": "Fed, IFDP 2017",
+     "lien": "https://www.federalreserve.gov/econres/notes/ifdp-notes/the-sensitivity-of-the-us-dollar-exchange-rate-to-changes-in-monetary-policy-expectations-20170922.htm"
+    },
+    {
+     "question": "Les analystes acheteurs de dollar ont raison, il faut être haussier",
+     "reponse": "les avis sont partagés : 4 haussiers et 5 baissiers ; Commonwealth Bank attend une seule hausse en 2027 contre deux pricées.",
+     "source": "Commonwealth Bank",
+     "lien": "https://www.poundsterlinglive.com/eurusd/24005-euro-to-dollar-week-ahead-forecast-under-pressure-fed-week"
+    },
+    {
+     "question": "Avec la peur sur les marchés, le dollar devrait être baissier pour rien",
+     "reponse": "non : ING rappelle que l'aversion au risque soutient le dollar, ce qui empêche de le classer baissier.",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-risk-off-wave-can-overshadow-payrolls"
+    }
+   ],
+   "verification": "",
+   "taux": {
+    "banque": "Fed",
+    "reunion": "9 déc. 2026",
+    "reunion_iso": "2026-12-09",
+    "source": "CoinDesk citant CME FedWatch, 08/12",
+    "titre_axe": "Issue de la réunion",
+    "dates": {
+     "1j": "07/12"
+    },
+    "dates_iso": {},
+    "issues": [
+     {
+      "issue": "hausse 25 pb",
+      "actuel": 95,
+      "1j": 94.9
+     }
+    ],
+    "natures": {}
+   },
+   "avis": {
+    "haussiers": 4,
+    "neutres": 1,
+    "baissiers": 5,
+    "organisations": 10
+   }
+  },
+  "EUR": {
+   "mention": false,
+   "niveau": "Faiblement baissier",
+   "depuis": "05/12",
+   "resume": "L'industrie allemande vient encore de décevoir, et la BCE ne devrait plus monter après décembre : l'euro garde un léger désavantage.",
+   "fond": "baissier léger · hausse BCE déjà attendue sans suite en 2027, industrie allemande en recul",
+   "moteur": "aucun moteur de marché net (calcul) : thème propre, la croissance allemande et la BCE · lien faible",
+   "changement": "",
+   "nouveau": "",
+   "haussiers": [
+    {
+     "point": "Si la Fed déçoit mercredi, le dollar peut refluer, ce qui aide l'euro",
+     "poids": "faible",
+     "source": "Commonwealth Bank",
+     "lien": "https://www.poundsterlinglive.com/eurusd/24005-euro-to-dollar-week-ahead-forecast-under-pressure-fed-week",
+     "date": "2026-12-07"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "La production industrielle allemande a chuté de 2,8 % en octobre, bien pire que prévu",
+     "poids": "moyen",
+     "source": "Destatis",
+     "lien": "https://www.destatis.de/EN/Press/2026/12/PE26_426_421.html",
+     "date": "2026-12-08"
+    },
+    {
+     "point": "Les commandes à l'industrie allemande ont aussi reculé de 3,1 % en octobre",
+     "poids": "moyen",
+     "source": "Destatis",
+     "lien": "https://www.destatis.de/EN/Press/2026/12/PE26_423_421.html",
+     "date": "2026-12-07"
+    },
+    {
+     "point": "Pas d'autre hausse de la BCE attendue en 2027 et prime de risque française qui persiste",
+     "poids": "moyen",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-short-payroll-hangover/",
+     "date": "2026-12-07"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "La hausse probable de la BCE le 17/12",
+     "pourquoi": "déjà dans les prix (presque garantie selon ING)",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-short-payroll-hangover/",
+     "date": "2026-12-07"
+    }
+   ],
+   "pas_plus_haut": "les données allemandes se dégradent et la BCE ne promet rien après décembre : rien ne justifie un biais neutre.",
+   "pas_plus_bas": "l'euro n'a presque pas réagi aux mauvais chiffres allemands, et une Fed moins dure mercredi pourrait l'aider.",
+   "changerait": {
+    "hausse": "BCE du 17/12 qui laisse la porte ouverte à d'autres hausses en 2027",
+    "baisse": "nouvelle crise budgétaire en France (vote du Sénat le 09/12) ou Fed plus dure que prévu"
+   },
+   "taux_ligne": "BCE 17/12 · hausse 25 pb : 95 % (investingLive, 27/11)",
+   "a_venir": "mer. 09/12 vote du Sénat français sur le budget · mer. 09/12 20:00 Fed · jeu. 17/12 BCE",
+   "avis_ligne": "0 haussier · 2 neutres · 4 baissiers · [ING](<https://think.ing.com/articles/fx-daily-short-payroll-hangover/>) · [Société Générale](<https://www.poundsterlinglive.com/eurusd/24005-euro-to-dollar-week-ahead-forecast-under-pressure-fed-week>)",
+   "objections": [
+    {
+     "question": "La BCE monte ses taux, l'euro devrait monter",
+     "reponse": "la hausse est attendue à environ 95 % et ING note qu'aucune autre n'est attendue en 2027 : il n'y a pas de surprise à acheter.",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-short-payroll-hangover/"
+    },
+    {
+     "question": "L'euro n'a pas baissé sur les mauvais chiffres allemands, c'est donc qu'il résiste",
+     "reponse": "c'est vrai, et c'est pourquoi le biais n'est que faiblement baissier ; mais la production à -2,8 % confirme un fond qui se dégrade.",
+     "source": "Destatis",
+     "lien": "https://www.destatis.de/EN/Press/2026/12/PE26_426_421.html"
+    }
+   ],
+   "verification": "",
+   "avis": {
+    "haussiers": 0,
+    "neutres": 2,
+    "baissiers": 4,
+    "organisations": 6
+   }
+  },
+  "GBP": {
+   "mention": false,
+   "niveau": "Neutre",
+   "depuis": "05/12",
+   "resume": "La hausse de la BoE est presque entièrement attendue : une bonne nouvelle ferait peu monter la livre, une déception la ferait baisser. Le PIB de vendredi tranchera.",
+   "fond": "neutre · la BoE monte, mais c'est déjà pricé, et l'emploi ralentit",
+   "moteur": "aucun moteur de marché net (calcul) : thème propre, la BoE du 17/12 et le PIB de vendredi · lien faible",
+   "changement": "",
+   "nouveau": "",
+   "haussiers": [
+    {
+     "point": "Croissance solide et inflation des services tenace : Investec voit des hausses en décembre et en février",
+     "poids": "moyen",
+     "source": "Investec",
+     "lien": "https://www.poundsterlinglive.com/usd/24002-pound-to-dollar-week-ahead-forecast-under-pressure-fed-trump",
+     "date": "2026-12-07"
+    },
+    {
+     "point": "Pantheon attend aussi une hausse en décembre grâce à une croissance résistante",
+     "poids": "faible",
+     "source": "Pantheon Macroeconomics",
+     "lien": "https://www.aol.com/articles/sterling-trades-around-20-month-133641000.html",
+     "date": "2026-12-03"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "Hausse de la facture d'énergie (plafond Ofgem) et emploi faible freinent la livre selon MUFG",
+     "poids": "moyen",
+     "source": "MUFG",
+     "lien": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/",
+     "date": "2026-12-01"
+    },
+    {
+     "point": "Les taux courts favorisent encore le dollar face à la livre",
+     "poids": "faible",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-its-still-all-about-rates/",
+     "date": "2026-12-01"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "La hausse de la BoE le 17/12",
+     "pourquoi": "déjà dans les prix (environ 85 %)",
+     "source": "Pound Sterling Live",
+     "lien": "https://www.poundsterlinglive.com/usd/24002-pound-to-dollar-week-ahead-forecast-under-pressure-fed-trump",
+     "date": "2026-12-07"
+    }
+   ],
+   "pas_plus_haut": "la hausse de la BoE est déjà payée ; il faudrait que la BoE promette plus que ce que le marché attend.",
+   "pas_plus_bas": "la BoE monte encore et aucune donnée récente ne montre qu'elle va freiner.",
+   "changerait": {
+    "hausse": "ven. 11/12 : PIB d'octobre nettement au-dessus des attentes",
+    "baisse": "ven. 11/12 : PIB faible, ou BoE qui laisse entendre une pause en 2027"
+   },
+   "taux_ligne": "BoE 17/12 · hausse 25 pb : 85 % (Pound Sterling Live, 07/12)",
+   "a_venir": "ven. 11/12 08:00 PIB d'octobre · jeu. 17/12 BoE",
+   "avis_ligne": "2 haussiers · 4 neutres · 0 baissier · [Investec](<https://www.poundsterlinglive.com/usd/24002-pound-to-dollar-week-ahead-forecast-under-pressure-fed-trump>) · [MUFG](<https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/>)",
+   "objections": [
+    {
+     "question": "La BoE monte ses taux, donc la livre doit monter",
+     "reponse": "la hausse est attendue à environ 85 % ; une décision attendue fait peu bouger la devise.",
+     "source": "Fed, IFDP 2017",
+     "lien": "https://www.federalreserve.gov/econres/notes/ifdp-notes/the-sensitivity-of-the-us-dollar-exchange-rate-to-changes-in-monetary-policy-expectations-20170922.htm"
+    },
+    {
+     "question": "Investec et Pantheon sont acheteurs, pourquoi pas haussier ?",
+     "reponse": "4 organisations sur 6 restent neutres ; MUFG note que les hausses de décembre et février sont déjà attendues.",
+     "source": "MUFG",
+     "lien": "https://www.mufgresearch.com/fx/monthly-foreign-exchange-outlook-december-2026/"
+    }
+   ],
+   "verification": "page actualités de la BoE illisible pour le bot",
+   "avis": {
+    "haussiers": 2,
+    "neutres": 4,
+    "baissiers": 0,
+    "organisations": 6
+   }
+  },
+  "JPY": {
+   "mention": true,
+   "niveau": "Haussier",
+   "depuis": "05/12",
+   "resume": "Tokyo durcit le ton pour défendre le yen, proche de 161 par dollar, et la BoJ devrait monter ses taux le 18/12 : le risque penche vers un yen plus fort, malgré un écart de taux toujours défavorable.",
+   "fond": "haussier léger · BoJ qui monte et autorités prêtes à intervenir, mais écart de taux avec les États-Unis très large",
+   "moteur": "taux US à 2 ans (sur 20 jours, sens inverse) et menace d'intervention · lien moyen",
+   "changement": "",
+   "nouveau": "Tokyo surveille le change « avec un grand sens de l'urgence », yen vers 161 par dollar · [investingLive](<https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/>)",
+   "haussiers": [
+    {
+     "point": "La ministre des Finances a averti qu'elle pourrait agir, après un échange avec le Trésor américain",
+     "poids": "fort",
+     "source": "TMGM",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/japans-katayama-to-hold-talks-with-bessent-as-japanese-yen-slips-past-160-202612021408",
+     "date": "2026-12-02"
+    },
+    {
+     "point": "Le porte-parole du gouvernement durcit le ton : il surveille le change avec un grand sens de l'urgence, dans la zone où Tokyo était intervenu en 2024",
+     "poids": "moyen",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+     "date": "2026-12-09"
+    },
+    {
+     "point": "Le risque d'intervention plafonne la baisse du yen, avec de grosses réserves de change",
+     "poids": "moyen",
+     "source": "OCBC",
+     "lien": "https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612041628",
+     "date": "2026-12-04"
+    },
+    {
+     "point": "La BoJ rapproche sa politique de la neutralité, avec d'autres hausses en 2027",
+     "poids": "moyen",
+     "source": "Rabobank",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/japanese-yen-holds-firm-against-british-pound-amid-intervention-risks-202612041212",
+     "date": "2026-12-04"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "La hausse des taux américains fait du yen la vente la plus nette du G10 selon ING",
+     "poids": "moyen",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-yen-is-back-in-intervention-territory/",
+     "date": "2026-12-02"
+    },
+    {
+     "point": "Le PIB du 3e trimestre a été révisé en baisse (-0,2 %)",
+     "poids": "faible",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/",
+     "date": "2026-12-08"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "La hausse probable de la BoJ le 18/12",
+     "pourquoi": "déjà dans les prix (entièrement intégrée selon Commerzbank)",
+     "source": "Commerzbank",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/japanese-yen-intervention-may-curb-losses-against-us-dollar-commerzbank-202612031403",
+     "date": "2026-12-03"
+    },
+    {
+     "point": "Le moral des industriels (Tankan Reuters) recule à +23 contre +27",
+     "pourquoi": "secondaire face à la BoJ et au risque d'intervention",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+     "date": "2026-12-09"
+    }
+   ],
+   "pas_plus_haut": "l'écart de taux avec les États-Unis reste énorme et la Fed monte encore : sans intervention réelle, le yen ne peut pas être fortement haussier.",
+   "pas_plus_bas": "la menace d'intervention, la hausse BoJ et la majorité des avis (4 sur 7) penchent pour le yen.",
+   "changerait": {
+    "hausse": "intervention effective de Tokyo, ou BoJ du 18/12 qui annonce d'autres hausses",
+    "baisse": "Fed plus dure que prévu mercredi sans réaction de Tokyo, ou BoJ qui reporte sa hausse"
+   },
+   "taux_ligne": "BoJ 18/12 · hausse 25 pb : plus de 85 % (Danske Bank, 07/12)",
+   "a_venir": "mer. 09/12 20:00 Fed · lun. 14/12 Tankan de la BoJ · ven. 18/12 BoJ",
+   "avis_ligne": "4 haussiers · 2 neutres · 1 baissier · [OCBC](<https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612041628>) · [ING](<https://think.ing.com/articles/fx-daily-yen-is-back-in-intervention-territory/>)",
+   "objections": [
+    {
+     "question": "Le yen rapporte presque rien, tout le monde l'emprunte pour placer ailleurs : comment peut-il monter ?",
+     "reponse": "c'est le meilleur argument contre, et c'est pourquoi le biais n'est pas « fortement » haussier ; mais OCBC juge que le risque d'intervention plafonne la baisse.",
+     "source": "OCBC",
+     "lien": "https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612041628"
+    },
+    {
+     "question": "La BoJ monte, donc le yen doit monter",
+     "reponse": "Commerzbank note que la hausse de décembre est entièrement attendue ; seul un engagement pour d'autres hausses en 2027 soutiendrait vraiment le yen.",
+     "source": "Commerzbank",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/japanese-yen-intervention-may-curb-losses-against-us-dollar-commerzbank-202612031403"
+    }
+   ],
+   "verification": "hausse BoJ de décembre et propos de Kihara rapportés par la presse, non confirmés sur une page officielle",
+   "avis": {
+    "haussiers": 4,
+    "neutres": 2,
+    "baissiers": 1,
+    "organisations": 7
+   }
+  },
+  "CHF": {
+   "mention": false,
+   "niveau": "Neutre",
+   "depuis": "05/12",
+   "resume": "Le franc sert de refuge, mais la BNS reste à 0 % pendant que la BCE monte : les deux forces se compensent avant la décision de jeudi.",
+   "fond": "neutre · refuge d'un côté, écart de taux qui se creuse de l'autre",
+   "moteur": "taux US à 2 ans (sens inverse) · lien moyen",
+   "changement": "",
+   "nouveau": "",
+   "haussiers": [
+    {
+     "point": "La demande de refuge liée aux tensions géopolitiques soutient le franc",
+     "poids": "moyen",
+     "source": "Nomura",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-balanced-forces-keep-fx-stance-steady-nomura-202612041310",
+     "date": "2026-12-04"
+    },
+    {
+     "point": "MUFG attend une correction de la hausse du dollar contre le franc",
+     "poids": "faible",
+     "source": "MUFG",
+     "lien": "https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/",
+     "date": "2026-12-04"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "La BNS reste immobile pendant que la BCE monte : l'écart de taux s'élargit",
+     "poids": "moyen",
+     "source": "Commerzbank",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-short-term-weakness-against-euro-to-fade-commerzbank-202612021322",
+     "date": "2026-12-02"
+    },
+    {
+     "point": "Peu de chances d'une hausse de la BNS en décembre : le franc reste sur la défensive",
+     "poids": "faible",
+     "source": "BBH",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-limited-december-hike-prospects-weigh-on-chf-bbh-202612021228",
+     "date": "2026-12-02"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "Le statu quo de la BNS jeudi",
+     "pourquoi": "déjà attendu : ING prévoit aussi le statu quo",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/swiss-national-bank-preview-inflation-offers-no-case-for-a-rate-hike",
+     "date": "2026-12-04"
+    }
+   ],
+   "pas_plus_haut": "la BNS ne monte pas ses taux et l'écart avec la BCE se creuse.",
+   "pas_plus_bas": "le franc reste un refuge recherché quand les marchés ont peur.",
+   "changerait": {
+    "hausse": "jeu. 10/12 : hausse surprise de la BNS, ou choc de peur sur les marchés",
+    "baisse": "jeu. 10/12 : BNS qui menace d'intervenir contre le franc ou évoque des taux négatifs"
+   },
+   "taux_ligne": "BNS 10/12 · statu quo à 0 % : 77 % (investingLive, 07/12)",
+   "a_venir": "jeu. 10/12 09:30 décision de la BNS",
+   "avis_ligne": "1 haussier · 2 neutres · 2 baissiers · [Nomura](<https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-balanced-forces-keep-fx-stance-steady-nomura-202612041310>) · [MUFG](<https://www.mufgresearch.com/fx/fx-weekly-04-december-2026/>)",
+   "objections": [
+    {
+     "question": "Le franc est un refuge, il devrait monter avec la peur actuelle",
+     "reponse": "Nomura note que la demande refuge et l'écart de taux avec la BCE se compensent.",
+     "source": "Nomura",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/swiss-franc-balanced-forces-keep-fx-stance-steady-nomura-202612041310"
+    },
+    {
+     "question": "La BNS est bloquée à 0 %, donc le franc doit baisser",
+     "reponse": "le statu quo est déjà attendu ; ING ne voit pas de raison de bouger, donc pas de surprise.",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/swiss-national-bank-preview-inflation-offers-no-case-for-a-rate-hike"
+    }
+   ],
+   "verification": "pages de l'OFS non vérifiées",
+   "avis": {
+    "haussiers": 1,
+    "neutres": 2,
+    "baissiers": 2,
+    "organisations": 5
+   }
+  },
+  "CAD": {
+   "mention": false,
+   "niveau": "Faiblement haussier",
+   "depuis": "05/12",
+   "resume": "Emploi et croissance canadiens au-dessus des attentes, et la BoC devrait monter aujourd'hui : léger avantage au dollar canadien, freiné par la menace de droits de douane au 1er janvier.",
+   "fond": "haussier léger · données solides et BoC qui monte, mais risque commercial avec les États-Unis",
+   "moteur": "pétrole (lien fort sur 20 jours, moyen sur 60 jours) · lien moyen",
+   "changement": "",
+   "nouveau": "",
+   "haussiers": [
+    {
+     "point": "Un emploi solide renforce la hausse de la BoC à 2,75 %",
+     "poids": "moyen",
+     "source": "BBH",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-jobs-data-key-for-bank-of-canada-path-bbh-202612041249",
+     "date": "2026-12-04"
+    },
+    {
+     "point": "Emploi de novembre et croissance du 3e trimestre solides scellent presque la hausse de la BoC",
+     "poids": "moyen",
+     "source": "RBC",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-jobs-data-support-higher-rates-rbc-202612041430",
+     "date": "2026-12-04"
+    },
+    {
+     "point": "Une Fed moins agressive mercredi favoriserait le dollar canadien",
+     "poids": "faible",
+     "source": "TD Securities",
+     "lien": "https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-upside-risks-against-us-dollar-on-rate-decisions-td-securities-202612040927",
+     "date": "2026-12-04"
+    },
+    {
+     "point": "Le pétrole monte avec les sanctions américaines sur le pétrole iranien : soutien pour un pays exportateur",
+     "poids": "faible",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/commodities/crude-oil-settles-at-82-29-buyers-still-have-work-to-do/",
+     "date": "2026-12-08"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "Risque de recul si les négociations approchent de l'échéance des droits de douane américains du 1er janvier sans accord",
+     "poids": "moyen",
+     "source": "MUFG",
+     "lien": "https://www.poundsterlinglive.com/cad/23987-canadian-dollar-forecast-us-tariff-deadline-mufg",
+     "date": "2026-12-03"
+    },
+    {
+     "point": "Les hausses de la BoC attendues en 2027 sont jugées douteuses par BMO",
+     "poids": "faible",
+     "source": "BMO",
+     "lien": "https://www.bnnbloomberg.ca/business/economics/2026/12/04/bank-of-canada-set-for-rate-hike-after-november-broke-ugly-streak-for-jobs-bmo/",
+     "date": "2026-12-04"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "La hausse de la BoC aujourd'hui",
+     "pourquoi": "déjà dans les prix (80 % à 93 % selon les sources)",
+     "source": "FinScans",
+     "lien": "https://finscans.com/news/2026/12/07/canadian-dollar-rallies-as-markets-price-80-odds-of-25-bps",
+     "date": "2026-12-07"
+    },
+    {
+     "point": "Excédent commercial d'octobre un peu sous les attentes (4,5 Md$)",
+     "pourquoi": "écart faible, écrasé par la BoC d'aujourd'hui",
+     "source": "Statistique Canada",
+     "lien": "https://www150.statcan.gc.ca/n1/daily-quotidien/261208/dq261208a-eng.htm",
+     "date": "2026-12-08"
+    }
+   ],
+   "pas_plus_haut": "la hausse d'aujourd'hui est déjà attendue et l'échéance des droits de douane du 1er janvier reste une menace.",
+   "pas_plus_bas": "les données canadiennes surprennent à la hausse et la BoC monte encore.",
+   "changerait": {
+    "hausse": "ce soir 15:45 : BoC qui annonce d'autres hausses, ou accord commercial avec les États-Unis",
+    "baisse": "ce soir 15:45 : BoC qui ne monte pas ou annonce une pause, ou échec des négociations commerciales"
+   },
+   "taux_ligne": "BoC 09/12 · hausse 25 pb : 80 % (FinScans, 07/12) à 93 % (investingLive, 07/12) · environ 61 pb pricés d'ici juin (investingLive, 07/12)",
+   "a_venir": "mer. 09/12 15:45 BoC · mer. 09/12 20:00 Fed · 01/01 échéance des droits de douane américains",
+   "avis_ligne": "4 haussiers · 2 neutres · 1 baissier · [BBH](<https://www.tmgm.com/en/analysis/market-news/article/canadian-dollar-jobs-data-key-for-bank-of-canada-path-bbh-202612041249>) · [MUFG](<https://www.poundsterlinglive.com/cad/23987-canadian-dollar-forecast-us-tariff-deadline-mufg>)",
+   "objections": [
+    {
+     "question": "La BoC monte aujourd'hui, donc le dollar canadien doit monter fort",
+     "reponse": "la hausse est déjà attendue à 80 % ou plus : elle surprendrait peu ; d'où un biais seulement faible.",
+     "source": "FinScans",
+     "lien": "https://finscans.com/news/2026/12/07/canadian-dollar-rallies-as-markets-price-80-odds-of-25-bps"
+    },
+    {
+     "question": "Les droits de douane du 1er janvier vont faire chuter le dollar canadien",
+     "reponse": "c'est le risque principal selon MUFG, mais il n'est pas encore tranché ; les données canadiennes restent solides.",
+     "source": "MUFG",
+     "lien": "https://www.poundsterlinglive.com/cad/23987-canadian-dollar-forecast-us-tariff-deadline-mufg"
+    }
+   ],
+   "verification": "",
+   "avis": {
+    "haussiers": 4,
+    "neutres": 2,
+    "baissiers": 1,
+    "organisations": 7
+   }
+  },
+  "AUD": {
+   "mention": false,
+   "niveau": "Faiblement baissier",
+   "depuis": "05/12",
+   "resume": "La RBA a laissé son taux inchangé mardi matin, comme prévu, sans annoncer de nouvelle hausse, pendant que la Fed monte : léger désavantage au dollar australien.",
+   "fond": "baissier léger · RBA en pause face à une Fed qui monte, croissance molle",
+   "moteur": "peur sur les marchés (VIX, sens inverse) · lien moyen",
+   "changement": "",
+   "nouveau": "",
+   "haussiers": [
+    {
+     "point": "L'inflation reste au-dessus de 3 % et Bullock n'exclut pas d'autres hausses",
+     "poids": "faible",
+     "source": "RBA",
+     "lien": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+     "date": "2026-12-08"
+    },
+    {
+     "point": "Les baisses de taux RBA de 2027 ont été intégrées trop vite et leur dénouement peut soutenir l'AUD",
+     "poids": "faible",
+     "source": "Commerzbank",
+     "lien": "https://www.fxstreet.com/news/australian-dollar-rate-cut-repricing-may-offer-brief-support-commerzbank-202612020752",
+     "date": "2026-12-02"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "Une Fed qui monte face à une RBA en pause retire du soutien à l'AUD",
+     "poids": "moyen",
+     "source": "Convera",
+     "lien": "https://www.byteseu.com/2570264/",
+     "date": "2026-12-05"
+    },
+    {
+     "point": "La RBA note un chômage qui monte plus que prévu",
+     "poids": "moyen",
+     "source": "RBA",
+     "lien": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+     "date": "2026-12-08"
+    },
+    {
+     "point": "L'AUD suit la peur sur les marchés, et l'instabilité des valeurs technologiques reste un risque",
+     "poids": "faible",
+     "source": "ING",
+     "lien": "https://think.ing.com/articles/fx-daily-short-payroll-hangover/",
+     "date": "2026-12-07"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "Le statu quo de la RBA à 4,85 % du 08/12",
+     "pourquoi": "conforme aux attentes",
+     "source": "RBA",
+     "lien": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+     "date": "2026-12-08"
+    },
+    {
+     "point": "Inflation chinoise de novembre à 0,6 %",
+     "pourquoi": "conforme aux attentes",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+     "date": "2026-12-09"
+    }
+   ],
+   "pas_plus_haut": "la RBA est en pause pendant que la Fed monte, et le chômage australien augmente.",
+   "pas_plus_bas": "l'inflation reste haute et la RBA garde la porte ouverte à d'autres hausses : pas de raison d'être plus baissier.",
+   "changerait": {
+    "hausse": "retour de l'appétit pour le risque ou Fed moins dure mercredi",
+    "baisse": "nouvelle vague de peur sur les Bourses, ou emploi australien faible à sa prochaine publication"
+   },
+   "taux_ligne": "RBA 08/12 · statu quo décidé (conforme) · prochaine réunion en février, pas de probabilité sourcée",
+   "a_venir": "mer. 09/12 20:00 Fed",
+   "avis_ligne": "1 haussier · 5 neutres · 1 baissier · [Westpac](<https://www.actionforex.com/contributors/fundamental-analysis/663362-australian-dollar-a-big-week-for-central-banks/>) · [Commerzbank](<https://www.fxstreet.com/news/australian-dollar-rate-cut-repricing-may-offer-brief-support-commerzbank-202612020752>)",
+   "objections": [
+    {
+     "question": "La majorité des analystes est neutre, pas baissière",
+     "reponse": "c'est vrai (5 sur 7) ; le biais va contre eux parce que la RBA est en pause pendant que la Fed monte, ce que Westpac cite aussi comme un frein.",
+     "source": "Westpac",
+     "lien": "https://www.actionforex.com/contributors/fundamental-analysis/663362-australian-dollar-a-big-week-for-central-banks/"
+    },
+    {
+     "question": "L'inflation est trop haute, la RBA va remonter ses taux",
+     "reponse": "le communiqué du 08/12 ne contient pas de biais de resserrement et note un chômage en hausse.",
+     "source": "RBA",
+     "lien": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html"
+    }
+   ],
+   "verification": "",
+   "avis": {
+    "haussiers": 1,
+    "neutres": 5,
+    "baissiers": 1,
+    "organisations": 7
+   }
+  },
+  "NZD": {
+   "mention": true,
+   "niveau": "Faiblement baissier",
+   "depuis": "05/12",
+   "resume": "La RBNZ a monté son taux à 3 % comme prévu et relevé son chemin de taux, mais elle insiste sur des hausses graduelles et le marché attendait déjà à peu près ce chemin : pas assez pour changer le léger désavantage du NZD.",
+   "fond": "baissier léger · hausses RBNZ déjà dans les prix, économie avec beaucoup de capacités inutilisées, prix laitiers en baisse",
+   "moteur": "la RBNZ (thème propre) · lien faible",
+   "changement": "",
+   "nouveau": "RBNZ +25 pb à 3 %, chemin relevé (sommet 3,5 %), hausses « graduelles » · [investingLive](<https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/>)",
+   "haussiers": [
+    {
+     "point": "La RBNZ a relevé son chemin de taux : sommet à 3,5 % au lieu de 3,28 %, et dit que d'autres hausses sont probables",
+     "poids": "moyen",
+     "source": "Business Recorder",
+     "lien": "https://www.brecorder.com/news/40452783/new-zealand-central-bank-raises-cash-rate-flags-steeper-hiking-path",
+     "date": "2026-12-09"
+    },
+    {
+     "point": "Décision prise par consensus, après un vote serré 4-3 en octobre",
+     "poids": "faible",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/",
+     "date": "2026-12-09"
+    }
+   ],
+   "baissiers": [
+    {
+     "point": "Silk : le chemin plus haut est « une projection, pas une promesse », et l'économie a beaucoup de capacités inutilisées",
+     "poids": "moyen",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/",
+     "date": "2026-12-09"
+    },
+    {
+     "point": "L'économiste en chef parle de hausses graduelles, pas d'un cycle de hausses fort : pas à chaque réunion",
+     "poids": "moyen",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/",
+     "date": "2026-12-09"
+    },
+    {
+     "point": "Avant la décision, le marché attendait déjà environ 100 pb de hausses sur deux ans (3,75 %), plus que le sommet de la RBNZ",
+     "poids": "faible",
+     "source": "BBH",
+     "lien": "https://www.mitrade.com/insights/news/live-news/article-1-2299795-20261207",
+     "date": "2026-12-07"
+    }
+   ],
+   "neutres": [
+    {
+     "point": "La hausse à 3 % elle-même",
+     "pourquoi": "déjà dans les prix (25 économistes sur 27 l'attendaient)",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/",
+     "date": "2026-12-09"
+    },
+    {
+     "point": "Après la décision : environ 50 % de chances d'une hausse en février, hausse de mars entièrement attendue",
+     "pourquoi": "trop lointain : effet au-delà de 14 jours",
+     "source": "Business Recorder",
+     "lien": "https://www.brecorder.com/news/40452783/new-zealand-central-bank-raises-cash-rate-flags-steeper-hiking-path",
+     "date": "2026-12-09"
+    }
+   ],
+   "pas_plus_haut": "la hausse était attendue, et la RBNZ insiste sur des hausses graduelles : le NZD a rendu une partie de son gain.",
+   "pas_plus_bas": "la RBNZ a quand même relevé son chemin de taux et dit que d'autres hausses sont probables.",
+   "changerait": {
+    "hausse": "données néo-zélandaises qui confirment une hausse dès février, ou retour de l'appétit pour le risque",
+    "baisse": "Fed plus dure que prévu ce soir, ou nouvelle baisse des prix laitiers (enchère GDT du 15/12)"
+   },
+   "taux_ligne": "RBNZ 09/12 · hausse à 3 % décidée (conforme) · prochaine réunion 10/02 : hausse 25 pb environ 50 % (Business Recorder, 09/12)",
+   "a_venir": "mer. 09/12 20:00 Fed · mar. 10/02 RBNZ",
+   "avis_ligne": "1 haussier · 1 neutre · 4 baissiers · [ING](<https://think.ing.com/articles/rbnz-preview-25bp-hike-with-a-cautious-guidance/>) · [HSBC](<https://www.hsbc.com.cn/en-cn/wealth/insights/fx-insights/fx-viewpoint/nzd-gaining-momentum-cad-aud-holding-steady/>)",
+   "objections": [
+    {
+     "question": "La RBNZ a monté ses taux et annonce d'autres hausses, le NZD doit monter",
+     "reponse": "la hausse était attendue par 25 économistes sur 27, et Silk dit que le chemin plus haut n'est « pas une promesse » : le NZD a rendu une partie de ses gains.",
+     "source": "investingLive",
+     "lien": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/"
+    },
+    {
+     "question": "Le chemin de taux est plus haut qu'en septembre, c'est une surprise restrictive",
+     "reponse": "avant la décision, BBH notait que le marché attendait déjà environ 100 pb de hausses sur deux ans, plus que le nouveau sommet de 3,5 % de la RBNZ.",
+     "source": "BBH",
+     "lien": "https://www.mitrade.com/insights/news/live-news/article-1-2299795-20261207"
+    }
+   ],
+   "verification": "rbnz.govt.nz inaccessible (403) : décision vérifiée via presse",
+   "avis": {
+    "haussiers": 1,
+    "neutres": 1,
+    "baissiers": 4,
+    "organisations": 6
+   },
+   "taux": {
+    "banque": "RBNZ",
+    "reunion": "10 févr. 2027",
+    "reunion_iso": "2027-02-10",
+    "source": "Business Recorder (marchés), 09/12",
+    "titre_axe": "Issue de la réunion",
+    "dates": {},
+    "dates_iso": {},
+    "issues": [
+     {
+      "issue": "hausse 25 pb",
+      "actuel": 50
+     }
+    ],
+    "natures": {}
+   }
+  }
+ },
+ "taux": {
+  "mention": false,
+  "texte": "```\nBanque | Réunion | Issue la plus probable | Proba        | Pricé 6 mois\nFed    | 09/12   | hausse 25 pb           | 95 % (08/12) | +79 pb (07/12)\nBCE    | 17/12   | hausse 25 pb           | 95 % (27/11) | n.d.\nBoE    | 17/12   | hausse 25 pb           | 85 % (07/12) | n.d.\nBoJ    | 18/12   | hausse 25 pb           | >85 % (07/12)| n.d.\nBNS    | 10/12   | statu quo à 0 %        | 77 % (07/12) | n.d.\nBoC    | 09/12   | hausse 25 pb           | 80-93 % (07/12) | +61 pb (07/12)\nRBA    | févr.   | pas de chiffre sourcé  | —            | n.d.\nRBNZ   | 10/02   | hausse 25 pb ≈ pile ou face | ≈50 % (09/12) | n.d.\n```\nNouveau ce matin : la RBNZ a monté à 3 % (conforme) ; pour le 10/02, le marché donne environ 50 % à une nouvelle hausse et voit celle de mars comme acquise (Business Recorder, 09/12). Fed et BoC décident aujourd'hui ; pas de nouveau chiffre sourcé (FedWatch inaccessible).",
+  "chemin": []
+ },
+ "agenda": {
+  "mention": true,
+  "texte": "**Aujourd'hui, mer. 09/12**\n02:00 · NZD · RBNZ : fait, hausse à 3 % (conforme), chemin relevé mais hausses « graduelles »\n15:45 · CAD · BoC · attendu : hausse à 2,75 % · une surprise = statu quo, ou annonce d'une pause\n20:00 · USD · Fed · attendu : hausse de 25 pb · ce qui compte : le nombre de hausses annoncées pour 2027\n· EUR · vote du Sénat français sur le budget\n**Jeu. 10/12**\n09:30 · CHF · BNS · attendu : statu quo à 0 %\n14:30 · USD · inflation de novembre\n**Ven. 11/12**\n08:00 · GBP · PIB d'octobre\n· USD · date limite du financement fédéral"
+ }
+}

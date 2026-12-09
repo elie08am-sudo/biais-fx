@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-08T22:40+01:00",
+  "derniere_verification": "2026-12-09T07:45+01:00",
   "derniere_collecte_avis": "2026-12-08",
   "biais": {
     "USD": {
@@ -15,7 +15,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "Fed demain : hausse pricée à 95 % ; tout dépend des projections 2027 (85 pb pricés d'ici fin 2027 selon investingLive).",
-        "le": "2026-12-08 22:30"
+        "le": "2026-12-09 07:40"
       },
       "moteur": {
         "nom": "Fed et inflation de la semaine (thème propre)",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "Menace d'intervention autour de 160 et Fed déjà très pricée : risque penché vers un yen plus fort.",
-        "le": "2026-12-08 22:30"
+        "resume": "Kihara durcit le ton (« grand sens de l'urgence ») avec USD/JPY vers 161 ; Fed ce soir.",
+        "le": "2026-12-09 07:40"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -120,7 +120,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "BoC demain, hausse déjà pricée ; excédent commercial un peu faible, pétrole soutenu par l'Iran.",
-        "le": "2026-12-08 22:30"
+        "le": "2026-12-09 07:40"
       },
       "moteur": {
         "nom": "pétrole",
@@ -156,16 +156,16 @@
       "fond": {
         "direction": "baissier",
         "score": -1,
-        "resume": "Hausse RBNZ pricée, ton prudent attendu, prix laitiers en baisse, gouvernement pas encore formé.",
-        "revu_le": "2026-12-08"
+        "resume": "Hausse RBNZ à 3 % conforme, chemin relevé (sommet 3,5 %) mais hausses graduelles et déjà pricées ; capacités inutilisées, prix laitiers en baisse.",
+        "revu_le": "2026-12-09"
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "RBNZ cette nuit : hausse pricée à plus de 85 % ; risque d'un ton prudent (TD).",
-        "le": "2026-12-08 22:30"
+        "resume": "RBNZ conforme, ton « calibré » ; NZD a rendu une partie de son gain ; dépend de la Fed ce soir.",
+        "le": "2026-12-09 07:40"
       },
       "moteur": {
-        "nom": "RBNZ de demain (thème propre)",
+        "nom": "RBNZ (thème propre)",
         "depuis": "2026-12-08",
         "force": "faible"
       }
@@ -233,13 +233,12 @@
       "source": "RBA, communiqué 2026-33"
     },
     "RBNZ": {
-      "reunion": "2026-12-09",
-      "issue": "hausse 25 pb à 3,00 %",
-      "probabilite": 85,
-      "date": "2026-12-08",
-      "source": "investingLive citant ANZ (« plus de 85 % »)",
-      "precedente": 92,
-      "date_precedente": "2026-12-07"
+      "reunion": "2027-02-10",
+      "issue": "hausse 25 pb",
+      "probabilite": 50,
+      "date": "2026-12-09",
+      "source": "Business Recorder (« about 50% chance »)",
+      "note": "hausse à 3 % décidée le 09/12, conforme"
     },
     "BoC": {
       "reunion": "2026-12-09",
@@ -287,55 +286,55 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1579970932670206152"
+      "1580106852815872010"
     ],
     "USD": [
-      "1579970951825727702",
-      "1579970955546202443",
-      "1579970959891501157"
+      "1580106870943784961",
+      "1580106874513268867",
+      "1580106879491903559"
     ],
     "EUR": [
-      "1579970980405584074",
-      "1579970984419659958",
-      "1579970988551053463"
+      "1580106898626183341",
+      "1580106902409453591",
+      "1580106907589550151"
     ],
     "GBP": [
-      "1579971006741614774",
-      "1579971010562760705",
-      "1579971014518120610"
+      "1580106928359743539",
+      "1580106933791359068",
+      "1580106938686111884"
     ],
     "JPY": [
-      "1579971034646454396",
-      "1579971039100797008",
-      "1579971043395637328"
+      "1580106957229137941",
+      "1580106960852750570",
+      "1580106965399511080"
     ],
     "CHF": [
-      "1579971061511102596",
-      "1579971065147433084",
-      "1579971069874278562"
+      "1580106984408227943",
+      "1580106988547866665",
+      "1580106995439112413"
     ],
     "CAD": [
-      "1579971089831034972",
-      "1579971093232484525",
-      "1579971097577914590"
+      "1580107012895936513",
+      "1580107016213372942",
+      "1580107020701278349"
     ],
     "AUD": [
-      "1579971116544434277",
-      "1579971120562700299",
-      "1579971126677733376"
+      "1580107040049725472",
+      "1580107044122394705",
+      "1580107048421433386"
     ],
     "NZD": [
-      "1579971145422213182",
-      "1579971149385965580",
-      "1579971153571614744"
+      "1580107067245592617",
+      "1580107070886117457",
+      "1580107074975563879"
     ],
     "TAUX": [
-      "1579971166284681247"
+      "1580107086900101121"
     ],
     "AGENDA": [
-      "1579768926068412548"
+      "1580107094898511882"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-08 22:20"
+  "dernier_enregistrement": "2026-12-09 07:20"
 }

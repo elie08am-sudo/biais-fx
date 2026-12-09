@@ -207,3 +207,24 @@
 - Sources : statcan.gc.ca Le Quotidien ✅ ; investinglive.com (accueil, rubrique news) ✅ ; cmegroup.com FedWatch ⛔ 503 ; rateprobability.com/boe ⛔ 403.
 - Scripts : bce OK (fixing 08/12), moteurs OK (CHF : taux US 2 ans moyen inverse ; AUD : VIX moyen, taux US 2 ans fort sur 20 j ; autres sans moteur net).
 - Envois Discord (publier.py, code 0) : tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente) ; une image QuickChart en échec (HTTP 400, texte de secours). Pas d'agenda le soir. Aucune alerte.
+
+## Mercredi 09/12/2026, 07:17 (Paris) : mercredi matin, faits de la nuit (Asie-Pacifique)
+- Fenêtre des faits : du 08/12 22:40 au 09/12 07:45. Marchés ouverts.
+- Faits retenus :
+  - NZD : la RBNZ monte l'OCR de 25 pb à 3 %, par consensus (4-3 pour le statu quo en octobre) ; « d'autres hausses sont probables », mais pas forcément à chaque réunion ; inflation attendue à 4,3 % au T4 ([investingLive](https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/)). Chemin relevé : sommet 3,5 % (3,28 % en septembre) ; après la décision, environ 50 % pour une hausse le 10/02, mars entièrement pricé, deuxième hausse d'ici août ; Capital Economics : « un peu plus hawkish » ([Business Recorder](https://www.brecorder.com/news/40452783/new-zealand-central-bank-raises-cash-rate-flags-steeper-hiking-path)). Silk (Breman malade) : « une projection, pas une promesse », capacités inutilisées importantes ; Conway : hausses graduelles ; NZD/USD monte vers 0,5445 puis rend une partie ([investingLive](https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/)). Conforme sur la décision (25 économistes sur 27).
+  - JPY : Kihara surveille le change « avec un grand sens de l'urgence », USD/JPY vers 160,95 ; Tankan Reuters industriels +23 (+27 avant) ([investingLive, wrap Asie](https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/)). Une seule source de presse : « via presse ».
+  - Chine (AUD) : IPC de novembre 0,6 % a/a, conforme ; IPP 5,3 % (même source). Non ajouté à surprises.csv (pas une des 8 devises).
+  - Golfe : frappe présumée des Houthis sur Riyad, pétroliers en feu près d'Ormuz (médias iraniens, non vérifié) ; stocks API en hausse (même source). Contexte seulement.
+  - Écartés : appel de Trump à baisser les taux (06/12, hors fenêtre) ; Westpac consommateurs de décembre non publié ; aucune probabilité Fed ou BoC nouvelle (FedWatch 503).
+- Avocat du diable :
+  - NZD (Faiblement baissier, fond −1 revu après la décision) : pour, chemin relevé à 3,5 % et « d'autres hausses probables », décision unanime ; contre, ton « calibré », « pas une promesse », capacités inutilisées, marché qui attendait déjà ≈100 pb sur deux ans (BBH 07/12), gain du NZD en partie rendu. Pricé : hausse attendue ; surprise restrictive limitée au chemin, compensée par le discours. Décision : maintenu ; le risque d'un ton prudent s'est en partie réalisé, le chemin plus haut l'empêche d'aller plus bas.
+  - JPY (Haussier) : le durcissement verbal renforce le point « intervention » ; contre, yen toujours au plus bas, écart de taux. Maintenu.
+  - Autres devises : aucun fait nouveau important ; arguments de la revue du 08/12 inchangés.
+- Changements : aucun.
+- Avis : recherche rapide pour le NZD après la décision, aucune note datée du 09/12 trouvée ; décomptes 7 j inchangés.
+- Taux : RBNZ 10/02/2027 hausse ≈50 % (Business Recorder, 09/12) enregistré ; autres valeurs inchangées et datées.
+- Moteurs (donnees.py moteurs, 08/12) : CHF taux US 2 ans (moyen, inverse) ; AUD VIX (moyen, inverse), taux US 2 ans fort sur 20 j ; JPY taux US 2 ans sur 20 j (−0,5) ; CAD pétrole 0,62 sur 20 j ; autres sans moteur net.
+- Devises en vérification incomplète : GBP (page BoE), JPY (BoJ et Kihara via presse seulement), CHF (OFS), NZD (rbnz.govt.nz 403, décision via presse).
+- Sources : investinglive.com ✅ ; brecorder.com ✅ ; cmegroup.com FedWatch ⛔ 503.
+- Scripts : bce OK (fixing 08/12), moteurs OK.
+- Envois Discord (publier.py, résumé « tous les envois ont réussi ») : tableau (mention), 8 salons (mention JPY et NZD), #taux silencieux, #agenda (mention) ; #global ignoré (DISCORD_GLOBAL absente) ; une image QuickChart en échec (HTTP 400, texte de secours). Aucune alerte.
