@@ -21,16 +21,20 @@ Ce dépôt est la mémoire et le mode d'emploi d'une tâche planifiée Claude qu
 | `SOURCES.md` | Où chercher, ce qui marche et ce qui bloque |
 | `connaissances/` | Fiches par devise, glossaire, questions fréquentes, cas délicats, exemples d'écriture |
 | `scripts/publier.py` | Envoi sur Discord et graphiques |
-| `scripts/donnees.py` | Taux BCE, performance de la semaine, bilan, positionnement CFTC |
+| `scripts/donnees.py` | Taux BCE, performance de la semaine, bilan, positionnement CFTC, calendrier Forex Factory |
+| `scripts/valeur.py` | Juste valeur de court terme (écart de taux à 2 ans, VIX, pétrole) → salon de chaque devise et `valeur.csv` |
+| `lecons.md` | Les erreurs répétées du bot et la règle qu'il en tire, relues avant chaque décision |
 | `etat.json` | Biais actuels, identifiants des messages Discord, alertes en attente |
 | `historique.csv` | Chaque changement de biais, avec sa raison et sa source |
-| `avis.csv`, `surprises.csv`, `taux.csv` | Avis d'analystes, surprises de données, probabilités de taux |
+| `avis.csv`, `surprises.csv`, `taux.csv` | Avis d'analystes, surprises de données, probabilités de taux (une ligne par jour, enregistrée par le script) |
+| `arguments.csv` | Chaque point haussier, baissier ou neutre et chaque objection, à chaque passage |
+| `releves/` | Copie complète de ce qui a été publié à chaque passage |
 | `performance.csv`, `positionnement.csv` | Résultats de la semaine, positionnement CFTC (écrits par les scripts) |
 | `journal.md`, `bilans/` | Le raisonnement de chaque passage, et un bilan chaque mois |
 
 ## Les salons Discord
 
-`#tableau` (le tableau des biais), `#alertes` (changements de camp, avec mention), un salon par devise, `#taux`, `#agenda`, `#positionnement`.
+`#tableau` (le tableau des biais), `#alertes` (changements de camp, avec mention), `#global` (les thèmes du moment), un salon par devise (fond sur 1-3 mois, puis court terme), `#taux` (toutes les probabilités, avec leurs graphiques), `#agenda`, `#positionnement`. Chaque passage publie de nouveaux messages : l'historique reste visible.
 
 ## Ce que ce bot n'est pas
 
