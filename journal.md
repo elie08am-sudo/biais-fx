@@ -326,3 +326,21 @@
 - Scripts : bce OK (fixing 10/12) ; moteurs OK ; surprises OK ; calendrier OK pour cette semaine, semaine suivante en 404 ; valeur.py --sources en échec (plantage), valeur.py OK après correction des sources (NZD indisponible ; AUD et CHF calculés sur des données du 04/12).
 - Environnement : `DISCORD_GLOBAL` absente (salon #global non publié) ; `DISCORD_VALEUR` encore présente alors que le salon n'est plus utilisé.
 - Envois (publier.py, code 0, « Tous les envois ont réussi ») : tableau (mention), 8 salons au nouveau format détaillé (silencieux), #taux silencieux avec graphiques ; pas d'agenda (passage d'après-midi), #global non publié. Aucune alerte. Enregistré : 11 probabilités dans taux.csv, 65 points dans arguments.csv, copie dans releves/.
+
+## Jeudi 10/12/2026, 19:07 (Paris) : passage manuel (autre heure)
+
+- Fenêtre : 10/12 16:45 → 19:20. Marchés ouverts. Aucun passage manqué. Aucun bloc de déclenchement : passage complet, type « autre heure ».
+- Faits retenus :
+  - Risque : Bourses américaines en net repli, S&P 500 −1,86 % à 7 104 (plus bas depuis le 25/11), Dow −2,17 % en séance ; taux à 10 ans monté à 4,99 % le matin ; causes citées : Fed ferme, sous-jacent à 2,9 %, financement de l'IA (Nscale) ([investingLive](https://investinglive.com/stocks/dow-leads-a-broad-stock-selloff-as-early-rebounds-fail/), 10/12 17:20 GMT).
+  - USD : adjudication à 30 ans à 5,300 % (5,441 % avant), queue de 1,4 pb, couverture 2,57 ([investingLive](https://investinglive.com/forex/us-sells-30-year-bonds-at-5-300/), 10/12 18:03 GMT) ; dollar et taux en hausse ([investingLive](https://investinglive.com/commodities/gold-s-rebound-stalls-as-the-dollar-and-treasury-yields-move-higher/), 16:08 GMT).
+  - CAD : USD/CAD au plus haut depuis avril 2025 (+83 pips), attribué à la divergence Fed-BoC et au risque ([investingLive](https://investinglive.com/forex/canadian-dollar-falls-to-the-lowest-since-april-2025/), 15:31 GMT). Mouvement de prix seul : pas une raison. Déclaration de Rubio (pas d'accord avant le G20) citée par une seule source, non vérifiée : non retenue.
+- Avocat du diable :
+  - AUD (Faiblement baissier) : le repli boursier pèse (moteur VIX) → solde −3, le calcul donnerait Baissier. Maintenu (règle de stabilité) : S&P revenu à son niveau du 25/11, pas un choc ; contre-argument : AUD déjà sous sa juste valeur (z −1,85). À revoir au passage du matin avec `moteurs` et le VIX.
+  - CAD (Neutre) : solde −3 avec le repli boursier ; maintenu, le court terme seul ne change pas de camp et le fond a été revu aujourd'hui. Pour : données canadiennes solides, pétrole.
+  - NZD : solde −2, inchangé. USD, EUR, GBP, JPY, CHF : rien de nouveau qui change le solde.
+- Changements : aucun. Pas d'alerte.
+- Taux : aucune source directe accessible (cmegroup.com sans réponse, rateprobability.com 403) ; valeurs de 16:21 reconduites avec leur date.
+- Devises en vérification incomplète : GBP, CHF, NZD (inchangé).
+- Scripts : bce OK (fixing 10/12) ; calendrier ⛔ (Forex Factory 429 cette semaine, 404 semaine suivante : calendrier du passage précédent réutilisé).
+- Environnement : `DISCORD_GLOBAL` toujours absente ; `DISCORD_VALEUR` toujours présente.
+- Envois (publier.py, code 0, « Tous les envois ont réussi ») : tableau (mention), 8 salons (silencieux), #taux silencieux. Enregistré : 11 probabilités, 69 points, copie dans releves/.
