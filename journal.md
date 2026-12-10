@@ -326,3 +326,28 @@
 - Scripts : bce OK (fixing 10/12) ; moteurs OK ; surprises OK ; calendrier OK pour cette semaine, semaine suivante en 404 ; valeur.py --sources en échec (plantage), valeur.py OK après correction des sources (NZD indisponible ; AUD et CHF calculés sur des données du 04/12).
 - Environnement : `DISCORD_GLOBAL` absente (salon #global non publié) ; `DISCORD_VALEUR` encore présente alors que le salon n'est plus utilisé.
 - Envois (publier.py, code 0, « Tous les envois ont réussi ») : tableau (mention), 8 salons au nouveau format détaillé (silencieux), #taux silencieux avec graphiques ; pas d'agenda (passage d'après-midi), #global non publié. Aucune alerte. Enregistré : 11 probabilités dans taux.csv, 65 points dans arguments.csv, copie dans releves/.
+
+## Jeudi 10/12/2026, 22:17 (Paris) : passage du soir
+
+- Fenêtre : 10/12 16:45 → 22:17. Marchés ouverts. Aucun passage manqué. Pas de mot TEST dans le déclenchement.
+- Faits retenus :
+  - Chute des Bourses américaines : S&P 500 -2,9 %, Nasdaq -3,0 %, ventes des valeurs IA étendues aux autres secteurs ; 10 ans US +2 pb à 4,93 % ; adjudication à 30 ans faible (5,300 %) ; EUR/USD -125 pips à 1,0763 ; dollar en tête, AUD dernier ; franc vendu plus que l'euro ; WTI -0,39 $ à 81,63 $ ; or -140 $ à 3 694 $ ([investingLive, 21:08](https://investinglive.com/news/investinglive-americas-market-news-wrap-a-rout-in-stock-markets/)).
+  - Dollar canadien au plus bas depuis avril 2025 ([investingLive, 15:31](https://investinglive.com/forex/canadian-dollar-falls-to-the-lowest-since-april-2025/)) : mouvement de prix, pas de fait canadien.
+  - NZD -1,2 % face au dollar ; PMI BusinessNZ à 22:30 (précédent 54,9) ([investingLive, 21:06](https://investinglive.com/forex/light-friday-calendar-after-a-big-kiwi-week-rbnz-hike-no-match-for-a-surging-us-dollar/)).
+  - Déficit budgétaire américain de novembre 183 Md$ contre 250 Md$ attendu ([investingLive](https://investinglive.com/news/the-us-continues-to-bleed-on-the-fiscal-side-as-2027-fiscal-deficit-numbers-rolll-in/)) : fond, compte peu.
+  - Fed de janvier : ≈80 % après l'IPC (FedWatch cité par la presse, 76 à 80 % selon les sources) : pas de changement net depuis 16:21 ; relevé ActionForex 80,4 % reconduit.
+- Moteurs (recalculés) : AUD lié à la peur (VIX r -0,61 sur 20 j, S&P 0,52) ; JPY VIX 0,46 ; USD sans lien avec la Bourse (0,04) ; CAD pétrole 0,44 ; NZD sans moteur de marché.
+- Arguments et décisions (mon avis d'abord ; pas de nouvelle collecte d'avis, celle de 14:06 a moins de 9 h) :
+  - AUD : pour, valorisation basse (z -1,85) ; contre, choc de risque sur son moteur principal (fort), Fed ≈80 % contre RBA en pause. Solde 1 - 6 = -5 → Faiblement baissier → **Baissier** (même camp, pas d'alerte). Avocat du diable : « la chute est déjà dans le cours » → vrai pour le 10/12, mais la séance asiatique et Waller vendredi peuvent prolonger ; « rebond probable vu la valorisation » → pris en compte (point haussier), insuffisant face au moteur.
+  - USD : chute des Bourses ajoutée en faible (lien statistique nul) ; solde +2 → Neutre maintenu. Objection : « dollar au plus haut de 20 mois » → mouvement de prix seul, pas une raison ; le pricing Fed n'a pas bougé de plus de 20 points.
+  - JPY : refuge ajouté (moyen), déjà Haussier (plafond d'un cran). Maintenu.
+  - NZD : chute des Bourses en faible (pas de lien statistique) ; solde -2 → Faiblement baissier maintenu.
+  - CAD : chute des Bourses en « compte peu » (lien faible, pétrole stable) ; Neutre maintenu.
+  - EUR, GBP, CHF : aucun fait nouveau propre ; maintenus. Le franc vendu malgré la peur confirme le biais CHF mais c'est un mouvement de prix : non retenu en point.
+- Changement : AUD Faiblement baissier → Baissier (historique.csv). Pas d'alerte.
+- Devises en vérification incomplète : GBP, CHF, NZD (mêmes raisons qu'à 16:21).
+- Sources : investinglive.com ✅ ; actionforex.com ✅ (rien après 14:21 GMT) ; recherche web pour FedWatch (presse) ✅.
+- Scripts : bce OK (fixing 10/12) ; calendrier OK pour cette semaine, semaine suivante 404 ; moteurs OK.
+- Environnement : `DISCORD_GLOBAL` toujours absente ; `DISCORD_VALEUR` toujours présente.
+- Envois (publier.py, « Tous les envois ont réussi ») : tableau (mention), 8 salons (mention AUD), #taux silencieux. Enregistré : 11 probabilités, 71 points, copie dans releves/.
+- Push sur la branche de session (comme les passages manuels de l'après-midi), pas sur main.
