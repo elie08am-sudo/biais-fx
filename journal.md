@@ -270,3 +270,30 @@
 - Sources : investinglive.com ✅ ; flux RSS BoJ, BoE, BCE, BoC, RBA, Fed ✅ ; cmegroup.com ⛔ 503 ; rateprobability.com ⛔ 403 ; ASX RBA Rate Tracker : page sans valeurs.
 - Scripts : bce OK (fixing 09/12), moteurs OK.
 - Envois (publier.py, « Tous les envois ont réussi ») : tableau (mention), 8 salons (silencieux), #taux silencieux, #agenda (mention) ; #global ignoré (DISCORD_GLOBAL absente) ; deux images QuickChart en échec (HTTP 400, texte de secours). Aucune alerte. Enregistré : 2026-12-10 07:20.
+
+## Jeudi 10/12/2026, 14:06 (Paris) : passage manuel, migration consigne v4 et revue complète
+
+- Contexte : à 14:01, la consigne v4 (et des scripts plus anciens) ont été déposés à la place de la v5 ; `etat.json` portait `version_consigne: 5`, donc migration v4 appliquée à la lettre : biais rangés au format simple (fond, court terme et moteur retirés), `messages_discord` ramenés à un identifiant par salon (le nouveau `publier.py` n'en gère qu'un) ; 20 identifiants de messages secondaires gardés dans `messages_orphelins_a_supprimer_a_la_main`. `donnees.py moteurs` et `surprises` n'existent plus dans cette version.
+- Fenêtre : 10/12 07:45 → 14:15 ; revue complète sur 7 jours (faits des passages précédents relus dans ce journal). Marchés ouverts.
+- Faits retenus :
+  - CHF : BNS inchangée à 0 % (pricé ≈82 %), prévisions d'inflation 2027 et 2028 relevées à 0,9 %, « prête à intervenir sur le change » ; EUR/CHF ≈0,9275 → 0,9300 ([investingLive](https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/)). Schlegel : pas de hâte à quitter le zéro, inflation dans la cible ([investingLive](https://investinglive.com/central-banks/snb-chair-schlegel-doesn-t-seem-to-be-in-a-hurry-to-move-away-from-zero-interest-rates/)). Une seule source de presse, page snb.ch non lue : « via presse ».
+  - Marchés (contexte) : dollar en tête, euro en queue ; USD/JPY ≈161,2 ; DAX −0,8 % ; contrats Nasdaq −0,8 % ; inflation allemande en recul, sous-jacent tenace (sans chiffres) ([wrap européen investingLive](https://investinglive.com/news/investinglive-european-session-wrap-post-fed-relief-fades-as-markets-brace-for-us-inflation-test/)).
+  - GBP : CIBC : ≈20,7 pb pricés pour le 17/12, marché « trop sûr » ; Deutsche Bank abaisse son pic d'inflation à 4,0 % ([Pound Sterling Live](https://www.poundsterlinglive.com/gbp-live-today/24027-pound-to-dollar-and-euro-exposed-as-markets-too-certain-on-bank-of-england-rate-hikes)).
+  - AUD : Westpac prévoit une baisse des prix des logements de 13 % ; première baisse RBA pricée d'ici juin 2027 ([Pound Sterling Live](https://www.poundsterlinglive.com/aud/24030-australian-dollar-forecast-2027-house-prices-falling-rba-rate-cuts-pound-to-aud)).
+  - Non retenu : IPC américain de novembre (publication à 14:30, après ce passage) ; pétrole « dans un range » malgré les menaces de Trump contre l'Iran (titre seul).
+- Avocat du diable :
+  - CHF (→ Faiblement baissier) : pour, refuge si les Bourses chutent, prévisions d'inflation relevées (KBC, Barclays y voient une préparation de hausses) ; contre, BNS sans hâte alors que le marché pricait des hausses en mars et juin 2027 (le marché va plus loin que la banque → risque de recul), portage défavorable, 4 avis baissiers sur 8. Pricé : statu quo ; surprise : ton sans hâte → légère baisse du franc. Décision : faiblement baissier, pas plus car le refuge reste un vrai soutien en période de Bourse nerveuse.
+  - USD (Neutre) : pour, Fed qui prévoit des hausses, positions non tendues (BofA), refuge ; contre, janvier pricé ≈77 %, Corpay voit le pic de fermeté, avis à égalité 5-5. IPC en attente → maintenu.
+  - EUR (Faiblement baissier) : pour, positions très vendeuses (rebond possible, BCA), risque français moins aigu (J.P. Morgan) ; contre, BCE sans suite pricée, Fed plus ferme (Citi), industrie allemande. Maintenu.
+  - GBP (Neutre) : pour, économie vigoureuse (Investec), hausses BoE attendues ; contre, pricing jugé trop agressif (CIBC, Deutsche Bank). PIB de demain décisif ; aucun fait publié → maintenu.
+  - JPY (Haussier) : pour, BoJ le 18/12, prix de gros, zone d'intervention, refuge, 5 avis haussiers sur 7 ; contre, écart de taux toujours énorme, hausse BoJ pricée. Maintenu (degré discuté : faiblement haussier défendable, gardé faute de fait nouveau contraire).
+  - CAD (Neutre) : BoC à l'arrêt contre économie solide et pétrole ; échéance douanière. Maintenu.
+  - AUD (Faiblement baissier) : pour, CommBank voit un raffermissement d'ici la fin d'année ; contre, RBA en pause face à une Fed qui monte, logement, risque technologique. Avis surtout neutres, biais légèrement plus pessimiste justifié par l'écart Fed-RBA. Maintenu.
+  - NZD (Faiblement baissier) : hausse RBNZ conforme et graduelle (BBH), prix laitiers ; contre, chemin relevé. Maintenu.
+- Changements : CHF Neutre → Faiblement baissier (alerte).
+- Avis (collecte complète) : 18 ajoutés. 7 j : USD 5/1/5 (11 org.), EUR 1/3/4 (8), GBP 1/2/2 (5), JPY 5/2/0 (7), CHF 2/2/4 (8), CAD 4/1/2 (7), AUD 1/3/1 (5), NZD 0/1/3 (4, moins de 5).
+- Taux : BNS 10/12 statu quo 82 % (investingLive, avant décision) ajouté. BoC : la v4 interdit tout calcul, donc plus de probabilité affichée (seulement ≈5,7 pb pricés). rateprobability.com ⛔ 403 (fed, ecb, boe) ; FedWatch ⛔ (pas de réponse).
+- Devises en vérification incomplète : GBP (page BoE, avis via une seule source), NZD (rbnz.govt.nz, 4 organisations).
+- Sources : investinglive.com ✅ ; poundsterlinglive.com ✅ ; mitrade.com ✅ ; rateprobability.com ⛔ ; cmegroup.com ⛔.
+- Scripts : bce OK (fixing 09/12).
+- Envois (publier.py v4, code 0, « Tous les envois ont réussi ») : alerte CHF, tableau (mention), 8 salons (mention CHF), #taux silencieux ; pas d'agenda. Les 20 messages secondaires des anciens envois restent à supprimer à la main.
