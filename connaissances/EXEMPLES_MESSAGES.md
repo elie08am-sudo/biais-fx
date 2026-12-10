@@ -1,7 +1,5 @@
 # Exemples de messages et contre-exemples (Fictifs)
 
-> **Le format des salons a changé : `FORMATS.md` fait foi.** Ces exemples servent seulement pour le ton du champ `resume` et des réponses aux objections.
->
 > Base de connaissances générale (mécanismes, pas l'actualité). Rédigée par un autre modèle, relue et corrigée. Les points marqués (À VÉRIFIER) n'ont pas été vérifiés. Ne cite jamais ce fichier comme source d'un fait récent.
 
 ## Partie 1 : Bons exemples (Fictifs)

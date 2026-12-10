@@ -11,18 +11,11 @@ Si une adresse 🔸 ne répond pas, ne la contourne pas : cherche la bonne page 
 | Taux de change de référence (EUR contre USD, JPY, GBP, CHF, CAD, AUD, NZD), quotidien vers 16 h | BCE : `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml` | ✅ |
 | Positionnement (Traders in Financial Futures, leveraged funds) | API publique `publicreporting.cftc.gov`, puis secours : rapport texte `https://www.cftc.gov/dea/futures/financial_lf.htm`. Données du mardi, publiées le vendredi. | 🔸 (le script bascule seul sur le secours) |
 
-| Moteurs de marché (taux US 2 ans `DGS2`, S&P 500 `SP500`, VIX `VIXCLS`, pétrole WTI `DCOILWTICO`) | FRED, Fed de Saint-Louis : `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<code>` (sans clé) | 🔸 |
-
 ## 2. Probabilités de taux (prochaine réunion et chemin à 6 mois)
 
-1. **CME FedWatch** (Fed) : probabilités tirées des contrats à terme sur les Fed funds, avec les valeurs actuelles, d'il y a 1 jour, 1 semaine et 1 mois (« Current », « 1D », « 1W », « 1M »). ✅ Source officielle de la bourse CME. Conditions d'utilisation restrictives : relève les chiffres, ne copie pas les tableaux.
-2. **ASX RBA Rate Tracker** (RBA) : `https://www.asx.com.au/markets/trade-our-derivatives-market/futures-market/rba-rate-tracker` ✅ Source officielle de la bourse australienne, calculée à partir des contrats à terme sur le taux interbancaire à 30 jours et mise à jour chaque jour. Sa méthode simple est parfois critiquée : préfère-la quand même à une estimation.
-3. **rateprobability.com** (BCE, BoE, BoJ, BoC, et Fed ou RBA en secours) : probabilités tirées des swaps OIS, toutes les réunions sur 12 mois. Gratuit, recalculé 3 fois par jour. Pages : `/fed`, `/ecb`, `/boe`, `/boj`, `/boc`, `/rba` (✅ visibles dans les résultats de recherche). La BNS et la RBNZ semblent réservées à l'offre payante (🔸). Le site bloque parfois les outils automatiques : dans ce cas, une recherche web « rateprobability <banque> » affiche souvent le tableau. Conditions d'utilisation non vérifiées : usage personnel, relevé des chiffres seulement, toujours citer la source.
-4. **Probabilité citée par une banque ou une agence** (ING Think, Reuters via la presse, etc.), avec sa date. C'est souvent la seule option pour la BNS et la RBNZ.
-
-Ce site ne donne pas de valeurs passées : pour les banques autres que la Fed, les comparaisons à 1 jour, 1 semaine et 1 mois viennent de l'historique du bot (`taux.csv`), enregistré automatiquement à chaque passage. En attendant qu'il se remplisse, le rattrapage par la presse (CONSIGNE, étape 5) donne des valeurs approximatives, marquées « presse ≈ ».
-
-Piste non utilisée pour l'instant : la Banque d'Angleterre publie chaque jour sa courbe OIS (taux SONIA), avec ses archives, sur sa page « Yield curves ». On pourrait en tirer des probabilités BoE passées, mais la courbe est lissée, ce qui brouille la réunion exacte, et le format du fichier n'a pas été vérifié.
+1. **rateprobability.com** : probabilités tirées des swaps OIS, toutes les réunions sur 12 mois. Gratuit, recalculé 3 fois par jour. Pages : `/fed`, `/ecb`, `/boe`, `/boj`, `/boc`, `/rba` (✅ visibles dans les résultats de recherche). La BNS et la RBNZ semblent réservées à l'offre payante (🔸). Le site bloque parfois les outils automatiques : dans ce cas, une recherche web « rateprobability <banque> » affiche souvent le tableau. Conditions d'utilisation non vérifiées : usage personnel, relevé des chiffres seulement, toujours citer la source.
+2. **CME FedWatch** (Fed seulement), qui affiche aussi les valeurs d'il y a 1 jour et 1 semaine. Conditions d'utilisation restrictives : relever le chiffre, ne pas copier les tableaux.
+3. **Probabilité citée par une banque ou une agence** (ING Think, Reuters via la presse, etc.), avec sa date.
 
 ## 3. Banques centrales
 
@@ -58,8 +51,6 @@ Les consensus viennent de la presse (agences, investingLive, MarketPulse, Action
 - Pétrole, minerai de fer, cuivre, gaz : agences de presse et sites d'analyse, avec date.
 
 ## 6. Avis d'analystes
-
-✅ bonnes notes de raisonnement (fournies par l'utilisateur) : Marc Chandler et Stephen Innes sur investing.com (rubrique Analysis). Utilise leurs faits et leurs arguments fondamentaux, jamais leurs indicateurs techniques.
 
 ✅ déjà lus par le bot : MUFG Research, ING Think (`think.ing.com`), Scotiabank, CommBank, investing.com (rubrique Analysis), ActionForex, investingLive, MarketPulse, Pound Sterling Live, TMGM et Mitrade (reprises).
 
