@@ -248,3 +248,25 @@
 - Scripts : bce OK (fixing 09/12) ; moteurs non relancé (passage du soir, résultat du 08/12 conservé).
 - Devises en vérification incomplète : GBP, JPY, CHF, NZD (inchangé). Sources : federalreserve.gov ✅ (flux RSS et pages) ; bankofcanada.ca ✅ ; cmegroup.com FedWatch ⛔ 503 ; actionforex.com ✅ ; fxleaders.com ✅.
 - Envois (publier.py) : alerte CAD, tableau (mention), 8 salons (mention USD et CAD), #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). « Tous les envois ont réussi. »
+
+## Jeudi 10/12/2026, 07:17 (Paris) : jeudi matin, faits de la nuit (Asie-Pacifique)
+
+- Fenêtre : 09/12 22:35 → 10/12 07:45. Marchés ouverts. Aucun passage manqué.
+- Faits retenus :
+  - JPY : prix de gros (CGPI) de novembre +7,7 % a/a contre 7,2 % attendu (7,4 % révisé avant), +0,6 % m/m contre +0,4 % ; prix à l'importation en yens +28 % ([investingLive](https://investinglive.com/central-banks/japan-wholesale-prices-jump-7-7-matching-the-year-s-high-as-power-and-fuel-costs-surge/) ; publication confirmée par le flux RSS de la BoJ). Ajouté à surprises.csv (plus forte). Sondage Reuters : 70 économistes sur 70 attendent +25 pb à 1,5 % le 18/12, médiane terminale 2 % fin 2027 ; deux membres « durs » partent en juillet 2027 ([investingLive](https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027/), 09/12 22:13). USD/JPY près de 161.
+  - USD : après la Fed, UOB, Barclays, JPMorgan, BofA et Deutsche Bank attendent des hausses en janvier et mars ; Goldman, Morgan Stanley, Rabobank une seule ([wrap Asie investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/)). Hausse de janvier pricée « environ 77 % » par les contrats à terme ([investingLive, aperçu IPC](https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/)), fournisseur non nommé. IPC attendu −0,1 % m/m, 3,7 % a/a ; sous-jacent +0,2 % m/m, 2,9 % a/a.
+  - Risque : contrats Nasdaq ≈ −1 %, S&P ≈ −0,7 % (craintes sur le financement de l'IA, Nscale, Nvidia 10-Q) ; AUD/USD ≈ 0,659, NZD/USD ≈ 0,542 ; Brent ≈ 90 $, WTI ≈ 82 $ (même wrap).
+  - CHF : aperçu BNS : statu quo à 0 % attendu (UBS, Goldman, ING, Nomura) ; IPC 1,4 % au-dessus de la prévision BNS (1,2 %), sous-jacent 0,6 % ; marché qui parie sur des hausses en mars et juin ([investingLive](https://investinglive.com/central-banks/snb-preview-a-hold-at-0-expected-but-4-things-could-make-it-a-hawkish-one/)). Décision à 09:30, après ce passage.
+  - Non retenus : RICS novembre (non trouvé) ; résultat du vote du Sénat français sur le budget (introuvable) ; aucune déclaration japonaise nouvelle sur le change ; RBA : seulement une nomination au conseil des paiements.
+- Avocat du diable :
+  - JPY (Haussier) : pour, inflation des prix de gros qui surprend, hausse BoJ unanime chez les économistes, zone d'intervention ; contre, Fed qui prévoit encore deux hausses, écart de taux, hausse BoJ déjà pricée. Maintenu.
+  - USD (Neutre) : pour, banques qui relèvent leurs prévisions, Bourse en baisse ; contre, janvier déjà pricé à ≈77 %, emploi faible. Pas de fait qui casse l'équilibre avant l'IPC → maintenu.
+  - CHF (Neutre) : inflation au-dessus de la prévision BNS contre franc faible et BNS à 0 % ; décision ce matin → maintenu.
+  - AUD, NZD (Faiblement baissier) : la baisse des contrats US confirme ; maintenus. EUR, GBP, CAD : rien de nouveau, maintenus.
+- Changements : aucun.
+- Moteurs (donnees.py moteurs, fixing 09/12) : CHF taux US 2 ans (moyen, inverse, −0,65 sur 20 j) ; AUD VIX (moyen, inverse), taux US 2 ans 0,64 sur 20 j ; JPY : pétrole −0,54 sur 20 j (probablement effet de panier/énergie importée, non retenu seul) ; autres sans moteur net.
+- Taux : Fed 27/01 hausse ≈77 % / statu quo 23 % (investingLive) enregistré ; autres valeurs inchangées et datées (FedWatch 503, rateprobability 403, ASX tracker vide).
+- Devises en vérification incomplète : GBP (page BoE), CHF (OFS ; BNS après le passage), NZD (rbnz.govt.nz 403). JPY désormais vérifié (CGPI sur le flux BoJ).
+- Sources : investinglive.com ✅ ; flux RSS BoJ, BoE, BCE, BoC, RBA, Fed ✅ ; cmegroup.com ⛔ 503 ; rateprobability.com ⛔ 403 ; ASX RBA Rate Tracker : page sans valeurs.
+- Scripts : bce OK (fixing 09/12), moteurs OK.
+- Envois (publier.py, « Tous les envois ont réussi ») : tableau (mention), 8 salons (silencieux), #taux silencieux, #agenda (mention) ; #global ignoré (DISCORD_GLOBAL absente) ; deux images QuickChart en échec (HTTP 400, texte de secours). Aucune alerte. Enregistré : 2026-12-10 07:20.

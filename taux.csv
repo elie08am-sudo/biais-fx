@@ -23,3 +23,8 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-09,BoC,2027-01-27,hausse 25 pb,23,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
 2026-12-09,BoC,2027-01-27,statu quo,77,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
 2026-12-09,RBNZ,2027-02-10,hausse 25 pb,50,,"Business Recorder (marchés), 09/12",releve
+2026-12-10,BoC,2027-01-27,hausse 25 pb,23,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
+2026-12-10,BoC,2027-01-27,statu quo,77,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
+2026-12-10,Fed,2027-01-27,hausse 25 pb,77,,"investingLive (contrats à terme), 10/12",releve
+2026-12-10,Fed,2027-01-27,statu quo,23,,"investingLive (contrats à terme), 10/12",releve
+2026-12-10,RBNZ,2027-02-10,hausse 25 pb,50,,"Business Recorder (marchés), 09/12",releve

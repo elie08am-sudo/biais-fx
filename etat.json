@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-09T22:35+01:00",
+  "derniere_verification": "2026-12-10T07:45+01:00",
   "derniere_collecte_avis": "2026-12-08",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Fed +25 pb, médiane 2027 à 4,6 % (deux hausses), proche de ce qui était pricé ; inflation jeudi 14:30 décisive.",
-        "le": "2026-12-09 22:30"
+        "resume": "Hausse Fed en janvier pricée ≈77 %, banques qui suivent ; inflation 14:30 décisive.",
+        "le": "2026-12-10 07:40"
       },
       "moteur": {
         "nom": "Fed et inflation de la semaine (thème propre)",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "USD/JPY au-dessus de 161,50 après la Fed : risque d'intervention accru ; BoJ le 18/12.",
-        "le": "2026-12-09 22:30"
+        "resume": "Prix de gros +7,7 % (7,2 % attendu), USD/JPY près de 161 en zone d'intervention ; BoJ le 18/12.",
+        "le": "2026-12-10 07:40"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -98,8 +98,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BNS demain 09:30, statu quo attendu à 77 %.",
-        "le": "2026-12-09 22:30"
+        "resume": "BNS 09:30, statu quo attendu ; inflation 1,4 % au-dessus de sa prévision, risque d'un ton plus ferme.",
+        "le": "2026-12-10 07:40"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Fed qui monte et Bourse US en baisse (-0,8 %) ; inflation US jeudi.",
-        "le": "2026-12-09 22:30"
+        "resume": "Contrats US en baisse (craintes sur le financement de l'IA) ; inflation US à 14:30.",
+        "le": "2026-12-10 07:40"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Après la RBNZ, dépend du climat de risque et de l'inflation US ; GDT le 15/12.",
-        "le": "2026-12-09 22:30"
+        "resume": "Contrats US en baisse (craintes sur le financement de l'IA) ; inflation US à 14:30.",
+        "le": "2026-12-10 07:40"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -217,13 +217,11 @@
   "alertes_en_attente": [],
   "probabilites_taux": {
     "Fed": {
-      "reunion": "2026-12-09",
+      "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 95,
-      "date": "2026-12-08",
-      "source": "CoinDesk citant CME FedWatch",
-      "precedente": 94.9,
-      "date_precedente": "2026-12-07"
+      "probabilite": 77,
+      "date": "2026-12-10",
+      "source": "investingLive (contrats à terme, « about 77% »)"
     },
     "RBA": {
       "reunion": "2026-12-08",
@@ -286,55 +284,59 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1580333633653309581"
+      "1580469347179167837"
     ],
     "USD": [
-      "1580333647377203262",
-      "1580333651110002819",
-      "1580333655903961138"
+      "1580469361410580552",
+      "1580469364967088209",
+      "1580469368653881456",
+      "1580469373011755028"
     ],
     "EUR": [
-      "1580333676657377375",
-      "1580333680432382138",
-      "1580333685020958743"
+      "1580469390556663859",
+      "1580469394050392116",
+      "1580469398047690822"
     ],
     "GBP": [
-      "1580333704620941323",
-      "1580333708827828295",
-      "1580333713051353108"
+      "1580469417085509703",
+      "1580469420776493077",
+      "1580469425000157284"
     ],
     "JPY": [
-      "1580333733976735855",
-      "1580333737965789398",
-      "1580333742411743283"
+      "1580469442981134507",
+      "1580469446504349747",
+      "1580469449893486683",
+      "1580469454184386642",
+      "1580469458269642843"
     ],
     "CHF": [
-      "1580333762947063819",
-      "1580333766713282721",
-      "1580333774879588586"
+      "1580469477575893044",
+      "1580469481270943847",
+      "1580469485390012557"
     ],
     "CAD": [
-      "1580333793670078715",
-      "1580333797637882012",
-      "1580333802516123663"
+      "1580469509217849486",
+      "1580469512791261207",
+      "1580469516977049680"
     ],
     "AUD": [
-      "1580333821897998418",
-      "1580333825995579575",
-      "1580333830643126272"
+      "1580469535960473601",
+      "1580469539647389697",
+      "1580469544282095709"
     ],
     "NZD": [
-      "1580333851102941285",
-      "1580333855582326937",
-      "1580333860934393886"
+      "1580469569485803541",
+      "1580469572665086016",
+      "1580469576603541585",
+      "1580469580587859988"
     ],
     "TAUX": [
-      "1580333875903860737"
+      "1580469592726306858"
     ],
     "AGENDA": [
-      "1580107094898511882"
+      "1580469600619995147"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-09 22:21"
+  "dernier_enregistrement": "2026-12-10 07:20"
 }
