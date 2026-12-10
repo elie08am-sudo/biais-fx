@@ -1,0 +1,218 @@
+[
+  {
+    "quand": "2026-12-07 10:15",
+    "devise": "GBP",
+    "titre": "BOE Gov Bailey Speaks",
+    "importance": "moyenne",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-07 14:30",
+    "devise": "EUR",
+    "titre": "ECB President-Designate Hernandez de Cos Speaks",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-08 04:30",
+    "devise": "AUD",
+    "titre": "Cash Rate",
+    "importance": "forte",
+    "consensus": "4.85%",
+    "precedent": "4.85%"
+  },
+  {
+    "quand": "2026-12-08 04:30",
+    "devise": "AUD",
+    "titre": "RBA Rate Statement",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-08 05:30",
+    "devise": "AUD",
+    "titre": "RBA Press Conference",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-08 15:30",
+    "devise": "USD",
+    "titre": "Treasury Sec Bessent Speaks",
+    "importance": "moyenne",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 02:00",
+    "devise": "NZD",
+    "titre": "Official Cash Rate",
+    "importance": "forte",
+    "consensus": "3.00%",
+    "precedent": "2.75%"
+  },
+  {
+    "quand": "2026-12-09 02:00",
+    "devise": "NZD",
+    "titre": "RBNZ Monetary Policy Statement",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 02:00",
+    "devise": "NZD",
+    "titre": "RBNZ Rate Statement",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 03:00",
+    "devise": "NZD",
+    "titre": "RBNZ Press Conference",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 10:10",
+    "devise": "EUR",
+    "titre": "ECB President Lagarde Speaks",
+    "importance": "moyenne",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 15:45",
+    "devise": "CAD",
+    "titre": "BOC Rate Statement",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 15:45",
+    "devise": "CAD",
+    "titre": "Overnight Rate",
+    "importance": "forte",
+    "consensus": "2.75%",
+    "precedent": "2.50%"
+  },
+  {
+    "quand": "2026-12-09 16:30",
+    "devise": "CAD",
+    "titre": "BOC Press Conference",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 20:00",
+    "devise": "USD",
+    "titre": "Federal Funds Rate",
+    "importance": "forte",
+    "consensus": "4.25%",
+    "precedent": "4.00%"
+  },
+  {
+    "quand": "2026-12-09 20:00",
+    "devise": "USD",
+    "titre": "FOMC Economic Projections",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 20:00",
+    "devise": "USD",
+    "titre": "FOMC Statement",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-09 20:30",
+    "devise": "USD",
+    "titre": "FOMC Press Conference",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-10 09:30",
+    "devise": "CHF",
+    "titre": "SNB Monetary Policy Assessment",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-10 09:30",
+    "devise": "CHF",
+    "titre": "SNB Policy Rate",
+    "importance": "forte",
+    "consensus": "0.00%",
+    "precedent": "0.00%"
+  },
+  {
+    "quand": "2026-12-10 10:00",
+    "devise": "CHF",
+    "titre": "SNB Press Conference",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-10 14:30",
+    "devise": "USD",
+    "titre": "Core CPI m/m",
+    "importance": "forte",
+    "consensus": "0.2%",
+    "precedent": "0.3%"
+  },
+  {
+    "quand": "2026-12-10 14:30",
+    "devise": "USD",
+    "titre": "Core CPI y/y",
+    "importance": "forte",
+    "consensus": "2.9%",
+    "precedent": "2.6%"
+  },
+  {
+    "quand": "2026-12-10 14:30",
+    "devise": "USD",
+    "titre": "CPI m/m",
+    "importance": "forte",
+    "consensus": "-0.1%",
+    "precedent": "0.4%"
+  },
+  {
+    "quand": "2026-12-10 14:30",
+    "devise": "USD",
+    "titre": "CPI y/y",
+    "importance": "forte",
+    "consensus": "3.7%",
+    "precedent": "3.7%"
+  },
+  {
+    "quand": "2026-12-11 08:00",
+    "devise": "GBP",
+    "titre": "GDP m/m",
+    "importance": "forte",
+    "consensus": "0.1%",
+    "precedent": "0.2%"
+  },
+  {
+    "quand": "2026-12-11 20:00",
+    "devise": "USD",
+    "titre": "FOMC Member Waller Speaks",
+    "importance": "moyenne",
+    "consensus": "",
+    "precedent": ""
+  }
+]

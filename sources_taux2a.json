@@ -1,0 +1,9 @@
+{
+  "CAD": {"urls": ["https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/csv?start_date={debut}"],
+          "date": 0, "valeur": 1, "maturite": 2, "nom": "Banque du Canada (Valet), obligation de référence à 2 ans"},
+  "AUD": {"urls": ["https://www.rba.gov.au/statistics/tables/csv/f2-data.csv"],
+          "date": 0, "valeur": "FCMYGBAG2D", "maturite": 2, "nom": "RBA, tableau F2 (2 ans, mis à jour chaque semaine)"},
+  "CHF": {"urls": ["https://data.snb.ch/api/cube/rendeiduebd/data/csv/en"],
+          "date": "Date", "valeur": "Value", "filtre": {"D0": "CHF", "D1": "2J"}, "maturite": 2,
+          "nom": "BNS, rendements quotidiens des obligations de la Confédération à 2 ans (publiés avec retard)"}
+}

@@ -23,9 +23,15 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-09,BoC,2027-01-27,hausse 25 pb,23,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
 2026-12-09,BoC,2027-01-27,statu quo,77,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
 2026-12-09,RBNZ,2027-02-10,hausse 25 pb,50,,"Business Recorder (marchés), 09/12",releve
-2026-12-10,BoC,2027-01-27,hausse 25 pb,23,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
-2026-12-10,BoC,2027-01-27,statu quo,77,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
-2026-12-10,Fed,2027-01-27,hausse 25 pb,77,,"investingLive (contrats à terme), 10/12",releve
-2026-12-10,Fed,2027-01-27,statu quo,23,,"investingLive (contrats à terme), 10/12",releve
-2026-12-10,RBNZ,2027-02-10,hausse 25 pb,50,,"Business Recorder (marchés), 09/12",releve
+2026-12-10,BCE,2026-12-17,hausse 25 pb,95.0,,"investingLive, 27/11",releve
 2026-12-10,BNS,2026-12-10,statu quo,82,,"investingLive (pricé avant la décision), 10/12",releve
+2026-12-10,BNS,2027-03-18,hausse 25 pb,64.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
+2026-12-10,BNS,2027-03-18,statu quo,36.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
+2026-12-10,BoC,2027-01-27,hausse 25 pb,23.0,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex, 09/12",releve
+2026-12-10,BoC,2027-01-27,statu quo,77.0,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex, 09/12",releve
+2026-12-10,BoE,2026-12-17,hausse 25 pb,83.0,,"calcul : 20,7 pb ÷ 25 pb, d'après Pound Sterling Live (CIBC), 10/12",releve
+2026-12-10,BoE,2026-12-17,statu quo,17.0,,"calcul : 20,7 pb ÷ 25 pb, d'après Pound Sterling Live (CIBC), 10/12",releve
+2026-12-10,BoJ,2026-12-18,hausse 25 pb,85.0,,"Danske Bank, 07/12",releve
+2026-12-10,Fed,2027-01-27,hausse 25 pb,80.4,,"ActionForex (contrats à terme), 10/12",releve
+2026-12-10,Fed,2027-01-27,statu quo,19.6,,"ActionForex (contrats à terme), 10/12",releve
+2026-12-10,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve

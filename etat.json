@@ -1,46 +1,174 @@
 {
-  "derniere_verification": "2026-12-10T14:15+01:00",
+  "derniere_verification": "2026-12-10T16:45+01:00",
   "derniere_collecte_avis": "2026-12-10",
   "biais": {
     "USD": {
       "niveau": "Neutre",
       "score": 0,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "neutre",
+        "score": 0,
+        "resume": "La Fed monte et prévoit deux hausses en 2027, déjà pricées ; emploi en recul en novembre.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "IPC conforme, hausse de janvier de 75,8 à 80,4 % ; aucun solde net.",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "Fed et données américaines (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     },
     "EUR": {
       "niveau": "Faiblement baissier",
       "score": -1,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "Hausse BCE attendue sans suite certaine, industrie allemande en recul, Fed plus ferme.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "BCE le 17/12 pricée à 95 % ; production allemande -2,8 % contre peu de positions acheteuses.",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "écart Fed-BCE (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     },
     "GBP": {
       "niveau": "Neutre",
       "score": 0,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "neutre",
+        "score": 0,
+        "resume": "BoE qui monte, mais marché qui attend déjà un taux final au-dessus de 4,75 %.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Hausse du 17/12 à 83 % ; PIB, emploi et inflation d'ici là.",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "BoE et données britanniques (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     },
     "JPY": {
       "niveau": "Haussier",
       "score": 2,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "haussier",
+        "score": 1,
+        "resume": "BoJ qui monte et menace d'intervention, contre un écart de taux très large avec les États-Unis.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "hausse",
+        "resume": "Prix de gros 7,7 % (7,2 % attendu), Kihara « urgence », BoJ le 18/12.",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "taux US 2 ans et menace d'intervention",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
     },
     "CHF": {
       "niveau": "Faiblement baissier",
       "score": -1,
-      "depuis": "2026-12-10"
+      "depuis": "2026-12-10",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "BNS à 0 % sans hâte de monter alors que le marché pariait sur des hausses ; refuge comme seul soutien.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Paris de hausse d'ici mars de 23 à 16 pb après la BNS ; franc très sous sa juste valeur.",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "taux US 2 ans (sens inverse)",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
     },
     "CAD": {
       "niveau": "Neutre",
       "score": 0,
-      "depuis": "2026-12-09"
+      "depuis": "2026-12-09",
+      "fond": {
+        "direction": "neutre",
+        "score": 0,
+        "resume": "BoC à 2,75 % sans signal de nouvelle hausse ; données solides contre échéance douanière du 01/01.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Paris de janvier à 5,7 pb ; pétrole stable.",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "pétrole",
+        "depuis": "2026-12-09",
+        "force": "faible"
+      }
     },
     "AUD": {
       "niveau": "Faiblement baissier",
       "score": -1,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "RBA en pause, baisse pricée d'ici juin 2027, face à une Fed qui monte.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Fed de janvier à 80,4 % contre AUD sous sa juste valeur (z -1,85).",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "peur sur les marchés (VIX, sens inverse)",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
     },
     "NZD": {
       "niveau": "Faiblement baissier",
       "score": -1,
-      "depuis": "2026-12-05"
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "Hausses RBNZ graduelles et déjà pricées, capacités inutilisées, Fed qui monte.",
+        "revu_le": "2026-12-10"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Chemin RBNZ relevé contre « pas une promesse » ; Fed de janvier à 80,4 %.",
+        "le": "2026-12-10 16:40"
+      },
+      "moteur": {
+        "nom": "RBNZ (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
     }
   },
   "avis": {
@@ -85,15 +213,17 @@
       "baissier": 3
     }
   },
-  "version_consigne": 4,
+  "version_consigne": 5,
   "alertes_en_attente": [],
   "probabilites_taux": {
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 77,
+      "probabilite": 80.4,
       "date": "2026-12-10",
-      "source": "investingLive (contrats à terme, « about 77% »)"
+      "source": "ActionForex (contrats à terme, après l'IPC)",
+      "precedente": 75.8,
+      "date_precedente": "2026-12-10"
     },
     "RBA": {
       "reunion": "2026-12-08",
@@ -122,18 +252,17 @@
     "BoE": {
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
-      "probabilite": 85,
-      "date": "2026-12-07",
-      "source": "Pound Sterling Live",
-      "precedente": 83,
-      "date_precedente": "2026-12-04"
+      "probabilite": 83,
+      "date": "2026-12-10",
+      "source": "calcul : 20,7 pb ÷ 25 pb, d'après Pound Sterling Live (CIBC)"
     },
     "BNS": {
-      "reunion": "2026-12-10",
-      "issue": "statu quo à 0 % (décidé, conforme)",
-      "probabilite": 82,
+      "reunion": "2027-03-18",
+      "issue": "hausse 25 pb",
+      "probabilite": 64,
       "date": "2026-12-10",
-      "source": "investingLive (pricé avant la décision)"
+      "source": "calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "note": "statu quo à 0 % décidé le 10/12"
     },
     "BCE": {
       "reunion": "2026-12-17",
@@ -153,20 +282,76 @@
     }
   },
   "messages_discord": {
-    "TABLEAU": "1580572596087296110",
-    "USD": "1580572609827962890",
-    "EUR": "1580572625145696426",
-    "GBP": "1580572638873518180",
-    "JPY": "1580572652882628669",
-    "CHF": "1580572667268833422",
-    "CAD": "1580572681953214485",
-    "AUD": "1580572696494866593",
-    "NZD": "1580572719060357261",
-    "TAUX": "1580572725842280583",
+    "TABLEAU": [
+      "1580607217562820668"
+    ],
+    "USD": [
+      "1580607273506578463",
+      "1580607277159940319",
+      "1580607280762593424",
+      "1580607284562755695",
+      "1580607288023191726",
+      "1580607292032811069",
+      "1580607295530996054"
+    ],
+    "EUR": [
+      "1580607357615079638",
+      "1580607361356398633",
+      "1580607365286207549",
+      "1580607368893304935",
+      "1580607372777365567",
+      "1580607377907126333"
+    ],
+    "GBP": [
+      "1580607438695043258",
+      "1580607442268463259",
+      "1580607446874062961",
+      "1580607451311640596",
+      "1580607455895748619"
+    ],
+    "JPY": [
+      "1580607515798933690",
+      "1580607519389126797",
+      "1580607523273318582",
+      "1580607526980944016",
+      "1580607531431239841",
+      "1580607536220864646"
+    ],
+    "CHF": [
+      "1580607596698542172",
+      "1580607600385331388",
+      "1580607604688953365",
+      "1580607608493048012",
+      "1580607612934815835",
+      "1580607617175392400"
+    ],
+    "CAD": [
+      "1580607677925425324",
+      "1580607681830584396",
+      "1580607688088363208",
+      "1580607692400234699",
+      "1580607697772875857"
+    ],
+    "AUD": [
+      "1580607710271897671",
+      "1580607714021867733",
+      "1580607717733699736",
+      "1580607722611806238",
+      "1580607727586115625"
+    ],
+    "NZD": [
+      "1580607782862979091",
+      "1580607787598352476",
+      "1580607791641399550",
+      "1580607795508543635"
+    ],
+    "TAUX": [
+      "1580607799380021391"
+    ],
     "AGENDA": "1580469600619995147"
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-10 07:20",
+  "dernier_enregistrement": "2026-12-10 16:28",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
