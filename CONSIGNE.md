@@ -33,6 +33,7 @@ Si le bloc `routine-fire-payload` contient le mot `TAUX` (et pas `TEST`) :
 
 ## 2. Démarrage
 
+0. Exécute `python -m pip install --quiet matplotlib` (diapos et graphiques ; sans lui, le script revient aux messages texte et le signale).
 1. Exécute `TZ=Europe/Paris date`. Toutes les dates et heures affichées sont à l'heure de Paris.
 2. Lis `etat.json`. S'il manque ou est illisible, reconstruis les biais à partir de la dernière ligne de chaque devise dans `historique.csv`. À défaut seulement, repars de : JPY Haussier ; CAD Faiblement haussier ; USD, GBP, CHF Neutre ; EUR, AUD, NZD Faiblement baissier (05/12/2026). Signale-le.
 3. **Migration (une seule fois).** Si `etat.json` ne contient pas `"version_consigne": 5` :
@@ -113,7 +114,7 @@ Collecte complète le samedi matin et lors d'une revue complète ; les autres pa
 
 Où : recherche publique des banques (MUFG, ING, Scotiabank, CommBank, NAB, Westpac, ANZ, Danske et autres), investing.com, ActionForex, investingLive, MarketPulse, presse. Ne te limite pas à cette liste.
 
-Règles : au moins 5 organisations par devise, sinon dis-le ; une organisation = une voix, même reprise sur plusieurs sites ; avis publiés depuis 7 jours au plus, portant sur un mois au plus ; pas d'analyse technique, de publicité ni de texte sans argument ; pour un avis sur une paire, attribue-le à la devise visée par l'argument ; classe-le haussier, neutre ou baissier ; n'invente jamais un avis. Ajoute les nouveaux avis, sans doublon, à `avis.csv` (`date,devise,organisation,avis,argument,lien`). Les avis ne sont plus affichés : ils servent à comprendre comment les desks raisonnent, à trouver des faits à vérifier, et à écrire les objections.
+Règles : au moins 5 organisations par devise, sinon dis-le ; une organisation = une voix, même reprise sur plusieurs sites ; avis publiés depuis 7 jours au plus, portant sur un mois au plus ; pas d'analyse technique, de publicité ni de texte sans argument ; pour un avis sur une paire, attribue-le à la devise visée par l'argument ; classe-le haussier, neutre ou baissier ; n'invente jamais un avis. Ajoute les nouveaux avis, sans doublon, à `avis.csv` (`date,devise,organisation,avis,argument,lien`). Les avis ne sont plus affichés : ils servent à comprendre comment les desks raisonnent et à trouver des faits à vérifier.
 
 ## 7. Le biais : le fond, puis le court terme
 
@@ -151,7 +152,8 @@ Puis écris **pour toi** (dans `journal.md`, pas sur Discord) :
 4. Range chaque fait dans **haussiers**, **baissiers** ou **compte peu**, avec un `poids` ou un `pourquoi` (grille de `METHODE.md`, section 4 bis). Un même fait ne va que dans une catégorie.
 5. **Le calcul décide** : `fond_score` plus ou moins un cran selon le solde des poids (script). Si le résultat te paraît faux, c'est qu'un poids est faux : corrige le poids, pas le calcul. Seule exception : une règle de stabilité de `METHODE.md` (section 5), écrite dans `maintien`.
 6. Écris `pas_plus_haut` et `pas_plus_bas` en faits.
-7. Écris au moins deux **objections**, les plus difficiles possibles : le meilleur argument du camp opposé (celui de l'avocat du diable), l'argument des analystes qui pensent l'inverse (`avis.csv`), et les pièges classiques de `connaissances/QUESTIONS.md` (« la banque centrale monte, donc la devise doit monter », « tout le monde est acheteur »…). La réponse commence par un fait sourcé. Si tu n'arrives pas à répondre à une objection, c'est qu'un poids est faux.
+7. **Avocat du diable (dans `journal.md`, non publié)** : écris les deux objections les plus difficiles (le meilleur argument du camp opposé, celui des analystes qui pensent l'inverse, les pièges de `connaissances/QUESTIONS.md`) et ta réponse factuelle. Si tu n'arrives pas à répondre, c'est qu'un poids est faux : corrige-le. Les meilleures réponses nourrissent `pas_plus_haut` et `pas_plus_bas`.
+8. **Rédaction des champs** : registre de note de recherche (impersonnel, jamais « tu »), voir `FORMATS.md`. Chaque champ doit pouvoir être lu seul, dans sa case de diapo.
 
 **E. Après un grand événement** (décision de sa banque centrale, donnée majeure, intervention), dans les 2 jours qui suivent, remplis `reaction` avec deux mesures :
 - **ce que price le marché, avant et après** : la probabilité de la réunion suivante et les points de base pricés à 6 ou 12 mois (FedWatch, rateprobability, presse) ;
@@ -166,7 +168,8 @@ Puis applique les règles de stabilité de `METHODE.md`. Mets à jour `etat.json
 - salon `global` (si la variable existe) : les 3 à 5 thèmes du moment qui touchent plusieurs devises, et ce qui a changé depuis le passage précédent ;
 - tableau : bloc de code sans justification, ordre fixe USD à NZD ;
 - alertes : seulement les changements de camp (haussier, neutre, baissier) ;
-- salon de chaque devise : **les champs** du bloc `devises.<DEV>` (points, pourquoi, objections…) ; le script construit le message ;
+- salon de chaque devise : **les champs** du bloc `devises.<DEV>` (drivers, points développés, décision, taux, agenda) ; le script construit les diapos ;
+- `tableau.lignes`, `tableau.fiabilite`, `global.themes`, `agenda.evenements`, `taux.lignes` : structurés, voir `FORMATS.md` ;
 - `mention: true` seulement là où `FORMATS.md` le prévoit ;
 - 2000 caractères au plus par message, liens masqués au nom de l'organisation (`[ING](<lien>)`), aucune longue adresse en clair ;
 - résume avec tes mots, ne recopie pas les articles.
@@ -174,16 +177,16 @@ Puis applique les règles de stabilité de `METHODE.md`. Mets à jour `etat.json
 ## 8 bis. Relecture anti-erreur (obligatoire)
 
 Avant de publier, relis chaque message comme un contradicteur :
-1. Pour chaque devise, vérifie que chaque point et chaque réponse d'objection a sa source et sa date, et que `resume`, `fond`, `nouveau` et `changement` ne disent rien qui ne soit pas dans un point sourcé. Pour `global`, liste dans `affirmations` **chaque affirmation de marché** du message : ce que price le marché, ce que font les fonds ou le positionnement, ce qu'a dit ou décidé une banque centrale, chaque donnée et son consensus, chaque mouvement de marché cité. Pour chacune : le texte, la source (nom et lien) et la date de la source.
+1. Pour chaque devise, vérifie que chaque point et chaque driver a sa source et sa date, et que `resume`, `fond`, `nouveau` et `changement` ne disent rien qui ne soit pas dans un point sourcé. Pour `global`, liste dans `affirmations` **chaque affirmation de marché** du message : ce que price le marché, ce que font les fonds ou le positionnement, ce qu'a dit ou décidé une banque centrale, chaque donnée et son consensus, chaque mouvement de marché cité. Pour chacune : le texte, la source (nom et lien) et la date de la source.
 2. Si tu ne trouves pas de source datée pour une affirmation, **retire-la du message**. Ne la reformule pas en plus vague pour la garder.
-3. Vérifie que les points et les objections ne contredisent ni le fond, ni les chiffres de la ligne Taux, ni les faits de `journal.md`.
+3. Vérifie que les points ne contredisent ni le fond, ni les chiffres de la ligne Taux, ni les faits de `journal.md`.
 4. Vérifie que rien de prévu n'est présenté comme déjà arrivé, et qu'aucun fait ancien n'est présenté comme nouveau.
 
-Le script refuse de publier (code 3) si une affirmation ou un point n'a pas de source ou de date, s'il manque une catégorie de points, un poids, un « pourquoi » ou une des deux objections : il liste ce qui manque. Corrige, puis relance.
+Le script refuse de publier (code 3) si une affirmation ou un point n'a pas de source ou de date, s'il manque un driver, un point haussier ou baissier, un poids, un mécanisme, ce qui est pricé ou ce qui reste à jouer : il liste ce qui manque. Corrige, puis relance.
 
 ## 9. Publication
 
-Exécute `python scripts/publier.py`. Il **enregistre d'abord** les probabilités (`taux.csv`), chaque point et chaque objection (`arguments.csv`) et une copie complète du passage (`releves/<année>/<mois>/`), puis il fabrique les graphiques, publie de nouveaux messages (les anciens restent visibles), garde les alertes non envoyées et affiche un résumé **sans aucune adresse**. Code de sortie 2 = au moins un échec : recopie la liste des échecs en tête du compte rendu. Si un webhook est déclaré refusé ou supprimé, dis qu'il faut le recréer et remplacer sa variable.
+Exécute `python scripts/publier.py`. Il **enregistre d'abord** les probabilités (`taux.csv`), chaque point et chaque objection (`arguments.csv`) et une copie complète du passage (`releves/<année>/<mois>/`), puis il fabrique les diapos et les graphiques, publie de nouveaux messages (les anciens restent visibles), garde les alertes non envoyées et affiche un résumé **sans aucune adresse**. Code de sortie 2 = au moins un échec : recopie la liste des échecs en tête du compte rendu. Si un webhook est déclaré refusé ou supprimé, dis qu'il faut le recréer et remplacer sa variable.
 
 ## 10. Sauvegarde
 
@@ -194,7 +197,7 @@ Exécute `python scripts/publier.py`. Il **enregistre d'abord** les probabilité
 ## 11. Le samedi matin : performance et bilan
 
 - `performance` relève la variation de la semaine de chaque devise face aux 7 autres (taux BCE) et le biais qu'elle avait au début de la semaine ; elle est jointe au tableau en image (bloc `performance` de `publication.json`).
-- `bilan` compare le taux de bonnes directions du bot à une référence naïve (« même sens que la semaine précédente »). Écris son résultat dans le compte rendu.
+- `bilan` compare le taux de bonnes directions du bot à une référence naïve (« même sens que la semaine précédente »). Écris son résultat dans le compte rendu. Recopie-le aussi, en une ligne, dans `tableau.fiabilite` (garde la même ligne les autres jours, dans `etat.json` sous `fiabilite`).
 - **Premier samedi du mois** : ajoute à `bilans/<année>-<mois>.md` un bilan lisible : résultats du mois, comparaison avec la référence naïve, les trois plus grosses erreurs et leur cause probable (moteur mal pesé, fait raté, surprise imprévisible), et ce qu'il faudrait changer. Sous une vingtaine de semaines de données, rappelle que les chiffres ne prouvent rien.
 
 ## 11 bis. Le samedi : apprendre de ses erreurs

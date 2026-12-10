@@ -31,6 +31,8 @@ DISCORD_ROLE=…   (le numéro du rôle, sans espace)
 ```
 **Save changes** (si on te le demande : **Sign in again**, puis recommence). Ne montre jamais cette fenêtre en capture.
 
+Aucune nouvelle variable. La bibliothèque des diapos (matplotlib) est installée automatiquement à chaque passage.
+
 ## 3. Mettre les fichiers sur GitHub
 
 1. Ouvre ton dépôt `elie08am-sudo/biais-fx` sur github.com.

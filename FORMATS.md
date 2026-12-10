@@ -1,13 +1,14 @@
 # FORMATS : ce que tu écris dans `sortie/publication.json`
 
-Le script `scripts/publier.py` lit ce fichier et fait tout l'envoi : mention du rôle, graphiques, suppression de l'ancien message. **Toi, tu écris seulement les textes et les chiffres sourcés.** N'écris jamais d'adresse de webhook ni de `<@&…>` : le script ajoute la mention lui-même quand `mention` vaut `true`.
+Le script `scripts/publier.py` lit ce fichier et fait tout l'envoi : mention du rôle, **diapos** (images de texte mis en page, tableaux et graphiques), nouveaux messages à chaque passage. **Toi, tu écris seulement les textes et les chiffres sourcés, champ par champ.** N'écris jamais d'adresse de webhook ni de `<@&…>` : le script ajoute la mention lui-même quand `mention` vaut `true`.
 
 ## Règles communes
 
-- 2000 caractères au plus par texte (le script coupe au-delà, mais c'est laid : reste court).
-- Liens masqués au nom de la source, avec l'adresse entre chevrons : `[ING](<https://…>)`. Jamais d'adresse longue en clair.
-- Lignes courtes, phrases simples. Les lignes facultatives disparaissent quand elles ne servent pas.
-- Heures à l'heure de Paris, dates au format `lun. 07/12`.
+- **Registre professionnel**, comme une note de recherche : phrases impersonnelles, jamais de « tu » ni de « vous », pas de ton pédagogique (« ce qui veut dire que… », « en clair… »). Précis, factuel, complet.
+- Chaque champ est un texte court et autonome : il s'affiche dans une case de diapo. Pas de mise en forme Discord (gras, listes) dans les champs : le script s'en charge.
+- Chiffres avec leur unité et leur référence (« 4,9 % sur un an, consensus 4,7 % »), dates au format `ven. 11/12` ou `11/12`, heures de Paris.
+- Les champs facultatifs vides disparaissent.
+- Si `matplotlib` n'a pas pu être installé, le script revient aux anciens messages texte et le signale.
 
 ## Quand mentionner @Trader-Fonda (`mention: true`)
 
@@ -42,23 +43,61 @@ Les blocs absents ne sont pas publiés (par exemple `agenda` le soir, `positionn
 {
   "horodatage_court": "lun. 07/12 22:17",
   "statut_marche": "marchés ouverts",
-
   "alertes": [
     "🚨 **ALERTE BIAIS FX** | `GBP` passe de Neutre à Faiblement haussier · PIB d'octobre nettement au-dessus des attentes"
   ],
-
   "global": {
     "mention": false,
-    "texte": "**Thèmes du moment** · mar. 08/12 07:17\n1. **Fed mercredi** : hausse attendue, mais l'emploi faible et les révisions font douter de la suite.\n2. **Puces et Taïwan** : …\n**Ce qui a changé depuis hier :** …",
-    "affirmations": [{"texte": "…", "source": "…", "date": "…"}]
+    "themes": [
+      {
+        "titre": "Les banques centrales montent ensemble",
+        "devises": "USD, CAD, NZD",
+        "faits": "La Fed, la BoC et la RBNZ ont relevé leurs taux le 09/12 ; la Fed prévoit deux hausses en 2027 (médiane relevée de 4,1 % à 4,6 %).",
+        "effet": "Aucune de ces devises ne prend d'avance par les taux : ce sont les messages sur 2027 qui les départagent.",
+        "change": "Depuis hier : la probabilité d'une hausse de la Fed en janvier est passée de 71 % à 77 % (CME FedWatch).",
+        "source": "Fed, BoC, RBNZ, CME FedWatch"
+      }
+    ],
+    "affirmations": [
+      {
+        "texte": "…",
+        "source": "…",
+        "date": "2026-12-09"
+      }
+    ]
   },
-
   "tableau": {
     "mention": true,
-    "texte": "Biais FX 7-14 j\nMis à jour : lun. 07/12 22:17 · marchés ouverts\nDevise | Biais               | Depuis | Prochain rendez-vous\nUSD    | Neutre              | 05/12  | ! mer 09/12 20:00 Fed\n…\nVérification : complète\nFiabilité non démontrée.",
-    "biais": {"USD": 0, "EUR": -1, "GBP": 0, "JPY": 2, "CHF": 0, "CAD": 1, "AUD": -1, "NZD": -1}
+    "lignes": [
+      {
+        "devise": "USD",
+        "biais": "Neutre",
+        "fond": "Neutre",
+        "depuis": "05/12",
+        "moteur": "Anticipations de la Fed pour janvier",
+        "prochain": "jeu. 10/12 14:30 inflation"
+      },
+      {
+        "devise": "EUR",
+        "biais": "Faiblement baissier",
+        "fond": "Faiblement baissier",
+        "depuis": "05/12",
+        "moteur": "Écart de taux à 2 ans",
+        "prochain": "jeu. 17/12 14:15 BCE"
+      }
+    ],
+    "biais": {
+      "USD": 0,
+      "EUR": -1,
+      "GBP": 0,
+      "JPY": 2,
+      "CHF": 0,
+      "CAD": 0,
+      "AUD": -1,
+      "NZD": -1
+    },
+    "fiabilite": "Historique : 6 semaines · biais dans le bon sens 4 fois sur 6 · référence naïve 3 sur 6 · échantillon trop court pour conclure"
   },
-
   "devises": {
     "GBP": {
       "mention": false,
@@ -132,21 +171,6 @@ Les blocs absents ne sont pas publiés (par exemple `agenda` le soir, `positionn
       "pas_plus_haut": "le seul soutien net, l'inflation des services, sera testé mercredi ; tant qu'il n'est pas confirmé, il ne pèse pas plus que le risque de déception de la BoE.",
       "pas_plus_bas": "aucune donnée récente ne montre que la BoE va freiner : le risque de déception est réel, mais il n'est pas encore là.",
       "taux_ligne": "BoE 17/12 · hausse 25 pb : 85 % · rateprobability.com, 10/12",
-      "a_venir": "ven. 11/12 08:00 PIB d'octobre (attendu +0,1 %) · mar. 15/12 08:00 emploi · mer. 16/12 08:00 inflation · jeu. 17/12 13:00 BoE",
-      "objections": [
-        {
-          "question": "La BoE monte ses taux, donc la livre doit monter",
-          "reponse": "la hausse est attendue à 85 % : elle ne surprendra qu'un peu. Ce qui fera bouger la livre, c'est ce que la BoE dira pour 2027, alors que le marché attend déjà plus qu'elle.",
-          "source": "rateprobability.com",
-          "lien": "https://…"
-        },
-        {
-          "question": "Investec et Pantheon sont acheteurs de livre",
-          "reponse": "leur argument, une hausse en décembre, est déjà dans les prix ; aucun des deux n'avance un fait nouveau.",
-          "source": "rateprobability.com",
-          "lien": "https://…"
-        }
-      ],
       "verification": "",
       "taux": {
         "banque": "BoE",
@@ -165,37 +189,97 @@ Les blocs absents ne sont pas publiés (par exemple `agenda` le soir, `positionn
             "actuel": 85.0
           }
         ]
-      }
+      },
+      "agenda": [
+        {
+          "quand": "ven. 11/12 08:00",
+          "evenement": "PIB d'octobre",
+          "attendu": "+0,1 %",
+          "enjeu": "croissance avant la BoE"
+        },
+        {
+          "quand": "mer. 16/12 08:00",
+          "evenement": "Inflation de novembre (services)",
+          "attendu": "4,8 %",
+          "enjeu": "principal test des hausses de 2027"
+        },
+        {
+          "quand": "jeu. 17/12 13:00",
+          "evenement": "Décision de la BoE",
+          "attendu": "hausse 25 pb (85 %)",
+          "enjeu": "message sur 2027 et répartition des votes"
+        }
+      ]
     }
   },
-
   "taux": {
     "mention": false,
-    "texte": "```\nBanque | Réunion | Issue la plus probable | Proba | 24 h  | 7 j   | Pricé 6 mois\nFed    | 09/12   | hausse 25 pb           | 95 %  | +1 pt | +3 pts| +25 pb\n…\n```\nLa BoC a le plus bougé cette semaine : …",
+    "lignes": [
+      {
+        "banque": "Fed",
+        "reunion": "27/01",
+        "issue": "hausse 25 pb",
+        "probabilite": "77 %",
+        "variation_1j": "+6 pts",
+        "price_6m": "+45 pb",
+        "source": "CME FedWatch, 10/12"
+      },
+      {
+        "banque": "BoE",
+        "reunion": "17/12",
+        "issue": "hausse 25 pb",
+        "probabilite": "85 %",
+        "variation_1j": "+1 pt",
+        "price_6m": "+40 pb",
+        "source": "rateprobability.com, 10/12"
+      }
+    ],
     "chemin": [
-      {"banque": "Fed", "il_y_a_7j": 20, "maintenant": 25},
-      {"banque": "RBA", "il_y_a_7j": -1, "maintenant": -2}
+      {
+        "banque": "Fed",
+        "il_y_a_7j": 40,
+        "maintenant": 45
+      },
+      {
+        "banque": "BoE",
+        "il_y_a_7j": 35,
+        "maintenant": 40
+      }
     ]
   },
-
   "agenda": {
     "mention": true,
-    "texte": "**Aujourd'hui, mer. 09/12**\n20:00 · USD · Décision de la Fed · attendu : hausse à … · une surprise = statu quo\n…"
-  },
-
-  "positionnement": {
-    "mention": false,
-    "date": "2026-12-01",
-    "texte": "```\nDevise | Net % OI | 1 sem. | Centile 3 ans\nEUR    | +12,3    | -1,2   | 92 (extrême)\n…\n```\nLes fonds sont très acheteurs d'euros : une mauvaise surprise européenne pourrait provoquer des ventes rapides.",
-    "lignes": [
-      {"devise": "EUR", "net_pct_oi": 12.3, "var_1sem": -1.2, "centile_3ans": 92}
+    "evenements": [
+      {
+        "quand": "jeu. 10/12 14:30",
+        "devise": "USD",
+        "evenement": "Inflation de novembre (sous-jacente, sur un mois)",
+        "attendu": "+0,2 %",
+        "precedent": "+0,3 %",
+        "enjeu": "au-dessus : renforce la hausse de janvier ; en dessous : la fragilise"
+      }
     ]
   },
-
+  "positionnement": {
+    "mention": false,
+    "date": "2026-12-08",
+    "lignes": [
+      {
+        "devise": "EUR",
+        "net_pct_oi": 12.3,
+        "var_1sem": -1.2,
+        "centile_3ans": 92
+      }
+    ]
+  },
   "performance": {
     "semaine": "2026-S49",
     "lignes": [
-      {"devise": "USD", "biais_debut": "0", "variation": 0.43}
+      {
+        "devise": "USD",
+        "biais_debut": "0",
+        "variation": 0.43
+      }
     ]
   }
 }
@@ -204,51 +288,40 @@ Les blocs absents ne sont pas publiés (par exemple `agenda` le soir, `positionn
 Notes :
 - `tableau.biais` : scores de -3 à +3, utilisés pour l'image.
 - `devises.<DEV>` : détail des champs dans « Le salon d'une devise » plus bas.
-- `devises.<DEV>.avis` : décomptes des 7 derniers jours. Omets le bloc s'il n'y a aucun avis.
 - `positionnement.lignes` et `performance` : recopie tels quels les résultats JSON de `donnees.py cftc` et `donnees.py performance`.
 
 ## Les graphiques
 
-Le script les fabrique tous dans le même style : fond blanc, niveaux de gris, titre à gauche ; pour comparer dans le temps, noir = actuel, puis de plus en plus clair (veille, semaine, mois), comme le graphique de CME FedWatch. Les probabilités sont toujours sur une échelle de 0 à 100 %. Tu fournis seulement les chiffres. Graphiques publiés : biais et performance (#tableau) ; dans chaque salon de devise, probabilités de taux et cours contre juste valeur ; dans #taux, toutes les probabilités et le pricé à 6 mois ; positionnement. Aucun graphique des avis.
+Le script les fabrique tous dans le même style : fond blanc, niveaux de gris, titre à gauche ; pour comparer dans le temps, noir = actuel, puis de plus en plus clair (veille, semaine, mois), comme le graphique de CME FedWatch. Les probabilités sont toujours sur une échelle de 0 à 100 %. Tu fournis seulement les chiffres. Graphiques publiés : biais et performance (#tableau) ; dans chaque salon de devise, probabilités de taux et cours contre juste valeur (écarts du dollar pour USD) ; dans #taux, toutes les probabilités et le pricé à 6 mois ; positionnement. Aucun graphique des avis. Les titres, légendes et unités sont faits pour être lus sans explication.
 
-## Le tableau (bloc de code)
+## Le tableau
 
-Garde ce format, l'utilisateur l'aime :
-```
-Biais FX 7-14 j
-Mis à jour : <jour date heure> · <statut du marché>
-Devise | Biais               | Fond     | Depuis | Prochain rendez-vous
-USD    | Neutre              | neutre   | 05/12  | ! mer 09/12 20:00 Fed
-EUR    | Faiblement baissier | baissier | 05/12  | jeu 17/12 14:15 BCE
-… (ordre fixe : USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD)
-Vérification : complète  (ou : incomplète pour EUR, NZD)
-Fiabilité non démontrée.
-```
-« ! » devant un rendez-vous majeur dans les 48 h. Aucune justification.
+`tableau.lignes` : une ligne par devise, ordre fixe USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD : `devise`, `biais` (nom exact du degré), `fond` (nom exact du degré), `depuis`, `moteur` (le driver principal en quelques mots), `prochain` (le prochain rendez-vous qui compte, précédé de « ! » s'il tombe dans les 48 h). Aucune justification. Le script en fait une diapo, puis ajoute le graphique des biais et, le samedi, celui de la performance.
 
-## Le salon d'une devise : un biais qu'on peut défendre point par point
+`tableau.fiabilite` : une ligne tirée de `donnees.py bilan`, par exemple « Historique : 6 semaines · biais dans le bon sens 4 fois sur 6 · référence naïve 3 sur 6 · échantillon trop court pour conclure ». Tant qu'il y a moins de 8 semaines : « Historique : N semaines, trop court pour mesurer la réussite ». Plus de « Fiabilité non démontrée » ni de « Vérification : … » dans le tableau : la vérification se note dans le champ `verification` de la devise concernée.
 
-**Chaque passage publie de nouveaux messages** (les anciens restent : l'historique se lit en remontant). **Tu n'écris pas le message toi-même** : tu remplis les champs du bloc `devises.<DEV>` (schéma ci-dessus) et le script fabrique, dans cet ordre :
+## Le salon #global
 
-1. **En-tête** : pastille, biais, depuis quand, mise à jour, `resume`, `fond`, et `reaction`, `changement`, `nouveau` s'ils sont remplis.
-2. **🧭 Ce qui fait bouger la devise en ce moment** : chaque `driver` avec sa **preuve** (chiffrée : corrélation de `moteurs` ou de `valeur.py`, mouvement du prix face au mouvement du moteur, réaction à un événement) et **pourquoi il domine maintenant**.
-3. **🟢 Ce qui pousse à la hausse** puis **🔴 Ce qui pousse à la baisse** : chaque point est développé :
-```
-**1. <titre>** · Moyen · 📅 16/12
-> **Fait :** <le chiffre, son consensus, sa date> · [Source](<lien>)
-> **Pourquoi ça pousse :** <le mécanisme : ce que ça change pour la banque centrale, le pricing, les flux>
-> **Déjà dans les prix :** <ce que le marché attend déjà sur ce sujet, chiffré>
-> **Ce qui reste à jouer :** <ce qui surprendrait encore, dans quel sens, à quel rendez-vous>
-```
-4. **⚪ Ce qui compte peu, et pourquoi**.
-5. **⚖️ Pourquoi « <biais> »** : le calcul (fond ± un cran selon le solde des poids), puis `pas_plus_haut` et `pas_plus_bas`.
-6. **📊 Taux** : `taux_ligne`, avec **le graphique des probabilités juste en dessous** (actuel, veille, semaine, mois ; actuel seul tant que l'historique est vide).
-7. **📐 Valeur** : construit par le script à partir de `scripts/valeur.py` (cours, juste valeur, écart, z, écart de taux et cours sur 20 jours), avec le graphique cours contre juste valeur. Rien à remplir. Le salon USD reçoit la ligne de chaque devise vue du dollar.
-8. **📅 À venir**, **❓ Si on te dit…**, vérification incomplète éventuelle.
+`global.themes` : 3 à 5 thèmes qui touchent plusieurs devises. Chacun : `titre`, `devises` (« USD, CAD, NZD »), `faits` (chiffrés, datés), `effet` (sur quelles devises et dans quel sens), `change` (ce qui a changé depuis le passage précédent), `source`. Une diapo, une carte par thème.
+
+## Le salon #agenda
+
+`agenda.evenements` : une ligne par rendez-vous des prochaines 24 h (le matin) ou de la semaine (le dimanche soir) : `quand`, `devise`, `evenement`, `attendu` (consensus Forex Factory ou presse), `precedent`, `enjeu` (ce qu'une surprise changerait, dans les deux sens). Tableau en diapo.
+
+## Le salon d'une devise : un dossier qui justifie le biais point par point
+
+**Chaque passage publie un nouveau message** (les anciens restent : l'historique se lit en remontant) : une ligne de titre (pastille, biais, heure) et **une série de diapos**. Le salon d'une devise sert de dossier de référence : il doit permettre de justifier le biais devant un tiers, point par point, sans autre document. Tu remplis les champs du bloc `devises.<DEV>` ; le script fabrique les diapos dans cet ordre :
+
+1. **Synthèse** : biais et date de mise en place, `resume`, `fond`, `reaction`, `changement`, `nouveau` ; puis **Décision** : le calcul (fond ± un cran selon le solde des poids), `maintien`, `pas_plus_haut`, `pas_plus_bas` ; puis le tableau des facteurs retenus (sens, facteur, thème, poids, échéance).
+2. **Ce qui fait bouger la devise actuellement** : chaque `driver`, avec sa **preuve** chiffrée (corrélation de `moteurs` ou de `valeur.py`, mouvement du cours face à celui du moteur, réaction à un événement) et **pourquoi il domine maintenant**.
+3. **Facteurs haussiers**, puis 4. **Facteurs baissiers** : une carte par point, avec son poids, son thème (déduit du `type`) et son échéance, puis : Fait · Mécanisme · Déjà dans les prix · Reste à jouer · Source.
+5. **Politique monétaire** : `taux_ligne` et le graphique des probabilités (actuel, veille, semaine, mois ; actuel seul tant que l'historique est vide).
+6. **Valorisation** : construite par le script à partir de `scripts/valeur.py` (tableau, historique de l'indicateur, graphique cours contre juste valeur). Rien à remplir. Le salon USD reçoit l'écart du dollar face à chaque devise.
+7. **Calendrier** : `agenda` de la devise.
 
 **Règles** (le script refuse la publication, code 3, si l'une manque) :
 - `drivers` : 1 à 3, avec `nom`, `force` (fort, moyen, faible), `preuve`, `pourquoi`, `source` (« calcul du bot (moteurs) » est une source valable pour un chiffre de script) ;
-- **un point = un fait, pas une opinion.** « Investec voit des hausses », « selon MUFG » : refusé. Quand un analyste avance un fait, va chercher ce fait à sa source, vérifie-le, et écris-le avec cette source. Si l'analyste n'avance aucun fait nouveau, son avis va dans « compte peu » (« opinion seule ») ou sert à une objection ;
+- **un point = un fait, pas une opinion.** « Investec voit des hausses », « selon MUFG » : refusé. Quand un analyste avance un fait, va chercher ce fait à sa source, vérifie-le, et écris-le avec cette source. Si l'analyste n'avance aucun fait nouveau, son avis ne devient pas un point ;
 - un seul fait par point ; `titre` court ; `fait` chiffré, avec le consensus quand il y en a un ;
 - `type` : `banque_centrale`, `donnee`, `prix_marche`, `positionnement`, `politique`, `matieres_premieres`, `risque`, `flux` ou `valorisation` (jamais « fort ») ; `avis` seulement dans « neutres » ;
 - `mecanisme` toujours ; `deja_price` et `reste` obligatoires pour un point fort ou moyen ;
@@ -256,15 +329,25 @@ Fiabilité non démontrée.
 - **« déjà dans les prix » n'est accepté dans « compte peu » qu'à 90 % ou plus.** En dessous, il reste quelque chose à jouer (voir `METHODE.md`, section 2) : fais-en un point avec `reste` ;
 - `fond_score` : le score du fond dans `etat.json`. **Le script calcule le biais** (fond ± un cran si le solde des poids atteint ±3). Si ton biais diffère, corrige les poids ; seule exception, une règle de stabilité écrite dans `maintien` ;
 - `reaction` : obligatoire dans les 2 jours qui suivent une décision de **sa** banque centrale ou une donnée majeure (CONSIGNE, étape 7 E) ;
-- au moins un point haussier, un baissier, un « compte peu », et 2 objections avec réponse sourcée.
+- au moins un point haussier et un point baissier.
+
+`agenda` de la devise : 3 à 6 rendez-vous des 14 prochains jours (`quand`, `evenement`, `attendu`, `enjeu`), affichés en tableau.
+
+`verification` : seulement si un fait important n'a pas pu être confirmé à la source. Écris précisément quoi et comment il a été vérifié à la place : « site de la BoE inaccessible au bot : décision vérifiée par Reuters et la BBC ». Jamais une formule vague.
+
+`objections` et `neutres` : facultatifs et non publiés. Ils restent utiles pour ton raisonnement (avocat du diable) et sont enregistrés dans `arguments.csv`.
 
 `taux` : la prochaine réunion de **sa** banque centrale, une entrée par issue rangée du taux le plus bas au plus haut, comme FedWatch. Écris les issues et `reunion_iso` **exactement de la même façon d'un passage à l'autre** : c'est ce qui permet au script de retrouver les valeurs passées. Tu donnes `actuel`. Donne `1j`, `1s`, `1m` et `dates_iso` quand la source les affiche (FedWatch) ; sinon le script les complète avec `taux.csv` et marque « presse ≈ » ce qui vient d'un article. Le même graphique est repris dans `#taux`.
 
-Les avis d'analystes ne sont pas affichés (ni ligne, ni graphique) : ils servent à ton raisonnement et aux objections, et restent dans `avis.csv`.
+Les avis d'analystes ne sont pas affichés : ils servent à ton raisonnement et restent dans `avis.csv`.
 
 ## Le salon #taux
 
-Le tableau de toutes les banques (bloc de code), le graphique « pricé 6 mois : il y a 7 jours contre maintenant », et le graphique de probabilités de chaque banque centrale (repris des blocs des devises). Il peut être rafraîchi à la demande (CONSIGNE, mode TAUX).
+`taux.lignes` : une ligne par banque : `banque`, `reunion`, `issue` (la plus probable), `probabilite`, `variation_1j`, `price_6m`, `source` (avec la date). Le script publie ce tableau en diapo, le graphique « pricé 6 mois : il y a 7 jours contre maintenant », puis le graphique de probabilités de chaque banque (repris des blocs des devises). Il peut être rafraîchi à la demande (CONSIGNE, mode TAUX).
+
+## Le salon #positionnement
+
+`positionnement` : `date` et `lignes`, recopiées telles quelles de `donnees.py cftc`. Le script fait le tableau et le graphique.
 
 ## Les alertes
 

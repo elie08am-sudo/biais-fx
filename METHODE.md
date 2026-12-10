@@ -80,10 +80,13 @@ Limites à garder en tête :
 
 Les banques estiment une « juste valeur de court terme » : on explique le cours par ses moteurs de marché sur une fenêtre glissante, et on regarde l'écart entre le cours et le modèle. ING, par exemple, utilise l'écart de taux swap à 2 ans, la performance relative des actions, la pente des courbes, le sentiment de risque et, pour les devises de matières premières, leurs prix, avec des régressions glissantes ([ING, 2021](https://think.ing.com/downloads/pdf/article/g10-fx-short-term-valuation-most-currencies-have-further-to-run-vs-usd)) ; ING lit les écarts en écarts-types et juge notable un écart au-delà de 1,5 ([ING, 2024](https://think.ing.com/articles/g10-fx-valuation-round-up/)).
 
-Version du bot (`scripts/valeur.py`), plus simple faute de données gratuites : chaque devise face au dollar, sur 120 jours de bourse, expliquée par l'écart de rendement souverain à 2 ans avec les États-Unis, le VIX et, pour le CAD, le pétrole. Sorties : juste valeur, écart en %, score z, R² (part du cours expliquée).
+Version du bot (`scripts/valeur.py`), plus simple faute de données gratuites (pas de performance relative des actions) : chaque devise face au dollar, expliquée par l'écart de rendement souverain à 2 ans avec les États-Unis, l'écart de pente des courbes (10 ans moins 2 ans), le VIX et, pour le CAD, le pétrole. Trois précautions :
+- **calcul hors échantillon** : la juste valeur du jour vient de coefficients estimés sur les 120 jours de bourse précédents, sans le jour lui-même ; le graphique montre la juste valeur telle qu'elle était calculée chaque jour, sans relecture du passé ;
+- **R²** de la fenêtre d'estimation (part du cours expliquée) ;
+- **historique de l'indicateur** sur environ un an : à chaque franchissement de ±1,5 écart-type, l'écart s'est-il réduit de moitié en 10 jours de bourse, et le cours est-il allé vers la juste valeur ? Ce taux, propre à chaque devise, dit si l'indicateur mérite d'être utilisé pour elle.
 
 Lecture :
-- |z| ≥ 1,5 avec R² ≥ 0,4 : le prix s'est écarté de ses moteurs. Cela devient un point `valorisation` (faible ou moyen, jamais fort) **dans le sens d'un retour** vers la juste valeur, avec pour `quand` le rendez-vous qui pourrait le déclencher ;
+- |z| ≥ 1,5 avec R² ≥ 0,4, et un historique où l'écart s'est refermé plus d'une fois sur deux : le prix s'est écarté de ses moteurs. Cela devient un point `valorisation` (faible ou moyen, jamais fort) **dans le sens d'un retour** vers la juste valeur, avec pour `quand` le rendez-vous qui pourrait le déclencher ;
 - regarde aussi d'où vient l'écart : « l'écart de taux a bougé de X pb en 20 jours et le prix non » se dit simplement, et c'est souvent l'argument le plus parlant ;
 - R² < 0,4 : le modèle n'explique pas la devise en ce moment (souvent parce qu'un thème propre domine). N'en tire rien ;
 - limites : un écart peut durer des semaines ; il se referme parfois par les moteurs et non par le prix ; le modèle ne connaît pas la politique ni les interventions. *Fenêtre de 120 jours et choix des facteurs : convention personnelle.*

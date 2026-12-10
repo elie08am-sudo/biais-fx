@@ -694,7 +694,7 @@ def verifier_devise(dev, bloc):
             pb.append(f"{dev}, driver {i} : force « {d.get('force')} » (fort, moyen ou faible)")
     for cat in ("haussiers", "baissiers", "neutres"):
         liste = bloc.get(cat) or []
-        if not liste:
+        if not liste and cat != "neutres":
             pb.append(f"{dev} : aucun point dans « {cat} » (il y en a toujours au moins un : cherche-le)")
         for i, p in enumerate(liste, 1):
             if cat == "neutres":
@@ -742,9 +742,7 @@ def verifier_devise(dev, bloc):
         for i, p in enumerate(liste, 1):
             if txt(p.get("date")) and not date_valide(p.get("date")):
                 pb.append(f"{dev}, {cat} {i} : date « {p.get('date')} » illisible ou future (AAAA-MM-JJ)")
-    objs = bloc.get("objections") or []
-    if len(objs) < 2:
-        pb.append(f"{dev} : il faut au moins 2 objections avec leur réponse")
+    objs = bloc.get("objections") or []  # facultatives : non publiées, gardées dans arguments.csv
     for i, o in enumerate(objs, 1):
         manque = [k for k in ("question", "reponse", "source") if not txt(o.get(k))]
         if manque:
@@ -923,6 +921,17 @@ def enregistrer(pub, etat):
           f"copie complète dans releves/")
 
 
+def charger_diapos():
+    """Le module des diapos, ou None (retour aux messages texte) si matplotlib manque."""
+    try:
+        import diapos
+        return diapos
+    except Exception as e:  # ImportError ou police introuvable
+        noter(f"attention : diapos indisponibles ({e}) : messages texte à la place. "
+              f"Installe matplotlib : python -m pip install --quiet matplotlib")
+        return None
+
+
 # ---------------------------------------------------------------- publication
 
 def publier_permanent(etat, salon, textes, mention, images, erreurs, morts, index_images=0):
@@ -1074,48 +1083,84 @@ def main():
     if voulu("ALERTES"):
         etat["alertes_en_attente"] = restantes
 
+    # Les diapos (images) remplacent les messages texte quand matplotlib est installé.
+    D = charger_diapos()
+    statut = pub.get("statut_marche", "")
+    valeurs = lire_valeur()
+
+    def pngs(prefixe, liste):
+        return [(f"{prefixe}_{i}.png", x) for i, x in enumerate(liste, 1) if x][:10]
+
     # 2. Tableau
     tab = pub.get("tableau")
     if tab and voulu("TABLEAU"):
-        fichiers, secours = image("biais.png", graphe_biais(tab.get("biais", {}), horo))
-        perf = pub.get("performance")
-        if perf and perf.get("lignes"):
-            f2, s2 = image("performance.png", graphe_performance(perf["lignes"], perf.get("semaine", "")))
-            fichiers += f2
-            secours += s2
-        texte = f"```\n{tab['texte'].strip()}\n```" + secours
-        publier_permanent(etat, "TABLEAU", texte, tab.get("mention", True), fichiers, erreurs, morts)
+        if D:
+            scores = {d: SCORE_PAR_NOM.get(str(v).lower(), v) if isinstance(v, str) else int(v)
+                      for d, v in (tab.get("biais") or {}).items()}
+            if tab.get("lignes"):
+                imgs = D.diapo_tableau(tab["lignes"], horo, scores, NIVEAUX, txt(tab.get("fiabilite")))
+            else:
+                imgs = D.diapo_texte("Biais FX · horizon 7 à 14 jours", f"Mis à jour {horo}", tab.get("texte", ""),
+                                     txt(tab.get("fiabilite"))) + [D.graphe_biais(scores, NIVEAUX)]
+            perf = pub.get("performance")
+            if perf and perf.get("lignes"):
+                ls = [l for l in perf["lignes"] if l.get("variation") is not None]
+                imgs.append(D.graphe_barres_h(f"Résultat de la semaine {perf.get('semaine', '')} · variation face aux "
+                                              f"7 autres devises", [l["devise"] for l in ls],
+                                              [l["variation"] for l in ls], " %"))
+            texte = f"📋 **Biais FX** · mis à jour {horo}"
+            publier_permanent(etat, "TABLEAU", texte, tab.get("mention", True), pngs("tableau", imgs), erreurs, morts)
+        else:
+            fichiers, secours = image("biais.png", graphe_biais(tab.get("biais", {}), horo))
+            texte = f"```\n{tab.get('texte', '').strip()}\n```" + secours
+            publier_permanent(etat, "TABLEAU", texte, tab.get("mention", True), fichiers, erreurs, morts)
 
     # 2 bis. Thèmes globaux
     g = pub.get("global")
     if g and voulu("GLOBAL"):
-        publier_permanent(etat, "GLOBAL", g["texte"].strip(), g.get("mention", False), [], erreurs, morts)
+        if D and g.get("themes"):
+            imgs = D.diapo_themes(g["themes"], horo)
+            publier_permanent(etat, "GLOBAL", f"🌐 **Thèmes du marché** · {horo}", g.get("mention", False),
+                              pngs("global", imgs), erreurs, morts)
+        else:
+            publier_permanent(etat, "GLOBAL", g.get("texte", "").strip(), g.get("mention", False), [], erreurs, morts)
 
-    # 3. Salons des devises : l'analyse ; la ligne des taux et son graphique ; la valeur et son
-    #    graphique ; puis la suite (agenda, objections). Tout reste dans le salon de la devise.
-    statut = pub.get("statut_marche", "")
-    valeurs = lire_valeur()
+    # 3. Salons des devises
     images_taux = []
     for dev in DEVISES:
         bloc = (pub.get("devises") or {}).get(dev)
         if not bloc:
             continue
-        fichiers_taux, secours = [], ""
         taux = bloc.get("taux")
+        png_taux = None
         if taux:
-            fichiers_taux, secours = image(f"taux_{dev}.png", graphe_taux(taux), secours_taux(taux))
-            images_taux += fichiers_taux
+            normaliser = normaliser_issues(taux)
+            info = dict(taux, issues=normaliser)
+            png_taux = D.graphe_taux(info) if D else None
+            if png_taux:
+                images_taux.append((f"taux_{dev}.png", png_taux))
         if not voulu(dev):
             continue
+        if D and est_structure(bloc):
+            imgs = D.diapos_devise(dev, bloc, horo, statut, NIVEAUX, solde_points(bloc), valeur=valeurs.get(dev),
+                                   valeurs_toutes=valeurs if dev == "USD" else None, image_taux=png_taux)
+            niveau = txt(bloc.get("niveau"))
+            entete = f"{PASTILLES.get(SCORE_PAR_NOM.get(niveau.lower(), 0), '⚪')} **{dev} · {niveau}** · mis à jour {horo}"
+            if txt(bloc.get("changement")):
+                entete += f"\n**Changement :** {txt(bloc.get('changement'))}"
+            publier_permanent(etat, dev, entete, bloc.get("mention", False), pngs(dev.lower(), imgs), erreurs, morts)
+            continue
+        # Secours texte
+        fichiers_taux, secours = [], ""
+        if taux:
+            fichiers_taux, secours = image(f"taux_{dev}.png", graphe_taux(taux), secours_taux(taux))
         analyse, ligne_taux, suite = composer_devise(dev, bloc, horo, statut)
         messages = list(analyse)
         if ligne_taux:
             messages.append((ligne_taux[0] + secours, fichiers_taux))
         lv = ligne_valeur(dev, valeurs)
         if lv:
-            f_val = []
-            if dev in valeurs:
-                f_val, _ = image(f"valeur_{dev}.png", graphe_valeur(valeurs[dev]))
+            f_val = image(f"valeur_{dev}.png", graphe_valeur(valeurs[dev]))[0] if dev in valeurs else []
             messages.append((f"📐 **{dev} · Valeur :** {lv}", f_val))
         messages += suite
         publier_permanent(etat, dev, messages, bloc.get("mention", False), None, erreurs, morts)
@@ -1123,17 +1168,58 @@ def main():
     # 4. Salons thématiques
     t = pub.get("taux")
     if t and voulu("TAUX"):
-        f, _ = image("chemin_taux.png", graphe_chemin(t.get("chemin", []), horo))
-        # toutes les banques centrales au même endroit : un graphique par banque (10 images au plus)
-        f = (images_taux + f)[:10]
-        publier_permanent(etat, "TAUX", t["texte"].strip(), t.get("mention", False), f, erreurs, morts)
+        if D:
+            if t.get("lignes"):
+                imgs = D.diapo_table_simple(
+                    "Banques centrales · anticipations de taux", f"Mis à jour {horo}",
+                    ["Banque", "Réunion", "Issue la plus probable", "Probabilité", "Sur 1 jour", "Pricé 6 mois", "Source"],
+                    [[l.get("banque", ""), l.get("reunion", ""), l.get("issue", ""), l.get("probabilite", ""),
+                      l.get("variation_1j", ""), l.get("price_6m", ""), l.get("source", "")] for l in t["lignes"]],
+                    [1, 1.3, 2.6, 1.3, 1.2, 1.4, 2.4])
+            else:
+                imgs = D.diapo_texte("Banques centrales · anticipations de taux", f"Mis à jour {horo}", t.get("texte", ""))
+            chemin_png = D.graphe_chemin(t.get("chemin", []))
+            fichiers = pngs("taux", imgs + ([chemin_png] if chemin_png else []))
+            fichiers = (fichiers + images_taux)[:10]
+            publier_permanent(etat, "TAUX", f"📊 **Anticipations de taux** · {horo}", t.get("mention", False),
+                              fichiers, erreurs, morts)
+        else:
+            f, _ = image("chemin_taux.png", graphe_chemin(t.get("chemin", []), horo))
+            publier_permanent(etat, "TAUX", t.get("texte", "").strip(), t.get("mention", False), f, erreurs, morts)
     a = pub.get("agenda")
     if a and voulu("AGENDA"):
-        publier_permanent(etat, "AGENDA", a["texte"].strip(), a.get("mention", False), [], erreurs, morts)
+        if D and a.get("evenements"):
+            imgs = D.diapo_table_simple(
+                "Calendrier", f"Mis à jour {horo} · heure de Paris",
+                ["Date et heure", "Devise", "Événement", "Attendu", "Précédent", "Enjeu"],
+                [[e.get("quand", ""), e.get("devise", ""), e.get("evenement", ""), e.get("attendu", ""),
+                  e.get("precedent", ""), e.get("enjeu", "")] for e in a["evenements"]],
+                [1.9, 0.9, 3, 1.2, 1.2, 3.8], pied="Calendrier : Forex Factory · consensus au moment du passage")
+            publier_permanent(etat, "AGENDA", f"📅 **Calendrier** · {horo}", a.get("mention", False),
+                              pngs("agenda", imgs), erreurs, morts)
+        else:
+            publier_permanent(etat, "AGENDA", a.get("texte", "").strip(), a.get("mention", False), [], erreurs, morts)
     pos = pub.get("positionnement")
     if pos and voulu("POSITIONNEMENT"):
-        f, _ = image("positionnement.png", graphe_positionnement(pos.get("lignes", []), pos.get("date", "")))
-        publier_permanent(etat, "POSITIONNEMENT", pos["texte"].strip(), pos.get("mention", False), f, erreurs, morts)
+        lignes_pos = [l for l in pos.get("lignes", []) if l.get("net_pct_oi") is not None]
+        if D and lignes_pos:
+            imgs = D.diapo_table_simple(
+                "Positionnement des fonds spéculatifs (CFTC)", f"Données du {pos.get('date', '?')}",
+                ["Devise", "Position nette (% de l'intérêt ouvert)", "Sur 1 semaine", "Centile sur 3 ans"],
+                [[l["devise"], f"{l['net_pct_oi']:+.1f} %".replace(".", ","),
+                  "" if l.get("var_1sem") is None else f"{l['var_1sem']:+.1f} pt".replace(".", ","),
+                  "" if l.get("centile_3ans") is None else str(l["centile_3ans"])] for l in lignes_pos],
+                [1, 3, 2, 2], pied="Source : CFTC, Traders in Financial Futures (leveraged funds)")
+            imgs.append(D.graphe_barres_h("Position nette des fonds, en % de l'intérêt ouvert",
+                                          [l["devise"] for l in lignes_pos], [l["net_pct_oi"] for l in lignes_pos], " %",
+                                          [(l.get("centile_3ans") or 50) >= 90 or (l.get("centile_3ans") or 50) <= 10
+                                           for l in lignes_pos]))
+            publier_permanent(etat, "POSITIONNEMENT", f"🧾 **Positionnement** · {pos.get('date', '')}",
+                              pos.get("mention", False), pngs("positionnement", imgs), erreurs, morts)
+        else:
+            f, _ = image("positionnement.png", graphe_positionnement(pos.get("lignes", []), pos.get("date", "")))
+            publier_permanent(etat, "POSITIONNEMENT", pos.get("texte", "").strip(), pos.get("mention", False), f,
+                              erreurs, morts)
 
     etat["webhooks_morts"] = {s: empreinte(s) for s in sorted(morts)}
     if not SIMULATION:

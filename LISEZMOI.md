@@ -20,7 +20,8 @@ Ce dépôt est la mémoire et le mode d'emploi d'une tâche planifiée Claude qu
 | `FORMATS.md` | Le format exact des messages Discord et de `sortie/publication.json` |
 | `SOURCES.md` | Où chercher, ce qui marche et ce qui bloque |
 | `connaissances/` | Fiches par devise, glossaire, questions fréquentes, cas délicats, exemples d'écriture |
-| `scripts/publier.py` | Envoi sur Discord et graphiques |
+| `scripts/publier.py` | Envoi sur Discord (diapos, graphiques, enregistrement des données) |
+| `scripts/diapos.py` | Mise en page des diapos et graphiques (matplotlib) |
 | `scripts/donnees.py` | Taux BCE, performance de la semaine, bilan, positionnement CFTC, calendrier Forex Factory |
 | `scripts/valeur.py` | Juste valeur de court terme (écart de taux à 2 ans, VIX, pétrole) → salon de chaque devise et `valeur.csv` |
 | `lecons.md` | Les erreurs répétées du bot et la règle qu'il en tire, relues avant chaque décision |
