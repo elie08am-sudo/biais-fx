@@ -326,3 +326,33 @@
 - Scripts : bce OK (fixing 10/12) ; moteurs OK ; surprises OK ; calendrier OK pour cette semaine, semaine suivante en 404 ; valeur.py --sources en échec (plantage), valeur.py OK après correction des sources (NZD indisponible ; AUD et CHF calculés sur des données du 04/12).
 - Environnement : `DISCORD_GLOBAL` absente (salon #global non publié) ; `DISCORD_VALEUR` encore présente alors que le salon n'est plus utilisé.
 - Envois (publier.py, code 0, « Tous les envois ont réussi ») : tableau (mention), 8 salons au nouveau format détaillé (silencieux), #taux silencieux avec graphiques ; pas d'agenda (passage d'après-midi), #global non publié. Aucune alerte. Enregistré : 11 probabilités dans taux.csv, 65 points dans arguments.csv, copie dans releves/.
+
+## Vendredi 11/12/2026, 07:17 (Paris) : vendredi matin, faits de la nuit (Asie-Pacifique)
+
+- Fenêtre : 10/12 16:45 → 11/12 07:30. Marchés ouverts. Passage du 10/12 22:17 absent (aucune trace) : fenêtre inférieure à 2 jours, rien de manqué au sens de la consigne.
+- Premier passage du nouveau format de `publication.json` (FORMATS.md déposé le 10/12 après 16:21) : blocs structurés `global`, `tableau.lignes`, `taux.lignes`, `agenda.evenements`, `agenda` par devise.
+- Scripts : bce OK (fixing 10/12) ; moteurs OK ; calendrier OK pour cette semaine, semaine suivante en 404 ; valeur.py **plantait** (ValueError : `sources_taux2a.json` écrit le 10/12 au format plat, alors que le script attend des entrées par maturité `"2"`/`"10"`) → fichier réécrit au bon format (CAD Valet 2 et 10 ans colonnes 0/1 ; AUD F2 `FCMYGBAG2D`/`FCMYGBAG10D` ; CHF cube BNS `rendeiduebd` CHF 2J/10J), puis valeur.py OK (NZD toujours indisponible, RBNZ 403 ; CHF sur données du 04/12).
+- Faits retenus :
+  - Choc de risque : S&P 500 -2,9 % jeudi, près de 10 % sous son record ; VIX +26 % à 26,22 ; Nikkei -3 %, Kospi -4,4 %, Bourse australienne en plus forte baisse depuis trois semaines ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/), 11/12 ; [ActionForex](https://www.actionforex.com/action-insight/market-overview/663775-gold-and-silver-heading-for-new-lows-as-risk-aversion-revives-liquidation-pressure/), 11/12 04:30 GMT). Causes citées : Fed plus ferme, sous-jacente à 2,9 %, Nscale ([investingLive](https://investinglive.com/stocks/dow-leads-a-broad-stock-selloff-as-early-rebounds-fail/)).
+  - Fed : hausse du 27/01 de 80,4 % à 76,9 % ; taux à 2 ans 4,81 % → 4,74 % ; indice dollar vers 105,67 (ActionForex) ; dollar à un plus haut de 21 mois ; environ 50 pb pricés d'ici juin 2027 ([investingLive](https://investinglive.com/forex/the-dollar-is-having-a-december-to-remember-as-risk-aversion-takes-hold/)).
+  - JPY : Katayama (« sans hésitation », accord avec Washington sur une devise sous-évaluée indésirable), Mimura ; USD/JPY ≈161,6 ([investingLive](https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60/)). JGB 10 ans -8 pb à 2,56 %. Goldman : BoJ à 1,5 % le 18/12 (avis, neutres).
+  - Pétrole : Brent -1,3 % vers 89 $ après le vote 213-208 de la Chambre sur l'Iran ([investingLive](https://investinglive.com/commodities/oil-dips-as-us-house-votes-again-to-curb-iran-war-but-the-senate-is-the-real-test/)) ; plus de -2 % vers 88 $, WTI sous 80 $ dans le compte rendu Asie. Divergence de chiffres notée.
+  - AUD/USD ≈0,6490, NZD/USD ≈0,5350 (bas de la fourchette 2026), GBP/USD au plus bas depuis plus d'un an (prix seuls, non utilisés comme points).
+  - Aucune donnée publiée avec consensus dans la fenêtre (PIB britannique à 08:00, après ce passage) : rien ajouté à surprises.csv.
+- Mon avis d'abord (lecons.md relu : vide) :
+  - USD Neutre (fond 0) : pour, choc de risque (fort) et supercore ; contre, Fed de janvier en recul, hausses 2027 pricées, emploi. Calcul : +1 (Faiblement haussier). **Maintien** Neutre par la règle « le court terme seul ne change pas de camp » : choc d'une séance, fond revu samedi.
+  - EUR Faiblement baissier (-1, solde -1).
+  - GBP Neutre (solde -1 avec choc faible).
+  - JPY Haussier (fond +1, solde +4) : Katayama remplace Kihara. Le yen ne profite pas du choc : rangé en « compte peu » (écrasé par l'écart de taux), pas en point (mouvement de prix seul).
+  - CHF Faiblement baissier : refuge passé en moyen (VIX 26) ; solde 0.
+  - CAD Neutre (fond 0) : pétrole en recul (moyen), BoC, choc ; calcul -1 ; **maintien** par la même règle de stabilité.
+  - AUD **Baissier** (fond -1, solde -5) : choc de risque fort sur le moteur dominant (VIX, r = -0,61 sur 20 j). Changement de degré dans le même camp : pas d'alerte.
+  - NZD Faiblement baissier : choc retenu en faible (pas de lien VIX dans le calcul, r = 0,04) ; solde -2.
+- Avocat du diable : (1) « Le dollar à un plus haut de 21 mois : pourquoi pas haussier ? » → le fond ne change pas sur une séance ; les paris Fed reculent et les taux baissent : le mouvement vient du refuge, réversible au premier rebond. (2) « AUD déjà sous 0,65, le choc est dans le prix ? » → le moteur dominant reste la peur et le VIX vient de monter de 26 % ; mais un rebond des Bourses effacerait le cran (écrit dans pas_plus_bas).
+- Analystes : pas de collecte (pas de fait majeur propre à une devise hors choc global) ; Goldman (BoJ) noté en neutres. Aucun fait nouveau apporté.
+- Ce que les autres ratent : le dollar monte alors que le taux à 2 ans baisse (4,81 → 4,74 %) : c'est le refuge, pas l'écart de taux, qui le porte ; EUR (z -1,83) et GBP (z -1,71) sous leur juste valeur, mais historique de l'indicateur sous 50 % pour ces deux devises : non retenus.
+- Changements : AUD Faiblement baissier → Baissier. Aucune alerte (pas de changement de camp).
+- Taux : Fed 76,9 % (ActionForex 11/12) ; autres reconduits avec leur date (rateprobability 403, ASX sans valeurs, CME non testé). Rattrapage presse non fait (pas un samedi).
+- Devises en vérification incomplète : GBP, CHF, NZD (sources officielles non lues, comme le 10/12) ; BCE et BoJ sur des chiffres de plus de 3 jours.
+- Sources : investinglive.com ✅, actionforex.com ✅ ; rateprobability.com ⛔ 403. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : tableau (mention), 8 salons (AUD avec mention), #taux, #agenda (mention, PIB britannique) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 76 points dans arguments.csv, copie dans releves/.
