@@ -356,3 +356,21 @@
 - Devises en vérification incomplète : GBP, CHF, NZD (sources officielles non lues, comme le 10/12) ; BCE et BoJ sur des chiffres de plus de 3 jours.
 - Sources : investinglive.com ✅, actionforex.com ✅ ; rateprobability.com ⛔ 403. Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : tableau (mention), 8 salons (AUD avec mention), #taux, #agenda (mention, PIB britannique) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 76 points dans arguments.csv, copie dans releves/.
+
+## Vendredi 11/12/2026, 09:54 (Paris) : passage manuel (autre heure), faits depuis 07:30
+
+- Fenêtre : 11/12 07:30 → 09:54. Marchés ouverts. Aucun passage manqué.
+- Scripts : bce OK (fixing 10/12) ; moteurs OK (résultat du matin inchangé) ; calendrier OK, semaine suivante toujours en 404. valeur.py non relancé (déjà fait ce matin).
+- Faits retenus :
+  - PIB britannique d'octobre 0,0 % (consensus +0,1 %, précédent +0,2 %) ; services -0,1 % (+0,1 %), manufacturier -0,4 % (-0,1 %), industrie +0,3 % (0,0 %), construction +0,7 % (-0,2 %) ; +0,6 % sur trois mois, conforme ([ONS](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026) ; [investingLive](https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/)). Réaction : 20,7 pb pricés pour la BoE du 17/12 après le chiffre (inchangé), GBP/EUR 1,1976 → 1,1975, GBP/USD 1,2915 → 1,2933 au rythme d'EUR/USD ([Pound Sterling Live](https://www.poundsterlinglive.com/gbp-live-today/24035-pound-to-euro-steady-uk-gdp-flat-october-bank-of-england), 11/12 07:48 GMT). Pas de surprise nette.
+  - Inflation française finale de novembre révisée à 2,8 % (2,9 % provisoire), harmonisée 3,1 % (3,2 %), sous-jacente 1,5 % ([investingLive](https://investinglive.com/news/french-inflation-falls-back-below-3-in-november/)). Pas de consensus publié : non ajoutée à surprises.csv.
+  - Danske Bank (ActionForex, 11/12 07:41 GMT) : vote de procédure du Sénat américain ce jour sur le financement jusqu'en mars ; deux motions de censure contre Lecornu, RN contre ; Brent sous 88 $ ; Eisenkot remplace Netanyahu (58-50), non utilisé (effet sur le pétrole non établi) ([lien](https://www.actionforex.com/contributors/fundamental-analysis/663807-us-senate-to-vote-on-government-funding-israel-gets-a-new-pm/)).
+  - Fed : Goolsbee et Barkin 15:40, Waller 20:00, Cook 20:15 ([investingLive](https://investinglive.com/news/what-are-the-main-events-for-today-105/)).
+- Mon avis d'abord (lecons.md relu : vide) : GBP Neutre, solde +2 −4 = −2 (PIB ajouté en faible : écart d'un dixième, pricing inchangé) → équilibré ; EUR Faiblement baissier inchangé (France en neutres) ; autres devises inchangées, aucun fait nouveau.
+- Avocat du diable GBP : (1) « Le PIB rate, pourquoi pas baissier ? » → le marché n'a pas retiré un point de base de la hausse du 17/12 ; l'emploi et l'inflation comptent plus pour la BoE. (2) « La livre a monté face au dollar, pourquoi pas haussier ? » → c'est le dollar qui a reculé (EUR/USD a fait de même) ; GBP/EUR immobile.
+- Analystes : pas de collecte. Barclays (inflation à 3,7 %), Deutsche Bank, Pantheon et J.P. Morgan (AUD) lus, aucun fait nouveau.
+- Changements : aucun. Aucune alerte.
+- Taux : BoE 83 % (calcul 20,7 ÷ 25, Pound Sterling Live 11/12) ; autres reconduits.
+- Vérification incomplète : GBP (pricing BoE d'une seule source), CHF, NZD comme ce matin ; BCE et BoJ sur des chiffres de plus de 3 jours.
+- Sources : ons.gov.uk ✅, investinglive.com/feed ✅, actionforex.com ✅, poundsterlinglive.com ✅. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py) : tableau (mention), 8 salons, #taux, #agenda, tous OK ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 80 points dans arguments.csv, copie dans releves/.

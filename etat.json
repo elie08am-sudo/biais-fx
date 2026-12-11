@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-11T07:30+01:00",
+  "derniere_verification": "2026-12-11T09:54+01:00",
   "derniere_collecte_avis": "2026-12-10",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "Choc de risque (S&P -2,9 %, VIX 26) pour le refuge ; Fed de janvier de 80,4 à 76,9 % ; maintien par stabilité.",
-        "le": "2026-12-11 07:30"
+        "resume": "Choc de risque pour le refuge ; Fed de janvier à 76,9 % ; Waller et Cook ce soir, vote du Sénat sur le financement ; maintien par stabilité.",
+        "le": "2026-12-11 09:54"
       },
       "moteur": {
         "nom": "refuge face à la chute des Bourses",
@@ -35,8 +35,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BCE le 17/12 attendue ; industrie allemande et Fed contre peu de positions acheteuses.",
-        "le": "2026-12-11 07:30"
+        "resume": "BCE le 17/12 attendue ; inflation française révisée à 2,8 % ; censure contre Lecornu votée ce jour, rejet attendu.",
+        "le": "2026-12-11 09:54"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Hausse BoE du 17/12 à 83 % ; PIB ce matin, emploi et inflation la semaine prochaine ; choc de risque faible.",
-        "le": "2026-12-11 07:30"
+        "resume": "PIB d'octobre 0,0 % (+0,1 % attendu) sans effet sur le pari BoE (20,7 pb) ; emploi 15/12 et inflation 16/12 à venir.",
+        "le": "2026-12-11 09:54"
       },
       "moteur": {
         "nom": "BoE et données britanniques (thème propre)",
@@ -283,41 +283,41 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1580833232839249940"
+      "1580871584040886295"
     ],
     "USD": [
-      "1580833253550727251"
+      "1580871599689695242"
     ],
     "EUR": [
-      "1580833268150960238"
+      "1580871612658618478"
     ],
     "GBP": [
-      "1580833284714405980"
+      "1580871626864463923"
     ],
     "JPY": [
-      "1580833301684420688"
+      "1580871641359982692"
     ],
     "CHF": [
-      "1580833316603428914"
+      "1580871654412652554"
     ],
     "CAD": [
-      "1580833340431278130"
+      "1580871668614565948"
     ],
     "AUD": [
-      "1580833354549432370"
+      "1580871686188703885"
     ],
     "NZD": [
-      "1580833367476277363"
+      "1580871700071850054"
     ],
     "TAUX": [
-      "1580833376548560967"
+      "1580871709651767409"
     ],
     "AGENDA": [
-      "1580833385776156674"
+      "1580871718279585823"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-11 07:26",
+  "dernier_enregistrement": "2026-12-11 09:59",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

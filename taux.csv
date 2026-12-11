@@ -40,8 +40,8 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-11,BNS,2027-03-18,statu quo,36.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
 2026-12-11,BoC,2027-01-27,hausse 25 pb,23.0,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex, 09/12",releve
 2026-12-11,BoC,2027-01-27,statu quo,77.0,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex, 09/12",releve
-2026-12-11,BoE,2026-12-17,hausse 25 pb,83.0,,"calcul : 20,7 pb ÷ 25 pb, d'après Pound Sterling Live (CIBC), 10/12",releve
-2026-12-11,BoE,2026-12-17,statu quo,17.0,,"calcul : 20,7 pb ÷ 25 pb, d'après Pound Sterling Live (CIBC), 10/12",releve
+2026-12-11,BoE,2026-12-17,hausse 25 pb,83.0,,"calcul : 20,7 pb ÷ 25 pb, d'après Pound Sterling Live, 11/12",releve
+2026-12-11,BoE,2026-12-17,statu quo,17.0,,"calcul : 20,7 pb ÷ 25 pb, d'après Pound Sterling Live, 11/12",releve
 2026-12-11,BoJ,2026-12-18,hausse 25 pb,85.0,,"Danske Bank, 07/12",releve
 2026-12-11,Fed,2027-01-27,hausse 25 pb,76.9,,"ActionForex (contrats à terme), 11/12",releve
 2026-12-11,Fed,2027-01-27,statu quo,23.1,,"ActionForex (contrats à terme), 11/12",releve

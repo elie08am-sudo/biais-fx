@@ -9,3 +9,8 @@ date,devise,donnee,publie,consensus,sens,lien
 2026-12-10,USD,"Inflation (IPC), novembre (m/m)","-0,1 %","-0,1 %",conforme,https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/
 2026-12-10,USD,"Inflation sous-jacente, novembre (m/m)","+0,2 %","+0,2 %",conforme,https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/
 2026-12-10,USD,Inscriptions hebdomadaires au chômage,193 000,191 000,conforme,https://investinglive.com/news/us-initial-jobless-claims-shows-193k-vs-191k-expected/
+2026-12-11,GBP,"PIB, octobre (m/m)","0,0 %","+0,1 %",plus faible,https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/
+2026-12-11,GBP,"Services, octobre (m/m)","-0,1 %","+0,1 %",plus faible,https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/
+2026-12-11,GBP,"Industrie manufacturière, octobre (m/m)","-0,4 %","-0,1 %",plus faible,https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/
+2026-12-11,GBP,"Production industrielle, octobre (m/m)","+0,3 %","0,0 %",plus forte,https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/
+2026-12-11,GBP,"Construction, octobre (m/m)","+0,7 %","-0,2 %",plus forte,https://investinglive.com/news/uk-economy-loses-steam-in-october-as-growth-falls-short-of-estimates/
