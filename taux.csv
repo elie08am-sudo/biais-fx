@@ -47,3 +47,15 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-11,Fed,2027-01-27,hausse 25 pb,80.0,,"investingLive, 11/12",releve
 2026-12-11,Fed,2027-01-27,statu quo,20.0,,"investingLive, 11/12",releve
 2026-12-11,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve
+2026-12-12,BCE,2026-12-17,hausse 25 pb,95.0,,"investingLive, 27/11",releve
+2026-12-12,BNS,2027-03-18,hausse 25 pb,64.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
+2026-12-12,BNS,2027-03-18,statu quo,36.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
+2026-12-12,BoC,2027-01-27,hausse 25 pb,24.0,,"LSEG via Investment Executive, 09/12",releve
+2026-12-12,BoC,2027-01-27,statu quo,76.0,,"LSEG via Investment Executive, 09/12",releve
+2026-12-12,BoE,2026-12-17,hausse 25 pb,72.0,,"calcul : 18 pb ÷ 25 pb, d'après ActionForex, 11/12",releve
+2026-12-12,BoE,2026-12-17,statu quo,28.0,,"calcul : 18 pb ÷ 25 pb, d'après ActionForex, 11/12",releve
+2026-12-12,BoJ,2026-12-18,hausse 25 pb,80.0,,"XM via ActionForex, 11/12",releve
+2026-12-12,BoJ,2026-12-18,statu quo,20.0,,"XM via ActionForex, 11/12",releve
+2026-12-12,Fed,2027-01-27,hausse 25 pb,80.0,,"investingLive, 11/12",releve
+2026-12-12,Fed,2027-01-27,statu quo,20.0,,"investingLive, 11/12",releve
+2026-12-12,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve

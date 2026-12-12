@@ -1,6 +1,6 @@
 {
-  "derniere_verification": "2026-12-11T22:45+01:00",
-  "derniere_collecte_avis": "2026-12-10",
+  "derniere_verification": "2026-12-12T07:50+01:00",
+  "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
       "niveau": "Neutre",
@@ -10,12 +10,12 @@
         "direction": "neutre",
         "score": 0,
         "resume": "La Fed monte et prévoit deux hausses en 2027, déjà pricées ; emploi en recul en novembre.",
-        "revu_le": "2026-12-10"
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Cook et Waller confirment des hausses (janvier 80 %) contre reflux du refuge avec le rebond des Bourses.",
-        "le": "2026-12-11 22:45"
+        "resume": "Fed ferme (janvier 80 %) contre hausses déjà pricées et reflux du refuge ; PPI 15/12 et ventes 16/12.",
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -31,12 +31,12 @@
         "direction": "baissier",
         "score": -1,
         "resume": "Hausse BCE attendue sans suite certaine, industrie allemande en recul, Fed plus ferme.",
-        "revu_le": "2026-12-10"
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
         "penche": "equilibre",
         "resume": "Fonds vendeurs extrêmes (centile 1) et BCE de mars ouverte contre industrie allemande et Fed ferme.",
-        "le": "2026-12-11 22:45"
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -52,12 +52,12 @@
         "direction": "neutre",
         "score": 0,
         "resume": "BoE qui monte, mais marché qui attend déjà un taux final au-dessus de 4,75 %.",
-        "revu_le": "2026-12-10"
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
         "penche": "equilibre",
         "resume": "PIB nul et BoE du 17/12 de 83 à 72 % contre fonds allégés (centile 6) et anticipations d'inflation en hausse.",
-        "le": "2026-12-11 22:45"
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
         "nom": "pari sur la BoE",
@@ -73,12 +73,12 @@
         "direction": "haussier",
         "score": 1,
         "resume": "BoJ qui monte et menace d'intervention, contre un écart de taux très large avec les États-Unis.",
-        "revu_le": "2026-12-10"
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
         "penche": "hausse",
         "resume": "Katayama, prix de gros, BoJ ≈80 % le 18/12, pétrole en chute contre Fed ferme.",
-        "le": "2026-12-11 22:45"
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -94,12 +94,12 @@
         "direction": "baissier",
         "score": -1,
         "resume": "BNS à 0 % sans hâte de monter alors que le marché pariait sur des hausses ; refuge comme seul soutien.",
-        "revu_le": "2026-12-10"
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
         "penche": "equilibre",
         "resume": "BNS sans hâte contre franc sous sa juste valeur ; refuge en reflux.",
-        "le": "2026-12-11 22:45"
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -108,24 +108,24 @@
       }
     },
     "CAD": {
-      "niveau": "Neutre",
-      "score": 0,
-      "depuis": "2026-12-09",
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-12",
       "fond": {
-        "direction": "neutre",
-        "score": 0,
-        "resume": "BoC à 2,75 % sans signal de nouvelle hausse ; données solides contre échéance douanière du 01/01.",
-        "revu_le": "2026-12-10"
+        "direction": "baissier",
+        "score": -1,
+        "resume": "BoC à l'arrêt face à une Fed qui monte, une seule hausse pricée en 2027, pétrole au plus bas de quatre mois.",
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
-        "penche": "baisse",
-        "resume": "Pétrole -5 à -6,5 % (plus bas de 4 mois, Eisenkot), BoC à l'arrêt ; maintien par stabilité, fond à revoir samedi.",
-        "le": "2026-12-11 22:45"
+        "penche": "equilibre",
+        "resume": "Pricing BoC en recul et pétrole bas contre emploi solide et fonds déjà vendeurs ; inflation du 14/12 décisive.",
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
-        "nom": "pétrole",
-        "depuis": "2026-12-09",
-        "force": "faible"
+        "nom": "écart BoC-Fed (thème propre)",
+        "depuis": "2026-12-12",
+        "force": "moyen"
       }
     },
     "AUD": {
@@ -136,12 +136,12 @@
         "direction": "baissier",
         "score": -1,
         "resume": "RBA en pause, baisse pricée d'ici juin 2027, face à une Fed qui monte.",
-        "revu_le": "2026-12-10"
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Fed qui confirme ses hausses, baisse RBA pricée, contre rebond des Bourses.",
-        "le": "2026-12-11 22:45"
+        "resume": "Fed ferme, RBA en pause avec baisse pricée, entreprises au plus bas ; emploi du 17/12.",
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -157,12 +157,12 @@
         "direction": "baissier",
         "score": -1,
         "resume": "Hausses RBNZ graduelles et déjà pricées, capacités inutilisées, Fed qui monte.",
-        "revu_le": "2026-12-10"
+        "revu_le": "2026-12-12"
       },
       "court_terme": {
         "penche": "equilibre",
         "resume": "RBNZ « pas une promesse » et Fed ; PIB du 16/12 à venir.",
-        "le": "2026-12-11 22:45"
+        "le": "2026-12-12 07:45"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -173,44 +173,44 @@
   },
   "avis": {
     "USD": {
-      "haussier": 5,
-      "neutre": 1,
-      "baissier": 5
+      "haussier": 3,
+      "neutre": 0,
+      "baissier": 3
     },
     "EUR": {
       "haussier": 1,
       "neutre": 3,
-      "baissier": 4
+      "baissier": 2
     },
     "GBP": {
-      "haussier": 1,
-      "neutre": 2,
+      "haussier": 2,
+      "neutre": 3,
       "baissier": 2
     },
     "JPY": {
-      "haussier": 5,
-      "neutre": 2,
+      "haussier": 2,
+      "neutre": 0,
       "baissier": 0
     },
     "CHF": {
-      "haussier": 2,
-      "neutre": 2,
-      "baissier": 4
+      "haussier": 1,
+      "neutre": 1,
+      "baissier": 5
     },
     "CAD": {
-      "haussier": 4,
-      "neutre": 1,
+      "haussier": 0,
+      "neutre": 0,
       "baissier": 2
     },
     "AUD": {
       "haussier": 1,
-      "neutre": 3,
-      "baissier": 1
+      "neutre": 2,
+      "baissier": 2
     },
     "NZD": {
       "haussier": 0,
       "neutre": 1,
-      "baissier": 3
+      "baissier": 2
     }
   },
   "version_consigne": 5,
@@ -241,13 +241,12 @@
       "note": "hausse à 3 % décidée le 09/12, conforme"
     },
     "BoC": {
-      "reunion": "2026-12-09",
-      "issue": "hausse 25 pb à 2,75 %",
-      "probabilite": 93,
-      "date": "2026-12-07",
-      "source": "investingLive",
-      "precedente": 92,
-      "date_precedente": "2026-12-04"
+      "reunion": "2027-01-27",
+      "issue": "statu quo",
+      "probabilite": 76,
+      "date": "2026-12-09",
+      "source": "LSEG via Investment Executive",
+      "note": "hausse à 2,75 % décidée le 09/12 ; une seule hausse pricée en 2027 (TD, 12/12)"
     },
     "BoE": {
       "reunion": "2026-12-17",
@@ -285,44 +284,44 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1581059173087444992"
+      "1581195717740068935"
     ],
     "USD": [
-      "1581059201168310383"
+      "1581195734336671774"
     ],
     "EUR": [
-      "1581059222576042107"
+      "1581195750501781504"
     ],
     "GBP": [
-      "1581059240003633277"
+      "1581195764116496394"
     ],
     "JPY": [
-      "1581059256986116347"
+      "1581195779748663356"
     ],
     "CHF": [
-      "1581059271766966344"
+      "1581195794143383583"
     ],
     "CAD": [
-      "1581059286732111996"
+      "1581195813588308049"
     ],
     "AUD": [
-      "1581059303631233256"
+      "1581195835746689205"
     ],
     "NZD": [
-      "1581059316952334518"
+      "1581195846974836838"
     ],
     "TAUX": [
-      "1581059327224184913"
+      "1581195855329890314"
     ],
     "AGENDA": [
       "1580833385776156674"
     ],
     "POSITIONNEMENT": [
-      "1581059334614417499"
+      "1581195862317596743"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-11 22:24",
+  "dernier_enregistrement": "2026-12-12 07:27",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
@@ -361,5 +360,15 @@
       "1580469580587859988"
     ]
   },
-  "fiabilite": "Historique : moins de 8 semaines, trop court pour mesurer la réussite"
+  "fiabilite": "Historique : moins de 8 semaines, trop court pour mesurer la réussite",
+  "biais_debut_semaine": {
+    "USD": 0,
+    "EUR": -1,
+    "GBP": 0,
+    "JPY": 2,
+    "CHF": -1,
+    "CAD": -1,
+    "AUD": -2,
+    "NZD": -1
+  }
 }
