@@ -403,3 +403,15 @@
 - Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403) ; BCE sur un chiffre du 27/11.
 - Sources : investinglive ✅, actionforex ✅, mufgresearch ✅, think.ing.com ✅ (date relative « Yesterday »), investmentexecutive ✅ ; aucune page n'a tenté de donner des instructions. Variable DISCORD_VALEUR toujours présente (à supprimer), DISCORD_GLOBAL absente.
 - Envois (publier.py, code 0) : alerte CAD, tableau (mention), 8 salons (CAD avec mention), #taux, #positionnement ; #global ignoré. Enregistré : 12 probabilités dans taux.csv, 86 points dans arguments.csv, copie dans releves/.
+
+## Samedi 12/12/2026, 22:17 (Paris) : samedi soir, passage léger
+
+- Fenêtre : 12/12 07:50 → 22:30. Marchés fermés. Aucun passage manqué.
+- Scripts : bce OK (fixing du 11/12, inchangé) ; calendrier : semaine suivante toujours en 404 (agenda repris du passage de 07:17).
+- Faits du week-end : aucun fait daté dans la fenêtre. Page d'accueil d'investingLive sans date sur les articles (articles vus : clôture de vendredi, pétrole et Eisenkot, déjà retenus ce matin) ; recherches « forex weekend news December 12 2026 » et « Eisenkot Israel Iran December 12 2026 » : rien de daté après le 09/12 ; troisième recherche (investingLive, Fed, BoJ, yen) : rien de daté.
+- Décisions : aucun changement (règle de stabilité : un week-end sans fait nouveau ne change rien). Fond et court terme inchangés ; publication reprise de 07:17 avec le champ « nouveau » mis à jour, sans mention dans les salons.
+- Avocat du diable : pas de nouvelle objection ; celles de 07:17 restent valables (aucun fait nouveau).
+- Taux : reconduits de 07:17 avec leur date (rateprobability et CME non retentés ce soir).
+- Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403) ; BCE sur un chiffre du 27/11.
+- Sources : aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 12 probabilités dans taux.csv, 86 points dans arguments.csv, copie dans releves/.
