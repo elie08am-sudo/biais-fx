@@ -427,3 +427,15 @@
 - Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403) ; BCE sur un chiffre du 27/11.
 - Sources : investinglive ✅, actionforex ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py) : tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 14 probabilités dans taux.csv, 86 points dans arguments.csv, copie dans releves/.
+
+## Dimanche 13/12/2026, 22:17 (Paris) : dimanche soir, nouvelles du week-end et agenda de la semaine
+
+- Fenêtre : 13/12 07:35 → 22:30. Marchés fermés (ouverture vers 23 h). Aucun passage manqué.
+- Scripts : bce OK (fixing du 11/12, inchangé) ; calendrier OK (semaine du 13 au 19/12 complète ; fichier « nextweek » en 404).
+- Faits du week-end : aucun fait publié dans la fenêtre. Seuls articles datés du 13/12 : aperçu du Tankan ([investingLive](https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/), 13/12 : grands industriels attendus à +26 contre +24 ; sondage Reuters du 01 au 09/12, 70 économistes sur 70 attendent 1,5 % le 18/12, ajouté en « compte peu ») et prix indicatifs d'ouverture ([investingLive](https://investinglive.com/forex/monday-open-indicative-forex-prices-14-december-2026-why-this-matters-to-prop-traders/), sans fait associé, liquidité faible : non retenu). ActionForex : rien après le 12/12. Recherches Moyen-Orient/pétrole et Chine : rien de daté de décembre.
+- Décisions : aucun changement (un week-end sans fait nouveau ne change rien). Fond et court terme inchangés. Tableau : « ! » pour USD (PPI 15/12), GBP (chômage 15/12), NZD (GDT 15/12), JPY (Tankan), CAD (inflation 14/12).
+- Avocat du diable : pas de nouvelle objection ; celles du 12/12 07:17 restent valables.
+- Taux : rateprobability.com 403 sur les 4 pages (non contourné) ; tous les chiffres reconduits avec leur date.
+- Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403) ; BCE sur un chiffre du 27/11.
+- Sources : investinglive ✅, actionforex ✅, rateprobability ⛔ 403 ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : tableau (mention), 8 salons silencieux, #taux silencieux, #agenda de la semaine (mention, 16 rendez-vous) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 14 probabilités dans taux.csv, 87 points dans arguments.csv, copie dans releves/.
