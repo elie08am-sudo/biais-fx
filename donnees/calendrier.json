@@ -1,218 +1,290 @@
 [
   {
-    "quand": "2026-12-07 10:15",
+    "quand": "2026-12-14 14:30",
+    "devise": "CAD",
+    "titre": "CPI m/m",
+    "importance": "forte",
+    "consensus": "-0.4%",
+    "precedent": "0.2%"
+  },
+  {
+    "quand": "2026-12-14 14:30",
+    "devise": "CAD",
+    "titre": "Median CPI y/y",
+    "importance": "forte",
+    "consensus": "2.1%",
+    "precedent": "2.0%"
+  },
+  {
+    "quand": "2026-12-14 14:30",
+    "devise": "CAD",
+    "titre": "Trimmed CPI y/y",
+    "importance": "forte",
+    "consensus": "1.9%",
+    "precedent": "1.8%"
+  },
+  {
+    "quand": "2026-12-14 14:30",
+    "devise": "CAD",
+    "titre": "Common CPI y/y",
+    "importance": "moyenne",
+    "consensus": "2.6%",
+    "precedent": "2.5%"
+  },
+  {
+    "quand": "2026-12-15 08:00",
     "devise": "GBP",
-    "titre": "BOE Gov Bailey Speaks",
+    "titre": "Unemployment Rate",
+    "importance": "forte",
+    "consensus": "4.6%",
+    "precedent": "4.6%"
+  },
+  {
+    "quand": "2026-12-15 08:00",
+    "devise": "GBP",
+    "titre": "Average Earnings Index 3m/y",
     "importance": "moyenne",
-    "consensus": "",
-    "precedent": ""
+    "consensus": "3.4%",
+    "precedent": "3.6%"
   },
   {
-    "quand": "2026-12-07 14:30",
-    "devise": "EUR",
-    "titre": "ECB President-Designate Hernandez de Cos Speaks",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-08 04:30",
-    "devise": "AUD",
-    "titre": "Cash Rate",
-    "importance": "forte",
-    "consensus": "4.85%",
-    "precedent": "4.85%"
-  },
-  {
-    "quand": "2026-12-08 04:30",
-    "devise": "AUD",
-    "titre": "RBA Rate Statement",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-08 05:30",
-    "devise": "AUD",
-    "titre": "RBA Press Conference",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-08 15:30",
+    "quand": "2026-12-15 14:30",
     "devise": "USD",
-    "titre": "Treasury Sec Bessent Speaks",
-    "importance": "moyenne",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 02:00",
-    "devise": "NZD",
-    "titre": "Official Cash Rate",
-    "importance": "forte",
-    "consensus": "3.00%",
-    "precedent": "2.75%"
-  },
-  {
-    "quand": "2026-12-09 02:00",
-    "devise": "NZD",
-    "titre": "RBNZ Monetary Policy Statement",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 02:00",
-    "devise": "NZD",
-    "titre": "RBNZ Rate Statement",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 03:00",
-    "devise": "NZD",
-    "titre": "RBNZ Press Conference",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 10:10",
-    "devise": "EUR",
-    "titre": "ECB President Lagarde Speaks",
-    "importance": "moyenne",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 15:45",
-    "devise": "CAD",
-    "titre": "BOC Rate Statement",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 15:45",
-    "devise": "CAD",
-    "titre": "Overnight Rate",
-    "importance": "forte",
-    "consensus": "2.75%",
-    "precedent": "2.50%"
-  },
-  {
-    "quand": "2026-12-09 16:30",
-    "devise": "CAD",
-    "titre": "BOC Press Conference",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 20:00",
-    "devise": "USD",
-    "titre": "Federal Funds Rate",
-    "importance": "forte",
-    "consensus": "4.25%",
-    "precedent": "4.00%"
-  },
-  {
-    "quand": "2026-12-09 20:00",
-    "devise": "USD",
-    "titre": "FOMC Economic Projections",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 20:00",
-    "devise": "USD",
-    "titre": "FOMC Statement",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-09 20:30",
-    "devise": "USD",
-    "titre": "FOMC Press Conference",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-10 09:30",
-    "devise": "CHF",
-    "titre": "SNB Monetary Policy Assessment",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-10 09:30",
-    "devise": "CHF",
-    "titre": "SNB Policy Rate",
-    "importance": "forte",
-    "consensus": "0.00%",
-    "precedent": "0.00%"
-  },
-  {
-    "quand": "2026-12-10 10:00",
-    "devise": "CHF",
-    "titre": "SNB Press Conference",
-    "importance": "forte",
-    "consensus": "",
-    "precedent": ""
-  },
-  {
-    "quand": "2026-12-10 14:30",
-    "devise": "USD",
-    "titre": "Core CPI m/m",
+    "titre": "Core PPI m/m",
     "importance": "forte",
     "consensus": "0.2%",
     "precedent": "0.3%"
   },
   {
-    "quand": "2026-12-10 14:30",
+    "quand": "2026-12-15 14:30",
     "devise": "USD",
-    "titre": "Core CPI y/y",
+    "titre": "PPI m/m",
     "importance": "forte",
-    "consensus": "2.9%",
-    "precedent": "2.6%"
+    "consensus": "-0.2%",
+    "precedent": "0.3%"
   },
   {
-    "quand": "2026-12-10 14:30",
-    "devise": "USD",
-    "titre": "CPI m/m",
-    "importance": "forte",
-    "consensus": "-0.1%",
-    "precedent": "0.4%"
-  },
-  {
-    "quand": "2026-12-10 14:30",
-    "devise": "USD",
-    "titre": "CPI y/y",
-    "importance": "forte",
-    "consensus": "3.7%",
-    "precedent": "3.7%"
-  },
-  {
-    "quand": "2026-12-11 08:00",
-    "devise": "GBP",
-    "titre": "GDP m/m",
-    "importance": "forte",
-    "consensus": "0.1%",
-    "precedent": "0.2%"
-  },
-  {
-    "quand": "2026-12-11 20:00",
-    "devise": "USD",
-    "titre": "FOMC Member Waller Speaks",
+    "quand": "2026-12-15 20:20",
+    "devise": "CAD",
+    "titre": "BOC Gov Macklem Speaks",
     "importance": "moyenne",
     "consensus": "",
     "precedent": ""
+  },
+  {
+    "quand": "2026-12-16 08:00",
+    "devise": "GBP",
+    "titre": "CPI y/y",
+    "importance": "forte",
+    "consensus": "3.7%",
+    "precedent": "3.6%"
+  },
+  {
+    "quand": "2026-12-16 09:15",
+    "devise": "EUR",
+    "titre": "French Flash Manufacturing PMI",
+    "importance": "moyenne",
+    "consensus": "48.0",
+    "precedent": "47.9"
+  },
+  {
+    "quand": "2026-12-16 09:15",
+    "devise": "EUR",
+    "titre": "French Flash Services PMI",
+    "importance": "moyenne",
+    "consensus": "48.1",
+    "precedent": "46.6"
+  },
+  {
+    "quand": "2026-12-16 09:30",
+    "devise": "EUR",
+    "titre": "German Flash Manufacturing PMI",
+    "importance": "moyenne",
+    "consensus": "54.8",
+    "precedent": "55.0"
+  },
+  {
+    "quand": "2026-12-16 09:30",
+    "devise": "EUR",
+    "titre": "German Flash Services PMI",
+    "importance": "moyenne",
+    "consensus": "54.7",
+    "precedent": "54.0"
+  },
+  {
+    "quand": "2026-12-16 10:30",
+    "devise": "GBP",
+    "titre": "Flash Manufacturing PMI",
+    "importance": "moyenne",
+    "consensus": "52.9",
+    "precedent": "52.7"
+  },
+  {
+    "quand": "2026-12-16 10:30",
+    "devise": "GBP",
+    "titre": "Flash Services PMI",
+    "importance": "moyenne",
+    "consensus": "53.0",
+    "precedent": "52.0"
+  },
+  {
+    "quand": "2026-12-16 14:30",
+    "devise": "USD",
+    "titre": "Core Retail Sales m/m",
+    "importance": "forte",
+    "consensus": "-0.1%",
+    "precedent": "0.6%"
+  },
+  {
+    "quand": "2026-12-16 14:30",
+    "devise": "USD",
+    "titre": "Retail Sales m/m",
+    "importance": "forte",
+    "consensus": "0.0%",
+    "precedent": "0.2%"
+  },
+  {
+    "quand": "2026-12-16 22:45",
+    "devise": "NZD",
+    "titre": "GDP q/q",
+    "importance": "forte",
+    "consensus": "0.5%",
+    "precedent": "0.2%"
+  },
+  {
+    "quand": "2026-12-17 01:30",
+    "devise": "AUD",
+    "titre": "Employment Change",
+    "importance": "forte",
+    "consensus": "20.5K",
+    "precedent": "-43.5K"
+  },
+  {
+    "quand": "2026-12-17 01:30",
+    "devise": "AUD",
+    "titre": "Unemployment Rate",
+    "importance": "forte",
+    "consensus": "4.9%",
+    "precedent": "4.9%"
+  },
+  {
+    "quand": "2026-12-17 12:15",
+    "devise": "EUR",
+    "titre": "EU Economic Summit",
+    "importance": "moyenne",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-17 13:00",
+    "devise": "GBP",
+    "titre": "Monetary Policy Summary",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-17 13:00",
+    "devise": "GBP",
+    "titre": "MPC Official Bank Rate Votes",
+    "importance": "forte",
+    "consensus": "6-0-3",
+    "precedent": "9-0-0"
+  },
+  {
+    "quand": "2026-12-17 13:00",
+    "devise": "GBP",
+    "titre": "Official Bank Rate",
+    "importance": "forte",
+    "consensus": "4.25%",
+    "precedent": "4.00%"
+  },
+  {
+    "quand": "2026-12-17 14:15",
+    "devise": "EUR",
+    "titre": "Main Refinancing Rate",
+    "importance": "forte",
+    "consensus": "2.90%",
+    "precedent": "2.65%"
+  },
+  {
+    "quand": "2026-12-17 14:15",
+    "devise": "EUR",
+    "titre": "Monetary Policy Statement",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-17 14:30",
+    "devise": "USD",
+    "titre": "Philly Fed Manufacturing Index",
+    "importance": "moyenne",
+    "consensus": "11.8",
+    "precedent": "6.3"
+  },
+  {
+    "quand": "2026-12-17 14:45",
+    "devise": "EUR",
+    "titre": "ECB Press Conference",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-18 04:30",
+    "devise": "JPY",
+    "titre": "BOJ Policy Rate",
+    "importance": "forte",
+    "consensus": "<1.50%",
+    "precedent": "<1.25%"
+  },
+  {
+    "quand": "2026-12-18 04:30",
+    "devise": "JPY",
+    "titre": "Monetary Policy Statement",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-18 07:30",
+    "devise": "JPY",
+    "titre": "BOJ Press Conference",
+    "importance": "forte",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-18 08:00",
+    "devise": "GBP",
+    "titre": "Retail Sales m/m",
+    "importance": "moyenne",
+    "consensus": "-0.2%",
+    "precedent": "0.7%"
+  },
+  {
+    "quand": "2026-12-18 12:15",
+    "devise": "EUR",
+    "titre": "EU Economic Summit",
+    "importance": "moyenne",
+    "consensus": "",
+    "precedent": ""
+  },
+  {
+    "quand": "2026-12-18 16:00",
+    "devise": "USD",
+    "titre": "Revised UoM Consumer Sentiment",
+    "importance": "moyenne",
+    "consensus": "55.8",
+    "precedent": "55.7"
+  },
+  {
+    "quand": "2026-12-18 16:00",
+    "devise": "USD",
+    "titre": "Revised UoM Inflation Expectations",
+    "importance": "moyenne",
+    "consensus": "",
+    "precedent": "3.5%"
   }
 ]

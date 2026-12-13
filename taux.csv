@@ -13,6 +13,8 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-04,RBA,2026-12-08,"statu quo à 4,85 %",99.6,,Newsquawk,releve
 2026-12-04,RBNZ,2026-12-09,"hausse 25 pb à 3,00 %",88,,Newsquawk,releve
 2026-12-05,Fed,2026-12-09,hausse 25 pb,94.6,,CME FedWatch via primerates.com,releve
+2026-12-05,Fed,2027-01-27,hausse 25 pb,68.0,,"CME FedWatch via ActionForex, 12/12",source
+2026-12-05,Fed,2027-01-27,statu quo,32.0,,"CME FedWatch via ActionForex, 12/12",source
 2026-12-07,BNS,2026-12-10,statu quo à 0 %,77,,investingLive 07/12,releve
 2026-12-07,BoC,2026-12-09,"hausse 25 pb à 2,75 %",93,61,investingLive 07/12 (pb : hausses d'ici juin 2027),releve
 2026-12-07,BoE,2026-12-17,hausse 25 pb,85,,Pound Sterling Live 07/12 (marchés monétaires),releve
@@ -59,3 +61,15 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-12,Fed,2027-01-27,hausse 25 pb,80.0,,"investingLive, 11/12",releve
 2026-12-12,Fed,2027-01-27,statu quo,20.0,,"investingLive, 11/12",releve
 2026-12-12,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve
+2026-12-13,BCE,2026-12-17,hausse 25 pb,95.0,,"investingLive, 27/11",releve
+2026-12-13,BNS,2027-03-18,hausse 25 pb,64.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
+2026-12-13,BNS,2027-03-18,statu quo,36.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
+2026-12-13,BoC,2027-01-27,hausse 25 pb,24.0,,"LSEG via Investment Executive, 09/12",releve
+2026-12-13,BoC,2027-01-27,statu quo,76.0,,"LSEG via Investment Executive, 09/12",releve
+2026-12-13,BoE,2026-12-17,hausse 25 pb,72.0,,"calcul : 18 pb ÷ 25 pb, d'après ActionForex, 11/12",releve
+2026-12-13,BoE,2026-12-17,statu quo,28.0,,"calcul : 18 pb ÷ 25 pb, d'après ActionForex, 11/12",releve
+2026-12-13,BoJ,2026-12-18,hausse 25 pb,80.0,,"XM via ActionForex, 11/12",releve
+2026-12-13,BoJ,2026-12-18,statu quo,20.0,,"XM via ActionForex, 11/12",releve
+2026-12-13,Fed,2027-01-27,hausse 25 pb,80.4,,"CME FedWatch via ActionForex, 12/12",releve
+2026-12-13,Fed,2027-01-27,statu quo,19.6,,"CME FedWatch via ActionForex, 12/12",releve
+2026-12-13,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve

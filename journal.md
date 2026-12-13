@@ -415,3 +415,15 @@
 - Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403) ; BCE sur un chiffre du 27/11.
 - Sources : aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 12 probabilités dans taux.csv, 86 points dans arguments.csv, copie dans releves/.
+
+## Dimanche 13/12/2026, 07:17 (Paris) : dimanche matin, passage léger
+
+- Fenêtre : 12/12 22:30 → 13/12 07:35. Marchés fermés. Aucun passage manqué.
+- Scripts : bce OK (fixing du 11/12, inchangé) ; moteurs OK (données du 11/12, identiques à samedi : CHF taux US 2 ans moyen, autres sans moteur dominant ; JPY : pétrole sur 20 j, r -0,55) ; calendrier OK pour cette semaine, semaine suivante toujours en 404.
+- Faits du week-end : aucun fait daté du 12/12 au soir ni du 13/12. Page d'accueil d'investingLive : derniers articles du 11/12 ; ActionForex : rien du 13/12 ; recherches « forex weekend news December 13 2026 » et « Iran Israel Hormuz oil news December 13 2026 » : rien de daté de décembre. Seul complément : rapport hebdomadaire d'[ActionForex](https://www.actionforex.com/action-insight/market-overview/weekly-report/663928-fed-tightening-path-firms-up-ai-skepticism-deepens-dollar-extends-rally/) (12/12 08:16 GMT) : Fed 27/01 hausse 80,4 % contre 68,0 % une semaine plus tôt (CME FedWatch), indice dollar +0,52 % sur la semaine à 105,49 ; aucun fait nouveau, seulement la mise à jour du chiffre Fed.
+- Décisions : aucun changement (un week-end sans fait nouveau ne change rien). Fond et court terme inchangés. Tableau : CAD « ! » (inflation lundi 14:30, dans les 48 h).
+- Avocat du diable : pas de nouvelle objection ; celles du 12/12 07:17 restent valables.
+- Taux : Fed 80,4 % (CME via ActionForex, 12/12, 1 semaine 68,0 %) ; autres reconduits avec leur date.
+- Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403) ; BCE sur un chiffre du 27/11.
+- Sources : investinglive ✅, actionforex ✅ ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py) : tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 14 probabilités dans taux.csv, 86 points dans arguments.csv, copie dans releves/.
