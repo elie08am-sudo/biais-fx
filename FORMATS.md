@@ -132,7 +132,8 @@ Les blocs absents ne sont pas publiés (par exemple `agenda` le soir, `positionn
           "poids": "moyen",
           "source": "ONS",
           "lien": "https://…",
-          "date": "2026-11-18"
+          "date": "2026-11-18",
+          "canal": "anticipations BoE pour 2027"
         }
       ],
       "baissiers": [
@@ -147,7 +148,8 @@ Les blocs absents ne sont pas publiés (par exemple `agenda` le soir, `positionn
           "poids": "fort",
           "source": "BoE, Rapport sur la politique monétaire ; rateprobability.com",
           "lien": "https://…",
-          "date": "2026-12-09"
+          "date": "2026-12-09",
+          "canal": "anticipations BoE pour 2027"
         }
       ],
       "neutres": [
@@ -188,7 +190,8 @@ Les blocs absents ne sont pas publiés (par exemple `agenda` le soir, `positionn
             "issue": "4,25 % (hausse)",
             "actuel": 85.0
           }
-        ]
+        ],
+        "date_cotation": "2026-12-10"
       },
       "agenda": [
         {
@@ -310,19 +313,22 @@ Le script les fabrique tous dans le même style : fond blanc, niveaux de gris, t
 
 ## Le salon d'une devise : un dossier qui justifie le biais point par point
 
-**Chaque passage publie un nouveau message** (les anciens restent : l'historique se lit en remontant) : une ligne de titre (pastille, biais, heure) et **une série de diapos**. Le salon d'une devise sert de dossier de référence : il doit permettre de justifier le biais devant un tiers, point par point, sans autre document. Tu remplis les champs du bloc `devises.<DEV>` ; le script fabrique les diapos dans cet ordre :
+**Chaque passage publie un nouveau message** (les anciens restent : l'historique se lit en remontant) : une ligne de titre et **une page A4** (le « daily » de la devise), que le script remplit dans cet ordre, en réduisant la police si nécessaire pour tout faire tenir sur une page :
 
-1. **Synthèse** : biais et date de mise en place, `resume`, `fond`, `reaction`, `changement`, `nouveau` ; puis **Décision** : le calcul (fond ± un cran selon le solde des poids), `maintien`, `pas_plus_haut`, `pas_plus_bas` ; puis le tableau des facteurs retenus (sens, facteur, thème, poids, échéance).
-2. **Ce qui fait bouger la devise actuellement** : chaque `driver`, avec sa **preuve** chiffrée (corrélation de `moteurs` ou de `valeur.py`, mouvement du cours face à celui du moteur, réaction à un événement) et **pourquoi il domine maintenant**.
-3. **Facteurs haussiers**, puis 4. **Facteurs baissiers** : une carte par point, avec son poids, son thème (déduit du `type`) et son échéance, puis : Fait · Mécanisme · Déjà dans les prix · Reste à jouer · Source.
-5. **Politique monétaire** : `taux_ligne` et le graphique des probabilités (actuel, veille, semaine, mois ; actuel seul tant que l'historique est vide).
-6. **Valorisation** : construite par le script à partir de `scripts/valeur.py` (tableau, historique de l'indicateur, graphique cours contre juste valeur). Rien à remplir. Le salon USD reçoit l'écart du dollar face à chaque devise.
-7. **Calendrier** : `agenda` de la devise.
+1. **En-tête** : biais (étiquette), date de mise en place, fond.
+2. **Synthèse et décision** : `resume`, `fond`, `reaction`, `changement`, `nouveau`, le calcul, `maintien`, `pas_plus_haut`, `pas_plus_bas`.
+3. **Moteurs actuels** : tableau des `drivers` (moteur, lien, preuve chiffrée, pourquoi il domine).
+4. **Facteurs** : un tableau, une ligne par point haussier ou baissier (sens, facteur et fait, mécanisme, déjà pricé → reste à jouer, poids, échéance, source).
+5. **Anticipations de taux · valorisation** : `taux_ligne`, le graphique des probabilités et le graphique cours contre juste valeur côte à côte, puis la ligne de données de `valeur.py` (cours, juste valeur, écart, z, R², lecture, taux de fermeture historique, mouvement moyen à 10 jours). Pour USD : l'écart du dollar face à chaque devise.
+6. **Calendrier** : `agenda` de la devise.
+
+Les pages des 8 devises sont aussi réunies en un PDF joint au message de `#tableau` (« daily complet »).
 
 **Règles** (le script refuse la publication, code 3, si l'une manque) :
 - `drivers` : 1 à 3, avec `nom`, `force` (fort, moyen, faible), `preuve`, `pourquoi`, `source` (« calcul du bot (moteurs) » est une source valable pour un chiffre de script) ;
 - **un point = un fait, pas une opinion.** « Investec voit des hausses », « selon MUFG » : refusé. Quand un analyste avance un fait, va chercher ce fait à sa source, vérifie-le, et écris-le avec cette source. Si l'analyste n'avance aucun fait nouveau, son avis ne devient pas un point ;
 - un seul fait par point ; `titre` court ; `fait` chiffré, avec le consensus quand il y en a un ;
+- `canal` : par quoi le fait agit sur la devise, en quelques mots constants (« anticipations BoJ », « écart de taux avec la Fed », « intervention », « appétit pour le risque », « termes de l'échange »). **Le script plafonne à 3 points le total d'un même canal dans un même sens** : trois données qui renforcent la même hausse de la BoJ comptent comme un fait fort, pas comme trois ;
 - `type` : `banque_centrale`, `donnee`, `prix_marche`, `positionnement`, `politique`, `matieres_premieres`, `risque`, `flux` ou `valorisation` (jamais « fort ») ; `avis` seulement dans « neutres » ;
 - `mecanisme` toujours ; `deja_price` et `reste` obligatoires pour un point fort ou moyen ;
 - `quand` (AAAA-MM-JJ) : le jour où le fait agit ; **un point fort ou moyen agit entre 7 jours avant et 14 jours après aujourd'hui** ;
@@ -336,6 +342,8 @@ Le script les fabrique tous dans le même style : fond blanc, niveaux de gris, t
 `verification` : seulement si un fait important n'a pas pu être confirmé à la source. Écris précisément quoi et comment il a été vérifié à la place : « site de la BoE inaccessible au bot : décision vérifiée par Reuters et la BBC ». Jamais une formule vague.
 
 `objections` et `neutres` : facultatifs et non publiés. Ils restent utiles pour ton raisonnement (avocat du diable) et sont enregistrés dans `arguments.csv`.
+
+`taux.date_cotation` (AAAA-MM-JJ, obligatoire) : le jour où la probabilité a été cotée, d'après la source (pas le jour du passage). Une valeur recopiée d'un article de vendredi garde la date de vendredi : le graphique l'affiche « coté le 11/12 » et ne la compare jamais à elle-même.
 
 `taux` : la prochaine réunion de **sa** banque centrale, une entrée par issue rangée du taux le plus bas au plus haut, comme FedWatch. Écris les issues et `reunion_iso` **exactement de la même façon d'un passage à l'autre** : c'est ce qui permet au script de retrouver les valeurs passées. Tu donnes `actuel`. Donne `1j`, `1s`, `1m` et `dates_iso` quand la source les affiche (FedWatch) ; sinon le script les complète avec `taux.csv` et marque « presse ≈ » ce qui vient d'un article. Le même graphique est repris dans `#taux`.
 

@@ -551,10 +551,22 @@ def bloc_driver(n, d):
     return "\n".join(lignes)
 
 
+def total_plafonne(points):
+    """Somme des poids, plafonnée à 3 par canal : plusieurs faits qui agissent par le même canal
+    (par exemple trois données qui renforcent la même hausse de la BoJ) ne comptent pas plus
+    qu'un fait fort. Évite de compter trois fois la même idée."""
+    par_canal = {}
+    for p in points or []:
+        canal = cle_texte(p.get("canal")) or cle_texte(p.get("titre")) or cle_texte(p.get("point"))
+        par_canal[canal] = par_canal.get(canal, 0) + POIDS.get(txt(p.get("poids")).lower(), 0)
+    return sum(min(3, v) for v in par_canal.values())
+
+
 def solde_points(bloc):
-    """Barème (convention personnelle) : fort 3, moyen 2, faible 1 ; solde = hausse - baisse."""
-    h = sum(POIDS.get(txt(p.get("poids")).lower(), 0) for p in bloc.get("haussiers") or [])
-    b = sum(POIDS.get(txt(p.get("poids")).lower(), 0) for p in bloc.get("baissiers") or [])
+    """Barème (convention personnelle) : fort 3, moyen 2, faible 1, plafond 3 par canal ;
+    solde = hausse - baisse."""
+    h = total_plafonne(bloc.get("haussiers"))
+    b = total_plafonne(bloc.get("baissiers"))
     solde = h - b
     penche = 1 if solde >= SEUIL_SOLDE else (-1 if solde <= -SEUIL_SOLDE else 0)
     return h, b, penche
@@ -628,7 +640,7 @@ def composer_devise(dev, bloc, horo, statut):
     except (TypeError, ValueError):
         fond_txt = "?"
     pq = [f"⚖️ **Pourquoi « {niveau} »**",
-          f"• **Calcul :** fond {fond_txt} · points hausse {ph} contre baisse {pb_} (fort 3, moyen 2, faible 1) "
+          f"• **Calcul :** fond {fond_txt} · points hausse {ph} contre baisse {pb_} (fort 3, moyen 2, faible 1, plafond 3 par canal) "
           f"→ court terme {sens} → **{niveau}**"]
     if txt(bloc.get("maintien")):
         pq.append(f"• **Maintenu malgré le calcul :** {txt(bloc.get('maintien'))}")
@@ -702,7 +714,7 @@ def verifier_devise(dev, bloc):
                 if not (txt(p.get("titre")) or txt(p.get("point"))):
                     requis.append("titre")
             else:
-                requis = ["titre", "fait", "mecanisme", "source", "date", "type", "poids", "quand"]
+                requis = ["titre", "fait", "mecanisme", "canal", "source", "date", "type", "poids", "quand"]
                 if txt(p.get("poids")).lower() in ("fort", "moyen"):
                     requis += ["deja_price", "reste"]
             manque = [k for k in requis if not txt(p.get(k))]
@@ -760,7 +772,7 @@ def verifier_devise(dev, bloc):
 # ---------------------------------------------------------------- enregistrement des données
 
 COLONNES_TAUX = ["date_releve", "banque", "reunion", "issue", "probabilite", "pb_6_mois", "source", "nature"]
-COLONNES_ARGS = ["horodatage", "devise", "niveau", "categorie", "type", "quand", "poids", "point",
+COLONNES_ARGS = ["horodatage", "devise", "niveau", "categorie", "type", "canal", "quand", "poids", "point",
                  "fait", "mecanisme", "deja_price", "reste", "pourquoi", "source", "lien", "date_source"]
 TOLERANCES = {"1j": (1, 1, 4), "1s": (7, 5, 9), "1m": (30, 25, 35)}  # cible, min, max (jours)
 PRIORITE_NATURE = {"source": 0, "releve": 1, "presse": 2}
@@ -792,10 +804,25 @@ def reunion_de(info):
     return txt(info.get("reunion_iso")) or txt(info.get("reunion"))
 
 
+def date_cotation(info, aujourd_hui):
+    """Date à laquelle la probabilité « actuelle » a été cotée (pas la date du passage)."""
+    d = txt(info.get("date_cotation"))[:10]
+    try:
+        d = dt.date.fromisoformat(d)
+        return d if d <= aujourd_hui else aujourd_hui
+    except ValueError:
+        return aujourd_hui
+
+
 def completer_taux(info, historique, aujourd_hui):
-    """Remplit 1 j, 1 sem. et 1 mois manquants avec le relevé le plus proche de taux.csv."""
+    """Remplit 1 j, 1 sem. et 1 mois manquants avec le relevé le plus proche de taux.csv.
+    Les écarts se comptent depuis la date de cotation de la valeur actuelle : une valeur
+    recopiée d'un article de vendredi n'est jamais comparée à elle-même."""
     issues = info.get("issues") or []
     dates, natures = info.setdefault("dates", {}), info.setdefault("natures", {})
+    reference = date_cotation(info, aujourd_hui)
+    if reference != aujourd_hui:
+        dates.setdefault("actuel", reference.strftime("%d/%m"))
     banque = cle_texte(info.get("banque"))
     reunions = {cle_texte(info.get("reunion_iso")), cle_texte(info.get("reunion"))} - {""}
     for periode, (cible, mini, maxi) in TOLERANCES.items():
@@ -810,7 +837,7 @@ def completer_taux(info, historique, aujourd_hui):
                 v = float(txt(l.get("probabilite")).replace(",", "."))
             except ValueError:
                 continue
-            ecart = (aujourd_hui - d).days
+            ecart = (reference - d).days
             if not mini <= ecart <= maxi:
                 continue
             rang = (abs(ecart - cible), PRIORITE_NATURE.get(txt(l.get("nature")) or "releve", 3))
@@ -859,7 +886,7 @@ def enregistrer(pub, etat):
                     if v is None:
                         continue
                     if periode == "actuel":
-                        d, nature = jour, "releve"
+                        d, nature = date_cotation(info, now.date()).isoformat(), "releve"
                     elif dates_iso.get(periode) and date_valide(dates_iso[periode]):
                         d, nature = txt(dates_iso[periode])[:10], "source"
                     else:
@@ -879,6 +906,7 @@ def enregistrer(pub, etat):
                 for p in bloc.get(cle) or []:
                     lignes.append({"horodatage": horo, "devise": dev, "niveau": txt(bloc.get("niveau")),
                                    "categorie": cat, "type": txt(p.get("type")), "quand": txt(p.get("quand")),
+                                   "canal": txt(p.get("canal")),
                                    "poids": txt(p.get("poids")), "point": txt(p.get("titre")) or txt(p.get("point")),
                                    "fait": txt(p.get("fait")), "mecanisme": txt(p.get("mecanisme")),
                                    "deja_price": txt(p.get("deja_price")), "reste": txt(p.get("reste")),
@@ -919,6 +947,10 @@ def enregistrer(pub, etat):
     etat["dernier_enregistrement"] = horo
     noter(f"enregistré : {n_taux} probabilité(s) dans taux.csv, {n_args} point(s) dans arguments.csv, "
           f"copie complète dans releves/")
+
+
+BANQUE_DEVISE = {"fed": "USD", "bce": "EUR", "ecb": "EUR", "boe": "GBP", "boj": "JPY", "bns": "CHF", "snb": "CHF",
+                 "boc": "CAD", "rba": "AUD", "rbnz": "NZD"}
 
 
 def charger_diapos():
@@ -1091,6 +1123,22 @@ def main():
     def pngs(prefixe, liste):
         return [(f"{prefixe}_{i}.png", x) for i, x in enumerate(liste, 1) if x][:10]
 
+    # Pré-calcul : la page A4 de chaque devise (publiée dans son salon et réunie en PDF dans #tableau).
+    pages, images_taux = {}, []
+    for dev in DEVISES:
+        bloc = (pub.get("devises") or {}).get(dev)
+        if not bloc:
+            continue
+        info = None
+        if bloc.get("taux"):
+            info = dict(bloc["taux"], issues=normaliser_issues(bloc["taux"]))
+            png = D.graphe_taux(info) if D else None
+            if png:
+                images_taux.append((f"taux_{dev}.png", png))
+        if D and est_structure(bloc):
+            pages[dev] = D.page_devise(dev, bloc, horo, statut, NIVEAUX, solde_points(bloc), valeur=valeurs.get(dev),
+                                       valeurs_toutes=valeurs if dev == "USD" else None, info_taux=info)
+
     # 2. Tableau
     tab = pub.get("tableau")
     if tab and voulu("TABLEAU"):
@@ -1108,8 +1156,14 @@ def main():
                 imgs.append(D.graphe_barres_h(f"Résultat de la semaine {perf.get('semaine', '')} · variation face aux "
                                               f"7 autres devises", [l["devise"] for l in ls],
                                               [l["variation"] for l in ls], " %"))
-            texte = f"📋 **Biais FX** · mis à jour {horo}"
-            publier_permanent(etat, "TABLEAU", texte, tab.get("mention", True), pngs("tableau", imgs), erreurs, morts)
+            fichiers = pngs("tableau", imgs)
+            toutes = [p for dev in DEVISES for p in pages.get(dev, [])]
+            if toutes:
+                doc = D.pdf(toutes)
+                if doc and len(doc) < 9_500_000:
+                    fichiers.append((f"daily_FX_{maintenant_paris().strftime('%Y-%m-%d_%Hh%M')}.pdf", doc))
+            texte = f"📋 **Biais FX** · mis à jour {horo}" + (" · daily complet en PDF" if toutes else "")
+            publier_permanent(etat, "TABLEAU", texte, tab.get("mention", True), fichiers, erreurs, morts)
         else:
             fichiers, secours = image("biais.png", graphe_biais(tab.get("biais", {}), horo))
             texte = f"```\n{tab.get('texte', '').strip()}\n```" + secours
@@ -1125,30 +1179,19 @@ def main():
         else:
             publier_permanent(etat, "GLOBAL", g.get("texte", "").strip(), g.get("mention", False), [], erreurs, morts)
 
-    # 3. Salons des devises
-    images_taux = []
+    # 3. Salons des devises : la page A4 du jour
     for dev in DEVISES:
         bloc = (pub.get("devises") or {}).get(dev)
-        if not bloc:
+        if not bloc or not voulu(dev):
             continue
         taux = bloc.get("taux")
-        png_taux = None
-        if taux:
-            normaliser = normaliser_issues(taux)
-            info = dict(taux, issues=normaliser)
-            png_taux = D.graphe_taux(info) if D else None
-            if png_taux:
-                images_taux.append((f"taux_{dev}.png", png_taux))
-        if not voulu(dev):
-            continue
-        if D and est_structure(bloc):
-            imgs = D.diapos_devise(dev, bloc, horo, statut, NIVEAUX, solde_points(bloc), valeur=valeurs.get(dev),
-                                   valeurs_toutes=valeurs if dev == "USD" else None, image_taux=png_taux)
+        if dev in pages:
             niveau = txt(bloc.get("niveau"))
-            entete = f"{PASTILLES.get(SCORE_PAR_NOM.get(niveau.lower(), 0), '⚪')} **{dev} · {niveau}** · mis à jour {horo}"
+            entete = f"{PASTILLES.get(SCORE_PAR_NOM.get(niveau.lower(), 0), '⚪')} **{dev} · {niveau}** · daily du {horo}"
             if txt(bloc.get("changement")):
                 entete += f"\n**Changement :** {txt(bloc.get('changement'))}"
-            publier_permanent(etat, dev, entete, bloc.get("mention", False), pngs(dev.lower(), imgs), erreurs, morts)
+            publier_permanent(etat, dev, entete, bloc.get("mention", False),
+                              pngs(f"{dev}_daily", D.en_png(pages[dev])), erreurs, morts)
             continue
         # Secours texte
         fichiers_taux, secours = [], ""
@@ -1170,9 +1213,23 @@ def main():
     if t and voulu("TAUX"):
         if D:
             if t.get("lignes"):
+                # Variation depuis la cotation précédente, calculée à partir des blocs des devises.
+                for l in t["lignes"]:
+                    if txt(l.get("variation_1j")) not in ("", "—", "-", "n.d."):
+                        continue
+                    dev = BANQUE_DEVISE.get(cle_texte(l.get("banque")))
+                    info = ((pub.get("devises") or {}).get(dev) or {}).get("taux") or {}
+                    issues = [i for i in info.get("issues") or [] if i.get("actuel") is not None]
+                    if issues:
+                        top = max(issues, key=lambda i: i["actuel"])
+                        if top.get("1j") is not None:
+                            l["variation_1j"] = (f"{top['actuel'] - top['1j']:+.0f} pts".replace("+0 pts", "0 pt")
+                                                 + f" (depuis {info.get('dates', {}).get('1j', '?')})")
+                        else:
+                            l["variation_1j"] = "pas de cotation antérieure"
                 imgs = D.diapo_table_simple(
                     "Banques centrales · anticipations de taux", f"Mis à jour {horo}",
-                    ["Banque", "Réunion", "Issue la plus probable", "Probabilité", "Sur 1 jour", "Pricé 6 mois", "Source"],
+                    ["Banque", "Réunion", "Issue la plus probable", "Probabilité", "Variation", "Pricé 6 mois", "Source"],
                     [[l.get("banque", ""), l.get("reunion", ""), l.get("issue", ""), l.get("probabilite", ""),
                       l.get("variation_1j", ""), l.get("price_6m", ""), l.get("source", "")] for l in t["lignes"]],
                     [1, 1.3, 2.6, 1.3, 1.2, 1.4, 2.4])

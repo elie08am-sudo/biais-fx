@@ -142,7 +142,9 @@ def lire_csv_serie(texte, col_date, col_valeur, filtre=None):
             raise RuntimeError(f"colonne « {col_valeur} » introuvable")
     idx_v = entete.index(col_valeur) if entete else col_valeur
     idx_d = (entete.index(col_date) if isinstance(col_date, str) else col_date) if entete else col_date
-    idx_f = {entete.index(k): v for k, v in (filtre or {}).items() if entete and k in entete}
+    if filtre and (not entete or any(k not in entete for k in filtre)):
+        raise RuntimeError(f"colonne de filtre {list(filtre)} introuvable : série ambiguë, refusée")
+    idx_f = {entete.index(k): v for k, v in (filtre or {}).items()}
     serie = {}
     for l in lignes[debut:]:
         if len(l) <= max(idx_v, idx_d):
@@ -247,6 +249,15 @@ def serie_taux(conf, debut):
     serie = {d: v for d, v in serie.items() if d >= debut}
     if not serie:
         raise RuntimeError("aucune donnée récente")
+    # Contrôles : niveau plausible, pas de saut quotidien absurde (signe d'une série mélangée).
+    if any(not -2 <= v <= 25 for v in serie.values()):
+        raise RuntimeError("valeurs hors de la plage plausible d'un rendement (-2 % à 25 %)")
+    jours = sorted(serie)
+    sauts = sum(1 for a, b in zip(jours, jours[1:]) if abs(serie[b] - serie[a]) > 0.6)
+    if sauts > 3:
+        raise RuntimeError(f"{sauts} sauts de plus de 60 pb en un jour : série probablement mélangée")
+    if (dt.date.today() - jours[-1]).days > 10:
+        raise RuntimeError(f"dernière valeur trop ancienne ({jours[-1].isoformat()})")
     return serie
 
 
@@ -365,6 +376,7 @@ def analyser(dev, paire, d_ok, prix, facteurs, noms):
     # Historique de l'indicateur : épisodes où |z| franchit le seuil.
     zs = {tt: rr / ee for tt, _, ee, rr, _ in temps_reel}
     episodes = reduits = bon_sens = 0
+    gains = []
     for tt, aa, ee, rr, _ in temps_reel:
         zt, zp = rr / ee, zs.get(tt - 1)
         if abs(zt) < SEUIL_Z or zp is None or abs(zp) >= SEUIL_Z or tt + HORIZON >= len(d_ok):
@@ -374,7 +386,9 @@ def analyser(dev, paire, d_ok, prix, facteurs, noms):
             continue
         episodes += 1
         reduits += abs(fut) <= abs(zt) / 2
-        bon_sens += (y[tt + HORIZON] - y[tt]) * (-1 if zt > 0 else 1) > 0
+        mouvement = (y[tt + HORIZON] - y[tt]) * (-1 if zt > 0 else 1)
+        bon_sens += mouvement > 0
+        gains.append(mouvement * 100)
     inverse = paire.startswith("USD/")
 
     def conv(lv):
@@ -389,14 +403,25 @@ def analyser(dev, paire, d_ok, prix, facteurs, noms):
     i20 = max(0, t - 20)
     sp = facteurs[0]
     var2 = [(sp[i] - sp[i - 2], y[i] - y[i - 2]) for i in range(max(2, t - 59), t + 1)]
-    fiable = r2 >= R2_MIN
-    lecture = ("plus cher que ses moteurs" if z >= SEUIL_Z else
-               "moins cher que ses moteurs" if z <= -SEUIL_Z else "proche de ses moteurs")
+    fiable = r2 >= R2_MIN and abs(z) <= 4
+    alerte = "écart extrême : vérifier les données" if abs(z) > 4 else ""
+    # Convention de la paire : positif = cours au-dessus de sa juste valeur.
+    z_paire = -z if inverse else z
+    ecart_paire = (math.exp(-resid) - 1) * 100 if inverse else (math.exp(resid) - 1) * 100
+    base, cotee = paire.split("/")
+    if z_paire >= SEUIL_Z:
+        lecture = f"{paire} au-dessus de sa juste valeur"
+    elif z_paire <= -SEUIL_Z:
+        lecture = f"{paire} sous sa juste valeur"
+    else:
+        lecture = "dans la zone normale"
     return {
         "devise": dev, "paire": paire, "date": d_ok[t].isoformat(), "statut": "ok",
         "cours": round(conv(y[t]), 4), "juste_valeur": round(conv(ajuste), 4),
         "ecart_pct": round(resid * 100, 2), "z": round(z, 2), "r2": round(r2, 2), "fiable": fiable,
-        "lecture": lecture if fiable else "modèle peu fiable",
+        "ecart_paire_pct": round(ecart_paire, 2), "z_paire": round(z_paire, 2),
+        "ecart_points": round(conv(y[t]) - conv(ajuste), 4), "alerte": alerte,
+        "lecture": lecture if fiable else ("modèle peu fiable" + (f" ({alerte})" if alerte else "")),
         "spread_pb": round(sp[t] * 100), "var_spread_20j_pb": round((sp[t] - sp[i20]) * 100),
         "var_cours_20j_pct": round((math.exp(y[t] - y[i20]) - 1) * 100, 2),
         "corr_ecart_taux_20j": corr([a for a, _ in var2[-20:]], [b for _, b in var2[-20:]]),
@@ -405,6 +430,7 @@ def analyser(dev, paire, d_ok, prix, facteurs, noms):
         "historique": {"jours_testes": len(temps_reel), "episodes": episodes,
                        "ecart_reduit_de_moitie_pct": round(100 * reduits / episodes) if episodes else None,
                        "cours_vers_juste_valeur_pct": round(100 * bon_sens / episodes) if episodes else None,
+                       "mouvement_moyen_pct": round(sum(gains) / len(gains), 2) if gains else None,
                        "horizon_jours": HORIZON},
         "serie": serie,
     }
