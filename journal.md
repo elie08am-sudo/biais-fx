@@ -477,3 +477,16 @@
 - Devises en vérification incomplète : GBP (pricing BoE du 11/12), CHF (snb.ch non lu), NZD (RBNZ 403), EUR (pas de probabilité BCE récente).
 - Sources : investinglive.com/news ✅, actionforex ✅, flux RSS Fed/BCE/BoE/BoJ/BoC/RBA ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau, 8 salons (CAD avec mention), #taux silencieux ; pas d'agenda (soir) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 97 points dans arguments.csv, copie dans releves/. Changement : CAD Faiblement baissier → Baissier (même camp, pas d'alerte).
+
+## Lundi 14/12/2026, 22:17 (Paris) : lundi soir, faits de la journée (passage léger après le manuel de 21:12)
+
+- Fenêtre : 14/12 21:12 → 22:30 (le passage manuel avait déjà couvert la journée ; `derniere_verification` n'avait pas été mise à jour par ce passage, corrigé ici). Marchés ouverts.
+- Scripts : bce OK (fixing 14/12, inchangé depuis 21:12) ; calendrier OK (semaine suivante toujours 404). Moteurs et valeur.py : résultats du matin gardés.
+- Faits nouveaux : aucun fait officiel. RBC prévoit encore 50 pb de hausses de la BoC en 2027 ([investingLive](https://investinglive.com/news/rbc-sees-canada-s-economy-improving-in-2027-forecasts-another-50-bps-from-the-boc/), 14/12) : opinion, en neutres CAD. NZD/USD au plus bas depuis mars 2009 ([investingLive](https://investinglive.com/technical-analysis/nzdusd-trades-at-its-lowest-level-since-march-2009-as-sellers-retest-last-week-s-low/)) : prix seul, dans le sens du biais, en neutres NZD. Agenda Asie : données chinoises de novembre 15/12 03:00 (Paris).
+- Mon avis d'abord (lecons.md relu) : aucun changement. Meilleur argument contraire CAD (RBC plus ferme que le marché) : opinion sans fait nouveau, après une inflation sous les attentes ; ne change pas le poids. USD : maintien (règle de stabilité) jusqu'au PPI (15/12) et aux ventes (16/12).
+- Taux : aucune cotation nouvelle trouvée. BCE : recherche (Reuters via Euronext 09/12, ING) sans chiffre de marché daté : « pas de cotation récente » conservé. Autres reconduits avec leur date_cotation.
+- Analystes : pas de collecte.
+- Devises en vérification incomplète : GBP (pricing BoE du 11/12), CHF (snb.ch non lu), NZD (RBNZ 403), EUR (pas de probabilité BCE récente).
+- Sources : investinglive.com/news ✅, live.euronext.com (Reuters) ✅, think.ing.com (article de 2025, non retenu) ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 99 points dans arguments.csv, copie dans releves/.
+- Correction : `etat.json` n'avait pas reçu les décisions du passage manuel de 21:12 (CAD restait Faiblement baissier). Corrigé : CAD Baissier depuis le 14/12 (comme `historique.csv` et le message publié), probabilité Fed 84 % (14/12), court terme USD et CAD.
