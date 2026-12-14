@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-13T07:35+01:00",
+  "derniere_verification": "2026-12-14T07:45+01:00",
   "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
@@ -15,7 +15,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "Fed ferme (janvier 80 %) contre hausses déjà pricées et reflux du refuge ; PPI 15/12 et ventes 16/12.",
-        "le": "2026-12-12 07:45"
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -36,7 +36,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "Fonds vendeurs extrêmes (centile 1) et BCE de mars ouverte contre industrie allemande et Fed ferme.",
-        "le": "2026-12-12 07:45"
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -57,7 +57,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "PIB nul et BoE du 17/12 de 83 à 72 % contre fonds allégés (centile 6) et anticipations d'inflation en hausse.",
-        "le": "2026-12-12 07:45"
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "pari sur la BoE",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "Katayama, prix de gros, BoJ ≈80 % le 18/12, pétrole en chute contre Fed ferme.",
-        "le": "2026-12-12 07:45"
+        "resume": "Tankan record (+27 contre +26), BoJ ≈80 % le 18/12, Katayama, pétrole bas contre Fed ferme.",
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -99,7 +99,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "BNS sans hâte contre franc sous sa juste valeur ; refuge en reflux.",
-        "le": "2026-12-12 07:45"
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Pricing BoC en recul et pétrole bas contre emploi solide et fonds déjà vendeurs ; inflation du 14/12 décisive.",
-        "le": "2026-12-12 07:45"
+        "resume": "Pricing BoC en recul et pétrole bas contre emploi solide ; inflation du 14/12 14:30 décisive.",
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed (thème propre)",
@@ -141,7 +141,7 @@
       "court_terme": {
         "penche": "baisse",
         "resume": "Fed ferme, RBA en pause avec baisse pricée, entreprises au plus bas ; emploi du 17/12.",
-        "le": "2026-12-12 07:45"
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "RBNZ « pas une promesse » et Fed ; PIB du 16/12 à venir.",
-        "le": "2026-12-12 07:45"
+        "resume": "RBNZ « pas une promesse », Fed, services en ralentissement (PSI 51,0) ; PIB du 16/12.",
+        "le": "2026-12-14 07:17"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -284,44 +284,44 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1581556214477754460"
+      "1581920510898479126"
     ],
     "USD": [
-      "1581556232844607639"
+      "1581920528112029757"
     ],
     "EUR": [
-      "1581556247314833499"
+      "1581920543391748108"
     ],
     "GBP": [
-      "1581556262686949519"
+      "1581920555836244069"
     ],
     "JPY": [
-      "1581556277895495740"
+      "1581920572042903553"
     ],
     "CHF": [
-      "1581556298925875222"
+      "1581920597682946064"
     ],
     "CAD": [
-      "1581556317812826112"
+      "1581920614904504340"
     ],
     "AUD": [
-      "1581556332950196234"
+      "1581920636241051658"
     ],
     "NZD": [
-      "1581556346816561214"
+      "1581920651361521735"
     ],
     "TAUX": [
-      "1581556355896971331"
+      "1581920661784494131"
     ],
     "AGENDA": [
-      "1580833385776156674"
+      "1581920668184879244"
     ],
     "POSITIONNEMENT": [
       "1581195862317596743"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-13 07:19",
+  "dernier_enregistrement": "2026-12-14 07:27",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
