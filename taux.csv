@@ -22,9 +22,9 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-07,Fed,2026-12-09,hausse 25 pb,94.9,79,CNBC citant CME FedWatch ; pb : investingLive (hausses d'ici juin 2027),releve
 2026-12-07,RBNZ,2026-12-09,"hausse 25 pb à 3,00 %",92,65,investingLive 07/12 ; pb : ING 07/12 (hausses d'ici juin 2027),releve
 2026-12-08,Fed,2026-12-09,hausse 25 pb,95,,"CoinDesk citant CME FedWatch, 08/12",releve
-2026-12-09,BoC,2027-01-27,hausse 25 pb,23,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
-2026-12-09,BoC,2027-01-27,statu quo,77,,"calcul : 5,7 pb ÷ 25 pb, d'après ActionForex (OIS), 09/12",releve
-2026-12-09,RBNZ,2027-02-10,hausse 25 pb,50,,"Business Recorder (marchés), 09/12",releve
+2026-12-09,BoC,2027-01-27,hausse 25 pb,24.0,,"LSEG via Investment Executive, 09/12",releve
+2026-12-09,BoC,2027-01-27,statu quo,76.0,,"LSEG via Investment Executive, 09/12",releve
+2026-12-09,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve
 2026-12-10,BCE,2026-12-17,hausse 25 pb,95.0,,"investingLive, 27/11",releve
 2026-12-10,BNS,2026-12-10,statu quo,82,,"investingLive (pricé avant la décision), 10/12",releve
 2026-12-10,BNS,2027-03-18,hausse 25 pb,64.0,,"calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS), 10/12",releve
@@ -82,6 +82,6 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-14,BoE,2026-12-17,statu quo,28.0,,"calcul : 18 pb ÷ 25 pb, d'après ActionForex, 11/12",releve
 2026-12-14,BoJ,2026-12-18,hausse 25 pb,80.0,,"XM via ActionForex, 11/12",releve
 2026-12-14,BoJ,2026-12-18,statu quo,20.0,,"XM via ActionForex, 11/12",releve
-2026-12-14,Fed,2027-01-27,hausse 25 pb,80.4,,"CME FedWatch via ActionForex, 12/12",releve
-2026-12-14,Fed,2027-01-27,statu quo,19.6,,"CME FedWatch via ActionForex, 12/12",releve
+2026-12-14,Fed,2027-01-27,hausse 25 pb,84.0,,"calcul : 21 pb ÷ 25 pb, d'après ActionForex, 14/12",releve
+2026-12-14,Fed,2027-01-27,statu quo,16.0,,"calcul : 21 pb ÷ 25 pb, d'après ActionForex, 14/12",releve
 2026-12-14,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve
