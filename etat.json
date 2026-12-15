@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-15T07:45+01:00",
+  "derniere_verification": "2026-12-15T22:45+01:00",
   "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "Janvier 84 % (21 pb), Musalem ferme, dollar +1,15 % en 5 jours ; maintien (stabilité) avant PPI 15/12 et ventes 16/12.",
-        "le": "2026-12-15 07:17"
+        "resume": "PPI sous-jacent +0,4 % (0,2 % attendu), Williams ferme, FedWatch janvier 85 % inchangé ; maintien (stabilité) avant les ventes du 16/12.",
+        "le": "2026-12-15 22:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -35,8 +35,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Hausse BCE du 17/12 entièrement pricée (47 pb d'ici juin 2027), fonds vendeurs extrêmes contre industrie allemande et Fed ferme.",
-        "le": "2026-12-15 07:17"
+        "resume": "ZEW 24,0 (31,2 attendu) contre production zone euro +0,2 % (-0,3 %) ; BCE 17/12 entièrement pricée ; fonds vendeurs extrêmes.",
+        "le": "2026-12-15 22:17"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BoE du 17/12 remontée à ≈80 % (72 % le 11/12) : risque asymétrique contre fonds allégés (centile 6) ; emploi 15/12, inflation 16/12.",
-        "le": "2026-12-15 07:17"
+        "resume": "Chômage 4,7 % (4,6 %), salaires en ralentissement ; BoE 18-19 pb (≈74 %) presque inchangée ; fonds allégés ; inflation 16/12.",
+        "le": "2026-12-15 22:17"
       },
       "moteur": {
         "nom": "pari sur la BoE",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Inflation de novembre 2,4 % (2,6 % attendu), tronquée 1,7 % (1,9 %) ; BoC fin 2027 de 33 à 27 pb ; Macklem 15/12.",
-        "le": "2026-12-15 07:17"
+        "resume": "Inflation sous les attentes (tronquée 1,7 %), BoC fin 2027 27 pb ; Macklem 15/12 sans message sur les taux.",
+        "le": "2026-12-15 22:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed (inflation)",
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Chine sous les attentes (production 4,6 % contre 5,0 %), Kospi -4,2 %, RBA avec baisses pricées, Fed ferme ; emploi du 17/12.",
-        "le": "2026-12-15 07:17"
+        "resume": "Chine sous les attentes, Wall Street en baisse (Dow -1,27 %), AUD plus faible du jour ; emploi du 17/12.",
+        "le": "2026-12-15 22:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -219,11 +219,11 @@
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 84,
-      "date": "2026-12-14",
-      "source": "calcul : 21 pb ÷ 25 pb, d'après ActionForex",
-      "precedente": 80.4,
-      "date_precedente": "2026-12-12"
+      "probabilite": 85.0,
+      "date": "2026-12-15",
+      "source": "CME FedWatch via ActionForex",
+      "precedente": 84,
+      "date_precedente": "2026-12-14"
     },
     "RBA": {
       "reunion": "2026-12-08",
@@ -251,11 +251,11 @@
     "BoE": {
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
-      "probabilite": 80,
+      "probabilite": 74,
       "date": "2026-12-15",
-      "source": "investingLive (« ~80% »)",
-      "precedente": 72,
-      "date_precedente": "2026-12-11"
+      "source": "calcul : 18,5 pb (« 18–19 bps ») ÷ 25 pb, d'après ActionForex (OIS)",
+      "precedente": 80,
+      "date_precedente": "2026-12-15"
     },
     "BNS": {
       "reunion": "2027-03-18",
@@ -284,34 +284,34 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1582281793988599900"
+      "1582508068145733733"
     ],
     "USD": [
-      "1582281800074395659"
+      "1582508075414458378"
     ],
     "EUR": [
-      "1582281805535518852"
+      "1582508080242102435"
     ],
     "GBP": [
-      "1582281810442719232"
+      "1582508085396766720"
     ],
     "JPY": [
-      "1582281815480074401"
+      "1582508091654541312"
     ],
     "CHF": [
-      "1582281820513509496"
+      "1582508097572962534"
     ],
     "CAD": [
-      "1582281825571573780"
+      "1582508102631039097"
     ],
     "AUD": [
-      "1582281831632609351"
+      "1582508108398329898"
     ],
     "NZD": [
-      "1582281836388679680"
+      "1582508117399445524"
     ],
     "TAUX": [
-      "1582281846572453949"
+      "1582508126144565419"
     ],
     "AGENDA": [
       "1582281853497380995"
@@ -321,7 +321,7 @@
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-15 07:22",
+  "dernier_enregistrement": "2026-12-15 22:22",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

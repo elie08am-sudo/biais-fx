@@ -513,3 +513,27 @@
 - Devises en vérification incomplète : GBP (page BoE non lue, pricing sans fournisseur cité), CHF (snb.ch non lu), NZD (RBNZ 403), EUR (pas de probabilité BCE chiffrée).
 - Sources : investinglive.com/news ✅, actionforex ✅, flux RSS ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py) : #tableau (mention), 8 salons silencieux, #taux silencieux, #agenda (mention : chômage UK, PPI US) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 105 points dans arguments.csv, copie dans releves/.
+
+## Mardi 15/12/2026, 22:17 (Paris) : mardi soir, faits de la journée (Europe, Amérique du Nord)
+
+- Fenêtre : 15/12 07:45 → 22:45. Marchés ouverts.
+- Scripts : bce OK (fixing 15/12 : USD +0,29 %, CAD +0,19 %, JPY +0,17 %, AUD -0,47 %, GBP -0,13 %, CHF -0,12 % face au panier) ; calendrier OK (semaine suivante toujours 404). Moteurs et valeur.py : résultats du matin gardés.
+- Faits retenus :
+  - États-Unis : prix à la production de novembre, sous-jacent +0,4 % sur un mois contre +0,2 % attendu, 4,9 % sur un an ; global -0,1 % (-0,2 %), 5,7 % sur un an ([ActionForex](https://www.actionforex.com/live-comments/664261-us-ppi-slows-to-5-7-as-energy-prices-fall-but-core-inflation-accelerates/), confirmé par [BLS](https://www.bls.gov/news.release/ppi.nr0.htm)). CME FedWatch janvier 85,0 % avant et après (82,7 % plus tôt), OIS 21 pb ; indice dollar ≈106,03 en léger recul ; 2 ans 4,742 % ([ActionForex](https://www.actionforex.com/action-insight/market-overview/664264-dollar-shrugs-off-hot-core-ppi-sterling-looks-to-cpi-as-boe-decision-remains-open/)). Williams : « some further tightening » probable en 2027, inflation à 2 % en 2029 ([investingLive](https://investinglive.com/central-banks/fed-s-williams-some-further-tightening-of-monetary-policy-likely-in-2027/)).
+  - Royaume-Uni : chômage 4,7 % (4,6 % attendu), salaires réguliers 3,4 % (3,6 %), totaux 3,3 % (3,7 %) ; BoE 18-19 pb pour le 17/12, presque inchangé ; 43 pb d'ici mars, pic ≈64 pb en septembre 2027 (même source ActionForex). ING et Barclays attendent un vote 5-4, en sens opposés.
+  - Zone euro : ZEW Allemagne 24,0 (31,2 attendu) ; production industrielle +0,2 % (-0,3 %) ([ActionForex](https://www.actionforex.com/live-comments/664240-germany-zew-sentiment-falls-to-24-0-as-reform-momentum-stalls/)).
+  - Canada : Macklem sur le levier lié à l'IA, rien sur les taux ([investingLive](https://investinglive.com/central-banks/bank-of-canada-s-macklem-warns-ai-s-leverage-on-leverage-could-turn-a-tech-correction-into-something-bigger/)).
+  - Risque : Dow -1,27 %, S&P 500 -0,72 % ([investingLive](https://investinglive.com/stocks/dow-drops-600-points-and-sinks-further-into-the-red-for-2026/)) ; WTI -1,34 $ à 76,16 $ ; Trump décidera sur l'Iran après une rencontre avec Eisenkot ([investingLive](https://investinglive.com/news/trump-i-will-make-a-decision-regarding-iran-after-the-meeting-with-eisenkot/)). AUD/USD plus bas de l'année.
+  - 6 lignes ajoutées à surprises.csv.
+- Mon avis d'abord (lecons.md relu) :
+  - USD : calcul Faiblement haussier (haussiers 5 avec plafond, baissier 1) ; **maintien Neutre** (stabilité) : la surprise du PPI n'a pas déplacé le pricing (85 % avant et après) et le dollar a fini en léger recul. Meilleur argument haussier : PPI + Williams + Bourses en baisse (leçon du 12/12). Meilleur argument baissier : le dollar ignore une bonne nouvelle après +1,15 % en 5 jours. Ventes au détail du 16/12 décisives ; si elles surprennent à la hausse et font bouger janvier, le passage à Faiblement haussier sera justifié.
+  - GBP Neutre : point emploi (moyen) ajouté, canal BoE plafonné à 3 ; solde 0. Avocat du diable : « le chômage monte, pourquoi pas baissier ? » → le pricing n'a presque pas bougé, fonds au centile 6, inflation de mercredi décisive.
+  - EUR -1 : ZEW (faible, baissier) et production (faible, haussier) s'équilibrent.
+  - AUD Baissier : point « contrats US en hausse » dépassé, retiré ; nouveau point haussier faible (emploi d'octobre très bas, rebond attendu le 17/12).
+  - JPY, CHF, CAD, NZD : inchangés.
+- Ce que les autres ratent : un PPI sous-jacent deux fois plus fort que prévu sans effet sur FedWatch ni sur le dollar : le marché est déjà chargé en dollars, l'asymétrie avant les ventes du 16/12 penche vers une déception.
+- Taux : Fed 85,0 % (FedWatch via ActionForex, 15/12) ; BoE ≈74 % (calcul 18,5 ÷ 25, ActionForex OIS, 15/12 ; ≈80 % ce matin selon investingLive, source différente, écart de 6 points non interprété comme mouvement) ; autres reconduits avec leur date.
+- Analystes : pas de collecte.
+- Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403, GDT du 15/12 introuvable), EUR (pas de probabilité BCE chiffrée).
+- Sources : investinglive.com/news ✅, actionforex.com ✅, bls.gov ✅ ; rateprobability.com/boe et /ecb ⛔ 403 (non contourné) ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 115 points dans arguments.csv, copie dans releves/. Aucun changement de biais.

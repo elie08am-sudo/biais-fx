@@ -85,7 +85,9 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-14,Fed,2027-01-27,hausse 25 pb,84.0,,"calcul : 21 pb ÷ 25 pb, d'après ActionForex, 14/12",releve
 2026-12-14,Fed,2027-01-27,statu quo,16.0,,"calcul : 21 pb ÷ 25 pb, d'après ActionForex, 14/12",releve
 2026-12-14,RBNZ,2027-02-10,hausse 25 pb,50.0,,"Business Recorder, 09/12",releve
-2026-12-15,BoE,2026-12-17,hausse 25 pb,80.0,,"investingLive, 15/12",releve
-2026-12-15,BoE,2026-12-17,statu quo,20.0,,"investingLive, 15/12",releve
+2026-12-15,BoE,2026-12-17,hausse 25 pb,74.0,,"calcul : 18,5 pb (« 18–19 bps ») ÷ 25 pb, d'après ActionForex, 15/12",releve
+2026-12-15,BoE,2026-12-17,statu quo,26.0,,"calcul : 18,5 pb (« 18–19 bps ») ÷ 25 pb, d'après ActionForex, 15/12",releve
 2026-12-15,BoJ,2026-12-18,hausse 25 pb,85.0,,"investingLive, 15/12",releve
 2026-12-15,BoJ,2026-12-18,statu quo,15.0,,"investingLive, 15/12",releve
+2026-12-15,Fed,2027-01-27,hausse 25 pb,85.0,,"CME FedWatch via ActionForex, 15/12",releve
+2026-12-15,Fed,2027-01-27,statu quo,15.0,,"CME FedWatch via ActionForex, 15/12",releve
