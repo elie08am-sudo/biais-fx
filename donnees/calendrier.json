@@ -52,7 +52,7 @@
     "devise": "USD",
     "titre": "PPI m/m",
     "importance": "forte",
-    "consensus": "-0.2%",
+    "consensus": "-0.1%",
     "precedent": "0.3%"
   },
   {
@@ -76,7 +76,7 @@
     "devise": "EUR",
     "titre": "French Flash Manufacturing PMI",
     "importance": "moyenne",
-    "consensus": "48.0",
+    "consensus": "47.9",
     "precedent": "47.9"
   },
   {
@@ -100,7 +100,7 @@
     "devise": "EUR",
     "titre": "German Flash Services PMI",
     "importance": "moyenne",
-    "consensus": "54.7",
+    "consensus": "54.6",
     "precedent": "54.0"
   },
   {
@@ -148,7 +148,7 @@
     "devise": "AUD",
     "titre": "Employment Change",
     "importance": "forte",
-    "consensus": "20.5K",
+    "consensus": "23.0K",
     "precedent": "-43.5K"
   },
   {
@@ -180,7 +180,7 @@
     "devise": "GBP",
     "titre": "MPC Official Bank Rate Votes",
     "importance": "forte",
-    "consensus": "6-0-3",
+    "consensus": "5-0-4",
     "precedent": "9-0-0"
   },
   {
@@ -212,7 +212,7 @@
     "devise": "USD",
     "titre": "Philly Fed Manufacturing Index",
     "importance": "moyenne",
-    "consensus": "11.8",
+    "consensus": "12.3",
     "precedent": "6.3"
   },
   {
@@ -252,7 +252,7 @@
     "devise": "GBP",
     "titre": "Retail Sales m/m",
     "importance": "moyenne",
-    "consensus": "-0.2%",
+    "consensus": "-0.3%",
     "precedent": "0.7%"
   },
   {

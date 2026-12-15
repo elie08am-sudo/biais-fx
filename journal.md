@@ -490,3 +490,26 @@
 - Sources : investinglive.com/news ✅, live.euronext.com (Reuters) ✅, think.ing.com (article de 2025, non retenu) ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 99 points dans arguments.csv, copie dans releves/.
 - Correction : `etat.json` n'avait pas reçu les décisions du passage manuel de 21:12 (CAD restait Faiblement baissier). Corrigé : CAD Baissier depuis le 14/12 (comme `historique.csv` et le message publié), probabilité Fed 84 % (14/12), court terme USD et CAD.
+
+## Mardi 15/12/2026, 07:17 (Paris) : mardi matin, faits de la nuit (Asie-Pacifique)
+
+- Fenêtre : 14/12 22:30 → 15/12 07:45. Marchés ouverts.
+- Scripts : bce OK (fixing 14/12, inchangé) ; moteurs OK (USD, EUR, GBP, CAD, NZD : aucun moteur de marché dominant ; CHF taux US 2 ans sens inverse, moyen ; AUD VIX sens inverse, moyen, taux US 2 ans r20 = 0,74 ; JPY pétrole r20 = -0,53) ; calendrier OK (semaine suivante toujours 404) ; valeur.py OK pour EUR (z -1,83, R² 0,89), AUD (z -1,23), JPY (R² 0,39, peu fiable), CAD (z 0,49) ; GBP, NZD, CHF indisponibles (colonne BoE introuvable, RBNZ 403, BNS trop ancienne).
+- Faits retenus :
+  - Chine, novembre : production +4,6 % (5,0 % attendu), ventes +0,5 % (0,7 %), investissement -8,9 % (-8,3 %), immobilier -22,1 % ([investingLive](https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/), 15/12). Point baissier moyen AUD (canal demande chinoise), faible NZD.
+  - Asie : Kospi -4,2 %, Hang Seng -1,3 %, Nikkei -1 %, après S&P 500 -1,2 % lundi ; contrats S&P +0,6 % ; USD/JPY ≈161,8, AUD/USD ≈0,6445, EUR/USD ≈1,074 ; JGB 2 ans ≈1,80 % ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-kospi-sinks-4-below-5-000/), 15/12). La même page évoque « deux pétroliers frappés » à Ormuz lundi : contredit par le démenti du CENTCOM (13/12), non retenu.
+  - Pricing (investingLive, 15/12, fournisseur non cité) : BoE ≈80 % (61 pb d'ici juin 2027), BCE entièrement pricée (47 pb), BoJ ≈85 % (51 pb) ([lien](https://investinglive.com/central-banks/the-central-bank-bonanza-rolls-on-with-boe-ecb-and-boj-up-next-this-week/)).
+  - RBA : vente d'environ 36 t d'or (gestion des réserves) : en neutres.
+  - Flux RSS Fed, BCE, BoE, BoJ, BoC, RBA : rien de nouveau de politique monétaire.
+- Mon avis d'abord (lecons.md relu) : aucun changement de biais.
+  - AUD Baissier : solde nettement négatif (Chine, Bourses, RBA, Fed). Meilleur argument haussier : contrats US en rebond, emploi du 17/12 pourrait corriger octobre. Réponse : la demande chinoise et le pricing RBA restent contraires.
+  - GBP Neutre : BoE remontée à 80 % ; à ce niveau le risque est asymétrique (statu quo = -20 pb) ; fonds allégés en face. Solde -1, équilibré. Avocat du diable : « le marché remet des hausses, pourquoi pas haussier ? » → +8 points seulement, avant deux chiffres décisifs ; la hausse est déjà en grande partie pricée.
+  - JPY Haussier : BoJ 85 %. Objection : le yen ne profite pas du recul des Bourses → noté en neutre, l'écart de taux domine ; la décision du 18/12 reste le test.
+  - NZD : calcul Baissier (2 contre 5) mais maintien Faiblement baissier (stabilité : seul ajout = Chine, faible ; PIB du 16/12 à venir).
+  - USD maintien Neutre (stabilité) jusqu'au PPI (15/12) et aux ventes (16/12). EUR, CHF, CAD inchangés.
+- Ce que les autres ratent : USD/JPY stable alors que les Bourses asiatiques chutent : le refuge yen ne joue pas, la hausse de la BoJ (85 %) n'est pas encore dans le cours.
+- Analystes : pas de collecte (pas un samedi).
+- Taux : Fed 84 % (14/12, aucune cotation du jour trouvée ; résultats de recherche = marchés de prédiction, non retenus) ; BoE 80 %, BoJ 85 % (15/12) ; BCE sans chiffre ; autres reconduits avec leur date.
+- Devises en vérification incomplète : GBP (page BoE non lue, pricing sans fournisseur cité), CHF (snb.ch non lu), NZD (RBNZ 403), EUR (pas de probabilité BCE chiffrée).
+- Sources : investinglive.com/news ✅, actionforex ✅, flux RSS ✅ ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py) : #tableau (mention), 8 salons silencieux, #taux silencieux, #agenda (mention : chômage UK, PPI US) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 105 points dans arguments.csv, copie dans releves/.

@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-14T22:30+01:00",
+  "derniere_verification": "2026-12-15T07:45+01:00",
   "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
@@ -15,7 +15,7 @@
       "court_terme": {
         "penche": "hausse",
         "resume": "Janvier 84 % (21 pb), Musalem ferme, dollar +1,15 % en 5 jours ; maintien (stabilité) avant PPI 15/12 et ventes 16/12.",
-        "le": "2026-12-14 22:17"
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -35,8 +35,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Fonds vendeurs extrêmes (centile 1) et BCE de mars ouverte contre industrie allemande et Fed ferme.",
-        "le": "2026-12-14 22:17"
+        "resume": "Hausse BCE du 17/12 entièrement pricée (47 pb d'ici juin 2027), fonds vendeurs extrêmes contre industrie allemande et Fed ferme.",
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "PIB nul et BoE du 17/12 de 83 à 72 % contre fonds allégés (centile 6) et anticipations d'inflation en hausse.",
-        "le": "2026-12-14 22:17"
+        "resume": "BoE du 17/12 remontée à ≈80 % (72 % le 11/12) : risque asymétrique contre fonds allégés (centile 6) ; emploi 15/12, inflation 16/12.",
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "pari sur la BoE",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "Tankan record (+27 contre +26), BoJ ≈80 % le 18/12, Katayama, pétrole bas contre Fed ferme.",
-        "le": "2026-12-14 22:17"
+        "resume": "BoJ ≈85 % le 18/12 (80 % le 11/12), Tankan record, menace d'intervention contre Fed ferme ; USD/JPY 161,8.",
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -99,7 +99,7 @@
       "court_terme": {
         "penche": "equilibre",
         "resume": "BNS sans hâte contre franc sous sa juste valeur ; refuge en reflux.",
-        "le": "2026-12-14 22:17"
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -120,7 +120,7 @@
       "court_terme": {
         "penche": "baisse",
         "resume": "Inflation de novembre 2,4 % (2,6 % attendu), tronquée 1,7 % (1,9 %) ; BoC fin 2027 de 33 à 27 pb ; Macklem 15/12.",
-        "le": "2026-12-14 22:17"
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed (inflation)",
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Fed ferme, RBA en pause avec baisse pricée, entreprises au plus bas ; emploi du 17/12.",
-        "le": "2026-12-14 22:17"
+        "resume": "Chine sous les attentes (production 4,6 % contre 5,0 %), Kospi -4,2 %, RBA avec baisses pricées, Fed ferme ; emploi du 17/12.",
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -160,9 +160,9 @@
         "revu_le": "2026-12-12"
       },
       "court_terme": {
-        "penche": "equilibre",
-        "resume": "RBNZ « pas une promesse », Fed, services en ralentissement (PSI 51,0) ; PIB du 16/12.",
-        "le": "2026-12-14 22:17"
+        "penche": "baisse",
+        "resume": "RBNZ « pas une promesse », Fed, Chine faible ; maintien (stabilité) avant le PIB du 16/12.",
+        "le": "2026-12-15 07:17"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -251,11 +251,11 @@
     "BoE": {
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
-      "probabilite": 72,
-      "date": "2026-12-11",
-      "source": "calcul : 18 pb ÷ 25 pb, d'après ActionForex",
-      "precedente": 83,
-      "date_precedente": "2026-12-10"
+      "probabilite": 80,
+      "date": "2026-12-15",
+      "source": "investingLive (« ~80% »)",
+      "precedente": 72,
+      "date_precedente": "2026-12-11"
     },
     "BNS": {
       "reunion": "2027-03-18",
@@ -268,60 +268,60 @@
     "BCE": {
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
-      "probabilite": 95,
-      "date": "2026-11-27",
-      "source": "investingLive"
+      "probabilite": null,
+      "date": "2026-12-15",
+      "source": "investingLive (« fully priced », sans chiffre)"
     },
     "BoJ": {
       "reunion": "2026-12-18",
       "issue": "hausse 25 pb",
-      "probabilite": 80,
-      "date": "2026-12-11",
-      "source": "XM via ActionForex (« about 80% »)",
-      "precedente": 85,
-      "date_precedente": "2026-12-07"
+      "probabilite": 85,
+      "date": "2026-12-15",
+      "source": "investingLive (« ~85% »)",
+      "precedente": 80,
+      "date_precedente": "2026-12-11"
     }
   },
   "messages_discord": {
     "TABLEAU": [
-      "1582144968284446861"
+      "1582281793988599900"
     ],
     "USD": [
-      "1582144976509206739"
+      "1582281800074395659"
     ],
     "EUR": [
-      "1582144982511394827"
+      "1582281805535518852"
     ],
     "GBP": [
-      "1582144989218082949"
+      "1582281810442719232"
     ],
     "JPY": [
-      "1582144995371126947"
+      "1582281815480074401"
     ],
     "CHF": [
-      "1582145004619436167"
+      "1582281820513509496"
     ],
     "CAD": [
-      "1582145015176630472"
+      "1582281825571573780"
     ],
     "AUD": [
-      "1582145020943798272"
+      "1582281831632609351"
     ],
     "NZD": [
-      "1582145026367168593"
+      "1582281836388679680"
     ],
     "TAUX": [
-      "1582145035393040384"
+      "1582281846572453949"
     ],
     "AGENDA": [
-      "1581920668184879244"
+      "1582281853497380995"
     ],
     "POSITIONNEMENT": [
       "1581195862317596743"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-14 22:19",
+  "dernier_enregistrement": "2026-12-15 07:22",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
