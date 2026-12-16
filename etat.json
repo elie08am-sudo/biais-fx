@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-15T22:45+01:00",
+  "derniere_verification": "2026-12-16T07:45+01:00",
   "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Chômage 4,7 % (4,6 %), salaires en ralentissement ; BoE 18-19 pb (≈74 %) presque inchangée ; fonds allégés ; inflation 16/12.",
-        "le": "2026-12-15 22:17"
+        "resume": "BoE ≈92 % (80 % la veille, investingLive) avant l'inflation du 16/12 (3,7 % attendu) ; asymétrie : déception plus coûteuse.",
+        "le": "2026-12-16 07:17"
       },
       "moteur": {
         "nom": "pari sur la BoE",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "BoJ ≈85 % le 18/12 (80 % le 11/12), Tankan record, menace d'intervention contre Fed ferme ; USD/JPY 161,8.",
-        "le": "2026-12-15 07:17"
+        "resume": "BoJ ≈85 % le 18/12 inchangée ; exportations décevantes (11,5 % contre 15,1 %) ; USD/JPY ≈162 ; maintien (stabilité).",
+        "le": "2026-12-16 07:17"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Chine sous les attentes, Wall Street en baisse (Dow -1,27 %), AUD plus faible du jour ; emploi du 17/12.",
-        "le": "2026-12-15 22:17"
+        "resume": "S&P 500 -1,3 %, ASX -1,2 %, AUD ≈0,643 ; Westpac avancé sous tendance ; emploi du 17/12.",
+        "le": "2026-12-16 07:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -251,10 +251,10 @@
     "BoE": {
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
-      "probabilite": 74,
-      "date": "2026-12-15",
-      "source": "calcul : 18,5 pb (« 18–19 bps ») ÷ 25 pb, d'après ActionForex (OIS)",
-      "precedente": 80,
+      "probabilite": 92,
+      "date": "2026-12-16",
+      "source": "investingLive (« roughly 92% », fournisseur non cité)",
+      "precedente": 74,
       "date_precedente": "2026-12-15"
     },
     "BNS": {
@@ -284,44 +284,44 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1582508068145733733"
+      "1582644261168353511"
     ],
     "USD": [
-      "1582508075414458378"
+      "1582644267044708437"
     ],
     "EUR": [
-      "1582508080242102435"
+      "1582644272794968170"
     ],
     "GBP": [
-      "1582508085396766720"
+      "1582644278298021918"
     ],
     "JPY": [
-      "1582508091654541312"
+      "1582644284455395439"
     ],
     "CHF": [
-      "1582508097572962534"
+      "1582644290327158814"
     ],
     "CAD": [
-      "1582508102631039097"
+      "1582644295498858496"
     ],
     "AUD": [
-      "1582508108398329898"
+      "1582644300674502696"
     ],
     "NZD": [
-      "1582508117399445524"
+      "1582644310619463690"
     ],
     "TAUX": [
-      "1582508126144565419"
+      "1582644331670540328"
     ],
     "AGENDA": [
-      "1582281853497380995"
+      "1582644344387543051"
     ],
     "POSITIONNEMENT": [
       "1581195862317596743"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-15 22:22",
+  "dernier_enregistrement": "2026-12-16 07:23",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

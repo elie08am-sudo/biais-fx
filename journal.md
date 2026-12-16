@@ -537,3 +537,27 @@
 - Devises en vérification incomplète : GBP (page BoE non lue), CHF (snb.ch non lu), NZD (RBNZ 403, GDT du 15/12 introuvable), EUR (pas de probabilité BCE chiffrée).
 - Sources : investinglive.com/news ✅, actionforex.com ✅, bls.gov ✅ ; rateprobability.com/boe et /ecb ⛔ 403 (non contourné) ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons silencieux, #taux silencieux ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 115 points dans arguments.csv, copie dans releves/. Aucun changement de biais.
+
+## Mercredi 16/12/2026, 07:17 (Paris) : mercredi matin, faits de la nuit (Asie-Pacifique), agenda du jour
+
+- Fenêtre : 15/12 22:45 → 16/12 07:45. Marchés ouverts.
+- Scripts : bce OK (fixing 15/12) ; moteurs OK (CHF taux US 2 ans sens inverse, moyen ; AUD Bourse US même sens, moyen, taux US 2 ans r20 = 0,73 ; EUR VIX r20 = 0,51 ; autres : aucun moteur dominant) ; calendrier OK (semaine suivante toujours 404) ; valeur.py OK pour EUR (z -1,90, R² 0,89, historique de fermeture 42 % : pas de point valorisation), AUD (z -1,23), JPY (R² 0,38, peu fiable), CAD (z 0,49) ; GBP, NZD, CHF indisponibles (colonne BoE introuvable, RBNZ 403, BNS trop ancienne).
+- Faits retenus :
+  - Japon, novembre : exportations +11,5 % sur un an (15,1 % attendu, 20,5 % avant), importations +27,5 % (25,7 %), déficit 1 217 Md¥ ([ActionForex](https://www.actionforex.com/live-comments/664295-japan-trade-deficit-hits-jpy-1-22t-as-energy-costs-overshadow-ai-export-strength/)). PMI flash composite 53,0 (51,7), industrie 54,8, services 52,7, sans consensus ([ActionForex](https://www.actionforex.com/live-comments/664292-japan-pmi-composite-rises-to-53-0-but-business-confidence-hits-post-pandemic-low/)). Ajouté à surprises.csv (exportations, plus faible).
+  - Asie : S&P 500 -1,3 % mardi ; Nikkei efface une chute de 2,4 % ; ASX 200 -1,2 % ; contrats S&P +0,7 % ; USD/JPY ≈162 ; AUD/USD ≈0,643 ; yuan au plus faible depuis le 28/09 ; Brent +1 % ≈84 $ ; Pékin annonce une coopération Trump-Xi sur les puces, sans confirmation américaine ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/)).
+  - Royaume-Uni : BoE 17/12 « roughly 92 % », 59 pb d'ici juin 2027 (« traders », fournisseur non cité) ; consensus inflation 3,7 %, sous-jacente 2,9 %, services 3,8 % ([investingLive](https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/)).
+  - Australie : indice avancé Westpac sous la tendance ([investingLive](https://investinglive.com/news/australia-set-for-slower-growth-into-2027-as-westpac-leading-index-stays-below-trend/)) ; prévision de récession d'AMP = opinion, non retenue.
+  - Williams (ActionForex 16/12 03:39 GMT) : mêmes propos que le 15/12, déjà comptés.
+  - Flux RSS Fed, BCE, BoE, BoJ, BoC, RBA : rien de nouveau de politique monétaire (l'élément BoC « raises the policy rate » est la décision du 09/12, horodatage mis à jour).
+- Mon avis d'abord (lecons.md relu) : aucun changement de biais.
+  - GBP Neutre : BoE ≈92 % (80 % le 15/12 même source ; 74 % le soir par ActionForex, autre méthode). Meilleur argument haussier : le marché remet des hausses malgré l'emploi, fonds au centile 6. Meilleur argument baissier : à 92 %, une confirmation rapporte 2 pb, une pause en retirerait 23 ; chômage 4,7 %. Solde 0 : Neutre. L'inflation de 08:00 tranche.
+  - JPY : calcul Faiblement haussier après ajout du point faible « exportations » (solde +3 → +2) ; **maintien Haussier** (stabilité : point faible seul, pas de fait important, BoJ inchangée à 85 % avant le 18/12). Avocat du diable : « le déficit se creuse, le yen devrait baisser » → flux lents, la décision du 18/12 domine sur 14 jours.
+  - AUD Baissier : point Bourses actualisé (ASX -1,2 %), Westpac ajouté (faible). Meilleur argument haussier : emploi du 17/12 sur une base très basse.
+  - EUR : point « production allemande » (08/12) sorti de la fenêtre de 7 jours, passé en faible ; biais -1 inchangé.
+  - USD, CHF, CAD, NZD : inchangés (CAD : rebond du Brent noté en neutre).
+- Ce que les autres ratent : la probabilité BoE a monté (≈80 → 92 %) avant l'inflation alors que l'emploi de la veille était faible : l'asymétrie est maximale à la veille de la réunion.
+- Taux : Fed 85 % (15/12, aucune cotation du 16/12 trouvée ; résultats de recherche = marchés de prédiction, non retenus) ; BoE ≈92 % (16/12) ; BoJ 85 %, BCE entièrement pricée (15/12) ; autres reconduits avec leur date. #taux sans mention : la hausse de 18 points depuis 74 % mélange deux sources (12 points sur la même source).
+- Analystes : pas de collecte.
+- Devises en vérification incomplète : GBP (page BoE non lue, fournisseur du pricing non cité), CHF (snb.ch non lu), NZD (RBNZ 403, GDT du 15/12 introuvable après deux recherches), EUR (pas de probabilité BCE chiffrée).
+- Sources : investinglive.com/news ✅, actionforex.com ✅, flux RSS ✅ ; rateprobability.com/boe ⛔ 403 (non contourné) ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons silencieux, #taux silencieux, #agenda (mention : inflation UK, ventes US) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 11 probabilités dans taux.csv, 119 points dans arguments.csv, copie dans releves/.
