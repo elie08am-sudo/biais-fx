@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-15T22:45+01:00",
+  "derniere_verification": "2026-12-16T22:55+01:00",
   "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "PPI sous-jacent +0,4 % (0,2 % attendu), Williams ferme, FedWatch janvier 85 % inchangé ; maintien (stabilité) avant les ventes du 16/12.",
-        "le": "2026-12-15 22:17"
+        "resume": "Groupe de contrôle +0,7 % contre PMI 51,3 (54,4 attendu aux services) ; FedWatch janvier 82,7 % ; dollar au plus haut depuis mars 2025 par la faiblesse des autres ; maintien (stabilité).",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -35,8 +35,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "ZEW 24,0 (31,2 attendu) contre production zone euro +0,2 % (-0,3 %) ; BCE 17/12 entièrement pricée ; fonds vendeurs extrêmes.",
-        "le": "2026-12-15 22:17"
+        "resume": "PMI composite 51,3, plus bas de six mois ; BCE 17/12 entièrement pricée ; fonds vendeurs extrêmes.",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Chômage 4,7 % (4,6 %), salaires en ralentissement ; BoE 18-19 pb (≈74 %) presque inchangée ; fonds allégés ; inflation 16/12.",
-        "le": "2026-12-15 22:17"
+        "resume": "Inflation 3,6 % (3,7 %), services 3,7 % (3,8 %), PMI 50,5 ; BoE 17,7 pb (≈71 %) ; canal BoE plafonné, fonds vendeurs extrêmes.",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
         "nom": "pari sur la BoE",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "hausse",
-        "resume": "BoJ ≈85 % le 18/12 (80 % le 11/12), Tankan record, menace d'intervention contre Fed ferme ; USD/JPY 161,8.",
-        "le": "2026-12-15 07:17"
+        "resume": "BoJ ≈85 % (pratiquement entièrement pricée le 16/12) ; yen +0,32 % ; USD/JPY au-dessus de 162.",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
         "nom": "taux US 2 ans et menace d'intervention",
@@ -98,8 +98,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BNS sans hâte contre franc sous sa juste valeur ; refuge en reflux.",
-        "le": "2026-12-15 07:17"
+        "resume": "Rien de nouveau ; BNS sans hâte ; franc -0,07 %.",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Inflation sous les attentes (tronquée 1,7 %), BoC fin 2027 27 pb ; Macklem 15/12 sans message sur les taux.",
-        "le": "2026-12-15 22:17"
+        "resume": "Inflation basse et Fed à 82,7 % contre rebond du pétrole (>78 $) et dépenses RBC ; USD/CAD au plus haut depuis mars 2025.",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed (inflation)",
@@ -140,12 +140,12 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Chine sous les attentes, Wall Street en baisse (Dow -1,27 %), AUD plus faible du jour ; emploi du 17/12.",
-        "le": "2026-12-15 22:17"
+        "resume": "AUD au plus bas depuis 2025 malgré le rebond de Wall Street ; emploi du 17/12 01:30.",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
-        "nom": "peur sur les marchés (VIX, sens inverse)",
-        "depuis": "2026-12-08",
+        "nom": "Bourse américaine et écart avec la Fed",
+        "depuis": "2026-12-16",
         "force": "moyen"
       }
     },
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "RBNZ « pas une promesse », Fed, Chine faible ; maintien (stabilité) avant le PIB du 16/12.",
-        "le": "2026-12-15 07:17"
+        "resume": "NZD/USD au plus bas depuis 2009 ; maintien (stabilité) ; PIB du 16/12 22:45 non intégré (publié après la rédaction).",
+        "le": "2026-12-16 22:17"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -219,11 +219,11 @@
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 85.0,
-      "date": "2026-12-15",
-      "source": "CME FedWatch via ActionForex",
-      "precedente": 84,
-      "date_precedente": "2026-12-14"
+      "probabilite": 82.7,
+      "date": "2026-12-16",
+      "source": "CME FedWatch via CNBC",
+      "precedente": 85.0,
+      "date_precedente": "2026-12-15"
     },
     "RBA": {
       "reunion": "2026-12-08",
@@ -251,10 +251,10 @@
     "BoE": {
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
-      "probabilite": 74,
-      "date": "2026-12-15",
-      "source": "calcul : 18,5 pb (« 18–19 bps ») ÷ 25 pb, d'après ActionForex (OIS)",
-      "precedente": 80,
+      "probabilite": 71,
+      "date": "2026-12-16",
+      "source": "calcul : 17,7 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "precedente": 74,
       "date_precedente": "2026-12-15"
     },
     "BNS": {
@@ -269,8 +269,8 @@
       "reunion": "2026-12-17",
       "issue": "hausse 25 pb",
       "probabilite": null,
-      "date": "2026-12-15",
-      "source": "investingLive (« fully priced », sans chiffre)"
+      "date": "2026-12-16",
+      "source": "ActionForex (« virtually full », sans chiffre)"
     },
     "BoJ": {
       "reunion": "2026-12-18",
@@ -284,34 +284,34 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1582508068145733733"
+      "1582877275542655087"
     ],
     "USD": [
-      "1582508075414458378"
+      "1582877285336219648"
     ],
     "EUR": [
-      "1582508080242102435"
+      "1582877291489525923"
     ],
     "GBP": [
-      "1582508085396766720"
+      "1582877297914937376"
     ],
     "JPY": [
-      "1582508091654541312"
+      "1582877303363477584"
     ],
     "CHF": [
-      "1582508097572962534"
+      "1582877308392575066"
     ],
     "CAD": [
-      "1582508102631039097"
+      "1582877315069903068"
     ],
     "AUD": [
-      "1582508108398329898"
+      "1582877320669302967"
     ],
     "NZD": [
-      "1582508117399445524"
+      "1582877326255853708"
     ],
     "TAUX": [
-      "1582508126144565419"
+      "1582877333721976924"
     ],
     "AGENDA": [
       "1582281853497380995"
@@ -321,7 +321,7 @@
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-15 22:22",
+  "dernier_enregistrement": "2026-12-16 22:49",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
