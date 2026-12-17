@@ -568,3 +568,26 @@
 - Devises en vérification incomplète : CAD (pas de probabilité BoC récente), NZD (RBNZ et Stats NZ inaccessibles, via presse), EUR et GBP (pricing sans fournisseur cité).
 - Sources : investinglive.com ✅, actionforex.com ✅, ons.gov.uk ✅, flux RSS ✅ ; cmegroup.com FedWatch 503 (non contourné) ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (GBP, AUD, NZD avec mention), #taux silencieux, #agenda (mention : BoE, BCE, BoJ) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 14 probabilités dans taux.csv, 119 points dans arguments.csv, copie dans releves/. Aucun changement de biais.
+
+## Jeudi 17/12/2026, 22:17 (Paris) : jeudi soir, faits de la journée (BoE, BCE, États-Unis)
+
+- Fenêtre : 17/12 07:50 → 22:20. Marchés ouverts.
+- Scripts : bce OK (fixing 17/12 : AUD +0,47 %, JPY +0,35 %, CHF +0,13 %, GBP -0,11 %, EUR -0,16 %, CAD -0,19 %, USD -0,24 %, NZD -0,24 %) ; calendrier OK (semaine suivante toujours 404). moteurs et valeur.py : pas relancés (passage du soir, résultats du matin conservés).
+- Faits retenus :
+  - BoE : taux maintenu à 4 %, vote 5-4 (Greene, Lombardelli, Mann, Pill pour 4,25 %), « une hausse dès février est possible », pic d'inflation vers 4 % mi-2027 (5 % en novembre) ([BoE](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026) ; [CNBC](https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html)). Pricing : février 29 → 20 pb, avril 48 → 37, novembre 2027 58 → 57 ([ActionForex](https://www.actionforex.com/action-insight/market-overview/664513-sterling-stays-weak-after-boe-surprise-hold-euro-steady-after-ecb-hike-yen-firms-ahead-of-boj/), 14:27 GMT). Livre -0,4 % face à l'euro.
+  - BCE : +25 pb (dépôt 2,75 %), inflation 3,1 % en 2026-2027, sous-jacente 2,8 % en 2027, 2,0 % en 2029 ; pas d'engagement ([BCE](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html)). Février ≈5 pb, une hausse de plus d'ici juin (ActionForex). Réunion suivante le 04/02/2027 (calendrier BCE).
+  - États-Unis : inscriptions au chômage 181 000 (≈195 000) ; Philadelphie 2,3 (12,3) ; promesses de ventes -0,6 % (-0,1 %) ; taux 2 ans +8,9 pb à 4,80 % ; Nasdaq +4,1 %, S&P ≈+3 % ([investingLive](https://investinglive.com/stocks/us-stocks-surge-in-one-of-the-biggest-rallies-of-the-year-nasdaq-up-4-1/)). Fed janvier : aucun chiffre daté plus récent que 20,3 pb (≈81 %, 17/12 matin) ; FedWatch 503.
+  - Japon : BoJ cette nuit, hausse à 1,50 % presque entièrement pricée, swaps 1,65 % en mars, pic 1,88 % ; USD/JPY ≈161,3 (ActionForex) ; inflation nationale à 00:30.
+  - Flux RSS : Fed, BoC, RBA, BoJ sans communiqué de politique monétaire nouveau.
+  - 3 lignes ajoutées à surprises.csv.
+- Décisions :
+  - GBP : Neutre → Faiblement baissier (changement de camp, alerte). Fond revu à baissier (-1) après un grand événement : pause contre 77 % pricés, pic d'inflation abaissé. Meilleur argument haussier : 4 votes pour une hausse, février pricé à 20 pb, fonds au centile 6. Meilleur argument baissier : la BoE a refusé une hausse pricée et le marché garde 80 % pour février sur une simple « possibilité ». Solde -1 (haussiers 4, baissiers 5), équilibré : biais = fond. Avocat du diable : « février est possible, pourquoi pas neutre ? » → c'est déjà pricé à 80 %, le risque de déception reste baissier ; « pourquoi pas baissier franc ? » → positionnement déjà au plus bas depuis trois ans.
+  - EUR : Faiblement baissier maintenu ; BCE conforme, pas de surprise nette (pricing < 5 pb). Solde -2.
+  - USD : Neutre ; chômage solide contre dollar le plus faible du jour (rebond des actions). Solde 0.
+  - JPY : Haussier maintenu (stabilité, BoJ cette nuit). AUD : point « rebond des Bourses » ajouté, solde -4, Baissier. CHF : point valorisation retiré (pas de calcul du jour pour le CHF). CAD, NZD inchangés.
+- Panier : somme -6. Écrit dans tableau.coherence_panier ; à corriger samedi (revue du fond) : le dollar est probablement sous-noté (« la Fed monte » baissier sur cinq pages).
+- Ce que les autres ratent : la BoE retire la hausse de décembre mais le marché garde presque tout le chemin 2027 (57 pb) : si février déçoit aussi, la marche à la baisse reste grande pour la livre.
+- Taux : BoE 04/02 ≈80 % hausse (calcul 20 ÷ 25, ActionForex) ; BCE 04/02 ≈80 % statu quo (calcul 5 ÷ 25, ActionForex) ; Fed ≈81 % (17/12 matin) ; BoJ presque entièrement pricée ; autres inchangés.
+- Vérification incomplète : CAD (pas de probabilité BoC récente), NZD (via presse), pricing BoE/BCE sans fournisseur cité.
+- Sources : bankofengland.co.uk ✅ (page de décision lisible par curl), ecb.europa.eu ✅ (communiqué lisible), investinglive.com ✅, actionforex.com ✅, cnbc.com ✅ ; rateprobability.com 403, cmegroup.com 503 (non contournés). Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : alerte GBP, #tableau (mention), 8 salons (EUR et GBP avec mention), #taux (mention) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 14 probabilités, 119 points, copie dans releves/.
