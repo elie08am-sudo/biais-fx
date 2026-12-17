@@ -91,3 +91,13 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-15,BoJ,2026-12-18,statu quo,15.0,,"investingLive, 15/12",releve
 2026-12-15,Fed,2027-01-27,hausse 25 pb,85.0,,"CME FedWatch via ActionForex, 15/12",releve
 2026-12-15,Fed,2027-01-27,statu quo,15.0,,"CME FedWatch via ActionForex, 15/12",releve
+2026-12-17,BCE,2026-12-17,hausse 25 pb,93.0,,"investingLive, 17/12",releve
+2026-12-17,BCE,2026-12-17,statu quo,7.0,,"investingLive, 17/12",releve
+2026-12-17,BoE,2026-12-17,hausse 25 pb,77.0,,"investingLive, 17/12",releve
+2026-12-17,BoE,2026-12-17,statu quo,23.0,,"investingLive, 17/12",releve
+2026-12-17,Fed,2027-01-27,hausse 25 pb,81.0,,"calcul : 20,3 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-17,Fed,2027-01-27,statu quo,19.0,,"calcul : 20,3 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-17,RBA,2027-02-02,baisse 25 pb,10.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-17,RBA,2027-02-02,statu quo,90.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-17,RBNZ,2027-02-10,hausse 25 pb,30.0,,"calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-17,RBNZ,2027-02-10,statu quo,70.0,,"calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
