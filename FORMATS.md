@@ -301,6 +301,8 @@ Le script les fabrique tous dans le même style : fond blanc, niveaux de gris, t
 
 `tableau.lignes` : une ligne par devise, ordre fixe USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD : `devise`, `biais` (nom exact du degré), `fond` (nom exact du degré), `depuis`, `moteur` (le driver principal en quelques mots), `prochain` (le prochain rendez-vous qui compte, précédé de « ! » s'il tombe dans les 48 h). Aucune justification. Le script en fait une diapo, puis ajoute le graphique des biais et, le samedi, celui de la performance.
 
+`tableau.coherence_panier` (facultatif) : une phrase, seulement si la somme des 8 biais dépasse ±4 et que c'est voulu (par exemple un choc qui frappe toutes les devises sauf une). Sinon, le script refuse : un biais se mesure face aux 7 autres devises, les biais se compensent.
+
 `tableau.fiabilite` : une ligne tirée de `donnees.py bilan`, par exemple « Historique : 6 semaines · biais dans le bon sens 4 fois sur 6 · référence naïve 3 sur 6 · échantillon trop court pour conclure ». Tant qu'il y a moins de 8 semaines : « Historique : N semaines, trop court pour mesurer la réussite ». Plus de « Fiabilité non démontrée » ni de « Vérification : … » dans le tableau : la vérification se note dans le champ `verification` de la devise concernée.
 
 ## Le salon #global

@@ -142,7 +142,7 @@ Puis écris **pour toi** (dans `journal.md`, pas sur Discord) :
 4. ta décision et pourquoi elle l'emporte sur l'argument contraire.
 
 **D. Ton propre avis d'abord, les analystes ensuite.**
-1. **Relis `lecons.md`** (tes erreurs passées) avant de décider.
+1. **Relis `lecons.md`** (tes erreurs passées) et `connaissances/lectures/INDEX.md` (règles tirées des documents de l'utilisateur) avant de décider.
 2. Établis ton biais **sans lire les avis** : faits, ce que price le marché et son évolution, calendrier, drivers (`moteurs`, `valeur.py`), positionnement. Écris-le dans `journal.md` avec ses trois raisons principales.
 3. **Ensuite seulement**, lis les analystes (étape 6) pour voir comment ils raisonnent. Pour chaque désaccord, écris dans le journal qui a raison et pourquoi, faits à l'appui. Tu ne changes d'avis que si un analyste apporte **un fait** que tu n'avais pas, et ce fait devient un point avec sa source d'origine. Être d'accord avec la majorité n'est pas une raison ; être contre non plus.
 4. **Cherche ce que les autres ratent.** Les articles décrivent ce que tout le monde sait, donc ce qui est déjà dans les prix. Ce qui fait encore bouger un cours se trouve plutôt dans : les révisions et les composantes d'une donnée (pas seulement le chiffre principal) ; l'écart entre ce qu'annonce une banque centrale et ce que price le marché ; une probabilité qui bouge alors que le cours ne bouge pas, ou l'inverse (`valeur.py`, `taux.csv`) ; un positionnement extrême ; un changement de ton d'un banquier central par rapport à son discours précédent ; un rendez-vous dont la surprise possible est plus grande dans un sens que dans l'autre. Au moins un point par devise doit venir de tes propres données (pricing qui bouge, valeur, positionnement, tendance des surprises) quand elles existent.
@@ -186,8 +186,15 @@ Avant de publier, relis chaque message comme un contradicteur :
 2. Si tu ne trouves pas de source datée pour une affirmation, **retire-la du message**. Ne la reformule pas en plus vague pour la garder.
 3. Vérifie que les points ne contredisent ni le fond, ni les chiffres de la ligne Taux, ni les faits de `journal.md`.
 4. Vérifie que rien de prévu n'est présenté comme déjà arrivé, et qu'aucun fait ancien n'est présenté comme nouveau.
+5. **Un fait, les mêmes chiffres partout.** Un fait commun à plusieurs devises (la probabilité de la Fed, un prix du pétrole, une donnée chinoise) porte les mêmes chiffres et la même date sur toutes les pages. La probabilité de la Fed vient du bloc USD, celle du jour.
+6. **« Déjà pricé » se lit au dernier relevé**, pas à la date du fait. Un point du 09/12 dont la colonne dit « 50 % pour février » alors que le marché price 30 % aujourd'hui est faux : écris 30 %.
+7. **La réaction et le graphique disent la même chose.** Quand `reaction` donne le pricing avant et après une donnée, la valeur « avant » est celle du graphique (`1j` du bloc taux, avec sa date). Si la cotation précédente de taux.csv dit autre chose, c'est elle qui est périmée : corrige `1j` et sa date.
+8. **Positionnement : le signe d'abord, le centile ensuite.** « Les fonds sont vendeurs » veut dire position nette négative. Une position nette positive au centile 6 se décrit « position la plus basse depuis trois ans, encore acheteuse ».
+9. **Cours cités** : tout cours d'une paire cité dans le texte doit coller au fixing BCE du calcul de valorisation (moins de 1,5 % d'écart) ou être daté et sourcé à la minute près. Un article peut contenir une coquille.
+10. **Valorisation absente = pas de valorisation.** Si `valeur.py` n'a pas de résultat du jour pour une devise (source de taux en panne), aucun point, aucun « pas plus bas » ne cite de juste valeur ou de z pour elle. Écris la panne dans `verification`.
+11. **Le panier s'équilibre.** Un biais mesure une devise face aux 7 autres (METHODE, section 1) : sur les 8, les biais se compensent. Si la somme dépasse ±4, une devise est mal notée. Le cas typique : « la Fed monte » est un point baissier sur cinq pages mais l'USD reste neutre. Corrige, ou explique le déséquilibre dans `tableau.coherence_panier`.
 
-Le script refuse de publier (code 3) si une affirmation ou un point n'a pas de source ou de date, s'il manque un driver, un point haussier ou baissier, un poids, un mécanisme, ce qui est pricé ou ce qui reste à jouer : il liste ce qui manque. Corrige, puis relance.
+Le script contrôle aussi les points 5, 8, 9, 10 et 11 (probabilité de la Fed, mot « vendeurs » contre le signe de la position CFTC, cours contre le fixing BCE, valorisation périmée, somme des biais). Le script refuse de publier (code 3) si une affirmation ou un point n'a pas de source ou de date, s'il manque un driver, un point haussier ou baissier, un poids, un mécanisme, ce qui est pricé ou ce qui reste à jouer : il liste ce qui manque. Corrige, puis relance.
 
 ## 9. Publication
 

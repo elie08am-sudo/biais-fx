@@ -292,6 +292,12 @@ def normaliser_issues(info):
         d["1m"] = i.get("1m")
         if d["actuel"] is not None:
             issues.append(d)
+    # Une cotation ancienne n'enregistre souvent qu'une issue : l'autre est le complément à 100 %.
+    for per in ("actuel", "1j", "1s", "1m"):
+        manquent = [d for d in issues if d[per] is None]
+        connus = [d[per] for d in issues if d[per] is not None]
+        if len(manquent) == 1 and connus and sum(connus) <= 100:
+            manquent[0][per] = round(100 - sum(connus), 1)
     return issues
 
 
@@ -1019,6 +1025,122 @@ def publier_permanent(etat, salon, textes, mention, images, erreurs, morts, inde
           else f"PARTIEL #{salon.lower()} : {len(nouveaux)}/{len(textes)} message(s)")
 
 
+SEUIL_PANIER = 4      # somme des 8 biais au-delà de laquelle le panier ne s'équilibre plus
+ECART_COURS_MAX = 1.5  # % : écart toléré entre un cours cité et le fixing BCE du calcul de valorisation
+
+
+def pcts_de(texte):
+    return [float(x.replace(",", ".")) for x in re.findall(r"(\d+(?:[.,]\d+)?)\s*%", txt(texte))]
+
+
+def textes_bloc(bloc):
+    """Tous les textes d'un bloc devise, avec l'endroit d'où ils viennent."""
+    out = [(k, txt(bloc.get(k))) for k in ("resume", "reaction", "nouveau", "fond", "pas_plus_haut",
+                                           "pas_plus_bas", "maintien")]
+    for cat in ("haussiers", "baissiers", "neutres"):
+        for i, p in enumerate(bloc.get(cat) or [], 1):
+            out.append((f"{cat} {i}", " ".join(txt(p.get(k)) for k in ("titre", "point", "fait", "deja_price",
+                                                                        "reste", "pourquoi"))))
+    return [(o, t) for o, t in out if t]
+
+
+def positions_cftc():
+    """Dernière position nette des fonds (% de l'intérêt ouvert) par devise, d'après positionnement.csv."""
+    der = {}
+    for l in lire_csv("positionnement.csv"):
+        try:
+            v = float(l["net_pct_oi"])
+        except (KeyError, ValueError):
+            continue
+        if l.get("devise") and txt(l.get("date")) >= txt(der.get(l["devise"], ("", 0))[0]):
+            der[l["devise"]] = (txt(l.get("date")), v)
+    return {d: v for d, (_, v) in der.items()}
+
+
+def verifier_coherence(pub, valeurs):
+    """Contrôles entre les pages : ce qui est vrai pour une devise doit l'être pour les autres."""
+    pb = []
+    devs = pub.get("devises") or {}
+    # a. Le panier. Un biais mesure une devise face aux 7 autres : sur les 8 devises, les biais
+    # se compensent par construction. Si presque toutes baissent, une autre monte.
+    niveaux = {d: SCORE_PAR_NOM.get(txt(b.get("niveau")).lower()) for d, b in devs.items() if isinstance(b, dict)}
+    niveaux = {d: n for d, n in niveaux.items() if n is not None}
+    if len(niveaux) == len(DEVISES):
+        somme = sum(niveaux.values())
+        if abs(somme) >= SEUIL_PANIER and not txt((pub.get("tableau") or {}).get("coherence_panier")):
+            sens = "baissières" if somme < 0 else "haussières"
+            pb.append(f"Panier : la somme des 8 biais vaut {somme:+d}. Un biais se mesure face aux 7 autres "
+                      f"devises, donc les biais se compensent : trop de devises sont {sens} en même temps. "
+                      f"Cherche la devise qui profite de ce que les autres subissent (souvent l'USD, quand le point "
+                      f"« la Fed monte » est baissier ailleurs) et revois son biais, ou écris dans "
+                      f"tableau.coherence_panier pourquoi le déséquilibre est voulu")
+    # b. Un même fait a les mêmes chiffres partout : la probabilité de la Fed vient du bloc USD.
+    usd = devs.get("USD") or {}
+    ref = None
+    for i in (usd.get("taux") or {}).get("issues") or []:
+        if "statu" not in txt(i.get("issue")).lower() and i.get("actuel") is not None:
+            ref = float(i["actuel"])
+    if ref is not None:
+        for dev, b in devs.items():
+            if not isinstance(b, dict):
+                continue
+            for cat in ("haussiers", "baissiers"):
+                for n, p in enumerate(b.get(cat) or [], 1):
+                    if not re.search(r"\bFed\b|FOMC", txt(p.get("titre")) + " " + txt(p.get("canal"))):
+                        continue
+                    pcts = pcts_de(p.get("deja_price")) or pcts_de(p.get("fait"))
+                    if pcts and abs(pcts[0] - ref) > 2:
+                        pb.append(f"{dev}, {cat} {n} : la Fed y est pricée à {pcts[0]:g} % mais le bloc USD dit "
+                                  f"{ref:g} % ({txt((usd.get('taux') or {}).get('date_cotation')) or 'cotation du jour'}). "
+                                  f"Reprends le dernier chiffre, le même sur toutes les pages")
+    # c. Valorisation : seulement avec un calcul du jour (valeur.py, moins de 4 jours).
+    motif_z = re.compile(r"juste valeur|\bz\s*[=:]?\s*[-+−]?\d")
+    for dev, b in devs.items():
+        if not isinstance(b, dict) or dev in valeurs or dev == "USD":
+            continue
+        for ou, t in textes_bloc(b):
+            if motif_z.search(t.lower()):
+                pb.append(f"{dev}, {ou} : cite une juste valeur ou un z, mais le calcul de valorisation de {dev} "
+                          f"n'est pas disponible aujourd'hui (source de taux en panne ou calcul de plus de 4 jours). "
+                          f"Un ancien chiffre ne compte pas : retire-le")
+                break
+    # d. Les cours cités doivent coller au fixing BCE du calcul de valorisation.
+    for dev, l in valeurs.items():
+        b = devs.get(dev)
+        if not isinstance(b, dict) or not l.get("paire") or not l.get("cours"):
+            continue
+        cours = float(l["cours"])
+        forme = r"\d{2,3}(?:[.,]\d+)?" if cours >= 10 else r"\d[.,]\d{3,5}"
+        motif = re.compile(re.escape(l["paire"]) + r"[^0-9]{0,30}?(?:[+\-−]?\d+(?:[.,]\d+)?\s*%[^0-9]{0,20}?)?(" + forme + r")")
+        for ou, t in textes_bloc(b):
+            for m in motif.finditer(t):
+                x = float(m.group(1).replace(",", "."))
+                if abs(x / cours - 1) * 100 > ECART_COURS_MAX:
+                    pb.append(f"{dev}, {ou} : {l['paire']} cité à {m.group(1)}, mais le fixing BCE du "
+                              f"{l.get('date', '?')} donne {cours:g} ({(x / cours - 1) * 100:+.1f} %). Vérifie le "
+                              f"cours à la source et corrige le chiffre faux")
+    # e. « Vendeurs » et « acheteurs » suivent le signe de la position nette, pas son centile.
+    pos = positions_cftc()
+    for dev, b in devs.items():
+        if not isinstance(b, dict) or dev not in pos:
+            continue
+        net = pos[dev]
+        for ou, t in textes_bloc(b):
+            for phrase in re.split(r"[.;:]\s", t.lower()):
+                if "fonds" not in phrase:
+                    continue
+                if net > 0 and re.search(r"\bvendeu", phrase):
+                    pb.append(f"{dev}, {ou} : les fonds sont dits vendeurs, mais leur position nette est acheteuse "
+                              f"({net:+.1f} % de l'intérêt ouvert). Écris « position la plus basse depuis X » "
+                              f"avec le centile, pas « vendeurs »")
+                    break
+                if net < 0 and re.search(r"\bacheteu", phrase):
+                    pb.append(f"{dev}, {ou} : les fonds sont dits acheteurs, mais leur position nette est vendeuse "
+                              f"({net:+.1f} % de l'intérêt ouvert). Décris le centile, pas « acheteurs »")
+                    break
+    return pb
+
+
 def verifier_affirmations(pub):
     """Refuse de publier si une affirmation de marché n'a pas de source ET de date."""
     problemes = []
@@ -1073,6 +1195,8 @@ def main():
     problemes = [] if seulement else verifier_affirmations(pub)
     for dev in ([] if seulement else DEVISES):
         problemes += verifier_devise(dev, (pub.get("devises") or {}).get(dev))
+    if not seulement:
+        problemes += verifier_coherence(pub, lire_valeur())
     if problemes:
         print("PUBLICATION REFUSÉE : relecture incomplète. Corrige publication.json puis relance.")
         for p_ in problemes:

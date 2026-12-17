@@ -422,9 +422,13 @@ def graphe_ecarts_usd(valeurs, largeur=14.7, hauteur=5.6):
     ax.set_xlim(-3.5, 3.5)
     ax.invert_yaxis()
     ax.grid(axis="y", visible=False)
-    ax.set_xlabel("écart-type (σ) · positif : dollar plus cher que ses moteurs · négatif : moins cher")
-    ax.set_title("Dollar · écart à la juste valeur de court terme, paire par paire", loc="left",
-                 fontsize=15, color=HEX["texte"], pad=14)
+    if largeur > 10:
+        ax.set_xlabel("écart-type (σ) · positif : dollar plus cher que ses moteurs · négatif : moins cher")
+        titre = "Dollar · écart à la juste valeur de court terme, paire par paire"
+    else:
+        ax.set_xlabel("σ · positif : dollar cher · négatif : bon marché")
+        titre = "Dollar · écart à la juste valeur"
+    ax.set_title(titre, loc="left", fontsize=15, color=HEX["texte"], pad=14)
     fig.tight_layout()
     return fig_png(fig)
 
@@ -581,7 +585,8 @@ def page_devise(dev, bloc, horo, statut, niveaux, solde, valeur=None, valeurs_to
             pl.images_cote([png_taux, png_val], hauteur=pl.t(560))
             if valeur:
                 hist = valeur.get("historique") or {}
-                pl.tableau(["Cours", "Juste valeur", "Écart", "z", "R²", "Lecture", "Fermeture en 10 j",
+                pl.tableau([f"Cours ({_date_courte(valeur.get('date'))})" if valeur.get("date") else "Cours",
+                            "Juste valeur", "Écart", "z", "R²", "Lecture", "Fermeture en 10 j",
                             "Mouvement moyen"],
                            [[f"{valeur['cours']}".replace(".", ","), f"{valeur['juste_valeur']}".replace(".", ","),
                              _sg(valeur.get("ecart_paire_pct", valeur["ecart_pct"])) + " %",

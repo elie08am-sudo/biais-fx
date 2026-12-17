@@ -5,6 +5,7 @@ Chaque règle indique sa source, ou porte la mention **convention personnelle** 
 ## 1. Ce qu'est un biais
 
 - **Définition** : la force attendue d'une devise face aux 7 autres, sur 7 à 14 jours. *Convention personnelle.*
+- **Conséquence arithmétique** : chaque paire compte deux fois, une fois dans chaque sens. Sur les 8 devises, les biais se compensent donc à peu près : si cinq devises sont baissières, au moins une autre doit être nettement haussière. Une somme des 8 biais au-delà de ±4 signale une devise mal notée.
 - **Échelle** : 🟢🟢 Fortement haussier (+3) · 🟢 Haussier (+2) · 🟡 Faiblement haussier (+1) · ⚪ Neutre (0) · 🟠 Faiblement baissier (-1) · 🔴 Baissier (-2) · 🔴🔴 Fortement baissier (-3).
 - **Camp** : haussier (+1 à +3), neutre (0), baissier (-1 à -3).
 - **Degrés**, *convention personnelle* destinée à rester cohérente d'un passage à l'autre :
@@ -107,6 +108,13 @@ Pour chaque devise, avant de décider, écris dans `journal.md` le meilleur argu
 - **fort** : a déjà déplacé, ou peut déplacer à lui seul, ce que le marché attend dans les 14 jours. Une surprise ou un changement de ton d'une banque centrale, un écart net entre ce qu'elle annonce et ce que price le marché à la veille de sa réunion, une donnée majeure nettement hors consensus, un choc de risque, une intervention, ou le moteur dominant avec un lien fort qui vient de bouger ;
 - **moyen** : va dans le sens indiqué et sera testé par un rendez-vous dans la fenêtre, mais il est en partie pricé, ou son lien avec la devise est moyen ;
 - **faible** : réel, mais secondaire pour cet horizon (il nourrit surtout le fond).
+
+Précisions tirées des lectures (`connaissances/lectures/`) : une deuxième ou troisième estimation du PIB est un point faible sauf révision nettement hors consensus ; dans un rapport d'emploi, ce que font les salaires pèse plus pour la banque centrale que le nombre d'emplois.
+
+Tirées de Barroso et Santa-Clara (JFQA 2015, tableaux 2, 3 et 6 ; fiche `barroso-santa-clara-2015-carry.md`) :
+- le solde courant et le taux de change réel (parité de pouvoir d'achat) n'ont aucun pouvoir prédictif, même à un mois : jamais un point fort ou moyen ;
+- dans le fond, c'est le signe du différentiel de taux contre l'USD qui compte le plus, plus que sa taille ;
+- quand le VIX ou la volatilité des changes monte nettement pendant la semaine, un point « taux élevés, la devise attire le carry » ne peut pas être fort : les rendements du carry baissent justement dans ces moments. C'est une sensibilité simultanée, pas un signal avancé.
 
 Un point fort ou moyen a toujours une date dans la fenêtre (7 jours passés à 14 jours à venir) : le script le vérifie.
 
