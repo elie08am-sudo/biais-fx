@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-17T22:17+01:00",
+  "derniere_verification": "2026-12-18T07:25+01:00",
   "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Chômage 181 000 (195 000), Philly 2,3 (12,3), 2 ans 4,80 % ; dollar le plus faible du 17/12 (rebond des actions).",
-        "le": "2026-12-17 22:17"
+        "resume": "Fed janvier 84 % (81 % la veille) ; indice dollar 105,96, vers une 8e semaine de hausse.",
+        "le": "2026-12-18 07:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -66,19 +66,19 @@
       }
     },
     "JPY": {
-      "niveau": "Haussier",
-      "score": 2,
-      "depuis": "2026-12-05",
+      "niveau": "Faiblement haussier",
+      "score": 1,
+      "depuis": "2026-12-18",
       "fond": {
         "direction": "haussier",
         "score": 1,
-        "resume": "BoJ qui monte et menace d'intervention, contre un écart de taux très large avec les États-Unis.",
-        "revu_le": "2026-12-12"
+        "resume": "BoJ qui continue de monter (1,50 %, biais de resserrement, deux dissidents) et menace d'intervention, contre un écart de taux très large avec les États-Unis.",
+        "revu_le": "2026-12-18"
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BoJ cette nuit presque entièrement pricée (swaps 1,65 % en mars) ; yen +0,35 % le 17/12 ; maintien (stabilité).",
-        "le": "2026-12-17 22:17"
+        "resume": "BoJ 1,50 % (7-2) conforme, biais de resserrement ; mars ≈60 % ; USD/JPY -0,3 % à 161,07 ; Fed 84 %.",
+        "le": "2026-12-18 07:17"
       },
       "moteur": {
         "nom": "BoJ et menace d'intervention",
@@ -98,8 +98,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Aucun fait suisse ; franc +0,13 % le 17/12.",
-        "le": "2026-12-17 22:17"
+        "resume": "Aucun fait suisse ; point BNS du 10/12 hors fenêtre (faible) ; pas de cotation BNS récente.",
+        "le": "2026-12-18 07:17"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "PIB T3 0,3 % (0,5 %) mais RBNZ février 9,6→7,5 pb et NZD inchangé ; maintien (stabilité).",
-        "le": "2026-12-17 22:17"
+        "resume": "PIB T3 décevant (17/12) ; confiance ANZ 54,3 (57,0) ; NZD/USD plus bas depuis 2009 puis 0,5355 ; maintien (stabilité).",
+        "le": "2026-12-18 07:17"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -219,11 +219,11 @@
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 81.0,
-      "date": "2026-12-17",
-      "source": "calcul : 20,3 pb ÷ 25 pb, d'après ActionForex (OIS)",
-      "precedente": 85.0,
-      "date_precedente": "2026-12-15"
+      "probabilite": 84.0,
+      "date": "2026-12-18",
+      "source": "investing.com (fournisseur non cité)",
+      "precedente": 81.0,
+      "date_precedente": "2026-12-17"
     },
     "RBA": {
       "reunion": "2027-02-02",
@@ -275,55 +275,54 @@
       "note": "hausse à 2,75 % le 17/12, conforme"
     },
     "BoJ": {
-      "reunion": "2026-12-18",
-      "issue": "hausse 25 pb",
-      "probabilite": 85,
-      "date": "2026-12-15",
-      "source": "investingLive (« ~85% »)",
-      "precedente": 80,
-      "date_precedente": "2026-12-11"
+      "reunion": "2027-01",
+      "issue": "pas de cotation récente",
+      "probabilite": null,
+      "date": "2026-12-18",
+      "source": "investingLive : mars ≈60 %, ≈30 pb d'ici juin (fournisseur non cité)",
+      "note": "hausse à 1,50 % décidée le 18/12 (7-2), conforme"
     }
   },
   "messages_discord": {
     "TABLEAU": [
-      "1583233645198712944"
+      "1583369383919751258"
     ],
     "USD": [
-      "1583233651607339039"
+      "1583369391519703130"
     ],
     "EUR": [
-      "1583233659811659938"
+      "1583369396838211625"
     ],
     "GBP": [
-      "1583233669894770959"
+      "1583369402160652288"
     ],
     "JPY": [
-      "1583233677008048342"
+      "1583369409031053312"
     ],
     "CHF": [
-      "1583233682414764136"
+      "1583369414550618222"
     ],
     "CAD": [
-      "1583233688043520131"
+      "1583369420124979237"
     ],
     "AUD": [
-      "1583233695463252103"
+      "1583369427137597510"
     ],
     "NZD": [
-      "1583233701729280201"
+      "1583369432930066514"
     ],
     "TAUX": [
-      "1583233709685870682"
+      "1583369440572080160"
     ],
     "AGENDA": [
-      "1583008018159632575"
+      "1583369446536511509"
     ],
     "POSITIONNEMENT": [
       "1581195862317596743"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-17 22:25",
+  "dernier_enregistrement": "2026-12-18 07:24",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

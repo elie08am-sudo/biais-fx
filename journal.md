@@ -591,3 +591,24 @@
 - Vérification incomplète : CAD (pas de probabilité BoC récente), NZD (via presse), pricing BoE/BCE sans fournisseur cité.
 - Sources : bankofengland.co.uk ✅ (page de décision lisible par curl), ecb.europa.eu ✅ (communiqué lisible), investinglive.com ✅, actionforex.com ✅, cnbc.com ✅ ; rateprobability.com 403, cmegroup.com 503 (non contournés). Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : alerte GBP, #tableau (mention), 8 salons (EUR et GBP avec mention), #taux (mention) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 14 probabilités, 119 points, copie dans releves/.
+
+## Vendredi 18/12/2026, 07:17 (Paris) : vendredi matin, faits de la nuit (BoJ) et agenda du jour
+
+- Fenêtre : 17/12 22:20 → 18/12 07:25. Marchés ouverts.
+- Scripts : bce OK (dernier fixing 17/12) ; moteurs OK (CHF : taux US 2 ans moyen, sens inverse ; AUD : Bourse US moyen, taux US 2 ans r = 0,73 sur 20 jours ; autres sans moteur dominant) ; calendrier OK (semaine suivante 404) ; valeur.py OK sauf NZD (RBNZ 403) et CHF (BNS, dernière valeur 30/11). GBP et AUD z = -1,8 mais taux de fermeture historique 44 % et 32 % (< 50 %) : pas de point valorisation.
+- Faits retenus :
+  - BoJ : taux à 1,50 % (7-2), effet au 21/12 ([BoJ](https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf)) ; « continuera de relever son taux » ; Asada et Sato (nommés par Takaichi) pour un statu quo ([ActionForex](https://www.actionforex.com/live-comments/664556-boj-raises-rates-to-1-50-keeps-tightening-bias-despite-two-dissenters/)). Pricing après : ≈30 pb d'ici juin, mars ≈60 % ([investingLive](https://investinglive.com/central-banks/boj-takes-interest-rates-back-to-1995-but-where-does-that-leave-the-yen/), fournisseur non cité). USD/JPY -0,3 % à 161,07 ([investing.com](https://investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170)).
+  - Japon : inflation hors produits frais 2,6 % (2,6 % attendu), hors énergie 2,2 % ([ActionForex](https://www.actionforex.com/live-comments/664545-japan-core-cpi-rises-to-2-6-as-energy-costs-surge-underlying-inflation-steady/)). Ajouté à surprises.csv (conforme).
+  - Fed janvier 84 % (investing.com, 18/12, fournisseur non cité ; 81 % le 17/12) ; indice dollar 105,96, vers une 8e semaine de hausse.
+  - NZ : confiance ANZ 54,3 (57,0), anticipations d'inflation 3,23 % ([ActionForex](https://www.actionforex.com/live-comments/664543-nz-business-confidence-eases-to-54-3-but-anz-sees-signs-of-broadening-recovery/)) ; NZD/USD plus bas depuis 2009 (0,5329) puis 0,5355.
+  - Flux RSS : Fed, BCE, BoE, BoC, RBA sans communiqué de politique monétaire nouveau.
+- Décisions :
+  - JPY : Haussier → Faiblement haussier (même camp, pas d'alerte). Meilleur argument haussier : biais de resserrement explicite, yen qui tient après la décision, menace d'intervention au-dessus de 161. Meilleur argument baissier : deux dissidents, mars à pile ou face, Fed à 84 %. Pricé : décision quasi entière ; surprise possible : ton d'Ueda (07:30, pas encore connu). Solde +1, équilibré : biais = fond (+1). La règle de stabilité ne tenait le cran au-dessus que jusqu'à la décision. Avocat du diable : « la BoJ monte, pourquoi baisser ? » → c'était pricé, le rythme 2027 n'accélère pas ; « pourquoi pas neutre ? » → BoJ seule avec la Fed à continuer de monter, BoE/BoC/RBA à l'arrêt.
+  - CHF : point BNS du 10/12 passé en faible (hors fenêtre), cotation BNS de plus de 5 jours retirée ; solde 0, Faiblement baissier (fond).
+  - USD : Fed 84 % reporté sur toutes les pages ; point « 8e semaine de hausse » ajouté (faible) ; Neutre.
+  - Autres inchangés.
+- Panier : somme -7 (coherence_panier). Le dollar est probablement sous-noté : à corriger à la revue du fond de samedi.
+- Ce que les autres ratent : la BoJ a monté sans faire monter le yen au-delà de 0,3 % ; le marché ne price pas plus vite 2027 malgré la guidance, donc un ton ferme d'Ueda serait la surprise possible.
+- Vérification incomplète : JPY (conférence d'Ueda à venir ; aucune probabilité pour janvier), CHF (pas de cotation BNS récente), CAD (pas de probabilité BoC récente), NZD (via presse).
+- Sources : boj.or.jp (flux RSS et PDF) ✅, actionforex.com ✅, investinglive.com ✅, investing.com ✅ ; rateprobability.com 403, cmegroup.com sans réponse (non contournés). Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (JPY avec mention), #taux silencieux, #agenda (mention : Ueda, ventes au détail UK, Michigan) ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 10 probabilités, 122 points, copie dans releves/.
