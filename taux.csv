@@ -105,3 +105,19 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-17,RBA,2027-02-02,statu quo,90.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
 2026-12-17,RBNZ,2027-02-10,hausse 25 pb,30.0,,"calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
 2026-12-17,RBNZ,2027-02-10,statu quo,70.0,,"calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-18,BCE,2027-02-04,hausse 25 pb,21.0,,"investingLive, 18/12",releve
+2026-12-18,BCE,2027-02-04,statu quo,79.0,,"investingLive, 18/12",releve
+2026-12-18,BNS,2027-03-18,hausse 25 pb,45.0,,"investingLive, 18/12",releve
+2026-12-18,BNS,2027-03-18,statu quo,55.0,,"investingLive, 18/12",releve
+2026-12-18,BoC,2027-01-27,hausse 25 pb,24.0,,"investingLive, 18/12",releve
+2026-12-18,BoC,2027-01-27,statu quo,76.0,,"investingLive, 18/12",releve
+2026-12-18,BoE,2027-02-04,hausse 25 pb,59.0,,"investingLive, 18/12",releve
+2026-12-18,BoE,2027-02-04,statu quo,41.0,,"investingLive, 18/12",releve
+2026-12-18,BoJ,2027-01-22,hausse 25 pb,11.0,,"investingLive, 18/12",releve
+2026-12-18,BoJ,2027-01-22,statu quo,89.0,,"investingLive, 18/12",releve
+2026-12-18,Fed,2027-01-27,hausse 25 pb,85.0,,"investingLive, 18/12",releve
+2026-12-18,Fed,2027-01-27,statu quo,15.0,,"investingLive, 18/12",releve
+2026-12-18,RBA,2027-02-02,baisse 25 pb,5.0,,"investingLive, 18/12",releve
+2026-12-18,RBA,2027-02-02,statu quo,95.0,,"investingLive, 18/12",releve
+2026-12-18,RBNZ,2027-02-10,hausse 25 pb,24.0,,"investingLive, 18/12",releve
+2026-12-18,RBNZ,2027-02-10,statu quo,76.0,,"investingLive, 18/12",releve

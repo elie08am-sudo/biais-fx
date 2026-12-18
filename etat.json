@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-17T22:17+01:00",
+  "derniere_verification": "2026-12-18T22:17+01:00",
   "derniere_collecte_avis": "2026-12-12",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Chômage 181 000 (195 000), Philly 2,3 (12,3), 2 ans 4,80 % ; dollar le plus faible du 17/12 (rebond des actions).",
-        "le": "2026-12-17 22:17"
+        "resume": "Fed janvier ≈85 %, Williams « plus restrictive », Michigan 56,4 (55,7) ; USD +0,84 % sur la semaine, -0,11 % le 18/12.",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -35,8 +35,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BCE +25 pb conforme, inflation 2027 3,1 % ; aucun engagement ; février ≈5 pb ; fonds vendeurs extrêmes.",
-        "le": "2026-12-17 22:17"
+        "resume": "BCE février statu quo ≈79 %, 26 pb d'ici fin 2027 ; fonds au centile 1 ; euro le plus faible du 18/12.",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Pause surprise contre 77 % pricés ; février 29→20 pb ; position des fonds au centile 6 ; 4 votes pour une hausse.",
-        "le": "2026-12-17 22:17"
+        "resume": "Ventes au détail +0,3 % (-0,2 %) ; BoE février ≈59 % (investingLive) ; livre la plus faible de la semaine ; fonds centile 7.",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
         "nom": "pari sur la BoE de février",
@@ -66,9 +66,9 @@
       }
     },
     "JPY": {
-      "niveau": "Haussier",
-      "score": 2,
-      "depuis": "2026-12-05",
+      "niveau": "Faiblement haussier",
+      "score": 1,
+      "depuis": "2026-12-18",
       "fond": {
         "direction": "haussier",
         "score": 1,
@@ -77,12 +77,12 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "BoJ cette nuit presque entièrement pricée (swaps 1,65 % en mars) ; yen +0,35 % le 17/12 ; maintien (stabilité).",
-        "le": "2026-12-17 22:17"
+        "resume": "BoJ 1,50 % (7-2) conforme, Ueda sans urgence, pricing inchangé (16 pb d'ici mars) ; yen -0,33 % ; Katayama prêt à intervenir.",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
-        "nom": "BoJ et menace d'intervention",
-        "depuis": "2026-12-17",
+        "nom": "écart de taux avec les États-Unis et menace d'intervention",
+        "depuis": "2026-12-18",
         "force": "moyen"
       }
     },
@@ -98,8 +98,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Aucun fait suisse ; franc +0,13 % le 17/12.",
-        "le": "2026-12-17 22:17"
+        "resume": "Aucun fait suisse ; BNS prochaine réunion hausse ≈45 % (investingLive) ; franc -0,34 % sur la semaine.",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -108,9 +108,9 @@
       }
     },
     "CAD": {
-      "niveau": "Baissier",
-      "score": -2,
-      "depuis": "2026-12-14",
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-18",
       "fond": {
         "direction": "baissier",
         "score": -1,
@@ -118,13 +118,13 @@
         "revu_le": "2026-12-12"
       },
       "court_terme": {
-        "penche": "baisse",
-        "resume": "Inflation sous les attentes (14/12), BoC sans hausse annoncée ; rebond du pétrole comme seul soutien.",
-        "le": "2026-12-17 22:17"
+        "penche": "equilibre",
+        "resume": "Brent +5,5 % sur la semaine, ventes au détail -1,0 % (-1,5 %), BoC statu quo ≈76 % ; inflation faible du 14/12.",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
-        "nom": "écart BoC-Fed (inflation)",
-        "depuis": "2026-12-14",
+        "nom": "écart BoC-Fed et pétrole",
+        "depuis": "2026-12-18",
         "force": "moyen"
       }
     },
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "PMI 42,4, RBA vers des baisses ; rebond des actions : AUD +0,47 % le 17/12.",
-        "le": "2026-12-17 22:17"
+        "resume": "RBA statu quo ≈95 %, 53 pb de baisses d'ici fin 2027 ; AUD le plus fort du 18/12 (+0,39 %) avec les Bourses.",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "PIB T3 0,3 % (0,5 %) mais RBNZ février 9,6→7,5 pb et NZD inchangé ; maintien (stabilité).",
-        "le": "2026-12-17 22:17"
+        "resume": "Déficit commercial réduit, RBNZ statu quo ≈76 %, 58 pb d'ici fin 2027 ; maintien (stabilité).",
+        "le": "2026-12-18 22:17"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -219,25 +219,25 @@
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 81.0,
-      "date": "2026-12-17",
-      "source": "calcul : 20,3 pb ÷ 25 pb, d'après ActionForex (OIS)",
-      "precedente": 85.0,
-      "date_precedente": "2026-12-15"
+      "probabilite": 85.0,
+      "date": "2026-12-18",
+      "source": "investingLive",
+      "precedente": 81.0,
+      "date_precedente": "2026-12-17"
     },
     "RBA": {
       "reunion": "2027-02-02",
       "issue": "statu quo",
-      "probabilite": 90,
-      "date": "2026-12-17",
-      "source": "calcul : 2,5 pb ÷ 25 pb (baisse), d'après ActionForex (OIS)"
+      "probabilite": 95,
+      "date": "2026-12-18",
+      "source": "investingLive"
     },
     "RBNZ": {
       "reunion": "2027-02-10",
-      "issue": "hausse 25 pb",
-      "probabilite": 30,
-      "date": "2026-12-17",
-      "source": "calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "issue": "statu quo",
+      "probabilite": 76,
+      "date": "2026-12-18",
+      "source": "investingLive",
       "note": "hausse à 3 % décidée le 09/12, conforme",
       "precedente": 50,
       "date_precedente": "2026-12-09"
@@ -246,84 +246,85 @@
       "reunion": "2027-01-27",
       "issue": "statu quo",
       "probabilite": 76,
-      "date": "2026-12-09",
-      "source": "LSEG via Investment Executive",
-      "note": "hausse à 2,75 % décidée le 09/12 ; +27 pb pricés d'ici fin 2027 (33 avant l'inflation du 14/12, ActionForex)"
+      "date": "2026-12-18",
+      "source": "investingLive",
+      "note": "39 pb pricés d'ici fin 2027 (investingLive, 18/12)"
     },
     "BoE": {
       "reunion": "2027-02-04",
       "issue": "hausse 25 pb",
-      "probabilite": 80,
-      "date": "2026-12-17",
-      "source": "calcul : 20 pb ÷ 25 pb, d'après ActionForex",
-      "note": "pause à 4 % le 17/12 (5-4) contre 77 % pricés"
+      "probabilite": 59,
+      "date": "2026-12-18",
+      "source": "investingLive",
+      "note": "pause à 4 % le 17/12 (5-4) contre 77 % pricés",
+      "precedente": 80,
+      "date_precedente": "2026-12-17"
     },
     "BNS": {
       "reunion": "2027-03-18",
-      "issue": "hausse 25 pb",
-      "probabilite": 64,
-      "date": "2026-12-10",
-      "source": "calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "issue": "statu quo",
+      "probabilite": 55,
+      "date": "2026-12-18",
+      "source": "investingLive",
       "note": "statu quo à 0 % décidé le 10/12"
     },
     "BCE": {
       "reunion": "2027-02-04",
       "issue": "statu quo",
-      "probabilite": 80,
-      "date": "2026-12-17",
-      "source": "calcul : 5 pb ÷ 25 pb, d'après ActionForex",
+      "probabilite": 79,
+      "date": "2026-12-18",
+      "source": "investingLive",
       "note": "hausse à 2,75 % le 17/12, conforme"
     },
     "BoJ": {
-      "reunion": "2026-12-18",
-      "issue": "hausse 25 pb",
-      "probabilite": 85,
-      "date": "2026-12-15",
-      "source": "investingLive (« ~85% »)",
-      "precedente": 80,
-      "date_precedente": "2026-12-11"
+      "reunion": "2027-01-22",
+      "issue": "statu quo",
+      "probabilite": 89,
+      "date": "2026-12-18",
+      "source": "investingLive",
+      "note": "hausse à 1,50 % décidée le 18/12 (7-2), conforme"
     }
   },
   "messages_discord": {
     "TABLEAU": [
-      "1583233645198712944"
+      "1583596190723874948"
     ],
     "USD": [
-      "1583233651607339039"
+      "1583596200438014053"
     ],
     "EUR": [
-      "1583233659811659938"
+      "1583596207543161104"
     ],
     "GBP": [
-      "1583233669894770959"
+      "1583596214392328274"
     ],
     "JPY": [
-      "1583233677008048342"
+      "1583596220352561292"
     ],
     "CHF": [
-      "1583233682414764136"
+      "1583596225775669559"
     ],
     "CAD": [
-      "1583233688043520131"
+      "1583596231790301315"
     ],
     "AUD": [
-      "1583233695463252103"
+      "1583596238434209963"
     ],
     "NZD": [
-      "1583233701729280201"
+      "1583596245816053871"
     ],
     "TAUX": [
-      "1583233709685870682"
+      "1583596261800411346"
     ],
     "AGENDA": [
       "1583008018159632575"
     ],
     "POSITIONNEMENT": [
-      "1581195862317596743"
+      "1583596269429858499"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-17 22:25",
+  "dernier_enregistrement": "2026-12-18 22:25",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

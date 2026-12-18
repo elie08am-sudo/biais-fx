@@ -224,7 +224,7 @@
     "precedent": ""
   },
   {
-    "quand": "2026-12-18 04:30",
+    "quand": "2026-12-18 03:53",
     "devise": "JPY",
     "titre": "BOJ Policy Rate",
     "importance": "forte",
@@ -232,7 +232,7 @@
     "precedent": "<1.25%"
   },
   {
-    "quand": "2026-12-18 04:30",
+    "quand": "2026-12-18 03:53",
     "devise": "JPY",
     "titre": "Monetary Policy Statement",
     "importance": "forte",
