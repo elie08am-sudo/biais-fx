@@ -623,3 +623,15 @@
 - Vérification incomplète : JPY (pas de probabilité pour la prochaine réunion), CHF (BNS depuis le 10/12), NZD (via presse), valorisation pour toutes les devises.
 - Sources : boj.or.jp ✅ (PDF du communiqué ; flux RSS 404), investinglive.com ✅, actionforex.com ✅, cnbc.com ✅, mufgresearch.com ✅, think.ing.com ✅, newsquawk.com ✅, tradingeconomics.com ✅ ; rateprobability.com 403, cmegroup.com sans réponse, ASX (données en JavaScript, illisibles), FRED 403 partiel — non contournés. Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : alerte USD, #tableau (mention, avec performance), 8 salons (USD, JPY, CAD avec mention), #taux, #positionnement ; #global ignoré (DISCORD_GLOBAL absente). Enregistré : 12 probabilités, 90 points, copie dans releves/.
+
+## Samedi 19/12/2026, 22:17 (Paris) : samedi soir, passage léger (nouvelles du week-end)
+
+- Fenêtre : 19/12 07:17 → 19/12 22:17. Marchés fermés.
+- Scripts : bce OK (dernier fixing 18/12, inchangé) ; calendrier OK pour la semaine en cours (semaine suivante 404, comme ce matin).
+- Faits retenus : aucun fait nouveau daté du week-end. Recherches : page d'accueil investingLive (dernier article 18/12 22:03), actualité forex et banques centrales du 19/12, attaques de pétroliers et Brent, intervention sur le yen (Katayama), PBoC. Aucun résultat daté dans la fenêtre.
+- Avis : pas de collecte (passage léger).
+- Changements : aucun (METHODE §5 : un week-end sans fait nouveau ne change rien). Biais, fonds, points et probabilités repris du passage de 07:17.
+- Devises en vérification incomplète : inchangé depuis 07:17 (JPY, CHF, NZD ; valorisation absente).
+- Sources : investinglive.com ✅ ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 90 points, copie dans releves/.
+- À signaler à l'utilisateur : DISCORD_GLOBAL absente ; DISCORD_VALEUR encore présente (à supprimer selon A_FAIRE_EN_PREMIER.md).
