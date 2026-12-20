@@ -635,3 +635,15 @@
 - Sources : investinglive.com ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 90 points, copie dans releves/.
 - À signaler à l'utilisateur : DISCORD_GLOBAL absente ; DISCORD_VALEUR encore présente (à supprimer selon A_FAIRE_EN_PREMIER.md).
+
+## Dimanche 20/12/2026, 22:17 (Paris) : dimanche soir, nouvelles du week-end et agenda de la semaine
+
+- Fenêtre : 19/12 22:17 → 20/12 22:17. Marchés fermés (ouverture vers 23 h).
+- Scripts : bce OK (dernier fixing 18/12, inchangé) ; calendrier OK pour la semaine du 21/12 (semaine suivante 404).
+- Faits retenus : aucun fait nouveau daté du week-end. Recherches : page d'accueil investingLive (seuls articles du 20/12 : pédagogie et [prix indicatifs du lundi](https://investinglive.com/education/monday-open-indicative-forex-prices-21-december-2026-what-matter-for-prop-traders/) : EUR/USD 1,0676, USD/JPY 161,66, GBP/USD 1,2772, USD/CAD 1,4424, AUD/USD 0,6457, NZD/USD 0,5354, « liquidité très mince », aucune nouvelle citée) ; recherches attaques de pétroliers/Brent, intervention sur le yen (Katayama), actualité économique du 20/12 : rien de daté dans la fenêtre.
+- Agenda de la semaine ([Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026), Forex Factory) : LPR chinois et Lane 21/12 ; minutes RBA 22/12 01:30, PIB final UK 22/12 08:00, Conference Board 22/12 16:00 (101,6 attendu) ; PCE sous-jacent (+0,2 %), PIB final US (4,3 %), PIB canadien (+0,2 %) 23/12 14:30, minutes BoC 23/12 ; Ueda 24/12 02:05 ; inflation de Tokyo **ven. 25/12 00:30** (3,2 % attendu ; corrigé : les passages précédents l'indiquaient le 24/12, Newsquawk donne l'heure GMT de jeudi soir) ; clôtures anticipées 24/12, fermeture 25/12.
+- Avis : pas de collecte.
+- Changements : aucun (METHODE §5 : week-end sans fait nouveau ; fêtes). Correction technique : point CHF « BNS ne valide pas les paris de hausse » (10/12) passé en poids faible, hors fenêtre de 7 jours ; le calcul garde Faiblement baissier.
+- Vérification incomplète : inchangé (JPY, CHF, NZD ; valorisation absente).
+- Sources : investinglive.com ✅, newsquawk.com ✅ ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (mention) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 90 points, copie dans releves/.
