@@ -635,3 +635,17 @@
 - Sources : investinglive.com ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 90 points, copie dans releves/.
 - À signaler à l'utilisateur : DISCORD_GLOBAL absente ; DISCORD_VALEUR encore présente (à supprimer selon A_FAIRE_EN_PREMIER.md).
+
+## Dimanche 20/12/2026, 07:17 (Paris) : dimanche matin, passage léger (nouvelles du week-end)
+
+- Fenêtre : 19/12 22:17 → 20/12 07:17. Marchés fermés.
+- Scripts : bce OK (dernier fixing 18/12, inchangé) ; moteurs OK sur les données du 18/12 (taux US 2 ans et S&P 500 en 403, non contournés ; AUD : VIX sens inverse, moyen ; aucun moteur dominant ailleurs) ; calendrier OK pour la semaine du 20/12 (semaine suivante 404). valeur.py non lancé (pas prévu le dimanche).
+- Faits retenus :
+  - Iran/Ormuz : les Gardiens de la révolution disent que quatre pétroliers ont explosé et pris feu autour du détroit d'Ormuz le 19/12 (deux sur des mines, deux pendant des transferts de navire à navire) ; non vérifié de façon indépendante ; le CENTCOM a rejeté des revendications semblables auparavant ([The Defense Post](https://thedefensepost.com/2026/12/19/irans-guards-say-four-more-tankers-exploded-in-hormuz-in-one-day/), 20/12 01:08 UTC ; [Middle East Eye](https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions), 20/12 01:58 GMT). Rangé en « compte peu » pour le CAD : revendication non vérifiée, aucun prix avant l'ouverture, prolonge un thème déjà dans le point pétrole.
+  - Aucun autre fait daté dans la fenêtre : investingLive (dernier article 18/12 22:03), intervention sur le yen, actualité forex du week-end.
+- Avis : pas de collecte (passage léger).
+- Ajustement : CHF, point « la BNS ne valide pas les paris de hausse » (décision du 10/12) passé de moyen à faible, car hors de la fenêtre de 7 jours ; solde -1, biais inchangé (Faiblement baissier).
+- Changements : aucun (METHODE §5 : week-end, fêtes, aucun fait officiel nouveau).
+- Devises en vérification incomplète : inchangé (JPY, CHF, NZD ; valorisation absente).
+- Sources : investinglive.com ✅, thedefensepost.com ✅, middleeasteye.net ✅ ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 91 points, copie dans releves/.
