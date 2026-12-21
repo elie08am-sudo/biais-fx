@@ -647,3 +647,20 @@
 - Vérification incomplète : inchangé (JPY, CHF, NZD ; valorisation absente).
 - Sources : investinglive.com ✅, newsquawk.com ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (mention) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 90 points, copie dans releves/.
+
+## Lundi 21/12/2026, 07:17 (Paris) : lundi matin, faits de la nuit (Asie-Pacifique) et du week-end
+
+- Fenêtre : 20/12 22:17 → 21/12 07:17. Marchés ouverts (semaine de Noël).
+- Scripts : bce OK (dernier fixing 18/12) ; moteurs OK sauf taux US 2 ans (FRED 403, non contourné) : AUD lié à la Bourse US (moyen, r 0,44), JPY 20 j pétrole r -0,64, autres sans moteur dominant ; calendrier OK (semaine suivante 404) ; **valeur.py de nouveau OK pour EUR, AUD, JPY, CAD** (GBP : taux US 5 ans indisponible ; NZD : RBNZ B2 403 ; CHF : BNS arrêtée au 30/11). EUR/USD z -2,39 (R² 0,90) mais écart refermé dans 42 % des cas seulement (< 50 %) : pas de point de valorisation ; JPY modèle peu fiable (R² 0,33) ; CAD et AUD en zone normale.
+- Faits retenus :
+  - Chine : LPR 1 an 3,00 %, 5 ans 3,50 %, inchangés (19e mois), conforme (26/26, Reuters) ([investingLive](https://investinglive.com/central-banks/china-holds-lending-rates-for-19th-month-but-the-overnight-rate-is-now-the-one-to-watch/)).
+  - Australie : crédit privé +8 % sur un an à fin novembre, entreprises +11 % (pas de consensus cité) ; AUD/USD ≈0,6475 ; USD/JPY ≈161,8 ; JGB 10 ans ≈2,70 % ; Brent ≈88 $ (+0,5 %), WTI ≈81 $ ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/)). Non ajouté à surprises.csv (pas de consensus).
+  - Minutes RBA mardi 22/12 00:30 GMT ; taux RBA 4,85 % ([investingLive](https://investinglive.com/central-banks/rba-minutes-preview-5-things-to-watch-as-the-debate-turns-from-hikes-to-cuts/)). À vérifier : l'article place la réunion de février le 09/02, le bot utilise 02/02 (conservé pour ne pas casser la série taux.csv).
+  - Écartés (opinions) : Goldman (BoJ 1,75 % en mars), PwC (RBA baisse dès mai), Goldman pétrole.
+  - Aucun propos officiel japonais sur le change dans la fenêtre (recherches Katayama / intervention : rien de daté du 20-21/12).
+- Arguments et décisions : aucun fait nouveau important (METHODE §5, fêtes). AUD : meilleur haussier = crédit dynamique (+1 faible, canal anticipations RBA) ; meilleur baissier = baisses RBA pricées, PMI 42,4, Fed ; solde toujours ≤ -3 → Baissier maintenu. JPY : le yen ne profite pas de la hausse (soutien = zone d'intervention, inflation de Tokyo 25/12) ; Faiblement haussier maintenu. CAD : Brent 90 → 88 $, sans changer le poids moyen du point pétrole (+5 % sur la semaine toujours valable). Autres devises inchangées. Somme -5, coherence_panier inchangée.
+- Probabilités : inchangées (Fed 84 % du 18/12 ; BCE, BoE, RBA, RBNZ du 17/12 ; BoC 18/12 ; BNS et BoJ sans cotation récente). Aucune cotation du jour trouvée.
+- Avis : pas de collecte.
+- Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour GBP, CHF, NZD.
+- Sources : investinglive.com ✅ ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (silencieux, pas de rendez-vous majeur aujourd'hui) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 93 points, copie dans releves/.

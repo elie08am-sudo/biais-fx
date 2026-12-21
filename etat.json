@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-20T22:17+01:00",
+  "derniere_verification": "2026-12-21T07:17+01:00",
   "derniere_collecte_avis": "2026-12-19",
   "biais": {
     "USD": {
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Rebond des actions en fin de semaine ; minutes de la RBA le 22/12.",
-        "le": "2026-12-19 07:17"
+        "resume": "Crédit privé +8 % (21/12) sans effet sur le solde ; minutes de la RBA le 22/12.",
+        "le": "2026-12-21 07:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -285,44 +285,44 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1584319626966339745"
+      "1584456222705197147"
     ],
     "USD": [
-      "1584319633568047190"
+      "1584456229760274543"
     ],
     "EUR": [
-      "1584319640715399340"
+      "1584456235489697842"
     ],
     "GBP": [
-      "1584319646679703672"
+      "1584456241613119538"
     ],
     "JPY": [
-      "1584319652182491208"
+      "1584456247900643379"
     ],
     "CHF": [
-      "1584319658863886507"
+      "1584456253856288872"
     ],
     "CAD": [
-      "1584319665511997440"
+      "1584456260672295012"
     ],
     "AUD": [
-      "1584319671694393437"
+      "1584456266573549739"
     ],
     "NZD": [
-      "1584319677704839338"
+      "1584456272642572460"
     ],
     "TAUX": [
-      "1584319685292462161"
+      "1584456282906165288"
     ],
     "AGENDA": [
-      "1584319693026492609"
+      "1584456289851805716"
     ],
     "POSITIONNEMENT": [
       "1583734045546782861"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-20 22:20",
+  "dernier_enregistrement": "2026-12-21 07:23",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
