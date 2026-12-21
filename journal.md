@@ -664,3 +664,19 @@
 - Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour GBP, CHF, NZD.
 - Sources : investinglive.com ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (silencieux, pas de rendez-vous majeur aujourd'hui) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 93 points, copie dans releves/.
+
+## Lundi 21/12/2026, 22:17 (Paris) : lundi soir, faits de la journée (Europe, Amérique du Nord)
+
+- Fenêtre : 21/12 07:17 → 21/12 22:17. Marchés ouverts (semaine de Noël, liquidité mince).
+- Scripts : bce OK (fixing du 21/12 : USD -0,09 %, EUR -0,06 %, GBP -0,19 %, JPY -0,18 %, CHF +0,14 %, CAD +0,10 %, AUD +0,15 %, NZD +0,14 % face au panier ; sur 5 jours de bourse aucune devise n'a bougé de plus de 1 % contre son biais) ; calendrier OK (semaine suivante 404) ; moteurs et valeur.py : résultats du matin conservés.
+- Faits retenus (aucun fait majeur) :
+  - Dollar en léger recul face à 6 devises sur 7 ; EUR/USD 1,0705, GBP/USD 1,2783, AUD/USD 0,6478, NZD/USD 0,5363, USD/CAD 1,4424, USD/CHF 0,8666, USD/JPY 161,57 ; taux US 2 ans 4,82 %, 10 ans 5,00 % ; Brent près de 90 $ sur de nouvelles attaques de pétroliers ([investingLive](https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-move-higher-and-the-usd-slips-as-christmas-week-gets/)).
+  - WTI clôture à 81,67 $ (+1,21 %) ([investingLive](https://investinglive.com/commodities/crude-oil-settles-higher-at-81-67-buyers-maintain-the-technical-advantage/)).
+  - Yen faible malgré la BoJ, risque d'intervention « en vue » (commentaire), aucun propos officiel trouvé ([investingLive](https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/)).
+  - Non retenu : enquête CBI de décembre (« ventes au détail en baisse », titre investingLive) : page CBI en 403, chiffre et date non vérifiés ; aucun discours de Lane daté du 21/12 trouvé (entrée d'agenda retirée).
+- Arguments et décisions : aucun fait nouveau important, aucune cotation de taux nouvelle (METHODE §5, fêtes) : tous les biais maintenus. USD : meilleur haussier = Fed janvier 84 % (18/12) ; meilleur baissier = PMI faibles et surprises négatives ; le léger recul du jour (-0,09 %) est un mouvement de prix seul. CAD : pétrole +1,2 % renforce le point pétrole existant sans changer son poids. AUD : rebond de l'AUD/USD (+110 pips depuis le plus bas de la semaine dernière) sans fait RBA nouveau ; minutes mardi. Somme -5, coherence_panier inchangée.
+- Probabilités : inchangées (Fed 84 % du 18/12 ; BCE, BoE, RBA, RBNZ du 17/12 ; BoC 18/12 ; BNS et BoJ sans cotation récente). CME FedWatch en 503, rateprobability en 403.
+- Avis : pas de collecte.
+- Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour GBP, CHF, NZD.
+- Sources : investinglive.com ✅ ; cbi.org.uk ⛔ 403 ; cmegroup.com ⛔ 503 ; rateprobability.com ⛔ 403. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente) ; pas d'#agenda le soir. Aucune alerte. Enregistré : 12 probabilités, 93 points, copie dans releves/.
