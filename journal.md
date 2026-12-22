@@ -680,3 +680,20 @@
 - Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour CHF et NZD.
 - Sources : rba.gov.au ✅ (minutes), investinglive.com ✅, tmgm.com ✅ ; rateprobability.com 403 (non contourné) ; ASX RBA Rate Tracker tableau vide pour le bot. Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (silencieux) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 92 points, copie dans releves/.
+
+## Mardi 22/12/2026, 22:17 (Paris) : mardi soir, faits de la journée (Europe, Amérique du Nord)
+
+- Fenêtre : 22/12 07:17 → 22:17. Marchés ouverts (semaine de Noël).
+- Scripts : bce OK (fixing 22/12 : USD -0,12 %, EUR -0,30 %, GBP -0,12 %, JPY -0,16 %, CHF +0,07 %, CAD +0,34 %, AUD +0,11 %, NZD +0,18 %) ; calendrier OK (semaine suivante 404) ; moteurs et valeur.py : résultats du matin conservés.
+- Faits retenus :
+  - États-Unis : confiance du Conference Board 92,2 contre 102,0 attendu (novembre révisé de 103,3 à 102,4), situation actuelle 119,0, attentes 73,8 ([investingLive](https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/)). Fed janvier de 85,0 à 82,7 % après le chiffre (CME FedWatch via [FXEmpire](https://fxempire.com/forecasts/article/gold-news-oil-driven-inflation-fears-keep-spot-gold-under-pressure-ahead-of-pce-1654393), 22/12 18:51 GMT). Taux 2 ans 4,854 %. Ajouté à surprises.csv (plus faible). Ventes de fêtes Mastercard +5,7 % (pas de consensus). Richmond Fed +4 (+3).
+  - Pétrole : Brent 94,04 $ (+3,50 $), WTI au plus haut depuis le 03/12 (sommet 85,08 $) après des attaques houthies (Aramco Riyad, Jazan, Uthmaniyah) et quatre pétroliers en feu près d'Ormuz ([investingLive](https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/)).
+  - Royaume-Uni : PIB T3 révisé à +0,6 % (+0,7 % en première estimation), +1,8 % sur un an, épargne 7,9 % ([ONS](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/latest)). Aucun consensus trouvé : non ajouté à surprises.csv, classé « compte peu ».
+  - Risque : Nvidia abaissée par S&P, durcissement des exportations de puces ; Bourses européennes en hausse (investingLive). AUD/USD au-dessus de 0,6500.
+  - Aucun propos officiel japonais sur le change, aucun fait BCE, BNS, RBNZ, BoC daté du jour trouvé.
+- Arguments et décisions : aucun fait nouveau majeur au sens de METHODE §5 (fêtes : changement de camp seulement sur fait officiel majeur ; Fed -2,3 pts, < 20). USD : meilleur baissier = confiance effondrée (moyen, canal anticipations Fed déjà au plafond de 3) ; meilleur haussier = Fed seule à monter ; solde +2, Faiblement haussier maintenu. CAD : meilleur haussier = pétrole +3 % et CAD premier du jour (gardé moyen : lien r 0,45 sur 20 jours, leçon du 19/12 sur le pétrole dans les deux sens) ; meilleur baissier = écart BoC-Fed ; solde 0, Faiblement baissier maintenu. JPY : pétrole plus cher (faible) ; Ueda le 24/12. Autres inchangées. Somme -5, coherence_panier conservée.
+- Avocat du diable : « la confiance s'effondre, le dollar devrait être neutre » → la Fed reste à 82,7 % pour janvier, l'écart avec BoE, BCE, BoC, RBA est intact ; la PCE de demain tranche. « Le pétrole à 94 $ devrait rendre le CAD neutre » → le fond (BoC 17 % contre Fed 82,7 %) ne bouge pas avec le baril ; il faudrait un changement de pricing BoC.
+- Avis : pas de collecte.
+- Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour CHF et NZD (matin).
+- Sources : investinglive.com ✅, ons.gov.uk ✅, fxempire.com ✅, wearesavers.com ✅. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py) : #tableau (mention), 8 salons (silencieux), #taux (silencieux, Fed -2,3 pts < 15) ; #global ignoré (DISCORD_GLOBAL absente) ; pas d'#agenda le soir. Aucune alerte. Enregistré : 12 probabilités, 95 points, copie dans releves/.

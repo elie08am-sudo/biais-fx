@@ -109,5 +109,5 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-18,BoC,2027-01-27,statu quo,83.0,,"Bloomberg (swaps) via Canadian Mortgage Trends, 18/12",releve
 2026-12-18,Fed,2027-01-27,hausse 25 pb,84.0,,"CME FedWatch via CNBC, 18/12",releve
 2026-12-18,Fed,2027-01-27,statu quo,16.0,,"CME FedWatch via CNBC, 18/12",releve
-2026-12-22,Fed,2027-01-27,hausse 25 pb,85.0,,"CME FedWatch via TMGM, 22/12",releve
-2026-12-22,Fed,2027-01-27,statu quo,15.0,,"CME FedWatch via TMGM, 22/12",releve
+2026-12-22,Fed,2027-01-27,hausse 25 pb,82.7,,"CME FedWatch via FXEmpire, 22/12",releve
+2026-12-22,Fed,2027-01-27,statu quo,17.3,,"CME FedWatch via FXEmpire, 22/12",releve

@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-22T07:17+01:00",
+  "derniere_verification": "2026-12-22T22:17+01:00",
   "derniere_collecte_avis": "2026-12-19",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "PPI fort et Williams contre PMI faibles et surprises négatives ; PCE le 23/12.",
-        "le": "2026-12-19 07:17"
+        "resume": "Confiance 92,2 contre 102,0 et Fed janvier 85 → 82,7 % contre Williams et PPI fort ; PCE le 23/12.",
+        "le": "2026-12-22 22:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Pétrole +5 % sur la semaine, ventes au détail moins mauvaises que prévu ; CAD +0,13 % sur la semaine. Point inflation du 14/12 passé en faible (hors fenêtre) le 22/12, calcul inchangé.",
-        "le": "2026-12-19 07:17"
+        "resume": "Brent 94 $ (+3,50 $) sur attaques dans le Golfe, CAD +0,34 % le 22/12, contre l'écart BoC-Fed ; PIB et minutes BoC le 23/12.",
+        "le": "2026-12-22 22:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed",
@@ -219,11 +219,11 @@
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 85.0,
+      "probabilite": 82.7,
       "date": "2026-12-22",
-      "source": "CME FedWatch via TMGM",
-      "precedente": 84.0,
-      "date_precedente": "2026-12-18"
+      "source": "CME FedWatch via FXEmpire",
+      "precedente": 85.0,
+      "date_precedente": "2026-12-22"
     },
     "RBA": {
       "reunion": "2027-02-02",
@@ -285,34 +285,34 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1584818647162163212"
+      "1585044782785495281"
     ],
     "USD": [
-      "1584818654216847370"
+      "1585044788703531274"
     ],
     "EUR": [
-      "1584818662949396580"
+      "1585044794067918871"
     ],
     "GBP": [
-      "1584818668108513311"
+      "1585044800124489780"
     ],
     "JPY": [
-      "1584818674550841495"
+      "1585044805451255818"
     ],
     "CHF": [
-      "1584818680381055017"
+      "1585044811008970802"
     ],
     "CAD": [
-      "1584818685019955322"
+      "1585044816108986459"
     ],
     "AUD": [
-      "1584818693966401569"
+      "1585044821188546621"
     ],
     "NZD": [
-      "1584818699020279838"
+      "1585044826213191782"
     ],
     "TAUX": [
-      "1584818706188476528"
+      "1585044833423335674"
     ],
     "AGENDA": [
       "1584818714862420040"
@@ -322,7 +322,7 @@
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-22 07:23",
+  "dernier_enregistrement": "2026-12-22 22:21",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
