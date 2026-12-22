@@ -664,3 +664,19 @@
 - Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour GBP, CHF, NZD.
 - Sources : investinglive.com ✅ ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (silencieux, pas de rendez-vous majeur aujourd'hui) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 93 points, copie dans releves/.
+
+## Mardi 22/12/2026, 07:17 (Paris) : mardi matin, faits de la nuit (Asie-Pacifique)
+
+- Fenêtre : 21/12 07:17 → 22/12 07:17. Marchés ouverts. **Passage du lundi soir (21/12 22:17) absent du journal : manqué.**
+- Scripts : bce OK (fixing 21/12) ; moteurs OK (taux US 2 ans de nouveau disponible) : CHF lié au taux US 2 ans (moyen, sens inverse), AUD à la Bourse US (moyen), autres sans moteur dominant ; calendrier OK (semaine suivante 404) ; valeur.py OK pour EUR, GBP, AUD, JPY, CAD (NZD : RBNZ B2 403 ; CHF : BNS arrêtée au 30/11). EUR z -3,43, GBP z -2,64, AUD z -1,79 mais taux de fermeture historique < 50 % (42, 44, 32 %) : pas de point de valorisation ; JPY R² 0,32.
+- Faits retenus :
+  - RBA, minutes de la réunion des 7-8/12 ([RBA](https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html)) : statu quo unanime à 4,85 % ; en 2027, des scénarios plausibles de politique « plus serrée » comme « plus souple » ; inflation vue au-dessus de 3 % jusqu'à fin 2027 ; le marché attendait près de 50 pb de baisses sur 2027 ; conditions financières restrictives. AUD/USD -0,1 % vers 0,6480 ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/)). Classé « compte peu » (touche les deux côtés).
+  - Fed : janvier vers 85 %, mars vers 60 % (CME FedWatch via [TMGM](https://www.tmgm.com/en/analysis/market-news/article/us-dollar-index-dxy-holds-above-10600-as-bulls-await-us-pce-for-fed-rate-cues-202612220428), 22/12 ; « roughly 85 % », noté 85) ; indice dollar au-dessus de 106 ; aucun orateur de la Fed cette semaine.
+  - Nuit : USD/JPY vers 161,65, NZD/USD 0,5360, Brent vers 88,50 $ (-0,1 %), frappe iranienne revendiquée au Koweït, Kospi -2,3 % après le vote de la Chambre (331-0) sur les exportations de puces vers la Chine (investingLive, 22/12).
+  - Non retenus : propos de Breman sur la faiblesse de la NZD (une seule source, date non vérifiée) ; analyse Reuters sur la BoJ et GSAM sur la BCE en mars (opinions).
+  - PIB final britannique à 08:00 : pas encore publié au moment du passage.
+- Arguments et décisions : aucun fait nouveau important (METHODE §5, fêtes). AUD : meilleur haussier = minutes qui gardent une hausse plausible et inflation > 3 % ; meilleur baissier = baisses pricées pour 2027, PMI 42,4, Fed ; minutes sans signal → solde -4, Baissier maintenu. CAD : point « inflation de novembre » (14/12) passé de fort à faible (hors fenêtre de 7 jours) ; le calcul garde Faiblement baissier. USD : Fed 84 → 85 %, Faiblement haussier maintenu. Autres inchangées. Somme -5, coherence_panier inchangée.
+- Avis : pas de collecte.
+- Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour CHF et NZD.
+- Sources : rba.gov.au ✅ (minutes), investinglive.com ✅, tmgm.com ✅ ; rateprobability.com 403 (non contourné) ; ASX RBA Rate Tracker tableau vide pour le bot. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (silencieux) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 92 points, copie dans releves/.
