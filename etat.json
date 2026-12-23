@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-22T07:17+01:00",
+  "derniere_verification": "2026-12-23T07:17+01:00",
   "derniere_collecte_avis": "2026-12-19",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "PPI fort et Williams contre PMI faibles et surprises négatives ; PCE le 23/12.",
-        "le": "2026-12-19 07:17"
+        "resume": "Confiance 92,2 (102,0 attendu) contre Fed janvier 83 % ; PCE le 23/12 14:30.",
+        "le": "2026-12-23 07:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Ventes au détail +0,3 % (-0,3 %) flattées par le Black Friday ; livre dernière de la semaine ; fonds au centile 7.",
-        "le": "2026-12-19 07:17"
+        "resume": "PIB T3 révisé à 0,6 % (0,7 %) ; pas de rendez-vous britannique avant janvier ; fonds au centile 7.",
+        "le": "2026-12-23 07:17"
       },
       "moteur": {
         "nom": "pari sur la BoE de février",
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "baisse",
-        "resume": "Minutes RBA à deux sens (22/12), sans effet sur le solde ; PCE le 23/12.",
-        "le": "2026-12-22 07:17"
+        "resume": "Point Chine (15/12) passé en faible, solde toujours -3 ; PCE le 23/12.",
+        "le": "2026-12-23 07:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -219,11 +219,11 @@
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 85.0,
-      "date": "2026-12-22",
-      "source": "CME FedWatch via TMGM",
-      "precedente": 84.0,
-      "date_precedente": "2026-12-18"
+      "probabilite": 83.0,
+      "date": "2026-12-23",
+      "source": "Fed funds via investingLive",
+      "precedente": 85.0,
+      "date_precedente": "2026-12-22"
     },
     "RBA": {
       "reunion": "2027-02-02",
@@ -285,44 +285,44 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1584818647162163212"
+      "1585181114857685012"
     ],
     "USD": [
-      "1584818654216847370"
+      "1585181121543413790"
     ],
     "EUR": [
-      "1584818662949396580"
+      "1585181126882885632"
     ],
     "GBP": [
-      "1584818668108513311"
+      "1585181132683477226"
     ],
     "JPY": [
-      "1584818674550841495"
+      "1585181138845171766"
     ],
     "CHF": [
-      "1584818680381055017"
+      "1585181144427794543"
     ],
     "CAD": [
-      "1584818685019955322"
+      "1585181149851025438"
     ],
     "AUD": [
-      "1584818693966401569"
+      "1585181157262102638"
     ],
     "NZD": [
-      "1584818699020279838"
+      "1585181162450456677"
     ],
     "TAUX": [
-      "1584818706188476528"
+      "1585181169853665431"
     ],
     "AGENDA": [
-      "1584818714862420040"
+      "1585181178468761650"
     ],
     "POSITIONNEMENT": [
       "1583734045546782861"
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-22 07:23",
+  "dernier_enregistrement": "2026-12-23 07:23",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

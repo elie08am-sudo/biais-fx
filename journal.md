@@ -680,3 +680,24 @@
 - Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS depuis le 10/12), NZD (via presse) ; valorisation absente pour CHF et NZD.
 - Sources : rba.gov.au ✅ (minutes), investinglive.com ✅, tmgm.com ✅ ; rateprobability.com 403 (non contourné) ; ASX RBA Rate Tracker tableau vide pour le bot. Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (silencieux) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 92 points, copie dans releves/.
+
+## Mercredi 23/12/2026, 07:17 (Paris) : mercredi matin, faits de la nuit (Asie-Pacifique) et depuis le passage précédent
+
+- Fenêtre : 22/12 07:17 → 23/12 07:17. Marchés ouverts. **Passage du mardi soir (22/12 22:17) absent : manqué** (faits de la journée du 22/12 rattrapés ici).
+- Scripts : bce OK (fixing 22/12 : EUR -0,30 %, CAD +0,34 %) ; moteurs OK : CHF lié au taux US 2 ans (moyen, inverse), CAD au pétrole (moyen, r 0,41), AUD à la Bourse US (moyen ; sur 20 j taux US 2 ans r 0,65), autres sans moteur dominant ; calendrier OK (semaine suivante 404) ; valeur.py OK pour EUR, GBP, AUD, JPY, CAD (NZD : RBNZ B2 403 ; CHF : BNS arrêtée au 30/11). EUR z -2,97 (R² 0,89), GBP z -2,27, AUD z -1,79 mais fermeture historique < 50 % (42, 44, 32 %) : pas de point de valorisation ; JPY R² 0,30.
+- Faits retenus :
+  - USD : confiance Conference Board de décembre 92,2 contre 102,0 attendu (102,4 avant), anticipations 73,8 ([Conference Board](https://www.conference-board.org/topics/consumer-confidence), [investingLive](https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/)) → ajouté à surprises.csv (plus faible). Taux 2 ans 4,85 %, 10 ans > 5 % ; Nasdaq -1,08 % (loi sur les puces, Nvidia abaissée à AA-) ; dollar en baisse face à 6 devises sur 7.
+  - Fed janvier vers 83 % (Fed funds, [investingLive](https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/), 23/12), 57 pb d'ici juin 2027 ; 85 % le 22/12 (TMGM). PCE sous-jacente attendue +0,2 % m/m (sources divergentes sur le glissement annuel : 3,3 ou 3,4 %).
+  - GBP : PIB T3 révisé de 0,7 à 0,6 % t/t, 1,8 % a/a ([ONS](https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/latest), 22/12) ; pas de consensus cité → non ajouté à surprises.csv.
+  - Pétrole : WTI +3,6 % vers 84,6 $ le 22/12 (installations saoudiennes, perturbations maritimes), -0,6 % la nuit après Trump (« pas de plan immédiat » sur l'Iran) ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/)).
+  - JPY : minutes BoJ d'octobre (d'accord pour monter, divisés sur le rythme), sans effet ; USD/JPY 161,65 ; aucun propos officiel sur le change trouvé. Ueda jeudi 02:05.
+  - Écartés (opinions) : MUFG (dollar > 4 % trop cher face à EUR et GBP), Daiwa (BoJ en mars), GSAM (BoE en février).
+- Arguments et décisions (aucun changement, fêtes, METHODE §5) :
+  - USD : meilleur haussier = Fed seule à monter (janvier 83 %) ; meilleur baissier = confiance -10 points + PMI faibles. Nouveau point baissier moyen (confiance) ; PPI (15/12) passé en faible (hors fenêtre) ; point « dollar en tête de la semaine » retiré (périmé : dollar en baisse le 22/12) ; point « rebond des actions » retiré (actions en baisse). Solde +5 / -3 (canal Fed plafonné) = +2 → équilibré → Faiblement haussier maintenu. Avocat du diable : « la confiance s'effondre » → le marché n'a retiré que 2 points ; la PCE décidera.
+  - GBP : point faible baissier PIB révisé ; Faiblement baissier maintenu.
+  - AUD : point Chine (15/12) passé en faible (hors fenêtre) ; solde toujours ≤ -3 → Baissier maintenu. AUD +0,69 % sur 5 jours contre le biais (< 1 %, pas de point de réaction).
+  - Autres inchangées. Somme -5, coherence_panier conservée.
+- Probabilités : Fed 83 % (23/12) ; autres sans cotation plus récente (BCE, BoE, RBA, RBNZ 17/12 ; BoC 18/12 ; BNS et BoJ sans cotation récente).
+- Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS), NZD (via presse), pricing BoE sans fournisseur cité ; valorisation absente pour CHF et NZD.
+- Sources : investinglive.com (flux RSS ✅), conference-board.org ✅, ons.gov.uk ✅ ; ASX RBA Rate Tracker tableau vide pour le bot. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (mention : PCE aujourd'hui) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 95 points, copie dans releves/.
