@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-23T07:17+01:00",
+  "derniere_verification": "2026-12-23T22:17+01:00",
   "derniere_collecte_avis": "2026-12-19",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Confiance 92,2 (102,0 attendu) contre Fed janvier 83 % ; PCE le 23/12 14:30.",
-        "le": "2026-12-23 07:17"
+        "resume": "PCE conforme (3,4 %), Fed janvier 83 → 85 % ; biens durables et logements neufs décevants, chômage bas.",
+        "le": "2026-12-23 22:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Hausse pricée, 7-2 et sans calendrier : le yen a rendu ses gains ; Tokyo CPI le 24/12.",
-        "le": "2026-12-19 07:17"
+        "resume": "BoJ du 22/01 pricée ≈10 % ; USD/JPY près de 162 ; Ueda 24/12, Tokyo CPI 25/12.",
+        "le": "2026-12-23 22:17"
       },
       "moteur": {
         "nom": "BoJ et menace d'intervention",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Pétrole +5 % sur la semaine, ventes au détail moins mauvaises que prévu ; CAD +0,13 % sur la semaine. Point inflation du 14/12 passé en faible (hors fenêtre) le 22/12, calcul inchangé.",
-        "le": "2026-12-19 07:17"
+        "resume": "PIB d'octobre conforme, novembre -0,1 % ; BoC attentiste (janvier ≈12 %) ; WTI -3 %.",
+        "le": "2026-12-23 22:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed",
@@ -219,11 +219,11 @@
     "Fed": {
       "reunion": "2027-01-27",
       "issue": "hausse 25 pb",
-      "probabilite": 83.0,
+      "probabilite": 85.0,
       "date": "2026-12-23",
-      "source": "Fed funds via investingLive",
-      "precedente": 85.0,
-      "date_precedente": "2026-12-22"
+      "source": "CME FedWatch via ActionForex",
+      "precedente": 83.0,
+      "date_precedente": "2026-12-23"
     },
     "RBA": {
       "reunion": "2027-02-02",
@@ -245,10 +245,12 @@
     "BoC": {
       "reunion": "2027-01-27",
       "issue": "statu quo",
-      "probabilite": 83,
-      "date": "2026-12-18",
-      "source": "Bloomberg (swaps) via Canadian Mortgage Trends",
-      "note": "environ 40 pb d'ici fin 2027 (Newsquawk)"
+      "probabilite": 88,
+      "date": "2026-12-23",
+      "source": "calcul : 2,9 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "note": "délibérations du 23/12 : attente des données",
+      "precedente": 83,
+      "date_precedente": "2026-12-18"
     },
     "BoE": {
       "reunion": "2027-02-04",
@@ -275,44 +277,44 @@
       "note": "hausse à 2,75 % le 17/12, conforme"
     },
     "BoJ": {
-      "reunion": "janvier 2027",
-      "issue": "pas de cotation récente",
-      "probabilite": null,
-      "date": "2026-12-18",
-      "source": "BoJ",
+      "reunion": "2027-01-22",
+      "issue": "statu quo",
+      "probabilite": 90,
+      "date": "2026-12-23",
+      "source": "calcul : 2,5 pb ÷ 25 pb, d'après ActionForex",
       "note": "hausse à 1,50 % décidée le 18/12 (7-2)"
     }
   },
   "messages_discord": {
     "TABLEAU": [
-      "1585181114857685012"
+      "1585407502173077516"
     ],
     "USD": [
-      "1585181121543413790"
+      "1585407509861113937"
     ],
     "EUR": [
-      "1585181126882885632"
+      "1585407520816627722"
     ],
     "GBP": [
-      "1585181132683477226"
+      "1585407527871447113"
     ],
     "JPY": [
-      "1585181138845171766"
+      "1585407533634293781"
     ],
     "CHF": [
-      "1585181144427794543"
+      "1585407539405660220"
     ],
     "CAD": [
-      "1585181149851025438"
+      "1585407545059573813"
     ],
     "AUD": [
-      "1585181157262102638"
+      "1585407551351029792"
     ],
     "NZD": [
-      "1585181162450456677"
+      "1585407558125101169"
     ],
     "TAUX": [
-      "1585181169853665431"
+      "1585407566526291980"
     ],
     "AGENDA": [
       "1585181178468761650"
@@ -322,7 +324,7 @@
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-23 07:23",
+  "dernier_enregistrement": "2026-12-23 22:23",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

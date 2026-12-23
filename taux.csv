@@ -111,5 +111,9 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-18,Fed,2027-01-27,statu quo,16.0,,"CME FedWatch via CNBC, 18/12",releve
 2026-12-22,Fed,2027-01-27,hausse 25 pb,85.0,,"CME FedWatch via TMGM, 22/12",releve
 2026-12-22,Fed,2027-01-27,statu quo,15.0,,"CME FedWatch via TMGM, 22/12",releve
-2026-12-23,Fed,2027-01-27,hausse 25 pb,83.0,,"contrats à terme sur les Fed funds via investingLive, 23/12",releve
-2026-12-23,Fed,2027-01-27,statu quo,17.0,,"contrats à terme sur les Fed funds via investingLive, 23/12",releve
+2026-12-23,BoC,2027-01-27,hausse 25 pb,12.0,,"calcul : 2,9 pb ÷ 25 pb, d'après ActionForex (OIS), 23/12",releve
+2026-12-23,BoC,2027-01-27,statu quo,88.0,,"calcul : 2,9 pb ÷ 25 pb, d'après ActionForex (OIS), 23/12",releve
+2026-12-23,BoJ,2027-01-22,hausse 25 pb,10.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex, 23/12",releve
+2026-12-23,BoJ,2027-01-22,statu quo,90.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex, 23/12",releve
+2026-12-23,Fed,2027-01-27,hausse 25 pb,85.0,,"CME FedWatch via ActionForex, 23/12",releve
+2026-12-23,Fed,2027-01-27,statu quo,15.0,,"CME FedWatch via ActionForex, 23/12",releve

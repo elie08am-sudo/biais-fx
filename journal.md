@@ -701,3 +701,23 @@
 - Vérification incomplète : JPY (prochaine réunion BoJ), CHF (BNS), NZD (via presse), pricing BoE sans fournisseur cité ; valorisation absente pour CHF et NZD.
 - Sources : investinglive.com (flux RSS ✅), conference-board.org ✅, ons.gov.uk ✅ ; ASX RBA Rate Tracker tableau vide pour le bot. Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #agenda (mention : PCE aujourd'hui) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 12 probabilités, 95 points, copie dans releves/.
+
+## Mercredi 23/12/2026, 22:17 (Paris) : mercredi soir, faits de la journée (Europe, Amérique du Nord)
+
+- Fenêtre : 23/12 07:17 → 23/12 22:17. Marchés ouverts (fêtes à partir du 24/12).
+- Scripts : bce OK (fixing 23/12 : USD +0,11 %, AUD +0,13 %, GBP -0,10 %, CAD -0,10 %) ; calendrier OK (semaine suivante 404) ; moteurs et valeur.py : résultats du matin conservés.
+- Faits retenus :
+  - USD : PCE de novembre, sous-jacente +0,2 % m/m et 3,4 % a/a (conforme), globale 3,8 % (3,7 % attendu), dépenses +0,4 % (+0,3 %) ([investingLive](https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/)) ; biens durables -1,6 % (-0,6 %) ([investingLive](https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/)) ; inscriptions au chômage 181 000 (190 000) ; logements neufs 562 000 (650 000, octobre révisé de 701 000 à 632 000). Fed janvier 85 % avant et après la PCE (CME FedWatch), 21,6 pb janvier, 57,5 pb d'ici juin (OIS) ; taux 2 ans 4,85 %, 10 ans 5,02 % ; dollar en tête du jour ([ActionForex](https://www.actionforex.com/action-insight/market-overview/665096-markets-shrug-off-us-pce-and-canada-gdp-as-fed-hike-and-boc-hold-bets-stand-firm/), 23/12 14:09 GMT). PIB final du T3 : non trouvé (aucune publication vérifiée).
+  - CAD : PIB d'octobre +0,2 % (conforme), novembre -0,1 % en estimation anticipée ; USD/CAD 1,4374 ([investingLive](https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/)). Délibérations de la BoC du 09/12 publiées le 23/12 : consensus clair pour 2,75 %, attente des données avant tout ajustement ([BoC](https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/)). Janvier 2,9 pb (≈12 %, calcul), 11,7 pb d'ici mars (ActionForex).
+  - JPY : BoJ du 22/01, 2,5 pb pricés (≈10 %, calcul, ActionForex) ; USD/JPY près de 162 (investingLive, séance européenne). Aucun propos officiel sur le change daté du jour (l'article « Katayama repeats FX warning » trouvé date du 16/07 : écarté).
+  - Pétrole : WTI -3 % à 82,01 $ ([investingLive](https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/)).
+  - 7 lignes ajoutées à surprises.csv.
+- Arguments et décisions (aucun changement, METHODE §5, fêtes) :
+  - USD : meilleur haussier = Fed seule à monter, janvier remonté à 85 % après une PCE conforme ; meilleur baissier = 4 données faibles (confiance, PMI, biens durables, logements neufs). Canal Fed plafonné à 3 des deux côtés ; +2 autres banques centrales → solde +2 → équilibré → Faiblement haussier maintenu. Avocat du diable : « les données s'effondrent » → le pricing n'a rien retiré ; « tout est pricé à 85 % » → d'où l'absence de cran supplémentaire.
+  - CAD : meilleur haussier = PIB d'octobre conforme porté par l'énergie ; meilleur baissier = BoC attentiste (≈12 %) contre Fed 85 %, novembre -0,1 %. Point pétrole passé de moyen à faible (WTI -3 %), point « CAD résiste » retiré (CAD parmi les plus faibles du jour). Solde -2 → équilibré → Faiblement baissier maintenu.
+  - JPY : ligne de taux rétablie (BoJ 22/01, ≈10 %) ; Faiblement haussier maintenu avant Ueda (24/12 02:05) et Tokyo CPI (25/12).
+  - Autres : textes de la PCE mis à jour (Fed 85 % partout) ; biais inchangés. Somme -5, coherence_panier conservée.
+- Avis : pas de collecte.
+- Vérification incomplète : CHF (BNS sans cotation depuis le 10/12), NZD (via presse), pricing BCE et BoE du 17/12 sans fournisseur cité ; valorisation absente pour CHF et NZD.
+- Sources : investinglive.com (flux RSS ✅ ; /feed/ en 403 par curl, non contourné), actionforex.com ✅, bankofcanada.ca ✅ (flux RSS sans les délibérations, page de publication ✅). Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente) ; pas d'agenda le soir. Aucune alerte. Enregistré : 14 probabilités, 101 points, copie dans releves/.
