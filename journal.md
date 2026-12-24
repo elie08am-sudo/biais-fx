@@ -722,3 +722,21 @@
 - Vérification incomplète : CHF (BNS sans cotation), NZD (via presse) ; valorisation absente pour CHF et NZD ; trêve au 10/07 non confirmée par Pékin.
 - Sources : investinglive.com (flux via WebFetch ✅ ; curl direct 403 CloudFront, non contourné), actionforex.com ✅, bankofcanada.ca ✅ ; cmegroup.com 503 (non contourné). Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (AUD avec mention : changement de degré), #taux, #agenda (silencieux) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 14 probabilités, 103 points, copie dans releves/.
+
+## Jeudi 24/12/2026, 22:17 (Paris) : jeudi soir, faits de la journée (Europe, Amérique du Nord)
+
+- Fenêtre : 24/12 07:17 → 22:17. Liquidité réduite (fêtes) ; Wall Street fermée à 19 h, Londres écourté, Allemagne et Italie fermées.
+- Scripts : bce OK (fixing 24/12 : JPY -0,27 %, AUD +0,22 %, USD -0,14 %) ; calendrier OK (aucune donnée importante aujourd'hui ; semaine suivante toujours absente) ; moteurs et valeur.py non relancés (passage du soir, résultats du matin conservés).
+- Faits retenus :
+  - EUR : Stournaras juge une pause probable en février, pas besoin d'une réponse plus forte, pas d'engagement ; statu quo du 04/02 pricé ≈ 88 %, hausse de 25 pb entièrement pricée d'ici juin, mars-avril à pile ou face ([investingLive](https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/), 24/12). Lieu de l'entretien non cité ; une recherche web ne retrouve pas de seconde source → intégré au point baissier existant sans changer son poids.
+  - USD : dollar en recul face à 6 devises sur 7, 2 ans 4,866 %, aucune donnée ([investingLive](https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/)) ; S&P 500 +0,71 %, semaine +1,8 % ([investingLive](https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/)) ; Trump à NBC : « je vais la signer » (loi sur les exportations de puces) ([investingLive](https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/)). Aucune nouvelle cotation FedWatch trouvée (Kalshi écarté : pas une source de SOURCES.md) → Fed 85 % (23/12) conservée.
+  - Pétrole : WTI 80,68 $ (-0,75 %), Brent 90,14 $ le matin.
+  - GBP, JPY, CHF, CAD, NZD : aucun fait propre (flux investingLive, recherches web sur BoE/RBA/BoJ).
+- Arguments et décisions (aucun changement, fêtes, METHODE §5) :
+  - EUR : meilleur haussier = BCE qui a monté le 17/12 et fonds vendeurs extrêmes ; meilleur baissier = pause de février confirmée (88 %). Point « hausse suivante repoussée » mis à jour (moyen). Faiblement baissier maintenu. Avocat du diable : « 88 % de pause, c'est déjà dans les prix » → oui pour février, mais le calendrier mars-juin reste à jouer sur l'inflation de décembre.
+  - AUD : point actions mis à jour (S&P +0,71 %) ; nouveau point faible baissier « loi sur les puces » (canal tensions États-Unis–Chine). Solde reste à l'équilibre → Faiblement baissier.
+  - Autres : seuls les champs « nouveau » mis à jour. Somme des biais -4.
+- Probabilités : BCE 88 % statu quo (24/12, investingLive) ; Fed 85 % (23/12) ; BoC, BoJ (23/12) ; BoE, RBA, RBNZ au 17/12 (5e jour de bourse) ; BNS sans cotation récente.
+- Vérification incomplète : CHF (BNS sans cotation), NZD (via presse), propos de Stournaras (une seule source).
+- Sources : investinglive.com (flux via WebFetch ✅) ; aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente) ; pas d'#agenda le soir. Aucune alerte. Enregistré : 14 probabilités, 104 points, copie dans releves/.

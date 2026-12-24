@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-24T07:17+01:00",
+  "derniere_verification": "2026-12-24T22:17+01:00",
   "derniere_collecte_avis": "2026-12-19",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "PCE conforme, janvier vers 85 % ; investissement et logement nettement sous les attentes.",
-        "le": "2026-12-24 07:17"
+        "resume": "Séance écourtée, dollar en léger recul ; Fed janvier toujours vers 85 %.",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -35,8 +35,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Aucun fait européen ; PMI du 16/12 passé en faible ; EUR/USD z -3,07 sans point (fermeture 40 %).",
-        "le": "2026-12-24 07:17"
+        "resume": "Stournaras confirme la pause de février (statu quo 88 %, 24/12) ; hausse d'ici juin pricée.",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Aucun fait britannique ; livre dernière face au dollar le 23/12.",
-        "le": "2026-12-24 07:17"
+        "resume": "Aucun fait britannique ; livre +0,21 % face au dollar le 24/12.",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "pari sur la BoE de février",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Ueda sans calendrier (24/12), BoJ janvier ≈10 %, services PPI 3,7 % (4,0 %) ; Tokyo CPI le 25/12.",
-        "le": "2026-12-24 07:17"
+        "resume": "Yen seule devise en recul face au dollar (161,94) ; Tokyo CPI à 00:30.",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "BoJ et menace d'intervention",
@@ -98,8 +98,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Aucun fait suisse ; Fed janvier vers 85 % après la PCE.",
-        "le": "2026-12-24 07:17"
+        "resume": "Aucun fait suisse.",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Délibérations BoC attentistes, janvier ≈12 % ; PIB novembre -0,1 % ; pétrole aller-retour.",
-        "le": "2026-12-24 07:17"
+        "resume": "Aucun fait canadien ; WTI 80,68 $ (-0,75 %).",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed",
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "AUD +1,25 % en cinq séances contre le biais, PMI du 16/12 hors fenêtre : solde à l'équilibre.",
-        "le": "2026-12-24 07:17"
+        "resume": "Actions en hausse, trêve prolongée, mais Trump signera la loi sur les puces (riposte chinoise possible) : équilibre.",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "peur sur les marchés (VIX, sens inverse)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Aucun fait néo-zélandais ; NZD -0,20 % face au dollar le 23/12.",
-        "le": "2026-12-24 07:17"
+        "resume": "Aucun fait néo-zélandais.",
+        "le": "2026-12-24 22:17"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -271,10 +271,12 @@
     "BCE": {
       "reunion": "2027-02-04",
       "issue": "statu quo",
-      "probabilite": 80,
-      "date": "2026-12-17",
-      "source": "calcul : 5 pb ÷ 25 pb, d'après ActionForex",
-      "note": "hausse à 2,75 % le 17/12, conforme"
+      "probabilite": 88,
+      "date": "2026-12-24",
+      "source": "investingLive (fournisseur non cité)",
+      "note": "Stournaras : pause probable en février (24/12)",
+      "precedente": 80,
+      "date_precedente": "2026-12-17"
     },
     "BoJ": {
       "reunion": "2027-01-22",
@@ -287,34 +289,34 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1585544168648999075"
+      "1585769368145629336"
     ],
     "USD": [
-      "1585544176773373982"
+      "1585769374822957191"
     ],
     "EUR": [
-      "1585544184281178213"
+      "1585769381051367555"
     ],
     "GBP": [
-      "1585544192816578651"
+      "1585769386499768435"
     ],
     "JPY": [
-      "1585544201259458652"
+      "1585769392040452216"
     ],
     "CHF": [
-      "1585544207710298144"
+      "1585769397287518238"
     ],
     "CAD": [
-      "1585544214073049128"
+      "1585769402710888579"
     ],
     "AUD": [
-      "1585544220016381985"
+      "1585769408830115841"
     ],
     "NZD": [
-      "1585544226228408390"
+      "1585769414568058970"
     ],
     "TAUX": [
-      "1585544233895329872"
+      "1585769421647908884"
     ],
     "AGENDA": [
       "1585544240216412253"
@@ -324,7 +326,7 @@
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-24 07:26",
+  "dernier_enregistrement": "2026-12-24 22:21",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",

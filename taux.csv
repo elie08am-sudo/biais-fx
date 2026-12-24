@@ -117,3 +117,5 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-23,BoJ,2027-01-22,statu quo,90.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex, 23/12",releve
 2026-12-23,Fed,2027-01-27,hausse 25 pb,85.0,,"CME FedWatch via ActionForex, 23/12",releve
 2026-12-23,Fed,2027-01-27,statu quo,15.0,,"CME FedWatch via ActionForex, 23/12",releve
+2026-12-24,BCE,2027-02-04,hausse 25 pb,12.0,,"investingLive, 24/12 (fournisseur non cité)",releve
+2026-12-24,BCE,2027-02-04,statu quo,88.0,,"investingLive, 24/12 (fournisseur non cité)",releve
