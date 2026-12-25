@@ -757,3 +757,15 @@
 - Vérification incomplète : JPY (Tokyo CPI, une source), CHF (BNS sans cotation), NZD (via presse) ; valorisation absente pour CHF et NZD.
 - Sources : investinglive.com (flux via WebFetch ✅), stat.go.jp ✅ (calendrier), rba.gov.au ✅ (calendrier). Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente) ; pas d'#agenda (aucun rendez-vous dans les 24 h). Aucune alerte. Enregistré : 14 probabilités, 106 points, copie dans releves/.
+
+## Vendredi 25/12/2026, 22:17 (Paris) : vendredi soir, faits de la journée, jour de Noël
+
+- Fenêtre : 25/12 07:17 → 22:17. Liquidité réduite (fêtes) ; marchés occidentaux, australiens et néo-zélandais fermés.
+- Scripts : bce OK (fixing 24/12, inchangé : pas de fixing le 25/12) ; cftc OK (API, données au 21/12) ; **calendrier en échec** (Forex Factory thisweek 429, nextweek 404) : agendas des devises repris du passage du matin ; moteurs et valeur.py non relancés (passage du soir).
+- Faits retenus : aucun. Flux investingLive : seuls deux articles du 25/12, sans fait de marché (bitcoin, sondage sur le S&P 500 en 2027). Recherches web (forex Noël 2026 ; ministre japonais des Finances et yen ; banques centrales 25/12/2026) : rien de daté du 25/12.
+- Positionnement CFTC (21/12) : USD +11,7 % (+9,1 pts, centile 82) ; EUR -9,4 % (centile 1, extrême) ; GBP -0,7 % (-2,8 pts, centile 4, extrême, désormais vendeurs) ; JPY -4,9 % (centile 75) ; CHF -13,0 % (centile 17) ; CAD -16,8 % (centile 75) ; AUD +7,1 % (centile 66) ; NZD -15,5 % (+0,8 pt, centile 27). Aucune devise n'entre en zone extrême (EUR et GBP y étaient déjà) → #positionnement sans mention.
+- Arguments et décisions (aucun changement, fêtes, METHODE §5) : points de positionnement mis à jour (EUR, GBP, CHF ; neutres JPY, CAD, AUD). GBP : point haussier reformulé « fonds passés vendeurs » (position nette négative). NZD : point baissier « les fonds accélèrent leurs ventes » retiré (ventes en léger recul) et rangé en « compte peu » ; solde 3/3, équilibré, Faiblement baissier maintenu. Avocat du diable USD : « fonds acheteurs +9 points en une semaine, le dollar est-il déjà trop acheté ? » → centile 82, pas extrême ; la Fed reste seule à monter. Somme des biais -4 (inchangée).
+- Probabilités : aucune nouvelle cotation (Noël). Fed 85 % (23/12), BCE 88 % (24/12), BoC et BoJ (23/12) ; BoE, RBA, RBNZ au 17/12 (5e jour de bourse) ; BNS sans cotation récente.
+- Vérification incomplète : JPY (Tokyo CPI, une source), CHF (BNS sans cotation), NZD (via presse) ; valorisation absente pour CHF et NZD.
+- Sources : investinglive.com ✅ ; nfs.faireconomy.media ⛔ 429 ; publicreporting.cftc.gov ✅. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux, #positionnement (silencieux) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 14 probabilités, 106 points, copie dans releves/.
