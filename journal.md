@@ -740,3 +740,20 @@
 - Vérification incomplète : CHF (BNS sans cotation), NZD (via presse), propos de Stournaras (une seule source).
 - Sources : investinglive.com (flux via WebFetch ✅) ; aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente) ; pas d'#agenda le soir. Aucune alerte. Enregistré : 14 probabilités, 104 points, copie dans releves/.
+
+## Vendredi 25/12/2026, 07:17 (Paris) : vendredi matin, faits de la nuit (Asie-Pacifique), jour de Noël
+
+- Fenêtre : 24/12 22:17 → 25/12 07:17. Liquidité réduite (fêtes) ; marchés occidentaux, australiens et néo-zélandais fermés, Tokyo ouvert.
+- Scripts : bce OK (fixing 24/12, inchangé) ; moteurs OK (CHF : taux US 2 ans, moyen, inverse ; CAD : pétrole, moyen ; AUD : Bourse US, moyen ; EUR : VIX prend le dessus sur 20 j, r 0,55, effet de panier probable, non retenu ; autres sans moteur dominant) ; calendrier OK (semaine suivante toujours 404) ; valeur.py : EUR z -3,5 (R² 0,87, fermeture 40 % → pas de point), JPY R² 0,27, CAD zone normale, GBP (21/12) et AUD (18/12) non du jour ; NZD (RBNZ B2 403) et CHF (BNS arrêtée au 30/11) indisponibles.
+- Faits retenus :
+  - JPY : inflation de Tokyo de décembre hors produits frais 3,1 % contre 3,2 % attendu (2,9 % avant) ; globale 3,1 % conforme ; hors produits frais et énergie 2,6 % conforme ; chômage de novembre 2,5 % (2,4 % attendu), ratio offres/demandes 1,20 ([investingLive](https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/), 24/12 23:34 GMT). Une seule source : date de publication confirmée par le calendrier officiel du Bureau des statistiques (25/12), chiffre non retrouvé ailleurs (deux recherches web) → point faible baissier, « via presse ».
+  - Autres devises : aucun fait (flux investingLive, recherches rateprobability BoE et ASX RBA : rien de plus récent que le 17-18/12).
+  - **Correction** : la RBA se réunit les 8-9 février 2027 ([RBA](https://www.rba.gov.au/schedules-events/board-meeting-schedules.html)), et non le 02/02 noté depuis le 17/12. `reunion_iso` passé à 2027-02-09 : les relevés RBA du 17/12 de taux.csv (2027-02-02) ne seront plus comparés automatiquement.
+- Arguments et décisions (aucun changement, fêtes, METHODE §5) :
+  - JPY : meilleur haussier = BoJ qui promet de continuer, USD/JPY 161,9 près de la zone d'intervention dans un marché très mince ; meilleur baissier = aucun calendrier (janvier ≈ 10 %) et Tokyo CPI un dixième sous l'attente. Canal « anticipations BoJ » baissier plafonné à 3 ; solde 6/6 → Faiblement haussier. Avocat du diable : « l'inflation rate, la BoJ attendra » → l'écart est d'un dixième, l'indice hors énergie est conforme et reste au-dessus de 2 % ; le résumé des opinions du 28/12 tranchera.
+  - Points des 16-17/12 sortis de la fenêtre de 7 jours (refus du script) passés en faible : EUR (hausse BCE du 17/12), GBP (vote 5-4, pause surprise, pic d'inflation abaissé), NZD (PIB T3). Soldes : EUR 4/6, GBP 4/5, NZD 3/4 → équilibrés, biais inchangés. Ces faits restent dans le fond (revue de samedi).
+  - Somme des biais -4 (inchangée).
+- Probabilités : aucune nouvelle cotation (Noël). Fed 85 % (23/12), BCE 88 % (24/12), BoC et BoJ (23/12) ; BoE, RBA, RBNZ au 17/12 (5e jour de bourse, pas de séance le 25/12 sur ces places) ; BNS sans cotation récente.
+- Vérification incomplète : JPY (Tokyo CPI, une source), CHF (BNS sans cotation), NZD (via presse) ; valorisation absente pour CHF et NZD.
+- Sources : investinglive.com (flux via WebFetch ✅), stat.go.jp ✅ (calendrier), rba.gov.au ✅ (calendrier). Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente) ; pas d'#agenda (aucun rendez-vous dans les 24 h). Aucune alerte. Enregistré : 14 probabilités, 106 points, copie dans releves/.

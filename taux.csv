@@ -103,6 +103,8 @@ date_releve,banque,reunion,issue,probabilite,pb_6_mois,source,nature
 2026-12-17,Fed,2027-01-27,statu quo,19.0,,"calcul : 20,3 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
 2026-12-17,RBA,2027-02-02,baisse 25 pb,10.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
 2026-12-17,RBA,2027-02-02,statu quo,90.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-17,RBA,2027-02-09,baisse 25 pb,10.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
+2026-12-17,RBA,2027-02-09,statu quo,90.0,,"calcul : 2,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
 2026-12-17,RBNZ,2027-02-10,hausse 25 pb,30.0,,"calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
 2026-12-17,RBNZ,2027-02-10,statu quo,70.0,,"calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS), 17/12",releve
 2026-12-18,BoC,2027-01-27,hausse 25 pb,17.0,,"Bloomberg (swaps) via Canadian Mortgage Trends, 18/12",releve
