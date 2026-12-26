@@ -792,3 +792,14 @@
 - Vérification incomplète : GBP (pricing BoE contradictoire), JPY (Tokyo CPI une source), CHF (BNS sans cotation, valorisation indisponible), NZD (via presse, valorisation indisponible).
 - Sources : investinglive.com ✅, newsquawk.com ✅, tradingeconomics.com ✅, mufgresearch.com ✅, khaleejtimes.com ✅ ; nfs.faireconomy.media nextweek 404 ; RBNZ 403 (non contourné). Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention, performance S52), 8 salons (silencieux), #taux, #positionnement (silencieux) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 14 probabilités, 107 points, copie dans releves/.
+
+## Samedi 26/12/2026, 22:17 (Paris) : samedi soir, passage léger (nouvelles du week-end)
+
+- Fenêtre : 26/12 07:17 → 22:17. Liquidité réduite (fêtes), marchés fermés.
+- Scripts : bce OK (fixing 24/12, inchangé) ; calendrier : semaine suivante toujours 404 (agenda du matin conservé, Newsquawk et Trading Economics du 24/12).
+- Faits retenus : aucun. Flux investingLive : dernier article daté du 25/12 14:40 GMT. Deux recherches web (actualité forex et banques centrales du 26/12 ; yen, dollar, pétrole « December 26, 2026 ») : rien de daté du 26/12.
+- Arguments et décisions : inchangés depuis le passage du matin (revue du fond du 26/12) ; aucun fait nouveau, fêtes (METHODE §5). Somme des biais -4 (inchangée).
+- Probabilités : aucune nouvelle cotation (week-end). Mêmes valeurs que le matin.
+- Vérification incomplète : GBP (pricing BoE contradictoire), JPY (Tokyo CPI une source), CHF (BNS sans cotation, valorisation indisponible), NZD (via presse, valorisation indisponible).
+- Sources : investinglive.com ✅ ; nfs.faireconomy.media nextweek 404. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente) ; pas de #positionnement ni de performance (hors samedi matin). Aucune alerte. Enregistré : 14 probabilités, 107 points, copie dans releves/.
