@@ -1,380 +1,380 @@
 {
- "derniere_verification": "2026-12-25T22:17+01:00",
- "derniere_collecte_avis": "2026-12-19",
- "biais": {
-  "USD": {
-   "niveau": "Faiblement haussier",
-   "score": 1,
-   "depuis": "2026-12-19",
-   "fond": {
-    "direction": "haussier",
-    "score": 1,
-    "resume": "La Fed seule à accélérer (janvier 84 %, Williams plus restrictif) pendant que BoE, BCE, BoC et RBA ralentissent.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "anticipations de la Fed (janvier)",
-    "depuis": "2026-12-11",
-    "force": "moyen"
-   }
+  "derniere_verification": "2026-12-26T07:17+01:00",
+  "derniere_collecte_avis": "2026-12-26",
+  "biais": {
+    "USD": {
+      "niveau": "Faiblement haussier",
+      "score": 1,
+      "depuis": "2026-12-19",
+      "fond": {
+        "direction": "haussier",
+        "score": 1,
+        "resume": "Fed seule à accélérer (janvier ≈ 85 %) pendant que BoE, BCE, BoC et RBA ralentissent ; données d'activité faibles (surprises -3 sur 30 jours).",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "anticipations de la Fed (janvier)",
+        "depuis": "2026-12-11",
+        "force": "moyen"
+      }
+    },
+    "EUR": {
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "BCE en pause en février (≈ 88 %), économie qui ralentit (surprises -3), Fed qui continue ; fonds vendeurs extrêmes et euro très sous sa juste valeur (z -3,5) comme freins.",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "écart Fed-BCE (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
+    },
+    "GBP": {
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-17",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "BoE en pause (5-4) alors que le marché garde environ 58 pb de hausses d'ici fin 2027 ; fonds désormais vendeurs (centile 4).",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "pari sur la BoE de février",
+        "depuis": "2026-12-17",
+        "force": "fort"
+      }
+    },
+    "JPY": {
+      "niveau": "Faiblement haussier",
+      "score": 1,
+      "depuis": "2026-12-19",
+      "fond": {
+        "direction": "haussier",
+        "score": 1,
+        "resume": "BoJ à 1,50 % qui promet de continuer et menace d'intervention vers 162, contre un écart de taux très large et un yen qui a vendu la nouvelle (-0,88 % sur la semaine).",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "BoJ et menace d'intervention",
+        "depuis": "2026-12-17",
+        "force": "moyen"
+      }
+    },
+    "CHF": {
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-10",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "BNS à 0 % sans hâte de monter ; franc qui suit à l'inverse le taux US 2 ans ; refuge comme seul soutien.",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "taux US 2 ans (sens inverse)",
+        "depuis": "2026-12-08",
+        "force": "moyen"
+      }
+    },
+    "CAD": {
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-19",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "BoC à l'arrêt (janvier ≈ 12 %) face à une Fed qui continue ; surprises -3 sur 30 jours ; pétrole comme soutien.",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "écart BoC-Fed",
+        "depuis": "2026-12-14",
+        "force": "moyen"
+      }
+    },
+    "AUD": {
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-24",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "RBA vers des baisses en 2027, activité en contraction (PMI 42,4), Fed qui monte ; l'AUD suit pour l'instant la Bourse américaine (+1,0 % sur la semaine).",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "Bourse américaine (appétit pour le risque)",
+        "depuis": "2026-12-25",
+        "force": "moyen"
+      }
+    },
+    "NZD": {
+      "niveau": "Faiblement baissier",
+      "score": -1,
+      "depuis": "2026-12-05",
+      "fond": {
+        "direction": "baissier",
+        "score": -1,
+        "resume": "Hausses RBNZ graduelles, PIB décevant, Fed qui monte ; NZD portée par l'appétit pour le risque cette semaine (+0,72 %).",
+        "revu_le": "2026-12-26"
+      },
+      "court_terme": {
+        "penche": "equilibre",
+        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-26 07:17"
+      },
+      "moteur": {
+        "nom": "RBNZ (thème propre)",
+        "depuis": "2026-12-08",
+        "force": "faible"
+      }
+    }
   },
-  "EUR": {
-   "niveau": "Faiblement baissier",
-   "score": -1,
-   "depuis": "2026-12-05",
-   "fond": {
-    "direction": "baissier",
-    "score": -1,
-    "resume": "BCE vue proche de la fin (mars plutôt que février), économie qui ralentit, Fed qui continue ; fonds vendeurs extrêmes.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "écart Fed-BCE (thème propre)",
-    "depuis": "2026-12-08",
-    "force": "faible"
-   }
+  "avis": {
+    "USD": {
+      "haussier": 1,
+      "neutre": 0,
+      "baissier": 0
+    },
+    "EUR": {
+      "haussier": 1,
+      "neutre": 0,
+      "baissier": 0
+    },
+    "GBP": {
+      "haussier": 0,
+      "neutre": 0,
+      "baissier": 0
+    },
+    "JPY": {
+      "haussier": 0,
+      "neutre": 0,
+      "baissier": 1
+    },
+    "CHF": {
+      "haussier": 0,
+      "neutre": 0,
+      "baissier": 0
+    },
+    "CAD": {
+      "haussier": 0,
+      "neutre": 0,
+      "baissier": 0
+    },
+    "AUD": {
+      "haussier": 0,
+      "neutre": 0,
+      "baissier": 0
+    },
+    "NZD": {
+      "haussier": 0,
+      "neutre": 0,
+      "baissier": 0
+    }
   },
-  "GBP": {
-   "niveau": "Faiblement baissier",
-   "score": -1,
-   "depuis": "2026-12-17",
-   "fond": {
-    "direction": "baissier",
-    "score": -1,
-    "resume": "BoE en pause (5-4) alors que le marché garde environ 58 pb de hausses d'ici fin 2027.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "pari sur la BoE de février",
-    "depuis": "2026-12-17",
-    "force": "fort"
-   }
+  "version_consigne": 5,
+  "alertes_en_attente": [],
+  "probabilites_taux": {
+    "Fed": {
+      "reunion": "2027-01-27",
+      "issue": "hausse 25 pb",
+      "probabilite": 85.0,
+      "date": "2026-12-23",
+      "source": "CME FedWatch via ActionForex",
+      "precedente": 83.0,
+      "date_precedente": "2026-12-23"
+    },
+    "RBA": {
+      "reunion": "2027-02-09",
+      "issue": "statu quo",
+      "probabilite": 90,
+      "date": "2026-12-17",
+      "source": "calcul : 2,5 pb ÷ 25 pb (baisse), d'après ActionForex (OIS)",
+      "note": "date de réunion corrigée le 25/12 (calendrier officiel RBA : 8-9 février)"
+    },
+    "RBNZ": {
+      "reunion": "2027-02-10",
+      "issue": "hausse 25 pb",
+      "probabilite": 30,
+      "date": "2026-12-17",
+      "source": "calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "note": "hausse à 3 % décidée le 09/12, conforme",
+      "precedente": 50,
+      "date_precedente": "2026-12-09"
+    },
+    "BoC": {
+      "reunion": "2027-01-27",
+      "issue": "statu quo",
+      "probabilite": 88,
+      "date": "2026-12-23",
+      "source": "calcul : 2,9 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "note": "délibérations du 23/12 : attente des données",
+      "precedente": 83,
+      "date_precedente": "2026-12-18"
+    },
+    "BoE": {
+      "reunion": "2027-02-04",
+      "issue": "hausse 25 pb",
+      "probabilite": 80,
+      "date": "2026-12-17",
+      "source": "calcul : 20 pb ÷ 25 pb, d'après ActionForex",
+      "note": "pause à 4 % le 17/12 (5-4) contre 77 % pricés"
+    },
+    "BNS": {
+      "reunion": "2027-03-18",
+      "issue": "hausse 25 pb",
+      "probabilite": 64,
+      "date": "2026-12-10",
+      "source": "calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS)",
+      "note": "statu quo à 0 % décidé le 10/12"
+    },
+    "BCE": {
+      "reunion": "2027-02-04",
+      "issue": "statu quo",
+      "probabilite": 88,
+      "date": "2026-12-24",
+      "source": "investingLive (fournisseur non cité)",
+      "note": "Stournaras : pause probable en février (24/12)",
+      "precedente": 80,
+      "date_precedente": "2026-12-17"
+    },
+    "BoJ": {
+      "reunion": "2027-01-22",
+      "issue": "statu quo",
+      "probabilite": 90,
+      "date": "2026-12-23",
+      "source": "calcul : 2,5 pb ÷ 25 pb, d'après ActionForex",
+      "note": "hausse à 1,50 % décidée le 18/12 (7-2)"
+    }
   },
-  "JPY": {
-   "niveau": "Faiblement haussier",
-   "score": 1,
-   "depuis": "2026-12-19",
-   "fond": {
-    "direction": "haussier",
-    "score": 1,
-    "resume": "BoJ à 1,50 % qui promet de continuer, menace d'intervention vers 161-162, contre un écart de taux très large.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "BoJ et menace d'intervention",
-    "depuis": "2026-12-17",
-    "force": "moyen"
-   }
+  "messages_discord": {
+    "TABLEAU": [
+      "1586268211475914826"
+    ],
+    "USD": [
+      "1586268218971136150"
+    ],
+    "EUR": [
+      "1586268224142708758"
+    ],
+    "GBP": [
+      "1586268229657952266"
+    ],
+    "JPY": [
+      "1586268234661757018"
+    ],
+    "CHF": [
+      "1586268239804235810"
+    ],
+    "CAD": [
+      "1586268245382660170"
+    ],
+    "AUD": [
+      "1586268250663161976"
+    ],
+    "NZD": [
+      "1586268256358891551"
+    ],
+    "TAUX": [
+      "1586268265179779162"
+    ],
+    "AGENDA": [
+      "1585544240216412253"
+    ],
+    "POSITIONNEMENT": [
+      "1586268271705985084"
+    ]
   },
-  "CHF": {
-   "niveau": "Faiblement baissier",
-   "score": -1,
-   "depuis": "2026-12-10",
-   "fond": {
-    "direction": "baissier",
-    "score": -1,
-    "resume": "BNS à 0 % sans hâte de monter ; franc qui suit à l'inverse le taux US 2 ans ; refuge comme seul soutien.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "taux US 2 ans (sens inverse)",
-    "depuis": "2026-12-08",
-    "force": "moyen"
-   }
+  "webhooks_morts": {},
+  "dernier_enregistrement": "2026-12-26 07:23",
+  "messages_orphelins_a_supprimer_a_la_main": {
+    "USD": [
+      "1580469364967088209",
+      "1580469368653881456",
+      "1580469373011755028"
+    ],
+    "EUR": [
+      "1580469394050392116",
+      "1580469398047690822"
+    ],
+    "GBP": [
+      "1580469420776493077",
+      "1580469425000157284"
+    ],
+    "JPY": [
+      "1580469446504349747",
+      "1580469449893486683",
+      "1580469454184386642",
+      "1580469458269642843"
+    ],
+    "CHF": [
+      "1580469481270943847",
+      "1580469485390012557"
+    ],
+    "CAD": [
+      "1580469512791261207",
+      "1580469516977049680"
+    ],
+    "AUD": [
+      "1580469539647389697",
+      "1580469544282095709"
+    ],
+    "NZD": [
+      "1580469572665086016",
+      "1580469576603541585",
+      "1580469580587859988"
+    ]
   },
-  "CAD": {
-   "niveau": "Faiblement baissier",
-   "score": -1,
-   "depuis": "2026-12-19",
-   "fond": {
-    "direction": "baissier",
-    "score": -1,
-    "resume": "BoC à l'arrêt (janvier 17 %) face à une Fed qui continue ; pétrole qui remonte comme soutien.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "écart BoC-Fed",
-    "depuis": "2026-12-14",
-    "force": "moyen"
-   }
-  },
-  "AUD": {
-   "niveau": "Faiblement baissier",
-   "score": -1,
-   "depuis": "2026-12-24",
-   "fond": {
-    "direction": "baissier",
-    "score": -1,
-    "resume": "RBA vers des baisses d'ici juin 2027, activité en contraction (PMI 42,4), Fed qui monte.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "peur sur les marchés (VIX, sens inverse)",
-    "depuis": "2026-12-08",
-    "force": "moyen"
-   }
-  },
-  "NZD": {
-   "niveau": "Faiblement baissier",
-   "score": -1,
-   "depuis": "2026-12-05",
-   "fond": {
-    "direction": "baissier",
-    "score": -1,
-    "resume": "Hausses RBNZ graduelles, PIB décevant, Fed qui monte.",
-    "revu_le": "2026-12-19"
-   },
-   "court_terme": {
-    "penche": "equilibre",
-    "resume": "Noël, aucun fait nouveau ; positionnement CFTC du 21/12 mis à jour.",
-    "le": "2026-12-25 22:17"
-   },
-   "moteur": {
-    "nom": "RBNZ (thème propre)",
-    "depuis": "2026-12-08",
-    "force": "faible"
-   }
+  "fiabilite": "Historique : 3 semaines, trop court pour mesurer la réussite",
+  "biais_debut_semaine": {
+    "USD": 1,
+    "EUR": -1,
+    "GBP": -1,
+    "JPY": 1,
+    "CHF": -1,
+    "CAD": -1,
+    "AUD": -1,
+    "NZD": -1
   }
- },
- "avis": {
-  "USD": {
-   "haussier": 3,
-   "neutre": 0,
-   "baissier": 3
-  },
-  "EUR": {
-   "haussier": 1,
-   "neutre": 3,
-   "baissier": 2
-  },
-  "GBP": {
-   "haussier": 2,
-   "neutre": 3,
-   "baissier": 2
-  },
-  "JPY": {
-   "haussier": 2,
-   "neutre": 0,
-   "baissier": 0
-  },
-  "CHF": {
-   "haussier": 1,
-   "neutre": 1,
-   "baissier": 5
-  },
-  "CAD": {
-   "haussier": 0,
-   "neutre": 0,
-   "baissier": 2
-  },
-  "AUD": {
-   "haussier": 1,
-   "neutre": 2,
-   "baissier": 2
-  },
-  "NZD": {
-   "haussier": 0,
-   "neutre": 1,
-   "baissier": 2
-  }
- },
- "version_consigne": 5,
- "alertes_en_attente": [],
- "probabilites_taux": {
-  "Fed": {
-   "reunion": "2027-01-27",
-   "issue": "hausse 25 pb",
-   "probabilite": 85.0,
-   "date": "2026-12-23",
-   "source": "CME FedWatch via ActionForex",
-   "precedente": 83.0,
-   "date_precedente": "2026-12-23"
-  },
-  "RBA": {
-   "reunion": "2027-02-09",
-   "issue": "statu quo",
-   "probabilite": 90,
-   "date": "2026-12-17",
-   "source": "calcul : 2,5 pb ÷ 25 pb (baisse), d'après ActionForex (OIS)",
-   "note": "date de réunion corrigée le 25/12 (calendrier officiel RBA : 8-9 février)"
-  },
-  "RBNZ": {
-   "reunion": "2027-02-10",
-   "issue": "hausse 25 pb",
-   "probabilite": 30,
-   "date": "2026-12-17",
-   "source": "calcul : 7,5 pb ÷ 25 pb, d'après ActionForex (OIS)",
-   "note": "hausse à 3 % décidée le 09/12, conforme",
-   "precedente": 50,
-   "date_precedente": "2026-12-09"
-  },
-  "BoC": {
-   "reunion": "2027-01-27",
-   "issue": "statu quo",
-   "probabilite": 88,
-   "date": "2026-12-23",
-   "source": "calcul : 2,9 pb ÷ 25 pb, d'après ActionForex (OIS)",
-   "note": "délibérations du 23/12 : attente des données",
-   "precedente": 83,
-   "date_precedente": "2026-12-18"
-  },
-  "BoE": {
-   "reunion": "2027-02-04",
-   "issue": "hausse 25 pb",
-   "probabilite": 80,
-   "date": "2026-12-17",
-   "source": "calcul : 20 pb ÷ 25 pb, d'après ActionForex",
-   "note": "pause à 4 % le 17/12 (5-4) contre 77 % pricés"
-  },
-  "BNS": {
-   "reunion": "2027-03-18",
-   "issue": "hausse 25 pb",
-   "probabilite": 64,
-   "date": "2026-12-10",
-   "source": "calcul : 16 pb ÷ 25 pb, d'après ActionForex (OIS)",
-   "note": "statu quo à 0 % décidé le 10/12"
-  },
-  "BCE": {
-   "reunion": "2027-02-04",
-   "issue": "statu quo",
-   "probabilite": 88,
-   "date": "2026-12-24",
-   "source": "investingLive (fournisseur non cité)",
-   "note": "Stournaras : pause probable en février (24/12)",
-   "precedente": 80,
-   "date_precedente": "2026-12-17"
-  },
-  "BoJ": {
-   "reunion": "2027-01-22",
-   "issue": "statu quo",
-   "probabilite": 90,
-   "date": "2026-12-23",
-   "source": "calcul : 2,5 pb ÷ 25 pb, d'après ActionForex",
-   "note": "hausse à 1,50 % décidée le 18/12 (7-2)"
-  }
- },
- "messages_discord": {
-  "TABLEAU": [
-   "1586131453324828777"
-  ],
-  "USD": [
-   "1586131460081975349"
-  ],
-  "EUR": [
-   "1586131466251673633"
-  ],
-  "GBP": [
-   "1586131472128147476"
-  ],
-  "JPY": [
-   "1586131477844983839"
-  ],
-  "CHF": [
-   "1586131485939867658"
-  ],
-  "CAD": [
-   "1586131492042576002"
-  ],
-  "AUD": [
-   "1586131497499238451"
-  ],
-  "NZD": [
-   "1586131503232983070"
-  ],
-  "TAUX": [
-   "1586131510623207478"
-  ],
-  "AGENDA": [
-   "1585544240216412253"
-  ],
-  "POSITIONNEMENT": [
-   "1586131517942272070"
-  ]
- },
- "webhooks_morts": {},
- "dernier_enregistrement": "2026-12-25 22:19",
- "messages_orphelins_a_supprimer_a_la_main": {
-  "USD": [
-   "1580469364967088209",
-   "1580469368653881456",
-   "1580469373011755028"
-  ],
-  "EUR": [
-   "1580469394050392116",
-   "1580469398047690822"
-  ],
-  "GBP": [
-   "1580469420776493077",
-   "1580469425000157284"
-  ],
-  "JPY": [
-   "1580469446504349747",
-   "1580469449893486683",
-   "1580469454184386642",
-   "1580469458269642843"
-  ],
-  "CHF": [
-   "1580469481270943847",
-   "1580469485390012557"
-  ],
-  "CAD": [
-   "1580469512791261207",
-   "1580469516977049680"
-  ],
-  "AUD": [
-   "1580469539647389697",
-   "1580469544282095709"
-  ],
-  "NZD": [
-   "1580469572665086016",
-   "1580469576603541585",
-   "1580469580587859988"
-  ]
- },
- "fiabilite": "Historique : 2 semaines, trop court pour mesurer la réussite",
- "biais_debut_semaine": {
-  "USD": 0,
-  "EUR": -1,
-  "GBP": -1,
-  "JPY": 2,
-  "CHF": -1,
-  "CAD": -2,
-  "AUD": -2,
-  "NZD": -1
- }
 }

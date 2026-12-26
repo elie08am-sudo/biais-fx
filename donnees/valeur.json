@@ -3088,20 +3088,20 @@
       "date": "2026-12-24",
       "statut": "ok",
       "cours": 1.4364,
-      "juste_valeur": 1.4292,
-      "ecart_pct": -0.5,
-      "z": -1.22,
+      "juste_valeur": 1.4331,
+      "ecart_pct": -0.23,
+      "z": -0.56,
       "r2": 0.9,
       "fiable": true,
-      "ecart_paire_pct": 0.5,
-      "z_paire": 1.22,
-      "ecart_points": 0.0072,
+      "ecart_paire_pct": 0.23,
+      "z_paire": 0.56,
+      "ecart_points": 0.0033,
       "alerte": "",
       "lecture": "dans la zone normale",
-      "spread_pb": -158,
-      "var_spread_20j_pb": -20,
+      "spread_pb": -161,
+      "var_spread_20j_pb": -23,
       "var_cours_20j_pct": -0.93,
-      "corr_ecart_taux_20j": 0.07,
+      "corr_ecart_taux_20j": 0.06,
       "corr_ecart_taux_60j": 0.41,
       "facteurs": "écart de taux 2 ans, écart de pente 10-2 ans, VIX, pétrole",
       "jours_estimation": 120,
@@ -3478,7 +3478,7 @@
           1.43033,
           1.42995,
           1.42898,
-          1.42919
+          1.43306
         ],
         "haut": [
           1.42325,
@@ -3600,7 +3600,7 @@
           1.43919,
           1.4389,
           1.4379,
-          1.43804
+          1.44193
         ],
         "bas": [
           1.39652,
@@ -3722,7 +3722,7 @@
           1.42153,
           1.42106,
           1.42012,
-          1.42039
+          1.42424
         ],
         "z": [
           -0.61,
@@ -3844,7 +3844,7 @@
           -1.84,
           -0.92,
           -1.53,
-          -1.22
+          -0.56
         ]
       },
       "maturite": 2
