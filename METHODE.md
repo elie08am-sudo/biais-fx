@@ -4,9 +4,9 @@ Chaque règle indique sa source, ou porte la mention **convention personnelle** 
 
 ## 1. Ce qu'est un biais
 
-- **Définition** : la force attendue d'une devise face aux 7 autres, sur 7 à 14 jours. *Convention personnelle.*
+- **Définition** : la force attendue d'une devise face aux 7 autres, sur une échéance donnée (de 1 jour à 1 an). *Convention personnelle.*
 - **Conséquence arithmétique** : chaque paire compte deux fois, une fois dans chaque sens. Sur les 8 devises, les biais se compensent donc à peu près : si cinq devises sont baissières, au moins une autre doit être nettement haussière. Une somme des 8 biais au-delà de ±4 signale une devise mal notée.
-- **Échelle** : 🟢🟢 Fortement haussier (+3) · 🟢 Haussier (+2) · 🟡 Faiblement haussier (+1) · ⚪ Neutre (0) · 🟠 Faiblement baissier (-1) · 🔴 Baissier (-2) · 🔴🔴 Fortement baissier (-3).
+- **Échelle** : Fortement haussier (+3) · Haussier (+2) · Faiblement haussier (+1) · Neutre (0) · Faiblement baissier (−1) · Baissier (−2) · Fortement baissier (−3).
 - **Camp** : haussier (+1 à +3), neutre (0), baissier (-1 à -3).
 - **Degrés**, *convention personnelle* destinée à rester cohérente d'un passage à l'autre :
   - **Faiblement** : léger avantage, ou moteurs partagés dont un seul penche nettement ;
@@ -29,7 +29,7 @@ Une probabilité n'est pas « tout ou rien ». Avec la règle de CME (probabilit
 - si elle n'a pas lieu, il faut retirer 19 pb : grosse surprise dans l'autre sens ;
 - et **avant** la réunion, les données peuvent faire monter la probabilité vers 100 % (soutien progressif) ou la faire baisser.
 
-Donc à 75 %, l'événement n'est pas « sans intérêt » : il reste 25 % à gagner d'ici la réunion si les données vont dans le bon sens, et un risque fort s'il n'a pas lieu. Ce qui compte : le **sens dans lequel la probabilité bouge** (de 50 à 75 % en une semaine, c'est un soutien en cours), et ce qui peut encore la faire bouger. « Déjà dans les prix » ne vaut que **au-dessus de 90 %**, quand il ne reste presque rien à intégrer. Le script refuse en dessous.
+Donc à 75 %, l'événement n'est pas « sans intérêt » : il reste 25 % à gagner d'ici la réunion si les données vont dans le bon sens, et un risque fort s'il n'a pas lieu. Ce qui compte : le **sens dans lequel la probabilité bouge** (de 50 à 75 % en une semaine, c'est un soutien en cours), et ce qui peut encore la faire bouger. « Déjà dans les prix » ne vaut que **au-dessus de 90 %**, quand il ne reste presque rien à intégrer.
 
 ## 2 bis. Deux couches : le fond et le court terme
 
@@ -38,7 +38,7 @@ Les banques séparent leurs vues de fond (prévisions trimestrielles, notes mens
 - **Le fond (1 à 3 mois)** : le cycle de la banque centrale et l'écart entre ce qu'elle dit et ce que le marché price sur 6 à 12 mois ; la tendance des données sur 3 à 6 mois, révisions comprises ; le régime de risque ; les matières premières et les termes de l'échange ; la politique et le budget ; le positionnement. Il change rarement.
 - **Le court terme (1 à 14 jours)** : les faits nouveaux, les rendez-vous à venir dans l'ordre, ce qui est pricé avant chacun, ce qui surprendrait, et de quel côté penche le risque.
 
-**Règle de combinaison** (*convention personnelle*) : le biais = le score du fond, ajusté d'un cran au plus par le court terme (+1 si le risque penche à la hausse, -1 s'il penche à la baisse, 0 s'il est équilibré). Exemple : fond baissier (-2) et risque de rebond à court terme (tout le monde est déjà vendeur avant un rendez-vous) donnent Faiblement baissier (-1). Le court terme seul ne fait jamais changer de camp : seul un fait nouveau qui change le fond le peut.
+**Combinaison** (*convention personnelle*) : la grille garde ces couches séparées. Le fond vit dans les cases de 1 mois à 1 an, le court terme dans celles de 1 jour à 2 semaines. Une case courte peut contredire une case longue, à condition de nommer l'événement qui l'explique : la page le signale (« Échéances opposées »).
 
 **Habitudes de raisonnement des économistes de marché**, tirées de notes publiées (par exemple Stephen Innes et Marc Chandler, notes du 7 décembre 2026 sur investing.com, et les FX Daily d'ING) :
 - **« Hawkish » n'est pas « plus hawkish que ce qui est pricé ».** Une banque centrale ferme ne soutient sa devise que si elle va au-delà de ce que le marché a déjà intégré.
@@ -71,11 +71,9 @@ Le bot fait une version simple de ce suivi : `scripts/donnees.py moteurs` calcul
 
 Limites à garder en tête :
 - une corrélation n'est pas une cause : c'est un indice de ce que le marché regarde, à croiser avec les faits ;
-- l'effet de panier peut créer de faux liens (voir `CONSIGNE.md`, étape 7) ;
-- les taux à 2 ans des autres pays ne sont pas encore inclus (pas de source quotidienne gratuite pour tous) : les écarts de taux propres à chaque devise restent jugés à partir des probabilités de taux et des faits ;
+- l'effet de panier peut créer de faux liens (l'euro peut sembler suivre le pétrole parce que le dollar canadien bouge) : si le mécanisme n'est pas dans la fiche de la devise, ne le retiens pas ;
+- les taux à 2 ans des autres pays ne sont pas dans ce calcul : les écarts de taux propres à chaque devise se lisent dans sa fiche de données et dans `valeur.py` ;
 - les moteurs propres à une devise (budget, élection, intervention, enchères laitières, minerai de fer) ne sont pas dans le calcul : c'est à Claude de les repérer dans l'actualité.
-
-**Valorisation courte (à venir, pas encore automatisée).** ING suit un « modèle de juste valeur à court terme » fondé notamment sur l'écart de swaps à 2 ans, et montre que ce lien peut devenir quasi nul ([ING, 2023](https://think.ing.com/articles/heres-why-eur-usd-is-not-trading-higher-on-the-fed-repricing)). Si tu cites un écart de valorisation trouvé dans une note de banque, cite aussi la force du lien quand elle est donnée.
 
 ## 3 ter. Le prix est-il là où il devrait être ? (juste valeur de court terme)
 
@@ -94,29 +92,37 @@ Lecture :
 
 ## 4. Le test de l'avocat du diable (obligatoire)
 
-Pour chaque devise, avant de décider, écris dans `journal.md` le meilleur argument haussier et le meilleur argument baissier, puis pourquoi ta décision l'emporte. Le message Discord doit permettre de répondre à « pourquoi pas plus haut ? » et à « pourquoi pas plus bas ? » (champs `pas_plus_haut` et `pas_plus_bas`), et aux objections les plus fortes. *Convention personnelle.*
+Pour chaque devise, avant de décider, pose le meilleur argument haussier et le meilleur argument baissier, puis pourquoi ta décision l'emporte. Le dossier doit permettre de répondre à « pourquoi pas plus haut ? » et à « pourquoi pas plus bas ? » (champs `pas_plus_haut` et `pas_plus_bas`), et aux objections les plus fortes. *Convention personnelle.*
 
 ## 4 bis. Le poids des points, et pourquoi certains comptent peu
 
 *Grille de convention personnelle, construite sur le principe de la section 2 (ce qui est pricé contre ce qui surprendrait).*
 
-**Ce qui est un point.** Sur 7 à 14 jours, une devise bouge quand ce que le marché attend change. Cela arrive à un **rendez-vous** (une donnée, une réunion, un discours) ou par un **choc** (risque, politique, matières premières). Un point doit donc être un fait relié à un de ces moments. Une opinion d'analyste n'est pas un point : elle résume des faits que le marché connaît déjà ; elle va dans les avis. Un fait lent (factures d'énergie, budget, salaires sur un an) agit par la banque centrale et par l'inflation des mois suivants. Il nourrit le **fond**, et ne devient un point de court terme que le jour où une donnée ou une réunion le teste.
+**Ce qui est un point.** À court terme, une devise bouge quand ce que le marché attend change. Cela arrive à un **rendez-vous** (une donnée, une réunion, un discours) ou par un **choc** (risque, politique, matières premières). Un point doit donc être un fait relié à un de ces moments. Une opinion d'analyste n'est pas un point : elle résume des faits que le marché connaît déjà ; elle va dans les avis. Un fait lent (factures d'énergie, budget, salaires sur un an) agit par la banque centrale et par l'inflation des mois suivants. Il nourrit le **fond**, et ne devient un point de court terme que le jour où une donnée ou une réunion le teste.
 
-**Le barème** *(convention personnelle, appliquée par le script)* : fort = 3, moyen = 2, faible = 1, **plafond de 3 par canal et par sens** (plusieurs faits qui agissent par le même canal ne comptent pas plus qu'un fait fort). Solde = poids haussiers − poids baissiers. Si le solde atteint +3, le court terme penche à la hausse (+1 cran par rapport au fond) ; s'il atteint −3, à la baisse (−1 cran) ; sinon il est équilibré. Biais = score du fond + ce cran, entre −3 et +3. Le calcul est affiché dans le salon, pour que chacun voie d'où vient le biais.
+**Le barème** *(convention personnelle, appliquée par `scripts/page.py`)* : fort = 3, moyen = 2, faible = 1, **plafond de 3 par canal et par sens** (plusieurs faits qui agissent par le même canal ne comptent pas plus qu'un fait fort). Solde = poids pour − poids contre. Le même barème sert à toutes les échéances :
+
+| Solde (valeur absolue) | 0 ou 1 | 2 ou 3 | 4 à 6 | 7 et plus |
+|---|---|---|---|---|
+| Niveau | Neutre | Faiblement | Haussier ou baissier | Fortement |
+
+Un écart d'un cran avec ce calcul s'explique dans `maintien` ; un écart de deux crans est refusé. Les totaux sont affichés dans le dossier.
+
+Ce que « fort » veut dire dépend de l'échéance : le fait doit pouvoir déplacer à lui seul ce que le marché attend **pendant la durée de la case**. Une surprise d'inflation est forte à 1 semaine et faible à 1 an ; un changement de cycle d'une banque centrale est l'inverse.
 
 **Poids d'un point haussier ou baissier :**
-- **fort** : a déjà déplacé, ou peut déplacer à lui seul, ce que le marché attend dans les 14 jours. Une surprise ou un changement de ton d'une banque centrale, un écart net entre ce qu'elle annonce et ce que price le marché à la veille de sa réunion, une donnée majeure nettement hors consensus, un choc de risque, une intervention, ou le moteur dominant avec un lien fort qui vient de bouger ;
+- **fort** : a déjà déplacé, ou peut déplacer à lui seul, ce que le marché attend pendant la durée de la case. Une surprise ou un changement de ton d'une banque centrale, un écart net entre ce qu'elle annonce et ce que price le marché à la veille de sa réunion, une donnée majeure nettement hors consensus, un choc de risque, une intervention, ou le moteur dominant avec un lien fort qui vient de bouger ;
 - **moyen** : va dans le sens indiqué et sera testé par un rendez-vous dans la fenêtre, mais il est en partie pricé, ou son lien avec la devise est moyen ;
 - **faible** : réel, mais secondaire pour cet horizon (il nourrit surtout le fond).
 
 Précisions tirées des lectures (`connaissances/lectures/`) : une deuxième ou troisième estimation du PIB est un point faible sauf révision nettement hors consensus ; dans un rapport d'emploi, ce que font les salaires pèse plus pour la banque centrale que le nombre d'emplois.
 
 Tirées de Barroso et Santa-Clara (JFQA 2015, tableaux 2, 3 et 6 ; fiche `barroso-santa-clara-2015-carry.md`) :
-- le solde courant et le taux de change réel (parité de pouvoir d'achat) n'ont aucun pouvoir prédictif, même à un mois : jamais un point fort ou moyen ;
+- le solde courant et le taux de change réel (parité de pouvoir d'achat) n'ont aucun pouvoir prédictif, même à un mois : toujours un point faible jusqu'à 3 mois. À 6 mois et 1 an, un écart de change réel peut être moyen (Rogoff, section 6 bis), le solde courant reste faible ;
 - dans le fond, c'est le signe du différentiel de taux contre l'USD qui compte le plus, plus que sa taille ;
 - quand le VIX ou la volatilité des changes monte nettement pendant la semaine, un point « taux élevés, la devise attire le carry » ne peut pas être fort : les rendements du carry baissent justement dans ces moments. C'est une sensibilité simultanée, pas un signal avancé.
 
-Un point fort ou moyen a toujours une date dans la fenêtre (7 jours passés à 14 jours à venir) : le script le vérifie.
+Un point fort ou moyen a toujours un moment où il agit pendant la durée de la case : un rendez-vous, une décision, une tendance de prix ou de pricing en cours.
 
 **Raisons pour lesquelles un fait compte peu** (champ `pourquoi`, dit simplement) :
 1. **déjà dans les prix** : l'événement est attendu à plus de 80 % environ ; une décision attendue fait peu bouger la devise (Fed, IFDP 2017, section 2) ;
@@ -147,6 +153,42 @@ Ils montrent ce que le marché pense déjà ; ils ne prouvent rien. Les études 
 
 Un biais contre la majorité des avis est permis, mais il doit être justifié, et le message doit le dire.
 
+## 6 bis. Les échéances de la grille
+
+Chaque échéance reprend un type de publication que les desks produisent réellement. Le raisonnement change d'une échéance à l'autre, l'échelle et le barème restent les mêmes.
+
+| Échéance | Pratique de référence | Ce qui pèse | Rythme |
+|---|---|---|---|
+| 1 jour | Notes du matin des banques (par exemple les FX Daily d'ING) | Les rendez-vous du jour et ce que price le marché avant chacun ; les nouvelles de la nuit (fils FinancialJuice et investingLive) ; la réaction déjà vue en Asie | chaque passage |
+| 1 et 2 semaines | Notes hebdomadaires (FX Weekly de MUFG, par exemple) | Ce qui est pricé avant chaque rendez-vous et ce qui surprendrait ; ce que les fonds possèdent déjà ; la variation du taux à 2 ans | chaque passage |
+| 1 et 3 mois | Notes mensuelles (FX Talking d'ING, par exemple) | Le cycle de la banque centrale contre ce qui est pricé sur 6 à 12 mois ; la tendance des données sur 3 à 6 mois ; le régime de risque ; les termes de l'échange ; le signe de l'écart de taux contre l'USD (Barroso et Santa-Clara, 2015) ; un positionnement extrême | le dimanche soir, ou après une décision de la banque centrale de la devise |
+| 6 mois et 1 an | Prévisions trimestrielles et perspectives annuelles des banques | La divergence des cycles de taux sur 12 mois ; l'écart de croissance ; la valorisation (point moyen au plus : un écart de parité de pouvoir d'achat ne se résorbe qu'à moitié en 3 à 5 ans d'après Rogoff, 1996) | le premier dimanche du mois, ou après un changement de régime |
+
+Règles :
+- **À 1 jour**, sans rendez-vous ni nouvelle de la nuit, le biais est Neutre. Le mouvement de la veille seul n'est jamais une raison (section 5).
+- **Au-delà de 3 mois**, aucun fait de la semaine n'est un point fort, sauf s'il change le cycle d'une banque centrale (premier geste d'un nouveau cycle, changement de mandat, intervention).
+- **Écart entre échéances** : un biais à 1 jour opposé de 3 crans ou plus au biais à 1 mois doit nommer, dans `resume`, l'événement du jour qui le justifie.
+- **Plus loin n'est pas plus sûr.** Les prévisions de change à 6 mois et 1 an battent rarement une marche aléatoire (Meese et Rogoff, 1983). Ces cases servent à situer le fond, pas à promettre une direction. Chaque case est enregistrée dans `grille_historique.csv` pour mesurer plus tard la réussite par échéance.
+
+## 6 ter. Lire les données collectées
+
+La collecte (`scripts/sources.py`) donne pour chaque indicateur la valeur, sa date, ses variations, son centile sur cinq ans et, pour 16 familles, le rang parmi les 8 devises et l'écart à la moyenne des 7 autres.
+
+- **Le niveau dit le régime, la variation dit la direction, l'écart aux autres dit le biais.** Une inflation à 3 % qui baisse moins vite qu'ailleurs soutient sa devise.
+- **Pricing.** Points de base attendus à chaque réunion = somme (probabilité × taille du mouvement), cumulés d'une réunion à l'autre. Les probabilités viennent de marchés de prédiction (Polymarket) : gratuites et quotidiennes, mais moins liquides que les contrats à terme. Sous 20 000 $ échangés, la cotation est marquée « peu liquide » (*convention personnelle*) et ne porte pas un fait fort. L'issue « ou plus » est comptée à sa valeur minimale.
+- **Change réel et parité de pouvoir d'achat.** Un écart extrême (plus de 15 % au change réel, *convention personnelle*) est un argument à 1 an, moyen au plus, inutile avant 6 mois. Le solde courant est toujours faible (section 4 bis, Barroso et Santa-Clara).
+- **Positions des fonds.** Le signe d'abord (acheteurs ou vendeurs), le centile ensuite. Au-dessus de 90 ou sous 10, le risque est du côté du débouclage.
+- **Flux japonais.** Des achats nets d'obligations étrangères par les résidents pèsent sur le yen, des ventes le soutiennent ; cumul de quatre semaines pour lisser.
+- **Dépôts à vue de la BNS.** Une hausse nette et continue suggère des achats de devises par la BNS, une baisse des ventes. C'est un indice, pas une preuve : d'autres opérations les font bouger.
+- **Attention des médias (GDELT).** Mesure ce dont on parle, pas ce qui arrive. Elle sert à repérer un thème, jamais à justifier un biais seule.
+- **Indicateurs avancés de l'OCDE.** 100 est la tendance de long terme. C'est la pente sur 3 mois qui compte. Ils sont révisés.
+- **Ce qui manque**, faute de source gratuite : la volatilité implicite et les risk reversals des options de change, les indices de surprises des banques, le consensus des prévisions de change, un rendement néo-zélandais quotidien. Ne fais pas comme si tu les avais.
+
 ## 7. Mesurer si ça marche
 
-Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il échoue. Chaque samedi, `scripts/donnees.py performance` relève la variation réelle de chaque devise face aux 7 autres (taux de référence BCE), et `bilan` la compare à une référence naïve. Sous une vingtaine de semaines, les pourcentages ne prouvent rien.
+Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il échoue. Chaque case revue est gardée dans `grille_historique.csv`, chaque fait dans `preuves.csv`. Le samedi, `scripts/page.py bilan` mesure, avec les fixings de la BCE :
+- la part des biais non neutres suivis d'un mouvement dans le bon sens face au panier, par échéance et par devise ;
+- la même chose pour une référence naïve (« même sens que la période précédente ») ;
+- la réussite de chaque canal, pour savoir quels types de faits marchent.
+
+Les observations proches se recoupent : le nombre qui compte est celui des observations **distinctes** (une par durée d'échéance et par devise). Sous 20, un pourcentage ne prouve rien. À 1 an, il faudra des années.

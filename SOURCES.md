@@ -1,78 +1,71 @@
 # SOURCES
 
-Légende : ✅ vérifiée ou déjà utilisée avec succès · 🔸 adresse connue, pas encore testée depuis le bot · ⛔ bloque le bot.
+Tout est gratuit et **sans clé**. ✅ réponse lue en direct le 27/12/2026 · ◻ adresse documentée, jamais testée depuis le bot : le premier passage le dira. L'état réel de chaque source est dans `sources_etat.json` et sur la page (clic sur l'heure de mise à jour).
 
-Si une adresse 🔸 ne répond pas, ne la contourne pas : cherche la bonne page avec `site:<domaine>`, puis passe à une agence de presse. Note dans `journal.md` les adresses qui marchent ou non, pour qu'on mette ce fichier à jour.
+Une source qui échoue se corrige dans `sources_corrections.json` (CONSIGNE, étape 3), sans toucher au code.
 
-## 1. Données chiffrées lues par les scripts
+## 1. Collecte automatique (`scripts/sources.py`)
 
-| Donnée | Source | Statut |
+| Source | Ce qu'on en tire | Échéances | Fréquence | |
+|---|---|---|---|---|
+| Polymarket, API publique | probabilités de chaque réunion à venir, pour les 8 banques centrales | toutes | continu | ✅ BoJ et BoC lues ; les autres ◻ |
+| Kalshi, API publique | contrôle de la Fed | toutes | continu | ✅ l'API, ◻ la série de la Fed |
+| FRED (Fed de Saint-Louis), CSV | environ 60 séries : courbe américaine, taux réel, prime de terme, GDPNow, chômage hebdomadaire, emploi, salaires, inflation, ventes, stress, dollar large, pétrole, gaz, cuivre, fer, taux à 3 mois des 8 pays, change réel BRI des 8 pays | toutes | jour à mois | ◻ (format déjà utilisé) |
+| BCE | courbe AAA à 2 et 10 ans, stress CISS, fixings | 1 j à 3 m | jour | ◻ |
+| Banque d'Angleterre | courbes des gilts et OIS (fichiers zip) | 1 j à 3 m | jour | ✅ les adresses ; pas de mise à jour avant le 4 janvier |
+| Banque du Japon, API ouverte en février 2026 | USD/JPY à Tokyo, taux au jour le jour | 1 j à 3 m | jour | ✅ la première, ◻ la seconde |
+| Ministère des Finances du Japon | rendements ; achats de titres étrangers par les résidents, chaque semaine | 2 s à 3 m | semaine | ✅ les flux |
+| BNS | rendements ; dépôts à vue | 1 j à 3 m | jour, semaine | ✅ les rendements, ◻ les dépôts |
+| Banque du Canada (Valet) | rendements, inflation tronquée et médiane, matières premières | toutes | jour à mois | ◻ |
+| RBA (tableaux F2, G1, H5, I2) | rendements, inflation, chômage, matières premières | toutes | jour à trimestre | ◻ |
+| ONS | inflation, services, chômage, salaires | 1 m à 1 a | mois | ◻ |
+| Eurostat | inflation, services, sentiment économique | 1 m à 1 a | mois | ✅ l'inflation, ◻ le sentiment |
+| OCDE | inflation et chômage comparables, indicateurs avancés, confiance (8 pays, Chine) | 1 m à 1 a | mois | ✅ les indicateurs avancés, ◻ le reste |
+| FMI (DataMapper) | prévisions de croissance, d'inflation, de balance courante, de budget ; parités de pouvoir d'achat | 6 m, 1 a | avril, octobre | ✅ la croissance |
+| BRI | taux directeurs des 8 banques | 1 m à 1 a | semaine | ◻ |
+| CFTC | position des fonds spéculatifs | 1 s à 3 m | vendredi | ◻ |
+| CBOE, OFR | VIX, stress financier mondial | 1 j à 3 m | jour | ◻ |
+| Caldara et Iacoviello | indice de risque géopolitique | 1 j à 3 m | semaine | ◻ |
+| FMI PortWatch | navires dans le détroit d'Ormuz | 1 j à 1 m | semaine | ◻ |
+| GDELT | part des articles sur Ormuz, les droits de douane, l'intervention sur le yen | 1 j à 2 s | jour | ◻ |
+
+Une vingtaine de fils (`sources.py fil`) : FinancialJuice ✅ (100 titres, environ trois jours), investingLive, ActionForex, et les flux de la Fed, de la BCE, de la BoE, de la BoJ, de la BNS, de la BoC, de la RBA, de la RBNZ, de la BRI, du BLS, du BEA, de Statistique Canada et d'Eurostat ◻.
+
+**Droits.** Les séries sous licence (VIX, S&P 500, prime du haut rendement) sont lues par le bot mais jamais affichées sur la page. Les titres des fils ne sont jamais recopiés.
+
+**Trous connus.** Le rendement néo-zélandais quotidien : la RBNZ refuse les robots, la fiche NZD utilise les moyennes mensuelles. La volatilité implicite et les risk reversals des options de change, les indices de surprises des banques et les prévisions de change des banques n'ont pas de source gratuite.
+
+## 2. Autres scripts
+
+`donnees.py calendrier` : Forex Factory, flux public (heure, importance, consensus, précédent ; pas le chiffre publié) ✅. `donnees.py bce` et `valeur.py` : fixings de la BCE et rendements ci-dessus.
+
+## 3. Probabilités tirées des marchés à terme (à lire en ligne, meilleures que les marchés de prédiction)
+
+1. **CME FedWatch** (Fed) : relever les chiffres, ne pas copier les tableaux.
+2. **ASX RBA Rate Tracker** (RBA) : `https://www.asx.com.au/markets/trade-our-derivatives-market/futures-market/rba-rate-tracker`.
+3. **rateprobability.com** : pages `/fed`, `/ecb`, `/boe`, `/boj`, `/boc`, `/rba`. Bloque parfois les outils automatiques.
+4. **investingLive** : publie souvent ce que price le marché pour chaque banque.
+5. **Atlanta Fed, Market Probability Tracker** : distribution du taux de la Fed, chaque jour.
+
+Une probabilité de plus de cinq jours ne s'affiche pas comme actuelle.
+
+## 4. Sources officielles des faits
+
+| Zone | Banque centrale | Statistiques |
 |---|---|---|
-| Taux de change de référence (EUR contre USD, JPY, GBP, CHF, CAD, AUD, NZD), quotidien vers 16 h | BCE : `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml` | ✅ |
-| Positionnement (Traders in Financial Futures, leveraged funds) | API publique `publicreporting.cftc.gov`, puis secours : rapport texte `https://www.cftc.gov/dea/futures/financial_lf.htm`. Données du mardi, publiées le vendredi. | 🔸 (le script bascule seul sur le secours) |
+| USD | `https://www.federalreserve.gov/newsevents/pressreleases.htm` | `https://www.bls.gov/schedule/news_release/`, BEA, Census |
+| EUR | `https://www.ecb.europa.eu/press/pr/html/index.en.html` | Eurostat, Destatis, Insee |
+| GBP | `https://www.bankofengland.co.uk/news` | `https://www.ons.gov.uk/releasecalendar` |
+| JPY | `https://www.boj.or.jp/en/whatsnew/index.htm` | `https://www.stat.go.jp/english/`, Cabinet Office |
+| CHF | `https://www.snb.ch/en/` | OFS, SECO |
+| CAD | `https://www.bankofcanada.ca/press/press-releases/` | `https://www150.statcan.gc.ca/n1/dai-quo/index-eng.htm` |
+| AUD | `https://www.rba.gov.au/media-releases/` | `https://www.abs.gov.au/release-calendar` |
+| NZD | `https://www.rbnz.govt.nz/news-and-events` (refuse souvent le bot) | `https://www.stats.govt.nz/release-calendar` |
 
-| Moteurs de marché (taux US 2 ans `DGS2`, S&P 500 `SP500`, VIX `VIXCLS`, pétrole WTI `DCOILWTICO`) | FRED, Fed de Saint-Louis : `https://fred.stlouisfed.org/graph/fredgraph.csv?id=<code>` (sans clé) | 🔸 |
-| Calendrier (heure, importance, consensus, précédent ; pas le chiffre publié) | Forex Factory, flux public : `https://nfs.faireconomy.media/ff_calendar_thisweek.json` (et `…nextweek.json`) | ✅ (thisweek lu le 10/12/2026) |
-| Taux de change, historique complet (pour `valeur.py`) | BCE : `https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip` | 🔸 |
-| Rendements souverains à 2 ans (pour `valeur.py`) | USD : FRED `DGS2` · EUR : API de la BCE (courbe AAA) · JPY : ministère des Finances (`jgbcme_all.csv`) · CAD : Banque du Canada, Valet · AUD : RBA, tableau F2 · GBP : Banque d'Angleterre (série à vérifier : le script utilise pour l'instant le 5 ans) · CHF : BNS, portail de données (à vérifier) · NZD : RBNZ, tableau B2 clôture quotidienne (`hb2-daily-close.xlsx`, peut refuser le bot). Pente : les mêmes sources pour le 10 ans (FRED `DGS10`, BCE `SR_10Y`, MOF `10Y`, Valet `BD.CDN.10YR.DQ.YLD`, RBA `FCMYGBAG10`, BoE `IUDMNZC`). Adresses dans `scripts/valeur.py`, corrections dans `sources_taux2a.json`. | 🔸 (tester avec `valeur.py --sources`) |
+Page qui ne charge pas : flux RSS de la banque, puis `site:<domaine>`, puis une agence de presse qui cite le communiqué.
 
-## 2. Probabilités de taux (prochaine réunion et chemin à 6 mois)
+## 5. Presse et analyse
 
-1. **CME FedWatch** (Fed) : probabilités tirées des contrats à terme sur les Fed funds, avec les valeurs actuelles, d'il y a 1 jour, 1 semaine et 1 mois (« Current », « 1D », « 1W », « 1M »). ✅ Source officielle de la bourse CME. Conditions d'utilisation restrictives : relève les chiffres, ne copie pas les tableaux.
-2. **ASX RBA Rate Tracker** (RBA) : `https://www.asx.com.au/markets/trade-our-derivatives-market/futures-market/rba-rate-tracker` ✅ Source officielle de la bourse australienne, calculée à partir des contrats à terme sur le taux interbancaire à 30 jours et mise à jour chaque jour. Sa méthode simple est parfois critiquée : préfère-la quand même à une estimation.
-3. **rateprobability.com** (BCE, BoE, BoJ, BoC, et Fed ou RBA en secours) : probabilités tirées des swaps OIS, toutes les réunions sur 12 mois. Gratuit, recalculé 3 fois par jour. Pages : `/fed`, `/ecb`, `/boe`, `/boj`, `/boc`, `/rba` (✅ visibles dans les résultats de recherche). La BNS et la RBNZ semblent réservées à l'offre payante (🔸). Le site bloque parfois les outils automatiques : dans ce cas, une recherche web « rateprobability <banque> » affiche souvent le tableau. Conditions d'utilisation non vérifiées : usage personnel, relevé des chiffres seulement, toujours citer la source.
-4. **investingLive** publie souvent ce que price le marché pour chaque banque centrale (points de base d'ici la fin de l'année, probabilité de la prochaine réunion), souvent d'après LSEG ou Bloomberg. Bon secours quotidien quand rateprobability ne répond pas.
-5. **Probabilité citée par une banque ou une agence** (ING Think, Reuters via la presse, etc.), avec sa date. C'est souvent la seule option pour la BNS et la RBNZ.
+Lues sans problème : investing.com (Analysis), ActionForex, investingLive, MarketPulse, ING Think, MUFG Research, Scotiabank, CommBank, Pound Sterling Live. Elles servent à trouver des faits à vérifier et à comprendre un mécanisme, jamais de preuve.
 
-Une probabilité de plus de 3 jours ne s'affiche pas comme actuelle : cherche plus récent (investingLive, presse) ou écris sa date.
-
-Ce site ne donne pas de valeurs passées : pour les banques autres que la Fed, les comparaisons à 1 jour, 1 semaine et 1 mois viennent de l'historique du bot (`taux.csv`), enregistré automatiquement à chaque passage. En attendant qu'il se remplisse, le rattrapage par la presse (CONSIGNE, étape 5) donne des valeurs approximatives, marquées « presse ≈ ».
-
-Piste non utilisée pour l'instant : la Banque d'Angleterre publie chaque jour sa courbe OIS (taux SONIA), avec ses archives, sur sa page « Yield curves ». On pourrait en tirer des probabilités BoE passées, mais la courbe est lissée, ce qui brouille la réunion exacte, et le format du fichier n'a pas été vérifié.
-
-## 3. Banques centrales
-
-| Banque | Communiqués | Flux RSS | Statut |
-|---|---|---|---|
-| Fed | `https://www.federalreserve.gov/newsevents/pressreleases.htm` | `https://www.federalreserve.gov/feeds/press_all.xml` | 🔸 |
-| BCE | `https://www.ecb.europa.eu/press/pr/html/index.en.html` | `https://www.ecb.europa.eu/rss/press.html` | ⛔ pages lentes ou vides pour le bot, essayer le flux |
-| BoE | `https://www.bankofengland.co.uk/news` | `https://www.bankofengland.co.uk/rss/news` | ⛔ page vide pour le bot, essayer le flux |
-| BoJ | `https://www.boj.or.jp/en/whatsnew/index.htm` | `https://www.boj.or.jp/en/rss/whatsnew.xml` | ⛔ page vide pour le bot, essayer le flux |
-| BNS | `https://www.snb.ch/en/` (rubrique actualités) | — | 🔸 |
-| BoC | `https://www.bankofcanada.ca/press/press-releases/` | `https://www.bankofcanada.ca/content_type/press-releases/feed/` | 🔸 |
-| RBA | `https://www.rba.gov.au/media-releases/` | `https://www.rba.gov.au/rss/rss-cb-media-releases.xml` | 🔸 |
-| RBNZ | `https://www.rbnz.govt.nz/news-and-events` | — | ⛔ accès refusé |
-
-## 4. Instituts statistiques (calendriers de publication)
-
-| Zone | Institut | Calendrier | Statut |
-|---|---|---|---|
-| États-Unis | BLS (emploi, inflation), BEA (PIB), Census (ventes) | `https://www.bls.gov/schedule/news_release/` | 🔸 |
-| Zone euro | Eurostat | `https://ec.europa.eu/eurostat/news/release-calendar` | ⛔ calendrier en erreur 404 |
-| Royaume-Uni | ONS | `https://www.ons.gov.uk/releasecalendar` | 🔸 |
-| Japon | Statistics Bureau, Cabinet Office | `https://www.stat.go.jp/english/` | 🔸 |
-| Suisse | OFS, SECO | `https://www.bfs.admin.ch/` | ⛔ inaccessible au premier passage |
-| Canada | Statistique Canada (Le Quotidien) | `https://www150.statcan.gc.ca/n1/dai-quo/index-eng.htm` | 🔸 |
-| Australie | ABS | `https://www.abs.gov.au/release-calendar` | 🔸 |
-| Nouvelle-Zélande | Stats NZ | `https://www.stats.govt.nz/release-calendar` | ⛔ inaccessible au premier passage |
-
-Les consensus viennent de la presse (agences, investingLive, MarketPulse, ActionForex) au moment de la publication.
-
-## 5. Matières premières et thèmes
-
-- Enchères laitières : Global Dairy Trade, `https://www.globaldairytrade.info` (🔸), ou la presse néo-zélandaise.
-- Pétrole, minerai de fer, cuivre, gaz : agences de presse et sites d'analyse, avec date.
-
-## 6. Avis d'analystes
-
-✅ bonnes notes de raisonnement (fournies par l'utilisateur) : Marc Chandler et Stephen Innes sur investing.com (rubrique Analysis). Utilise leurs faits et leurs arguments fondamentaux, jamais leurs indicateurs techniques.
-
-✅ déjà lus par le bot : MUFG Research, ING Think (`think.ing.com`), Scotiabank, CommBank, investing.com (rubrique Analysis), ActionForex, investingLive, MarketPulse, Pound Sterling Live, TMGM et Mitrade (reprises).
-
-⛔ bloquent le bot : fxstreet.com (lire ses reprises ailleurs, en citant l'auteur d'origine), Bloomberg, Morningstar, westpaciq.com.au, juliusbaer.com, babypips.com, talkmarkets.com, abnamro.com.
-
-Payant ou réservé : Capital Economics, finchiefs.com. Ne pas les citer sur la base d'un titre seul.
-
-## 7. Futur (pas encore utilisé)
-
-Taux d'État à 2 ans, pour un indicateur de valorisation courte : Bundesbank (CSV quotidien du Schatz à 2 ans) et Banque du Canada (API Valet, série `BD.CDN.2YR.DQ.YLD`) sont ✅ ; les autres pays restent à trouver.
+Bloquent le bot : fxstreet.com, Bloomberg, Morningstar, westpaciq.com.au, juliusbaer.com, babypips.com, abnamro.com.

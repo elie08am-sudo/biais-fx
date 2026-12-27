@@ -83,15 +83,13 @@ SOURCES = {
     "NZD": {"nom": "RBNZ, tableau B2 (clôture quotidienne, fichier Excel)",
             "2": {"urls": [RBNZ], "format": "xlsx", "contient": ["2 year"], "groupe": ["overnment bond"]},
             "10": {"urls": [RBNZ], "format": "xlsx", "contient": ["10 year"], "groupe": ["overnment bond"]}},
-    "GBP": {"nom": "Banque d'Angleterre (À VÉRIFIER : le 2 ans n'a pas été trouvé ; 5 ans utilisé)",
-            "maturite": 5,
-            "2": {"urls": [BOE.format("IUDSNZC")], "date": "DATE", "valeur": "IUDSNZC"},
-            "10": {"urls": [BOE.format("IUDMNZC")], "date": "DATE", "valeur": "IUDMNZC"}},
+    "GBP": {"nom": "Banque d'Angleterre, courbe des gilts (archive quotidienne et mois en cours)",
+            "2": {"urls": ["boe"], "format": "boe", "maturite": 2}, "10": {"urls": ["boe"], "format": "boe", "maturite": 10}},
     "CHF": {"nom": "BNS, portail de données (À VÉRIFIER)",
             "2": {"urls": ["https://data.snb.ch/api/cube/rendoblid/data/csv/en"],
                   "date": "Date", "valeur": "Value", "filtre": {"D0": "2J"}},
             "10": {"urls": ["https://data.snb.ch/api/cube/rendoblid/data/csv/en"],
-                   "date": "Date", "valeur": "Value", "filtre": {"D0": "10J"}}},
+                   "date": "Date", "valeur": "Value", "filtre": {"D0": "10J0"}}},
 }
 FORMATS_DATE = ("%Y-%m-%d", "%Y/%m/%d", "%d-%b-%Y", "%d %b %Y", "%d.%m.%Y", "%d/%m/%Y", "%Y-%m")
 _CACHE = {}
@@ -239,6 +237,10 @@ def serie_taux(conf, debut):
         raise RuntimeError("pas d'adresse")
     serie = {}
     for url in conf["urls"]:
+        if conf.get("format") == "boe":      # classeurs de la Banque d'Angleterre, lus par sources.py
+            import sources as src_
+            serie.update(src_.boe_nominal()[conf["maturite"]])
+            continue
         url = url.format(debut=debut.isoformat(), debut_boe=debut.strftime("%d/%b/%Y"))
         brut = telecharger(url)
         if conf.get("format") == "xlsx":
@@ -534,7 +536,7 @@ def main():
                 if (l["date"], l["devise"]) not in anciennes:
                     w.writerow([l["date"], l["devise"], l["cours"], l["juste_valeur"], l["ecart_pct"], l["z"], l["r2"]])
     complet = {"date": date, "fenetre_jours": FENETRE, "lignes": lignes, "manquants": manquants}
-    ecrire_json(os.path.join("donnees", "valeur.json"), complet)  # lu par publier.py pour les graphiques
+    ecrire_json(os.path.join("donnees", "valeur.json"), complet)  # lu par Claude à l'étape des données
     resume = {**complet, "lignes": [{k: v for k, v in l.items() if k != "serie"} for l in lignes]}
     print(json.dumps(resume, ensure_ascii=False))
 

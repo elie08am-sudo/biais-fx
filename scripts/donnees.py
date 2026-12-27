@@ -2,13 +2,10 @@
 
 Usage :
     python scripts/donnees.py bce           # télécharge les taux de référence BCE (90 jours)
-    python scripts/donnees.py performance   # le samedi : performance de la semaine -> performance.csv
-    python scripts/donnees.py bilan         # biais contre résultats, et contre une référence naïve
     python scripts/donnees.py cftc          # positionnement CFTC -> positionnement.csv
     python scripts/donnees.py moteurs       # quel moteur de marché domine chaque devise en ce moment
     python scripts/donnees.py surprises     # tendance des surprises de données sur 30 et 90 jours
     python scripts/donnees.py calendrier    # calendrier Forex Factory (cette semaine et la suivante)
-    python scripts/donnees.py revue         # le samedi : les points forts et moyens ont-ils eu raison ?
 
 Chaque commande affiche un résumé JSON sur la dernière ligne. En cas d'échec, elle s'arrête
 avec un message clair et un code non nul : ne jamais inventer les chiffres manquants.
@@ -25,9 +22,9 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from commun import DEVISES, biais_depuis_etat, chemin, ecrire_json, erreur, lire_json  # noqa: E402
+from commun import DEVISES, chemin, ecrire_json, erreur  # noqa: E402
 
-UA = "biais-fx-bot/2.0 (usage personnel; github.com/elie08am-sudo/biais-fx)"
+UA = "biais-fx-bot/3.0 (usage personnel; github.com/elie08am-sudo/biais-fx)"
 URL_BCE = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml"
 URL_CFTC_API = "https://publicreporting.cftc.gov/resource/gpe5-46if.json"
 URL_CFTC_TEXTE = "https://www.cftc.gov/dea/futures/financial_lf.htm"
@@ -99,76 +96,6 @@ def cmd_bce():
     if veille:
         resume["variation_1_jour_pct"] = variation_croisee(taux[veille], taux[dernier])
     print(json.dumps(resume, ensure_ascii=False))
-
-
-def cmd_performance():
-    taux = lire_bce()
-    jours = sorted(taux)
-    fin = jours[-1]
-    candidats = [j for j in jours if j <= fin - dt.timedelta(days=7)]
-    if not candidats:
-        erreur("pas assez d'historique BCE pour une semaine")
-    debut = candidats[-1]
-    var = variation_croisee(taux[debut], taux[fin])
-    annee, sem, _ = fin.isocalendar()
-    semaine = f"{annee}-S{sem:02d}"
-
-    etat = lire_json("etat.json", {}) or {}
-    biais_debut = etat.get("biais_debut_semaine", {})
-
-    fichier = chemin("performance.csv")
-    lignes = []
-    if os.path.exists(fichier):
-        with open(fichier, encoding="utf-8", newline="") as f:
-            lignes = [l for l in csv.DictReader(f) if l.get("semaine") != semaine]
-    for d in DEVISES:
-        lignes.append({"semaine": semaine, "debut": debut.isoformat(), "fin": fin.isoformat(),
-                       "devise": d, "biais_debut": biais_debut.get(d, ""), "variation": var[d]})
-    with open(fichier, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["semaine", "debut", "fin", "devise", "biais_debut", "variation"])
-        w.writeheader()
-        w.writerows(lignes)
-
-    # Les biais actuels deviennent ceux du début de la semaine suivante.
-    etat["biais_debut_semaine"] = biais_depuis_etat(etat)
-    ecrire_json("etat.json", etat)
-    print(json.dumps({"semaine": semaine, "debut": debut.isoformat(), "fin": fin.isoformat(),
-                      "lignes": [{"devise": d, "biais_debut": biais_debut.get(d, ""), "variation": var[d]}
-                                 for d in DEVISES]}, ensure_ascii=False))
-
-
-def cmd_bilan():
-    """Taux de bonnes directions du bot, comparé à une référence naïve (même sens que la semaine d'avant)."""
-    fichier = chemin("performance.csv")
-    if not os.path.exists(fichier):
-        erreur("performance.csv n'existe pas encore")
-    with open(fichier, encoding="utf-8", newline="") as f:
-        lignes = list(csv.DictReader(f))
-    par_devise = {}
-    for l in sorted(lignes, key=lambda x: x["semaine"]):
-        par_devise.setdefault(l["devise"], []).append(l)
-    bot_ok = bot_n = naif_ok = naif_n = 0
-    for suite in par_devise.values():
-        precedente = None
-        for l in suite:
-            v = float(l["variation"])
-            if l["biais_debut"] not in ("", None):
-                b = int(l["biais_debut"])
-                if b != 0 and v != 0:
-                    bot_n += 1
-                    bot_ok += (b > 0) == (v > 0)
-            if precedente is not None and precedente != 0 and v != 0:
-                naif_n += 1
-                naif_ok += (precedente > 0) == (v > 0)
-            precedente = v
-    def taux(ok, n):
-        return None if n == 0 else round(ok / n * 100, 1)
-    print(json.dumps({
-        "semaines": len({l["semaine"] for l in lignes}),
-        "bot": {"paris_non_neutres": bot_n, "bonne_direction_pct": taux(bot_ok, bot_n)},
-        "reference_naive": {"paris": naif_n, "bonne_direction_pct": taux(naif_ok, naif_n)},
-        "avertissement": "Sous une vingtaine de semaines, ces pourcentages ne prouvent rien.",
-    }, ensure_ascii=False))
 
 
 # ---------------------------------------------------------------- surprises
@@ -465,60 +392,8 @@ def cmd_calendrier():
                       "erreurs": erreurs, "evenements": evenements}, ensure_ascii=False))
 
 
-# ---------------------------------------------------------------- revue des points
-
-def cmd_revue():
-    """Pour chaque point fort ou moyen dont la date (« quand ») est passée depuis 3 à 12 jours :
-    la devise a-t-elle bougé dans le sens du point, face aux 7 autres, entre la veille et deux
-    jours de bourse après ? Sert à écrire lecons.md. Une seule observation ne prouve rien : c'est
-    la répétition des erreurs sur un même type de point qui compte."""
-    taux = lire_bce()
-    jours = sorted(taux)
-    aujourd_hui = dt.date.today()
-    try:
-        with open(chemin("arguments.csv"), newline="", encoding="utf-8") as f:
-            lignes = list(csv.DictReader(f))
-    except FileNotFoundError:
-        erreur("arguments.csv absent : rien à revoir")
-    points = {}
-    for l in lignes:
-        if l.get("categorie") not in ("haussier", "baissier") or (l.get("poids") or "").lower() not in ("fort", "moyen"):
-            continue
-        try:
-            q = dt.date.fromisoformat((l.get("quand") or "")[:10])
-        except ValueError:
-            continue
-        if not 3 <= (aujourd_hui - q).days <= 12:
-            continue
-        points[(l["devise"], l.get("point", ""), q)] = l  # la dernière version du point
-    resultats = []
-    for (dev, point, q), l in sorted(points.items(), key=lambda x: x[0][2]):
-        avant = [j for j in jours if j < q]
-        apres = [j for j in jours if j >= q]
-        if not avant or len(apres) < 3:
-            resultats.append({"devise": dev, "point": point, "quand": q.isoformat(), "verdict": "trop tôt"})
-            continue
-        var = variation_croisee(taux[avant[-1]], taux[apres[2]])[dev]
-        sens = 1 if l["categorie"] == "haussier" else -1
-        if abs(var) < 0.15:
-            verdict = "pas de mouvement net"
-        else:
-            verdict = "dans le sens du point" if var * sens > 0 else "contre le point"
-        resultats.append({"devise": dev, "point": point, "type": l.get("type"), "poids": l.get("poids"),
-                          "categorie": l["categorie"], "quand": q.isoformat(),
-                          "du": avant[-1].isoformat(), "au": apres[2].isoformat(),
-                          "variation_pct": var, "verdict": verdict})
-    bilan = {}
-    for r in resultats:
-        if r.get("type"):
-            b = bilan.setdefault(r["type"], {"dans le sens du point": 0, "contre le point": 0, "pas de mouvement net": 0})
-            b[r["verdict"]] += 1
-    print(json.dumps({"points": resultats, "par_type": bilan}, ensure_ascii=False))
-
-
 if __name__ == "__main__":
-    commandes = {"bce": cmd_bce, "performance": cmd_performance, "bilan": cmd_bilan, "cftc": cmd_cftc,
-                 "moteurs": cmd_moteurs, "surprises": cmd_surprises, "calendrier": cmd_calendrier, "revue": cmd_revue}
+    commandes = {"bce": cmd_bce, "cftc": cmd_cftc, "moteurs": cmd_moteurs, "surprises": cmd_surprises, "calendrier": cmd_calendrier}
     if len(sys.argv) != 2 or sys.argv[1] not in commandes:
-        erreur("usage : python scripts/donnees.py [bce|performance|bilan|cftc|moteurs|surprises|calendrier|revue]")
+        erreur("usage : python scripts/donnees.py [bce|moteurs|surprises|calendrier|cftc]")
     commandes[sys.argv[1]]()

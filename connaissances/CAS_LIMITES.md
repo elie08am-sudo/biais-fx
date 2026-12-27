@@ -6,7 +6,7 @@ Voici une liste de situations délicates que le bot doit gérer avec rigueur.
 
 ### Situation : Banque centrale qui surprend en pleine nuit
 - Pourquoi c'est délicat : La volatilité est extrême et le bot n'a pas accès aux données en temps réel.
-- Ce que le bot doit faire : Signaler l'événement dans le journal, conserver le biais actuel jusqu'à ce que des sources fiables (agences de presse) clarifient la situation, et mentionner le risque dans le message du salon devise.
+- Ce que le bot doit faire : Signaler l'événement dans le journal, conserver le biais actuel jusqu'à ce que des sources fiables (agences de presse) clarifient la situation, et mentionner le risque dans le dossier de la devise.
 - Ce que le bot ne doit pas faire : Inventer des conséquences ou changer de biais instantanément sans sources.
 
 ### Situation : Intervention de change du Japon ou de la Suisse
@@ -21,7 +21,7 @@ Voici une liste de situations délicates que le bot doit gérer avec rigueur.
 
 ### Situation : Deux sources qui se contredisent
 - Pourquoi c'est délicat : Le risque est de propager une fausse information.
-- Ce que le bot doit faire : Citer les deux versions en mettant en avant le désaccord dans le message du salon devise.
+- Ce que le bot doit faire : Citer les deux versions en mettant en avant le désaccord dans le dossier de la devise.
 - Ce que le bot ne doit pas faire : Choisir arbitrairement une source.
 
 ### Situation : Rumeur non confirmée
@@ -56,7 +56,7 @@ Voici une liste de situations délicates que le bot doit gérer avec rigueur.
 
 ### Situation : Flambée du pétrole
 - Pourquoi c'est délicat : Effet contrasté (bon pour le CAD, mauvais pour le JPY/EUR).
-- Ce que le bot doit faire : Analyser l'impact spécifique sur chaque devise dans son salon dédié.
+- Ce que le bot doit faire : Analyser l'impact spécifique sur chaque devise dans son dossier.
 - Ce que le bot ne doit pas faire : Généraliser l'impact à toutes les devises.
 
 ### Situation : Élection surprise

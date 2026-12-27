@@ -1,48 +1,21 @@
-# Bot de biais FX · FondaTrader
+# Biais FX
 
-Ce dépôt est la mémoire et le mode d'emploi d'une tâche planifiée Claude qui tient à jour, deux fois par jour, les biais fondamentaux des 8 devises majeures sur le serveur Discord FondaTrader.
-
-## Comment ça marche
-
-1. À 7 h 17 et 22 h 17 (heure de Paris), une session Claude démarre dans le cloud.
-2. Elle lit `CONSIGNE.md`, puis la méthode, les formats et les sources.
-3. Les scripts Python récupèrent les chiffres officiels (taux BCE, positionnement CFTC).
-4. Claude cherche les faits et les avis, décide les biais et rédige les messages dans `sortie/publication.json`.
-5. `scripts/publier.py` fabrique les graphiques et publie sur Discord.
-6. Tout est enregistré ici (`etat.json`, `historique.csv`, `journal.md`…) puis poussé sur GitHub.
-
-## Les fichiers
+Une page web qui tient à jour les biais fondamentaux de 8 devises sur 7 échéances, de 1 jour à 1 an. Deux fois par jour, une tâche planifiée Claude collecte plus de 100 sources officielles gratuites, raisonne, écrit la grille et la pousse ici. Cloudflare Pages met la page en ligne à chaque envoi.
 
 | Fichier | Rôle |
 |---|---|
-| `CONSIGNE.md` | La procédure complète que suit le bot à chaque passage |
-| `METHODE.md` | Comment un biais est décidé, avec les sources de chaque règle |
-| `FORMATS.md` | Le format exact des messages Discord et de `sortie/publication.json` |
-| `SOURCES.md` | Où chercher, ce qui marche et ce qui bloque |
-| `connaissances/` | Fiches par devise, glossaire, questions fréquentes, cas délicats, exemples d'écriture |
-| `scripts/publier.py` | Envoi sur Discord (diapos, graphiques, enregistrement des données) |
-| `scripts/diapos.py` | Mise en page : page A4 quotidienne par devise, PDF complet, tableaux et graphiques (matplotlib) |
-| `scripts/donnees.py` | Taux BCE, performance de la semaine, bilan, positionnement CFTC, calendrier Forex Factory |
-| `scripts/valeur.py` | Juste valeur de court terme (écart de taux à 2 ans, VIX, pétrole) → salon de chaque devise et `valeur.csv` |
-| `lecons.md` | Les erreurs répétées du bot et la règle qu'il en tire, relues avant chaque décision |
-| `etat.json` | Biais actuels, identifiants des messages Discord, alertes en attente |
-| `historique.csv` | Chaque changement de biais, avec sa raison et sa source |
-| `avis.csv`, `surprises.csv`, `taux.csv` | Avis d'analystes, surprises de données, probabilités de taux (une ligne par jour, enregistrée par le script) |
-| `arguments.csv` | Chaque point haussier, baissier ou neutre et chaque objection, à chaque passage |
-| `releves/` | Copie complète de ce qui a été publié à chaque passage |
-| `performance.csv`, `positionnement.csv` | Résultats de la semaine, positionnement CFTC (écrits par les scripts) |
-| `journal.md`, `bilans/` | Le raisonnement de chaque passage, et un bilan chaque mois |
+| `CONSIGNE.md` | la procédure du bot à chaque passage |
+| `METHODE.md` | comment un biais est décidé, avec la source de chaque règle |
+| `FORMATS.md` | la forme exacte de ce que le bot écrit |
+| `SOURCES.md` | d'où viennent les données, ce qui est vérifié et ce qui manque |
+| `scripts/sources.py` | la collecte, les fiches par devise, les fils d'actualité |
+| `scripts/page.py` | contrôle des biais, publication, bilan |
+| `scripts/valeur.py`, `scripts/donnees.py` | juste valeur de court terme ; calendrier, moteurs, fixings |
+| `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json` |
+| `site/exemple/` | données d'exemple, affichées tant que le bot n'a rien écrit |
+| `grille_historique.csv`, `preuves.csv` | chaque biais et chaque fait, pour mesurer la réussite |
+| `probabilites.csv`, `indicateurs.csv` | probabilités de réunion et valeurs relevées, jour par jour |
+| `sources_etat.json`, `sources_corrections.json` | état de chaque source ; adresses corrigées |
+| `lecons.md`, `journal.md`, `bilans/` | ce que le bot apprend de ses erreurs |
 
-## Les salons Discord
-
-`#tableau` (le tableau des biais), `#alertes` (changements de camp, avec mention), `#global` (les thèmes du moment), un salon par devise (fond sur 1-3 mois, puis court terme), `#taux` (toutes les probabilités, avec leurs graphiques), `#agenda`, `#positionnement`. Chaque passage publie de nouveaux messages : l'historique reste visible.
-
-## Ce que ce bot n'est pas
-
-- Ce n'est pas un conseil d'investissement.
-- Il ne fait pas d'analyse technique.
-- Sa fiabilité n'est pas démontrée. Les bilans du samedi et du mois servent justement à le vérifier.
-
-## Tester sans rien publier
-
-`python scripts/publier.py --simulation` affiche ce qui serait envoyé, sans aucun appel réseau.
+La fiabilité des biais n'est pas démontrée : le bilan du samedi sert à la mesurer. Ce n'est pas un conseil d'investissement.
