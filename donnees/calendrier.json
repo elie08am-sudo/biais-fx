@@ -1,58 +1,10 @@
 [
   {
-    "quand": "2026-12-22 16:00",
+    "quand": "2026-12-30 20:00",
     "devise": "USD",
-    "titre": "CB Consumer Confidence",
-    "importance": "moyenne",
-    "consensus": "101.6",
-    "precedent": "103.3"
-  },
-  {
-    "quand": "2026-12-23 14:30",
-    "devise": "CAD",
-    "titre": "GDP m/m",
-    "importance": "forte",
-    "consensus": "0.2%",
-    "precedent": "-0.3%"
-  },
-  {
-    "quand": "2026-12-23 14:30",
-    "devise": "USD",
-    "titre": "Core PCE Price Index m/m",
-    "importance": "forte",
-    "consensus": "0.2%",
-    "precedent": "0.3%"
-  },
-  {
-    "quand": "2026-12-23 14:30",
-    "devise": "USD",
-    "titre": "Final GDP q/q",
-    "importance": "forte",
-    "consensus": "4.3%",
-    "precedent": "4.3%"
-  },
-  {
-    "quand": "2026-12-23 14:30",
-    "devise": "USD",
-    "titre": "Final GDP Price Index q/q",
-    "importance": "moyenne",
-    "consensus": "1.9%",
-    "precedent": "1.9%"
-  },
-  {
-    "quand": "2026-12-24 04:44",
-    "devise": "JPY",
-    "titre": "BOJ Gov Ueda Speaks",
+    "titre": "FOMC Meeting Minutes",
     "importance": "forte",
     "consensus": "",
     "precedent": ""
-  },
-  {
-    "quand": "2026-12-25 00:30",
-    "devise": "JPY",
-    "titre": "Tokyo Core CPI y/y",
-    "importance": "moyenne",
-    "consensus": "3.2%",
-    "precedent": "2.9%"
   }
 ]

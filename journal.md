@@ -792,3 +792,14 @@
 - Vérification incomplète : GBP (pricing BoE contradictoire), JPY (Tokyo CPI une source), CHF (BNS sans cotation, valorisation indisponible), NZD (via presse, valorisation indisponible).
 - Sources : investinglive.com ✅, newsquawk.com ✅, tradingeconomics.com ✅, mufgresearch.com ✅, khaleejtimes.com ✅ ; nfs.faireconomy.media nextweek 404 ; RBNZ 403 (non contourné). Aucune page n'a tenté de donner des instructions.
 - Envois (publier.py, code 0) : #tableau (mention, performance S52), 8 salons (silencieux), #taux, #positionnement (silencieux) ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 14 probabilités, 107 points, copie dans releves/.
+
+## Dimanche 27/12/2026, 07:17 (Paris) : dimanche matin, passage léger (nouvelles du week-end)
+
+- Fenêtre : 26/12 07:17 → 27/12 07:17 (sous 2 jours ; le passage du samedi soir 22:17 n'a pas eu lieu). Marchés fermés.
+- Scripts : bce OK (fixing 24/12) ; moteurs OK (inchangés : CHF taux US 2 ans moyen inverse, CAD pétrole moyen, AUD Bourse US moyen ; EUR : VIX sur 20 j, effet de panier, non retenu) ; calendrier : semaine suivante 404 (seules les minutes FOMC du 30/12 20:00 dans le flux de la semaine). valeur.py non lancé (pas prévu le dimanche).
+- Faits retenus : aucun. Flux RSS investingLive : dernier article du 25/12 14:40 GMT ; trois recherches web (actualité FX du week-end, Chine/Japon/Fed, pétrole et Golfe) sans aucun fait daté du 26 ou du 27/12.
+- Décision : aucun changement (METHODE §5 : week-end sans fait nouveau, fêtes). Points, poids et arguments repris du passage du samedi 26/12 07:17 (avocat du diable inchangé, voir l'entrée précédente). Tous les points moyens ont une date ≥ 22/12, dans la fenêtre.
+- Taux : aucune nouvelle cotation. BoE, RBA et RBNZ cotées le 17/12 : 5 jours de bourse, dernière journée d'affichage ; à remplacer lundi ou à marquer « pas de cotation récente ».
+- Vérification incomplète : inchangée (GBP, JPY, CHF, NZD).
+- Sources : investinglive.com/feed ✅. Aucune page n'a tenté de donner des instructions.
+- Envois (publier.py, code 0) : #tableau (mention), 8 salons (silencieux), #taux ; #global ignoré (DISCORD_GLOBAL absente). Aucune alerte. Enregistré : 14 probabilités, 107 points, copie dans releves/.

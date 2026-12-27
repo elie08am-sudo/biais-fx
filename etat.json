@@ -1,5 +1,5 @@
 {
-  "derniere_verification": "2026-12-26T07:17+01:00",
+  "derniere_verification": "2026-12-27T07:17+01:00",
   "derniere_collecte_avis": "2026-12-26",
   "biais": {
     "USD": {
@@ -14,8 +14,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "anticipations de la Fed (janvier)",
@@ -35,8 +35,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "écart Fed-BCE (thème propre)",
@@ -56,8 +56,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "pari sur la BoE de février",
@@ -77,8 +77,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "BoJ et menace d'intervention",
@@ -98,8 +98,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "taux US 2 ans (sens inverse)",
@@ -119,8 +119,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "écart BoC-Fed",
@@ -140,8 +140,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "Bourse américaine (appétit pour le risque)",
@@ -161,8 +161,8 @@
       },
       "court_terme": {
         "penche": "equilibre",
-        "resume": "Boxing Day, aucun fait nouveau ; semaine de fin d'année : minutes FOMC (30/12), PMI chinois (31/12).",
-        "le": "2026-12-26 07:17"
+        "resume": "Week-end sans fait nouveau ; semaine de fin d'année : résumé des opinions BoJ (28/12), minutes FOMC (30/12), PMI chinois (31/12).",
+        "le": "2026-12-27 07:17"
       },
       "moteur": {
         "nom": "RBNZ (thème propre)",
@@ -290,34 +290,34 @@
   },
   "messages_discord": {
     "TABLEAU": [
-      "1586268211475914826"
+      "1586629648828338277"
     ],
     "USD": [
-      "1586268218971136150"
+      "1586629655480369152"
     ],
     "EUR": [
-      "1586268224142708758"
+      "1586629662455631974"
     ],
     "GBP": [
-      "1586268229657952266"
+      "1586629668780384326"
     ],
     "JPY": [
-      "1586268234661757018"
+      "1586629674338095205"
     ],
     "CHF": [
-      "1586268239804235810"
+      "1586629679182258349"
     ],
     "CAD": [
-      "1586268245382660170"
+      "1586629684580319293"
     ],
     "AUD": [
-      "1586268250663161976"
+      "1586629689768673360"
     ],
     "NZD": [
-      "1586268256358891551"
+      "1586629694734999573"
     ],
     "TAUX": [
-      "1586268265179779162"
+      "1586629701793882283"
     ],
     "AGENDA": [
       "1585544240216412253"
@@ -327,7 +327,7 @@
     ]
   },
   "webhooks_morts": {},
-  "dernier_enregistrement": "2026-12-26 07:23",
+  "dernier_enregistrement": "2026-12-27 07:19",
   "messages_orphelins_a_supprimer_a_la_main": {
     "USD": [
       "1580469364967088209",
