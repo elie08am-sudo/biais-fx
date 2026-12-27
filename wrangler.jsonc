@@ -1,0 +1,7 @@
+{
+  // Met en ligne le dossier « site », et rien d'autre du dépôt.
+  "name": "biais-fx",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": { "directory": "./site" }
+}
