@@ -1,0 +1,4394 @@
+{
+ "exemple": true,
+ "maj": "2026-12-17T07:17+01:00",
+ "horizons": [
+  {
+   "id": "1j",
+   "nom": "1 jour",
+   "cadence": "chaque passage"
+  },
+  {
+   "id": "1s",
+   "nom": "1 semaine",
+   "cadence": "chaque passage"
+  },
+  {
+   "id": "2s",
+   "nom": "2 semaines",
+   "cadence": "chaque passage"
+  },
+  {
+   "id": "1m",
+   "nom": "1 mois",
+   "cadence": "le dimanche"
+  },
+  {
+   "id": "3m",
+   "nom": "3 mois",
+   "cadence": "le dimanche"
+  },
+  {
+   "id": "6m",
+   "nom": "6 mois",
+   "cadence": "chaque mois"
+  },
+  {
+   "id": "1a",
+   "nom": "1 an",
+   "cadence": "chaque mois"
+  }
+ ],
+ "devises": [
+  {
+   "code": "USD",
+   "nom": "Dollar américain"
+  },
+  {
+   "code": "EUR",
+   "nom": "Euro"
+  },
+  {
+   "code": "GBP",
+   "nom": "Livre sterling"
+  },
+  {
+   "code": "JPY",
+   "nom": "Yen"
+  },
+  {
+   "code": "CHF",
+   "nom": "Franc suisse"
+  },
+  {
+   "code": "CAD",
+   "nom": "Dollar canadien"
+  },
+  {
+   "code": "AUD",
+   "nom": "Dollar australien"
+  },
+  {
+   "code": "NZD",
+   "nom": "Dollar néo-zélandais"
+  }
+ ],
+ "cases": {
+  "USD": {
+   "1j": {
+    "niveau": 1,
+    "poids": [
+     5,
+     3
+    ],
+    "court": "Philly Fed attendu à 12,3 contre 6,3 : premier test du ralentissement des PMI.",
+    "resume": "La hausse du 27/01 recule de 85 % à 81 % en deux jours, mais l'indice dollar touche un plus haut depuis mars 2025. Le marché achète l'écart de taux plus que les données américaines elles-mêmes.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la Fed",
+      "preuve": "hausse du 27/01 : 68 % avant la Fed du 09/12, 85 % le 15/12, 81 % le 17/12"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Prix à la production sous-jacents +0,4 % sur un mois contre +0,2 % attendu",
+      "source": "BLS",
+      "date": "2026-12-15",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Williams : un nouveau resserrement probable en 2027",
+      "source": "investingLive",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Indice dollar à 106,31, plus haut depuis mars 2025",
+      "source": "ActionForex",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI des services à 51,7 contre 54,4 attendu",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Hausse du 27/01 à 81 % contre 85 % le 15/12",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
+    "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-04",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-21",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-22",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-07",
+      "niveau": -2
+     },
+     {
+      "date": "2026-10-08",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-15",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-29",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-23",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-04",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": 1,
+    "poids": [
+     5,
+     3
+    ],
+    "bascule": "Une inflation de décembre sous 0,2 % sur un mois, publiée mi-janvier, ferait retomber la hausse du 27/01.",
+    "court": "Indice dollar à 106,31, plus haut depuis mars 2025, malgré des PMI décevants.",
+    "resume": "La hausse du 27/01 recule de 85 % à 81 % en deux jours, mais l'indice dollar touche un plus haut depuis mars 2025. Le marché achète l'écart de taux plus que les données américaines elles-mêmes.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la Fed",
+      "preuve": "hausse du 27/01 : 68 % avant la Fed du 09/12, 85 % le 15/12, 81 % le 17/12"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Prix à la production sous-jacents +0,4 % sur un mois contre +0,2 % attendu",
+      "source": "BLS",
+      "date": "2026-12-15",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Williams : un nouveau resserrement probable en 2027",
+      "source": "investingLive",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Indice dollar à 106,31, plus haut depuis mars 2025",
+      "source": "ActionForex",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI des services à 51,7 contre 54,4 attendu",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Hausse du 27/01 à 81 % contre 85 % le 15/12",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
+    "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-03",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-06",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-09",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-12",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-23",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-06",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-24",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-25",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-03",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": 1,
+    "poids": [
+     5,
+     3
+    ],
+    "bascule": "Une inflation de décembre sous 0,2 % sur un mois, publiée mi-janvier, ferait retomber la hausse du 27/01.",
+    "court": "Hausse de janvier pricée à 81 % : il reste 19 % à jouer.",
+    "resume": "La hausse du 27/01 recule de 85 % à 81 % en deux jours, mais l'indice dollar touche un plus haut depuis mars 2025. Le marché achète l'écart de taux plus que les données américaines elles-mêmes.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la Fed",
+      "preuve": "hausse du 27/01 : 68 % avant la Fed du 09/12, 85 % le 15/12, 81 % le 17/12"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Prix à la production sous-jacents +0,4 % sur un mois contre +0,2 % attendu",
+      "source": "BLS",
+      "date": "2026-12-15",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Williams : un nouveau resserrement probable en 2027",
+      "source": "investingLive",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Indice dollar à 106,31, plus haut depuis mars 2025",
+      "source": "ActionForex",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI des services à 51,7 contre 54,4 attendu",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Hausse du 27/01 à 81 % contre 85 % le 15/12",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
+    "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-18",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-15",
+      "niveau": 2
+     },
+     {
+      "date": "2026-11-18",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": 2,
+    "poids": [
+     6,
+     2
+    ],
+    "bascule": "Une inflation de décembre sous 0,2 % sur un mois, publiée mi-janvier, ferait retomber la hausse du 27/01.",
+    "court": "La Fed annonce d'autres hausses pendant que la BCE et la BoC approchent de la pause.",
+    "resume": "Williams et Musalem annoncent de nouveaux resserrements en 2027 quand la BCE et la BoC approchent de la pause. L'écart de taux reste le principal soutien.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la Fed",
+      "preuve": "hausse du 27/01 : 68 % avant la Fed du 09/12, 85 % le 15/12, 81 % le 17/12"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Cook : au moins deux ou trois hausses de plus",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     },
+     {
+      "fait": "Prix à la production sous-jacents +0,4 % sur un mois contre +0,2 % attendu",
+      "source": "BLS",
+      "date": "2026-12-15",
+      "canal": "inflation",
+      "poids": "fort"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Deux hausses de 2027 déjà pricées, mars à 50 %",
+      "source": "ActionForex",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     },
+     {
+      "fait": "PMI des services à 51,7 contre 54,4 attendu",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
+    "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
+    "maj": "2026-12-17",
+    "depuis": "2026-10-21",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-06",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-15",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-21",
+      "niveau": 2
+     }
+    ],
+    "perime": false
+   },
+   "3m": {
+    "niveau": 1,
+    "poids": [
+     5,
+     3
+    ],
+    "bascule": "Une inflation de décembre sous 0,2 % sur un mois, publiée mi-janvier, ferait retomber la hausse du 27/01.",
+    "court": "Deux hausses de 2027 attendues, l'essentiel déjà dans les prix.",
+    "resume": "Williams et Musalem annoncent de nouveaux resserrements en 2027 quand la BCE et la BoC approchent de la pause. L'écart de taux reste le principal soutien.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la Fed",
+      "preuve": "hausse du 27/01 : 68 % avant la Fed du 09/12, 85 % le 15/12, 81 % le 17/12"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Cook : au moins deux ou trois hausses de plus",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     },
+     {
+      "fait": "Prix à la production sous-jacents +0,4 % sur un mois contre +0,2 % attendu",
+      "source": "BLS",
+      "date": "2026-12-15",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Deux hausses de 2027 déjà pricées, mars à 50 %",
+      "source": "ActionForex",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PMI des services à 51,7 contre 54,4 attendu",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
+    "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-19",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 2
+     },
+     {
+      "date": "2026-09-30",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-19",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-19",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": -1,
+    "poids": [
+     1,
+     3
+    ],
+    "bascule": "Une inflation de décembre sous 0,2 % sur un mois, publiée mi-janvier, ferait retomber la hausse du 27/01.",
+    "court": "L'activité ralentit : la fin du cycle de hausses se rapproche.",
+    "resume": "Les PMI de décembre montrent une activité qui ralentit nettement. Si la fin du cycle se rapproche, l'avantage de taux du dollar cesse de s'élargir, alors que son cours est déjà au-dessus de sa juste valeur.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la Fed",
+      "preuve": "hausse du 27/01 : 68 % avant la Fed du 09/12, 85 % le 15/12, 81 % le 17/12"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Cook : au moins deux ou trois hausses de plus",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Deux hausses de 2027 déjà pricées, mars à 50 %",
+      "source": "ActionForex",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
+    "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-16",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-16",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1a": {
+    "niveau": -2,
+    "poids": [
+     1,
+     5
+    ],
+    "bascule": "Une inflation de décembre sous 0,2 % sur un mois, publiée mi-janvier, ferait retomber la hausse du 27/01.",
+    "court": "Dollar au-dessus de sa juste valeur face à cinq devises sur cinq.",
+    "resume": "Les PMI de décembre montrent une activité qui ralentit nettement. Si la fin du cycle se rapproche, l'avantage de taux du dollar cesse de s'élargir, alors que son cours est déjà au-dessus de sa juste valeur.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la Fed",
+      "preuve": "hausse du 27/01 : 68 % avant la Fed du 09/12, 85 % le 15/12, 81 % le 17/12"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Cook : au moins deux ou trois hausses de plus",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Deux hausses de 2027 déjà pricées, mars à 50 %",
+      "source": "ActionForex",
+      "date": "2026-12-11",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     },
+     {
+      "fait": "Dollar au-dessus de sa juste valeur face à cinq devises sur cinq, valorisation",
+      "source": "calcul du bot",
+      "date": "2026-12-16",
+      "canal": "valorisation",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
+    "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
+    "maj": "2026-12-17",
+    "depuis": "2026-10-08",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-08",
+      "niveau": -2
+     }
+    ],
+    "perime": false
+   }
+  },
+  "EUR": {
+   "1j": {
+    "niveau": 0,
+    "poids": [
+     4,
+     3
+    ],
+    "court": "Décision de la BCE à 14:15, hausse pricée à 93 % : la surprise est dans le message.",
+    "resume": "Une hausse pricée à 93 % ne rapporte presque rien si elle est confirmée. Le message sur mars 2027 décide : la porte ouverte soutient l'euro, une dernière hausse le fait reculer.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la Fed et la BCE",
+      "preuve": "écart de taux à 2 ans −175 pb, −3 pb en 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Position nette des fonds à −8,95 % de l'intérêt ouvert, centile 1 sur trois ans",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Production industrielle +0,2 % en octobre contre −0,3 % attendu",
+      "source": "Eurostat",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI composite à 51,3, plus bas de six mois",
+      "source": "HCOB/S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Anticipations ZEW à 24,0 contre 31,2 attendu",
+      "source": "ZEW",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
+    "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 2
+     },
+     {
+      "date": "2026-09-25",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-08",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-19",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-06",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-11",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-20",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-08",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-10",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-14",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": -1,
+    "poids": [
+     2,
+     5
+    ],
+    "bascule": "Un message de la BCE qui laisse mars ouvert, ou un PMI composite repassé au-dessus de 52.",
+    "court": "PMI composite à 51,3, plus bas de six mois ; la France se contracte.",
+    "resume": "Une hausse pricée à 93 % ne rapporte presque rien si elle est confirmée. Le message sur mars 2027 décide : la porte ouverte soutient l'euro, une dernière hausse le fait reculer.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la Fed et la BCE",
+      "preuve": "écart de taux à 2 ans −175 pb, −3 pb en 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Position nette des fonds à −8,95 % de l'intérêt ouvert, centile 1 sur trois ans",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "faible"
+     },
+     {
+      "fait": "Production industrielle +0,2 % en octobre contre −0,3 % attendu",
+      "source": "Eurostat",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI composite à 51,3, plus bas de six mois",
+      "source": "HCOB/S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Anticipations ZEW à 24,0 contre 31,2 attendu",
+      "source": "ZEW",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 80,4 %",
+      "source": "ActionForex",
+      "date": "2026-12-12",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
+    "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-10",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-05",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-14",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-30",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-20",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-24",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-10",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": -1,
+    "poids": [
+     2,
+     5
+    ],
+    "bascule": "Un message de la BCE qui laisse mars ouvert, ou un PMI composite repassé au-dessus de 52.",
+    "court": "Hausse de décembre déjà payée, suite des hausses incertaine.",
+    "resume": "Une hausse pricée à 93 % ne rapporte presque rien si elle est confirmée. Le message sur mars 2027 décide : la porte ouverte soutient l'euro, une dernière hausse le fait reculer.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la Fed et la BCE",
+      "preuve": "écart de taux à 2 ans −175 pb, −3 pb en 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Position nette des fonds à −8,95 % de l'intérêt ouvert, centile 1 sur trois ans",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "faible"
+     },
+     {
+      "fait": "Production industrielle +0,2 % en octobre contre −0,3 % attendu",
+      "source": "Eurostat",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI composite à 51,3, plus bas de six mois",
+      "source": "HCOB/S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Anticipations ZEW à 24,0 contre 31,2 attendu",
+      "source": "ZEW",
+      "date": "2026-12-15",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 80,4 %",
+      "source": "ActionForex",
+      "date": "2026-12-12",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
+    "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-09",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-07",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-08",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-26",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-20",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-27",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-03",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-08",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-09",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": -1,
+    "poids": [
+     2,
+     4
+    ],
+    "bascule": "Un message de la BCE qui laisse mars ouvert, ou un PMI composite repassé au-dessus de 52.",
+    "court": "Écart de taux à 2 ans avec les États-Unis à −175 pb.",
+    "resume": "L'activité ralentit et la Fed reste plus ferme. Les fonds sont déjà vendeurs à un niveau extrême, ce qui limite le potentiel de baisse.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la Fed et la BCE",
+      "preuve": "écart de taux à 2 ans −175 pb, −3 pb en 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Position nette des fonds à −8,95 % de l'intérêt ouvert, centile 1 sur trois ans",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 80,4 %",
+      "source": "ActionForex",
+      "date": "2026-12-12",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PMI composite à 51,3, plus bas de six mois",
+      "source": "HCOB/S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
+    "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-09",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-25",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-04",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-09",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "3m": {
+    "niveau": 0,
+    "poids": [
+     3,
+     3
+    ],
+    "bascule": "Un message de la BCE qui laisse mars ouvert, ou un PMI composite repassé au-dessus de 52.",
+    "court": "43 pb de hausses pricées d'ici juin, activité faible : forces égales.",
+    "resume": "L'activité ralentit et la Fed reste plus ferme. Les fonds sont déjà vendeurs à un niveau extrême, ce qui limite le potentiel de baisse.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la Fed et la BCE",
+      "preuve": "écart de taux à 2 ans −175 pb, −3 pb en 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Position nette des fonds à −8,95 % de l'intérêt ouvert, centile 1 sur trois ans",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "fort"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 80,4 %",
+      "source": "ActionForex",
+      "date": "2026-12-12",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PMI composite à 51,3, plus bas de six mois",
+      "source": "HCOB/S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
+    "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
+    "maj": "2026-12-17",
+    "depuis": "2026-10-28",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-07",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-21",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-28",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": 1,
+    "poids": [
+     3,
+     1
+    ],
+    "bascule": "Un message de la BCE qui laisse mars ouvert, ou un PMI composite repassé au-dessus de 52.",
+    "court": "Fonds vendeurs à un niveau extrême : la place est faite pour des rachats.",
+    "resume": "Le positionnement et la valorisation plaident pour un rattrapage si la Fed s'arrête la première. Aucun des deux ne donne de date.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la Fed et la BCE",
+      "preuve": "écart de taux à 2 ans −175 pb, −3 pb en 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Position nette des fonds à −8,95 % de l'intérêt ouvert, centile 1 sur trois ans",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "fort"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 80,4 %",
+      "source": "ActionForex",
+      "date": "2026-12-12",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
+    "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-12",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-28",
+      "niveau": 2
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   },
+   "1a": {
+    "niveau": 1,
+    "poids": [
+     3,
+     1
+    ],
+    "bascule": "Un message de la BCE qui laisse mars ouvert, ou un PMI composite repassé au-dessus de 52.",
+    "court": "EUR/USD 1,7 % sous sa juste valeur de court terme.",
+    "resume": "Le positionnement et la valorisation plaident pour un rattrapage si la Fed s'arrête la première. Aucun des deux ne donne de date.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la Fed et la BCE",
+      "preuve": "écart de taux à 2 ans −175 pb, −3 pb en 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Position nette des fonds à −8,95 % de l'intérêt ouvert, centile 1 sur trois ans",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "fort"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 80,4 %",
+      "source": "ActionForex",
+      "date": "2026-12-12",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
+    "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   }
+  },
+  "GBP": {
+   "1j": {
+    "niveau": -1,
+    "poids": [
+     3,
+     5
+    ],
+    "court": "Inflation à 3,6 % contre 3,7 % attendu, avant la BoE de 13:00.",
+    "resume": "À 77 %, une pause ferait retirer environ 19 pb quand une hausse n'en ajouterait que 6. Le vote peut se jouer à 5 contre 4.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la BoE",
+      "preuve": "réunion du 17/12 : 19,6 pb puis 17,7 pb après l'inflation"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Inflation des services stable à 3,7 %",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Inflation attendue par les ménages à 3,5 % contre 3,2 % en août",
+      "source": "BoE/Savanta",
+      "date": "2026-12-11",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Inflation à 3,6 % contre 3,7 % attendu",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PMI composite à 50,5 contre 53,4 en novembre",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Chômage à 4,7 % contre 4,6 % attendu",
+      "source": "ONS",
+      "date": "2026-12-15",
+      "canal": "emploi",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
+    "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-19",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-18",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-29",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-30",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-05",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-06",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-07",
+      "niveau": -2
+     },
+     {
+      "date": "2026-10-16",
+      "niveau": -3
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": -2
+     },
+     {
+      "date": "2026-10-23",
+      "niveau": -3
+     },
+     {
+      "date": "2026-10-30",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-03",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-16",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-19",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": 0,
+    "poids": [
+     3,
+     4
+    ],
+    "bascule": "Une inflation des services de décembre sous 3,5 %.",
+    "court": "Hausse pricée à 77 %, vote serré : risque symétrique.",
+    "resume": "À 77 %, une pause ferait retirer environ 19 pb quand une hausse n'en ajouterait que 6. Le vote peut se jouer à 5 contre 4.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la BoE",
+      "preuve": "réunion du 17/12 : 19,6 pb puis 17,7 pb après l'inflation"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Inflation des services stable à 3,7 %",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "fort"
+     },
+     {
+      "fait": "Inflation attendue par les ménages à 3,5 % contre 3,2 % en août",
+      "source": "BoE/Savanta",
+      "date": "2026-12-11",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Inflation à 3,6 % contre 3,7 % attendu",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PMI composite à 50,5 contre 53,4 en novembre",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "faible"
+     },
+     {
+      "fait": "Chômage à 4,7 % contre 4,6 % attendu",
+      "source": "ONS",
+      "date": "2026-12-15",
+      "canal": "emploi",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
+    "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-11",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -2
+     },
+     {
+      "date": "2026-09-28",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-08",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-15",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-26",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-29",
+      "niveau": 3
+     },
+     {
+      "date": "2026-11-26",
+      "niveau": 2
+     },
+     {
+      "date": "2026-12-10",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-11",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": 0,
+    "poids": [
+     3,
+     4
+    ],
+    "bascule": "Une inflation des services de décembre sous 3,5 %.",
+    "court": "53 pb de hausses d'ici juin déjà dans les prix.",
+    "resume": "À 77 %, une pause ferait retirer environ 19 pb quand une hausse n'en ajouterait que 6. Le vote peut se jouer à 5 contre 4.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la BoE",
+      "preuve": "réunion du 17/12 : 19,6 pb puis 17,7 pb après l'inflation"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Inflation des services stable à 3,7 %",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "fort"
+     },
+     {
+      "fait": "Inflation attendue par les ménages à 3,5 % contre 3,2 % en août",
+      "source": "BoE/Savanta",
+      "date": "2026-12-11",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Inflation à 3,6 % contre 3,7 % attendu",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PMI composite à 50,5 contre 53,4 en novembre",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "faible"
+     },
+     {
+      "fait": "Chômage à 4,7 % contre 4,6 % attendu",
+      "source": "ONS",
+      "date": "2026-12-15",
+      "canal": "emploi",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
+    "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-08",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -2
+     },
+     {
+      "date": "2026-10-08",
+      "niveau": -3
+     },
+     {
+      "date": "2026-10-15",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-03",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-08",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": -1,
+    "poids": [
+     3,
+     5
+    ],
+    "bascule": "Une inflation des services de décembre sous 3,5 %.",
+    "court": "PMI composite à 50,5 : l'activité cale.",
+    "resume": "Chômage en hausse, salaires en ralentissement et PMI à 50,5 donnent des arguments aux membres opposés à de nouvelles hausses.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la BoE",
+      "preuve": "réunion du 17/12 : 19,6 pb puis 17,7 pb après l'inflation"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Inflation attendue par les ménages à 3,5 % contre 3,2 % en août",
+      "source": "BoE/Savanta",
+      "date": "2026-12-11",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Inflation des services stable à 3,7 %",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Position nette des fonds en baisse de 5,1 points en une semaine",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "fort"
+     },
+     {
+      "fait": "Inflation à 3,6 % contre 3,7 % attendu",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
+    "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-07",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-27",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-28",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-02",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-07",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "3m": {
+    "niveau": -1,
+    "poids": [
+     3,
+     5
+    ],
+    "bascule": "Une inflation des services de décembre sous 3,5 %.",
+    "court": "Chômage à 4,7 %, salaires en ralentissement.",
+    "resume": "Chômage en hausse, salaires en ralentissement et PMI à 50,5 donnent des arguments aux membres opposés à de nouvelles hausses.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la BoE",
+      "preuve": "réunion du 17/12 : 19,6 pb puis 17,7 pb après l'inflation"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Inflation attendue par les ménages à 3,5 % contre 3,2 % en août",
+      "source": "BoE/Savanta",
+      "date": "2026-12-11",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Inflation des services stable à 3,7 %",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Position nette des fonds en baisse de 5,1 points en une semaine",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "fort"
+     },
+     {
+      "fait": "Inflation à 3,6 % contre 3,7 % attendu",
+      "source": "ONS",
+      "date": "2026-12-16",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
+    "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
+    "maj": "2026-12-17",
+    "depuis": "2026-10-29",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-16",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-15",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-29",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "bascule": "Une inflation des services de décembre sous 3,5 %.",
+    "court": "Inflation des services encore à 3,7 % : la BoE ne peut pas baisser vite.",
+    "resume": "L'inflation des services reste haute et empêche une baisse rapide des taux. La livre cote sous sa juste valeur de court terme.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la BoE",
+      "preuve": "réunion du 17/12 : 19,6 pb puis 17,7 pb après l'inflation"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Inflation attendue par les ménages à 3,5 % contre 3,2 % en août",
+      "source": "BoE/Savanta",
+      "date": "2026-12-11",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Position nette des fonds en baisse de 5,1 points en une semaine",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
+    "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-04",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-04",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1a": {
+    "niveau": 1,
+    "poids": [
+     3,
+     1
+    ],
+    "bascule": "Une inflation des services de décembre sous 3,5 %.",
+    "court": "GBP/USD 2,2 % sous sa juste valeur de court terme.",
+    "resume": "L'inflation des services reste haute et empêche une baisse rapide des taux. La livre cote sous sa juste valeur de court terme.",
+    "moteurs": [
+     {
+      "nom": "Ce que le marché attend de la BoE",
+      "preuve": "réunion du 17/12 : 19,6 pb puis 17,7 pb après l'inflation"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Inflation attendue par les ménages à 3,5 % contre 3,2 % en août",
+      "source": "BoE/Savanta",
+      "date": "2026-12-11",
+      "canal": "inflation",
+      "poids": "fort"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Position nette des fonds en baisse de 5,1 points en une semaine",
+      "source": "CFTC",
+      "date": "2026-12-08",
+      "canal": "positionnement",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
+    "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   }
+  },
+  "JPY": {
+   "1j": {
+    "niveau": 2,
+    "poids": [
+     7,
+     2
+    ],
+    "court": "Décision de la BoJ dans la nuit, hausse pricée à 85 %.",
+    "resume": "Toute la décision est dans le rythme annoncé pour 2027. Une hausse sans suite ferait retomber le yen, un ton ferme rapprocherait 1,75 % d'ici mars.",
+    "moteurs": [
+     {
+      "nom": "Écart de taux et menace d'intervention",
+      "preuve": "corrélation de −0,47 avec le taux américain à 2 ans sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Tankan des grands industriels à +27, plus haut depuis 1991",
+      "source": "Banque du Japon",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Prix de gros +7,7 % sur un an contre 7,2 % attendu",
+      "source": "investingLive",
+      "date": "2026-12-10",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Katayama : mesures décisives « sans hésitation »",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "interventions",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 81 %",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     },
+     {
+      "fait": "PIB du 3e trimestre révisé à −0,2 %",
+      "source": "investingLive",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
+    "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-27",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 2
+     },
+     {
+      "date": "2026-09-24",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-12",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-19",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-21",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-23",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-11",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-16",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-18",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-27",
+      "niveau": 2
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": 2,
+    "poids": [
+     7,
+     2
+    ],
+    "bascule": "Un rythme de hausses 2027 plus lent que ce que price le marché, ou une détente nette du taux américain à 2 ans.",
+    "court": "Hausse attendue par 70 économistes sur 70 ; le message d'Ueda décidera.",
+    "resume": "Toute la décision est dans le rythme annoncé pour 2027. Une hausse sans suite ferait retomber le yen, un ton ferme rapprocherait 1,75 % d'ici mars.",
+    "moteurs": [
+     {
+      "nom": "Écart de taux et menace d'intervention",
+      "preuve": "corrélation de −0,47 avec le taux américain à 2 ans sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Tankan des grands industriels à +27, plus haut depuis 1991",
+      "source": "Banque du Japon",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Prix de gros +7,7 % sur un an contre 7,2 % attendu",
+      "source": "investingLive",
+      "date": "2026-12-10",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Katayama : mesures décisives « sans hésitation »",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "interventions",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 81 %",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     },
+     {
+      "fait": "PIB du 3e trimestre révisé à −0,2 %",
+      "source": "investingLive",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
+    "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-27",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-25",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-19",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-23",
+      "niveau": 2
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 3
+     },
+     {
+      "date": "2026-11-27",
+      "niveau": 2
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": 2,
+    "poids": [
+     7,
+     2
+    ],
+    "bascule": "Un rythme de hausses 2027 plus lent que ce que price le marché, ou une détente nette du taux américain à 2 ans.",
+    "court": "Tankan au plus haut depuis 1991, Tokyo menace d'intervenir.",
+    "resume": "Toute la décision est dans le rythme annoncé pour 2027. Une hausse sans suite ferait retomber le yen, un ton ferme rapprocherait 1,75 % d'ici mars.",
+    "moteurs": [
+     {
+      "nom": "Écart de taux et menace d'intervention",
+      "preuve": "corrélation de −0,47 avec le taux américain à 2 ans sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Tankan des grands industriels à +27, plus haut depuis 1991",
+      "source": "Banque du Japon",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Prix de gros +7,7 % sur un an contre 7,2 % attendu",
+      "source": "investingLive",
+      "date": "2026-12-10",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Katayama : mesures décisives « sans hésitation »",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "interventions",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 81 %",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     },
+     {
+      "fait": "PIB du 3e trimestre révisé à −0,2 %",
+      "source": "investingLive",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
+    "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-24",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-16",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-24",
+      "niveau": 2
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": 1,
+    "poids": [
+     6,
+     3
+    ],
+    "bascule": "Un rythme de hausses 2027 plus lent que ce que price le marché, ou une détente nette du taux américain à 2 ans.",
+    "court": "Trois quarts des économistes attendent 1,75 % d'ici fin mars.",
+    "resume": "La BoJ est l'une des rares banques centrales encore au début de son cycle. La menace d'intervention freine les ventes de yens au-dessus de 160.",
+    "moteurs": [
+     {
+      "nom": "Écart de taux et menace d'intervention",
+      "preuve": "corrélation de −0,47 avec le taux américain à 2 ans sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Prix de gros +7,7 % sur un an contre 7,2 % attendu",
+      "source": "investingLive",
+      "date": "2026-12-10",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Katayama : mesures décisives « sans hésitation »",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "interventions",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Tankan des grands industriels à +27, plus haut depuis 1991",
+      "source": "Banque du Japon",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PIB du 3e trimestre révisé à −0,2 %",
+      "source": "investingLive",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 81 %",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
+    "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-30",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-20",
+      "niveau": 2
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": 1
+     }
+    ],
+    "perime": false
+   },
+   "3m": {
+    "niveau": 2,
+    "poids": [
+     7,
+     2
+    ],
+    "bascule": "Un rythme de hausses 2027 plus lent que ce que price le marché, ou une détente nette du taux américain à 2 ans.",
+    "court": "La BoJ monte encore quand les autres s'arrêtent.",
+    "resume": "La BoJ est l'une des rares banques centrales encore au début de son cycle. La menace d'intervention freine les ventes de yens au-dessus de 160.",
+    "moteurs": [
+     {
+      "nom": "Écart de taux et menace d'intervention",
+      "preuve": "corrélation de −0,47 avec le taux américain à 2 ans sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Prix de gros +7,7 % sur un an contre 7,2 % attendu",
+      "source": "investingLive",
+      "date": "2026-12-10",
+      "canal": "inflation",
+      "poids": "fort"
+     },
+     {
+      "fait": "Katayama : mesures décisives « sans hésitation »",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "interventions",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Tankan des grands industriels à +27, plus haut depuis 1991",
+      "source": "Banque du Japon",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PIB du 3e trimestre révisé à −0,2 %",
+      "source": "investingLive",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "faible"
+     },
+     {
+      "fait": "Hausse de la Fed du 27/01 pricée à 81 %",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
+    "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 2
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": 2,
+    "poids": [
+     5,
+     1
+    ],
+    "bascule": "Un rythme de hausses 2027 plus lent que ce que price le marché, ou une détente nette du taux américain à 2 ans.",
+    "court": "USD/JPY à 162, dans la zone d'intervention de juillet.",
+    "resume": "La réduction de l'écart de taux avec les États-Unis est lente, mais elle part du niveau le plus large du G8.",
+    "moteurs": [
+     {
+      "nom": "Écart de taux et menace d'intervention",
+      "preuve": "corrélation de −0,47 avec le taux américain à 2 ans sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Prix de gros +7,7 % sur un an contre 7,2 % attendu",
+      "source": "investingLive",
+      "date": "2026-12-10",
+      "canal": "inflation",
+      "poids": "fort"
+     },
+     {
+      "fait": "Katayama : mesures décisives « sans hésitation »",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "interventions",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PIB du 3e trimestre révisé à −0,2 %",
+      "source": "investingLive",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
+    "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-23",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-23",
+      "niveau": 2
+     }
+    ],
+    "perime": false
+   },
+   "1a": {
+    "niveau": 3,
+    "poids": [
+     8,
+     1
+    ],
+    "bascule": "Un rythme de hausses 2027 plus lent que ce que price le marché, ou une détente nette du taux américain à 2 ans.",
+    "court": "Normalisation monétaire et yen très bas : le potentiel est le plus grand du G8.",
+    "resume": "La réduction de l'écart de taux avec les États-Unis est lente, mais elle part du niveau le plus large du G8.",
+    "moteurs": [
+     {
+      "nom": "Écart de taux et menace d'intervention",
+      "preuve": "corrélation de −0,47 avec le taux américain à 2 ans sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Prix de gros +7,7 % sur un an contre 7,2 % attendu",
+      "source": "investingLive",
+      "date": "2026-12-10",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Katayama : mesures décisives « sans hésitation »",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "interventions",
+      "poids": "moyen"
+     },
+     {
+      "fait": "USD/JPY à 162, zone d'intervention de juillet",
+      "source": "BCE, fixing",
+      "date": "2026-12-16",
+      "canal": "interventions",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Inflation de Tokyo au-dessus de 2 % depuis plus de deux ans",
+      "source": "Bureau des statistiques du Japon",
+      "date": "2026-11-27",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Tankan des grands industriels à +27, plus haut depuis 1991",
+      "source": "Banque du Japon",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PIB du 3e trimestre révisé à −0,2 %",
+      "source": "investingLive",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
+    "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 3
+     }
+    ],
+    "perime": false
+   }
+  },
+  "CHF": {
+   "1j": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "court": "Aucun rendez-vous suisse aujourd'hui.",
+    "resume": "Aucun fait suisse nouveau. Les attaques de pétroliers ramènent une demande de refuge que le rebond des Bourses compense.",
+    "moteurs": [
+     {
+      "nom": "Taux américain à 2 ans",
+      "preuve": "corrélation de −0,59 sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Or +0,7 % après de nouvelles attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BNS à 0 %, hausses pricées d'ici mars de 23 à 16 pb",
+      "source": "ActionForex",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
+    "pas_plus_bas": "le franc reste le refuge européen.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-15",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-21",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-23",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-25",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-30",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-05",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-16",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-20",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-26",
+      "niveau": 2
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-23",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-25",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-14",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "bascule": "Une intervention verbale de la BNS, ou une nouvelle vague d'aversion au risque.",
+    "court": "Refuge et devise de financement se compensent.",
+    "resume": "Aucun fait suisse nouveau. Les attaques de pétroliers ramènent une demande de refuge que le rebond des Bourses compense.",
+    "moteurs": [
+     {
+      "nom": "Taux américain à 2 ans",
+      "preuve": "corrélation de −0,59 sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Or +0,7 % après de nouvelles attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BNS à 0 %, hausses pricées d'ici mars de 23 à 16 pb",
+      "source": "ActionForex",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
+    "pas_plus_bas": "le franc reste le refuge européen.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-10",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-18",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-21",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-25",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-07",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-14",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-16",
+      "niveau": 3
+     },
+     {
+      "date": "2026-11-09",
+      "niveau": 2
+     },
+     {
+      "date": "2026-11-20",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-10",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "bascule": "Une intervention verbale de la BNS, ou une nouvelle vague d'aversion au risque.",
+    "court": "Hausse de mars pricée à 64 %, sans soutien de la BNS.",
+    "resume": "Aucun fait suisse nouveau. Les attaques de pétroliers ramènent une demande de refuge que le rebond des Bourses compense.",
+    "moteurs": [
+     {
+      "nom": "Taux américain à 2 ans",
+      "preuve": "corrélation de −0,59 sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Or +0,7 % après de nouvelles attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BNS à 0 %, hausses pricées d'ici mars de 23 à 16 pb",
+      "source": "ActionForex",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
+    "pas_plus_bas": "le franc reste le refuge européen.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-26",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-09",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-26",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": 0,
+    "poids": [
+     3,
+     3
+    ],
+    "bascule": "Une intervention verbale de la BNS, ou une nouvelle vague d'aversion au risque.",
+    "court": "BNS à 0 %, sans hâte de monter.",
+    "resume": "La BNS ne valide pas les 16 pb de hausse pricés d'ici mars. À 0 %, le franc finance les positions dans les devises à rendement.",
+    "moteurs": [
+     {
+      "nom": "Taux américain à 2 ans",
+      "preuve": "corrélation de −0,59 sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Le franc mène les devises pendant les ventes de Bourse",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "risque",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Or +0,7 % après de nouvelles attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BNS à 0 %, hausses pricées d'ici mars de 23 à 16 pb",
+      "source": "ActionForex",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
+    "pas_plus_bas": "le franc reste le refuge européen.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-25",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-17",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-06",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-25",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "3m": {
+    "niveau": -1,
+    "poids": [
+     2,
+     5
+    ],
+    "bascule": "Une intervention verbale de la BNS, ou une nouvelle vague d'aversion au risque.",
+    "court": "Taux le plus bas du G8 : le franc sert à emprunter.",
+    "resume": "La BNS ne valide pas les 16 pb de hausse pricés d'ici mars. À 0 %, le franc finance les positions dans les devises à rendement.",
+    "moteurs": [
+     {
+      "nom": "Taux américain à 2 ans",
+      "preuve": "corrélation de −0,59 sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Le franc mène les devises pendant les ventes de Bourse",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "risque",
+      "poids": "faible"
+     },
+     {
+      "fait": "Or +0,7 % après de nouvelles attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BNS à 0 %, hausses pricées d'ici mars de 23 à 16 pb",
+      "source": "ActionForex",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     },
+     {
+      "fait": "Taux directeur à 0 %, le plus bas du G8",
+      "source": "BNS",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Bourses en rebond, demande de refuge en recul",
+      "source": "investingLive",
+      "date": "2026-12-16",
+      "canal": "risque",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
+    "pas_plus_bas": "le franc reste le refuge européen.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-16",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-20",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-16",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "bascule": "Une intervention verbale de la BNS, ou une nouvelle vague d'aversion au risque.",
+    "court": "Le refuge revient à chaque choc sur le pétrole.",
+    "resume": "Refuge et financement s'opposent : aucun des deux ne domine à cet horizon.",
+    "moteurs": [
+     {
+      "nom": "Taux américain à 2 ans",
+      "preuve": "corrélation de −0,59 sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Le franc mène les devises pendant les ventes de Bourse",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "risque",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BNS à 0 %, hausses pricées d'ici mars de 23 à 16 pb",
+      "source": "ActionForex",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
+    "pas_plus_bas": "le franc reste le refuge européen.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-26",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-26",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1a": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "bascule": "Une intervention verbale de la BNS, ou une nouvelle vague d'aversion au risque.",
+    "court": "Aucun écart de cycle net à cet horizon.",
+    "resume": "Refuge et financement s'opposent : aucun des deux ne domine à cet horizon.",
+    "moteurs": [
+     {
+      "nom": "Taux américain à 2 ans",
+      "preuve": "corrélation de −0,59 sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Le franc mène les devises pendant les ventes de Bourse",
+      "source": "investingLive",
+      "date": "2026-12-11",
+      "canal": "risque",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BNS à 0 %, hausses pricées d'ici mars de 23 à 16 pb",
+      "source": "ActionForex",
+      "date": "2026-12-10",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
+    "pas_plus_bas": "le franc reste le refuge européen.",
+    "maj": "2026-12-17",
+    "depuis": "2026-10-22",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   }
+  },
+  "CAD": {
+   "1j": {
+    "niveau": -1,
+    "poids": [
+     2,
+     4
+    ],
+    "court": "Ventes au détail d'octobre attendues à −1,5 % demain.",
+    "resume": "L'inflation de fond recule et la BoC ne signale plus de hausse. Le rebond du pétrole est le seul soutien récent, et il est faible.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la BoC et la Fed",
+      "preuve": "pricing BoC à fin 2027 de 33 à 27 pb"
+     },
+     {
+      "nom": "Pétrole",
+      "preuve": "corrélation de 0,49 avec le WTI sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "WTI +2 % vers 79,50 $ après des attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Inflation tronquée à 1,7 % contre 1,9 % attendu",
+      "source": "Statistique Canada",
+      "date": "2026-12-14",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Excédent commercial à 4,5 Md$ contre 4,95 Md$ attendu",
+      "source": "Statistique Canada",
+      "date": "2026-12-08",
+      "canal": "commerce extérieur",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
+    "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-09",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-17",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-01",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-08",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-16",
+      "niveau": 3
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 2
+     },
+     {
+      "date": "2026-11-05",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-06",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-10",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-09",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": -2,
+    "poids": [
+     1,
+     5
+    ],
+    "bascule": "Un accord sur les droits de douane avant le 1er janvier, ou un pétrole durablement au-dessus de 95 $.",
+    "court": "Inflation tronquée à 1,7 % contre 1,9 % attendu.",
+    "resume": "L'inflation de fond recule et la BoC ne signale plus de hausse. Le rebond du pétrole est le seul soutien récent, et il est faible.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la BoC et la Fed",
+      "preuve": "pricing BoC à fin 2027 de 33 à 27 pb"
+     },
+     {
+      "nom": "Pétrole",
+      "preuve": "corrélation de 0,49 avec le WTI sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "WTI +2 % vers 79,50 $ après des attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Inflation tronquée à 1,7 % contre 1,9 % attendu",
+      "source": "Statistique Canada",
+      "date": "2026-12-14",
+      "canal": "inflation",
+      "poids": "fort"
+     },
+     {
+      "fait": "Excédent commercial à 4,5 Md$ contre 4,95 Md$ attendu",
+      "source": "Statistique Canada",
+      "date": "2026-12-08",
+      "canal": "commerce extérieur",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
+    "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-07",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-28",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-13",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-06",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-09",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-07",
+      "niveau": -2
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": -1,
+    "poids": [
+     2,
+     4
+    ],
+    "bascule": "Un accord sur les droits de douane avant le 1er janvier, ou un pétrole durablement au-dessus de 95 $.",
+    "court": "USD/CAD au plus haut depuis mars 2025, pétrole en soutien.",
+    "resume": "L'inflation de fond recule et la BoC ne signale plus de hausse. Le rebond du pétrole est le seul soutien récent, et il est faible.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la BoC et la Fed",
+      "preuve": "pricing BoC à fin 2027 de 33 à 27 pb"
+     },
+     {
+      "nom": "Pétrole",
+      "preuve": "corrélation de 0,49 avec le WTI sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "WTI +2 % vers 79,50 $ après des attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Inflation tronquée à 1,7 % contre 1,9 % attendu",
+      "source": "Statistique Canada",
+      "date": "2026-12-14",
+      "canal": "inflation",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Excédent commercial à 4,5 Md$ contre 4,95 Md$ attendu",
+      "source": "Statistique Canada",
+      "date": "2026-12-08",
+      "canal": "commerce extérieur",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
+    "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-09",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-27",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-29",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": -3
+     },
+     {
+      "date": "2026-11-05",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-11",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-18",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-09",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": -1,
+    "poids": [
+     1,
+     3
+    ],
+    "bascule": "Un accord sur les droits de douane avant le 1er janvier, ou un pétrole durablement au-dessus de 95 $.",
+    "court": "La BoC à l'arrêt face à une Fed qui monte.",
+    "resume": "L'écart de taux à 2 ans avec les États-Unis s'est creusé de 159 à 164 pb après l'inflation. Les droits de douane du 1er janvier ajoutent un risque commercial.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la BoC et la Fed",
+      "preuve": "pricing BoC à fin 2027 de 33 à 27 pb"
+     },
+     {
+      "nom": "Pétrole",
+      "preuve": "corrélation de 0,49 avec le WTI sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Balance commerciale encore excédentaire, 4,5 Md$",
+      "source": "Statistique Canada",
+      "date": "2026-12-08",
+      "canal": "commerce extérieur",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BoC le 27/01 pricé à 76 %",
+      "source": "Investment Executive",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
+    "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
+    "maj": "2026-12-09",
+    "depuis": "2026-11-16",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-18",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-25",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-16",
+      "niveau": -1
+     }
+    ],
+    "perime": true
+   },
+   "3m": {
+    "niveau": -1,
+    "poids": [
+     3,
+     5
+    ],
+    "bascule": "Un accord sur les droits de douane avant le 1er janvier, ou un pétrole durablement au-dessus de 95 $.",
+    "court": "Droits de douane américains au 1er janvier.",
+    "resume": "L'écart de taux à 2 ans avec les États-Unis s'est creusé de 159 à 164 pb après l'inflation. Les droits de douane du 1er janvier ajoutent un risque commercial.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la BoC et la Fed",
+      "preuve": "pricing BoC à fin 2027 de 33 à 27 pb"
+     },
+     {
+      "nom": "Pétrole",
+      "preuve": "corrélation de 0,49 avec le WTI sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Balance commerciale encore excédentaire, 4,5 Md$",
+      "source": "Statistique Canada",
+      "date": "2026-12-08",
+      "canal": "commerce extérieur",
+      "poids": "moyen"
+     },
+     {
+      "fait": "WTI +2 % vers 79,50 $ après des attaques de pétroliers",
+      "source": "investingLive",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BoC le 27/01 pricé à 76 %",
+      "source": "Investment Executive",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     },
+     {
+      "fait": "Inflation tronquée à 1,7 % contre 1,9 % attendu",
+      "source": "Statistique Canada",
+      "date": "2026-12-14",
+      "canal": "inflation",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
+    "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-04",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -3
+     },
+     {
+      "date": "2026-11-25",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-04",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": -1,
+    "poids": [
+     1,
+     3
+    ],
+    "bascule": "Un accord sur les droits de douane avant le 1er janvier, ou un pétrole durablement au-dessus de 95 $.",
+    "court": "Une seule hausse pricée pour toute l'année 2027.",
+    "resume": "Sans reprise de l'inflation, rien ne ramène la BoC vers des hausses.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la BoC et la Fed",
+      "preuve": "pricing BoC à fin 2027 de 33 à 27 pb"
+     },
+     {
+      "nom": "Pétrole",
+      "preuve": "corrélation de 0,49 avec le WTI sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Balance commerciale encore excédentaire, 4,5 Md$",
+      "source": "Statistique Canada",
+      "date": "2026-12-08",
+      "canal": "commerce extérieur",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BoC le 27/01 pricé à 76 %",
+      "source": "Investment Executive",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
+    "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1a": {
+    "niveau": -1,
+    "poids": [
+     1,
+     3
+    ],
+    "bascule": "Un accord sur les droits de douane avant le 1er janvier, ou un pétrole durablement au-dessus de 95 $.",
+    "court": "Écart de taux avec les États-Unis à 164 pb, sans moteur pour le réduire.",
+    "resume": "Sans reprise de l'inflation, rien ne ramène la BoC vers des hausses.",
+    "moteurs": [
+     {
+      "nom": "Écart entre la BoC et la Fed",
+      "preuve": "pricing BoC à fin 2027 de 33 à 27 pb"
+     },
+     {
+      "nom": "Pétrole",
+      "preuve": "corrélation de 0,49 avec le WTI sur 20 jours"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Balance commerciale encore excédentaire, 4,5 Md$",
+      "source": "Statistique Canada",
+      "date": "2026-12-08",
+      "canal": "commerce extérieur",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Statu quo de la BoC le 27/01 pricé à 76 %",
+      "source": "Investment Executive",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
+    "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-25",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -2
+     },
+     {
+      "date": "2026-09-25",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   }
+  },
+  "AUD": {
+   "1j": {
+    "niveau": 0,
+    "poids": [
+     4,
+     4
+    ],
+    "court": "Emploi mitigé dans la nuit : pas de surprise nette.",
+    "resume": "41 800 emplois à temps plein perdus en novembre, mais un chômage à 4,8 %. Le pricing de la RBA bouge de moins de 4 pb.",
+    "moteurs": [
+     {
+      "nom": "Peur sur les marchés",
+      "preuve": "corrélation de −0,49 avec le VIX sur 20 jours"
+     },
+     {
+      "nom": "Écart de taux avec les États-Unis",
+      "preuve": "corrélation de 0,75 avec le taux américain à 2 ans"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Chômage à 4,8 % contre 4,9 % attendu",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "emploi",
+      "poids": "moyen"
+     },
+     {
+      "fait": "S&P 500 +1,17 %, rebond des semi-conducteurs",
+      "source": "investingLive",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI composite à 42,4, plus forte contraction hors pandémie",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Production industrielle chinoise +4,6 % contre 5,0 % attendu",
+      "source": "Bureau national des statistiques",
+      "date": "2026-12-15",
+      "canal": "demande chinoise",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
+    "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-22",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-23",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-13",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-22",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-04",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-18",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-26",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-27",
+      "niveau": 2
+     },
+     {
+      "date": "2026-12-04",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-14",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": -2,
+    "poids": [
+     2,
+     6
+    ],
+    "bascule": "Des mesures de soutien chinoises chiffrées, ou une inflation tronquée au-dessus de 3,2 %.",
+    "court": "PMI composite à 42,4, plus forte contraction hors pandémie.",
+    "resume": "41 800 emplois à temps plein perdus en novembre, mais un chômage à 4,8 %. Le pricing de la RBA bouge de moins de 4 pb.",
+    "moteurs": [
+     {
+      "nom": "Peur sur les marchés",
+      "preuve": "corrélation de −0,49 avec le VIX sur 20 jours"
+     },
+     {
+      "nom": "Écart de taux avec les États-Unis",
+      "preuve": "corrélation de 0,75 avec le taux américain à 2 ans"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Chômage à 4,8 % contre 4,9 % attendu",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "emploi",
+      "poids": "faible"
+     },
+     {
+      "fait": "S&P 500 +1,17 %, rebond des semi-conducteurs",
+      "source": "investingLive",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI composite à 42,4, plus forte contraction hors pandémie",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Production industrielle chinoise +4,6 % contre 5,0 % attendu",
+      "source": "Bureau national des statistiques",
+      "date": "2026-12-15",
+      "canal": "demande chinoise",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
+    "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-01",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-02",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-09",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-12",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-21",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-19",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-01",
+      "niveau": -2
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": -2,
+    "poids": [
+     2,
+     6
+    ],
+    "bascule": "Des mesures de soutien chinoises chiffrées, ou une inflation tronquée au-dessus de 3,2 %.",
+    "court": "26,5 pb de baisses de la RBA pricées d'ici juin.",
+    "resume": "41 800 emplois à temps plein perdus en novembre, mais un chômage à 4,8 %. Le pricing de la RBA bouge de moins de 4 pb.",
+    "moteurs": [
+     {
+      "nom": "Peur sur les marchés",
+      "preuve": "corrélation de −0,49 avec le VIX sur 20 jours"
+     },
+     {
+      "nom": "Écart de taux avec les États-Unis",
+      "preuve": "corrélation de 0,75 avec le taux américain à 2 ans"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Chômage à 4,8 % contre 4,9 % attendu",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "emploi",
+      "poids": "faible"
+     },
+     {
+      "fait": "S&P 500 +1,17 %, rebond des semi-conducteurs",
+      "source": "investingLive",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PMI composite à 42,4, plus forte contraction hors pandémie",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Production industrielle chinoise +4,6 % contre 5,0 % attendu",
+      "source": "Bureau national des statistiques",
+      "date": "2026-12-15",
+      "canal": "demande chinoise",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
+    "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-01",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-13",
+      "niveau": -2
+     },
+     {
+      "date": "2026-10-16",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-19",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-01",
+      "niveau": -2
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": -1,
+    "poids": [
+     2,
+     5
+    ],
+    "bascule": "Des mesures de soutien chinoises chiffrées, ou une inflation tronquée au-dessus de 3,2 %.",
+    "court": "Activité chinoise de novembre sous les attentes.",
+    "resume": "Le marché price des baisses de la RBA pendant que la Fed monte, et la demande chinoise de minerai de fer faiblit.",
+    "moteurs": [
+     {
+      "nom": "Peur sur les marchés",
+      "preuve": "corrélation de −0,49 avec le VIX sur 20 jours"
+     },
+     {
+      "nom": "Écart de taux avec les États-Unis",
+      "preuve": "corrélation de 0,75 avec le taux américain à 2 ans"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "AUD/USD dans sa zone normale de valorisation, z −1,23",
+      "source": "calcul du bot",
+      "date": "2026-12-11",
+      "canal": "valorisation",
+      "poids": "faible"
+     },
+     {
+      "fait": "Chômage à 4,8 % contre 4,9 % attendu",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "emploi",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Conditions des entreprises NAB à −11, plus bas depuis la pandémie",
+      "source": "Westpac",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "PMI composite à 42,4, plus forte contraction hors pandémie",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "26,5 pb de baisses de la RBA pricées d'ici juin, taux en recul",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
+    "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-25",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-21",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-01",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-12",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-03",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-25",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "3m": {
+    "niveau": -1,
+    "poids": [
+     2,
+     5
+    ],
+    "bascule": "Des mesures de soutien chinoises chiffrées, ou une inflation tronquée au-dessus de 3,2 %.",
+    "court": "La RBA baisserait pendant que la Fed monte.",
+    "resume": "Le marché price des baisses de la RBA pendant que la Fed monte, et la demande chinoise de minerai de fer faiblit.",
+    "moteurs": [
+     {
+      "nom": "Peur sur les marchés",
+      "preuve": "corrélation de −0,49 avec le VIX sur 20 jours"
+     },
+     {
+      "nom": "Écart de taux avec les États-Unis",
+      "preuve": "corrélation de 0,75 avec le taux américain à 2 ans"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "AUD/USD dans sa zone normale de valorisation, z −1,23",
+      "source": "calcul du bot",
+      "date": "2026-12-11",
+      "canal": "valorisation",
+      "poids": "faible"
+     },
+     {
+      "fait": "Chômage à 4,8 % contre 4,9 % attendu",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "emploi",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Conditions des entreprises NAB à −11, plus bas depuis la pandémie",
+      "source": "Westpac",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "PMI composite à 42,4, plus forte contraction hors pandémie",
+      "source": "S&P Global",
+      "date": "2026-12-16",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "26,5 pb de baisses de la RBA pricées d'ici juin, taux en recul",
+      "source": "ActionForex",
+      "date": "2026-12-17",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
+    "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-19",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-19",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-30",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-13",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-19",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": -1,
+    "poids": [
+     1,
+     3
+    ],
+    "bascule": "Des mesures de soutien chinoises chiffrées, ou une inflation tronquée au-dessus de 3,2 %.",
+    "court": "Investissement immobilier chinois à −22,1 %.",
+    "resume": "Les termes de l'échange dépendent d'une relance de Pékin. Sans elle, le soutien reste faible.",
+    "moteurs": [
+     {
+      "nom": "Peur sur les marchés",
+      "preuve": "corrélation de −0,49 avec le VIX sur 20 jours"
+     },
+     {
+      "nom": "Écart de taux avec les États-Unis",
+      "preuve": "corrélation de 0,75 avec le taux américain à 2 ans"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "AUD/USD dans sa zone normale de valorisation, z −1,23",
+      "source": "calcul du bot",
+      "date": "2026-12-11",
+      "canal": "valorisation",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Conditions des entreprises NAB à −11, plus bas depuis la pandémie",
+      "source": "Westpac",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "fort"
+     }
+    ],
+    "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
+    "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-14",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1a": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "bascule": "Des mesures de soutien chinoises chiffrées, ou une inflation tronquée au-dessus de 3,2 %.",
+    "court": "Dans sa zone normale de valorisation.",
+    "resume": "Les termes de l'échange dépendent d'une relance de Pékin. Sans elle, le soutien reste faible.",
+    "moteurs": [
+     {
+      "nom": "Peur sur les marchés",
+      "preuve": "corrélation de −0,49 avec le VIX sur 20 jours"
+     },
+     {
+      "nom": "Écart de taux avec les États-Unis",
+      "preuve": "corrélation de 0,75 avec le taux américain à 2 ans"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "AUD/USD dans sa zone normale de valorisation, z −1,23",
+      "source": "calcul du bot",
+      "date": "2026-12-11",
+      "canal": "valorisation",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Conditions des entreprises NAB à −11, plus bas depuis la pandémie",
+      "source": "Westpac",
+      "date": "2026-12-08",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
+    "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-06",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-20",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-06",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   }
+  },
+  "NZD": {
+   "1j": {
+    "niveau": 0,
+    "poids": [
+     2,
+     3
+    ],
+    "court": "PIB du 3e trimestre à 0,3 % : le prix n'a pas réagi.",
+    "resume": "Le PIB déçoit mais le pricing de février ne perd que 8 points et NZD/USD ne bouge pas : la mauvaise nouvelle semble déjà dans le prix.",
+    "moteurs": [
+     {
+      "nom": "RBNZ",
+      "preuve": "février de 9,6 à 7,5 pb après le PIB"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Sommet de taux projeté à 3,5 % contre 3,28 % en septembre",
+      "source": "Business Recorder",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PIB du 3e trimestre +0,3 % contre 0,5 % attendu",
+      "source": "Stats NZ",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Indice des services à 51,0 contre 51,6",
+      "source": "BusinessNZ",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
+    "pas_plus_bas": "le prix n'a pas réagi au PIB.",
+    "maj": "2026-12-17",
+    "depuis": "2026-12-10",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-23",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-02",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-05",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-10",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-17",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-10",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "1s": {
+    "niveau": 0,
+    "poids": [
+     2,
+     3
+    ],
+    "bascule": "Un chiffre d'emploi de février qui ramène la hausse de la RBNZ au-dessus de 50 %.",
+    "court": "Hausse de février pricée à 30 %, contre 38 % avant le PIB.",
+    "resume": "Le PIB déçoit mais le pricing de février ne perd que 8 points et NZD/USD ne bouge pas : la mauvaise nouvelle semble déjà dans le prix.",
+    "moteurs": [
+     {
+      "nom": "RBNZ",
+      "preuve": "février de 9,6 à 7,5 pb après le PIB"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Sommet de taux projeté à 3,5 % contre 3,28 % en septembre",
+      "source": "Business Recorder",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PIB du 3e trimestre +0,3 % contre 0,5 % attendu",
+      "source": "Stats NZ",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "moyen"
+     },
+     {
+      "fait": "Indice des services à 51,0 contre 51,6",
+      "source": "BusinessNZ",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
+    "pas_plus_bas": "le prix n'a pas réagi au PIB.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-12",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 2
+     },
+     {
+      "date": "2026-09-22",
+      "niveau": 3
+     },
+     {
+      "date": "2026-09-25",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-02",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-12",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-28",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-03",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-09",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "2s": {
+    "niveau": -1,
+    "poids": [
+     1,
+     3
+    ],
+    "bascule": "Un chiffre d'emploi de février qui ramène la hausse de la RBNZ au-dessus de 50 %.",
+    "court": "2e trimestre révisé à zéro, demande chinoise faible.",
+    "resume": "Le PIB déçoit mais le pricing de février ne perd que 8 points et NZD/USD ne bouge pas : la mauvaise nouvelle semble déjà dans le prix.",
+    "moteurs": [
+     {
+      "nom": "RBNZ",
+      "preuve": "février de 9,6 à 7,5 pb après le PIB"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Sommet de taux projeté à 3,5 % contre 3,28 % en septembre",
+      "source": "Business Recorder",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "faible"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "PIB du 3e trimestre +0,3 % contre 0,5 % attendu",
+      "source": "Stats NZ",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "fort"
+     },
+     {
+      "fait": "Indice des services à 51,0 contre 51,6",
+      "source": "BusinessNZ",
+      "date": "2026-12-14",
+      "canal": "activité",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
+    "pas_plus_bas": "le prix n'a pas réagi au PIB.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-30",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-28",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-20",
+      "niveau": -2
+     },
+     {
+      "date": "2026-10-27",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-29",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": -1
+     }
+    ],
+    "perime": false
+   },
+   "1m": {
+    "niveau": 0,
+    "poids": [
+     3,
+     3
+    ],
+    "bascule": "Un chiffre d'emploi de février qui ramène la hausse de la RBNZ au-dessus de 50 %.",
+    "court": "Hausses de la RBNZ graduelles et déjà pricées.",
+    "resume": "La RBNZ a relevé son chemin de taux tout en parlant d'une projection, pas d'une promesse.",
+    "moteurs": [
+     {
+      "nom": "RBNZ",
+      "preuve": "février de 9,6 à 7,5 pb après le PIB"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Sommet de taux projeté à 3,5 % contre 3,28 % en septembre",
+      "source": "Business Recorder",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Silk : une projection, pas une promesse",
+      "source": "investingLive",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PIB du 3e trimestre +0,3 % contre 0,5 % attendu",
+      "source": "Stats NZ",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
+    "pas_plus_bas": "le prix n'a pas réagi au PIB.",
+    "maj": "2026-12-17",
+    "depuis": "2026-10-28",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-28",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "3m": {
+    "niveau": 0,
+    "poids": [
+     3,
+     3
+    ],
+    "bascule": "Un chiffre d'emploi de février qui ramène la hausse de la RBNZ au-dessus de 50 %.",
+    "court": "Chemin de taux relevé à 3,5 %, capacités inutilisées.",
+    "resume": "La RBNZ a relevé son chemin de taux tout en parlant d'une projection, pas d'une promesse.",
+    "moteurs": [
+     {
+      "nom": "RBNZ",
+      "preuve": "février de 9,6 à 7,5 pb après le PIB"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Sommet de taux projeté à 3,5 % contre 3,28 % en septembre",
+      "source": "Business Recorder",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "fort"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Silk : une projection, pas une promesse",
+      "source": "investingLive",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     },
+     {
+      "fait": "PIB du 3e trimestre +0,3 % contre 0,5 % attendu",
+      "source": "Stats NZ",
+      "date": "2026-12-17",
+      "canal": "activité",
+      "poids": "faible"
+     }
+    ],
+    "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
+    "pas_plus_bas": "le prix n'a pas réagi au PIB.",
+    "maj": "2026-12-17",
+    "depuis": "2026-11-12",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": -1
+     },
+     {
+      "date": "2026-10-05",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-30",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   },
+   "6m": {
+    "niveau": 0,
+    "poids": [
+     2,
+     2
+    ],
+    "bascule": "Un chiffre d'emploi de février qui ramène la hausse de la RBNZ au-dessus de 50 %.",
+    "court": "Aucun moteur propre ne domine.",
+    "resume": "Aucun moteur de marché ne domine à cet horizon.",
+    "moteurs": [
+     {
+      "nom": "RBNZ",
+      "preuve": "février de 9,6 à 7,5 pb après le PIB"
+     }
+    ],
+    "pour": [
+     {
+      "fait": "Sommet de taux projeté à 3,5 % contre 3,28 % en septembre",
+      "source": "Business Recorder",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "contre": [
+     {
+      "fait": "Silk : une projection, pas une promesse",
+      "source": "investingLive",
+      "date": "2026-12-09",
+      "canal": "anticipations de taux",
+      "poids": "moyen"
+     }
+    ],
+    "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
+    "pas_plus_bas": "le prix n'a pas réagi au PIB.",
+    "maj": "2026-12-17",
+    "depuis": "2026-09-22",
+    "historique": [
+     {
+      "date": "2026-09-14",
+      "niveau": 1
+     },
+     {
+      "date": "2026-09-22",
+      "niveau": 0
+     }
+    ],
+    "perime": false
+   }
+  }
+ },
+ "taux": {
+  "USD": {
+   "banque": "Fed",
+   "reunion": "27 janv. 2027",
+   "reunion_iso": "2027-01-27",
+   "source": "ActionForex, 17/12",
+   "issues": [
+    {
+     "issue": "statu quo",
+     "actuel": 19,
+     "semaine": 20
+    },
+    {
+     "issue": "hausse 25 pb",
+     "actuel": 81,
+     "semaine": 80
+    }
+   ]
+  },
+  "EUR": {
+   "banque": "BCE",
+   "reunion": "17 déc. 2026",
+   "reunion_iso": "2026-12-17",
+   "source": "investingLive, 17/12",
+   "issues": [
+    {
+     "issue": "statu quo",
+     "actuel": 7,
+     "semaine": 5
+    },
+    {
+     "issue": "hausse 25 pb",
+     "actuel": 93,
+     "semaine": 95
+    }
+   ]
+  },
+  "GBP": {
+   "banque": "BoE",
+   "reunion": "17 déc. 2026",
+   "reunion_iso": "2026-12-17",
+   "source": "investingLive, 17/12",
+   "issues": [
+    {
+     "issue": "statu quo",
+     "actuel": 23,
+     "semaine": 17
+    },
+    {
+     "issue": "hausse 25 pb",
+     "actuel": 77,
+     "semaine": 83
+    }
+   ]
+  },
+  "JPY": {
+   "banque": "BoJ",
+   "reunion": "18 déc. 2026",
+   "reunion_iso": "2026-12-18",
+   "source": "investingLive, 15/12",
+   "issues": [
+    {
+     "issue": "statu quo",
+     "actuel": 15,
+     "semaine": 15
+    },
+    {
+     "issue": "hausse 25 pb",
+     "actuel": 85,
+     "semaine": 85
+    }
+   ]
+  },
+  "CHF": {
+   "banque": "BNS",
+   "reunion": "18 mars 2027",
+   "reunion_iso": "2027-03-18",
+   "source": "ActionForex, 10/12",
+   "issues": [
+    {
+     "issue": "statu quo",
+     "actuel": 36,
+     "semaine": null
+    },
+    {
+     "issue": "hausse 25 pb",
+     "actuel": 64,
+     "semaine": null
+    }
+   ]
+  },
+  "CAD": {
+   "banque": "BoC",
+   "reunion": "27 janv. 2027",
+   "reunion_iso": "2027-01-27",
+   "source": "Investment Executive, 09/12",
+   "issues": [
+    {
+     "issue": "statu quo",
+     "actuel": 76,
+     "semaine": null
+    },
+    {
+     "issue": "hausse 25 pb",
+     "actuel": 24,
+     "semaine": null
+    }
+   ]
+  },
+  "AUD": {
+   "banque": "RBA",
+   "reunion": "2 févr. 2027",
+   "reunion_iso": "2027-02-02",
+   "source": "ActionForex, 17/12",
+   "issues": [
+    {
+     "issue": "baisse 25 pb",
+     "actuel": 10,
+     "semaine": 13
+    },
+    {
+     "issue": "statu quo",
+     "actuel": 90,
+     "semaine": 87
+    }
+   ]
+  },
+  "NZD": {
+   "banque": "RBNZ",
+   "reunion": "10 févr. 2027",
+   "reunion_iso": "2027-02-10",
+   "source": "ActionForex, 17/12",
+   "issues": [
+    {
+     "issue": "statu quo",
+     "actuel": 70,
+     "semaine": 62
+    },
+    {
+     "issue": "hausse 25 pb",
+     "actuel": 30,
+     "semaine": 38
+    }
+   ]
+  }
+ },
+ "agenda": [
+  {
+   "quand": "2026-12-17T13:00",
+   "devise": "GBP",
+   "evenement": "Décision de la BoE",
+   "attendu": "hausse 25 pb (77 %)",
+   "enjeu": "vote et message sur 2027"
+  },
+  {
+   "quand": "2026-12-17T14:15",
+   "devise": "EUR",
+   "evenement": "Décision de la BCE",
+   "attendu": "hausse 25 pb (93 %)",
+   "enjeu": "porte ouverte à mars"
+  },
+  {
+   "quand": "2026-12-17T14:30",
+   "devise": "USD",
+   "evenement": "Indice de la Fed de Philadelphie",
+   "attendu": "12,3",
+   "enjeu": "ralentissement des PMI"
+  },
+  {
+   "quand": "2026-12-18T04:30",
+   "devise": "JPY",
+   "evenement": "Décision de la BoJ",
+   "attendu": "hausse 25 pb (85 %)",
+   "enjeu": "rythme des hausses"
+  },
+  {
+   "quand": "2026-12-18T16:00",
+   "devise": "USD",
+   "evenement": "Confiance du Michigan",
+   "attendu": "55,8",
+   "enjeu": "anticipations d'inflation"
+  },
+  {
+   "quand": "2027-01-01",
+   "devise": "CAD",
+   "evenement": "Échéance des droits de douane américains",
+   "attendu": "",
+   "enjeu": "risque commercial"
+  },
+  {
+   "quand": "2027-01-27",
+   "devise": "CAD",
+   "evenement": "Décision de la BoC",
+   "attendu": "statu quo (76 %)",
+   "enjeu": "fin du cycle de hausses"
+  },
+  {
+   "quand": "2027-01-27T20:00",
+   "devise": "USD",
+   "evenement": "Décision de la Fed",
+   "attendu": "hausse 25 pb (81 %)",
+   "enjeu": "rythme de 2027"
+  },
+  {
+   "quand": "2027-02-02",
+   "devise": "AUD",
+   "evenement": "Décision de la RBA",
+   "attendu": "statu quo (90 %)",
+   "enjeu": "date de la première baisse"
+  },
+  {
+   "quand": "2027-02-10",
+   "devise": "NZD",
+   "evenement": "Décision de la RBNZ",
+   "attendu": "statu quo (70 %)",
+   "enjeu": "date de la prochaine hausse"
+  },
+  {
+   "quand": "2027-03-18",
+   "devise": "CHF",
+   "evenement": "Décision de la BNS",
+   "attendu": "hausse 25 pb (64 %)",
+   "enjeu": "validation des hausses pricées"
+  }
+ ]
+}
