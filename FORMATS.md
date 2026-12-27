@@ -7,7 +7,6 @@ Tu n'écris que ce fichier. `scripts/page.py` le contrôle, calcule l'historique
   "cases": {
     "JPY": {
       "1m": {
-        "niveau": "Haussier",
         "court": "La hausse de mars passe de 55 % à 66 % : le marché rapproche la BoJ.",
         "resume": "Le marché rapproche la prochaine hausse de la BoJ alors que le taux américain à 2 ans recule. L'écart de taux, premier moteur du yen, se réduit des deux côtés. Les fonds restent vendeurs, ce qui laisse de la place à des rachats.",
         "moteurs": [{"nom": "Écart de taux à 2 ans avec les États-Unis", "preuve": "corrélation de −0,62 sur 60 jours"}],
@@ -31,8 +30,7 @@ Tu n'écris que ce fichier. `scripts/page.py` le contrôle, calcule l'historique
   "taux": {
     "USD": {"banque": "Fed", "reunion_iso": "2027-01-27", "source": "CME FedWatch", "cote_le": "2026-12-27",
             "issues": [{"issue": "statu quo", "actuel": 21, "semaine": 24}, {"issue": "hausse 25 pb", "actuel": 79, "semaine": 76}]}
-  },
-  "coherence": {"1a": "raison d'un panier déséquilibré, seulement si c'est voulu"}
+  }
 }
 ```
 
@@ -40,17 +38,17 @@ Les chiffres de cet exemple sont fictifs.
 
 ## Une case
 
+Tu n'écris ni niveau ni score : le script les calcule (`METHODE.md`, section 4 ter).
+
 | Champ | Règle |
 |---|---|
-| `niveau` | un des 7 degrés : Fortement haussier, Haussier, Faiblement haussier, Neutre, Faiblement baissier, Baissier, Fortement baissier |
 | `court` | la bulle au survol : une phrase, 180 caractères au plus, avec le chiffre ou le fait qui décide |
 | `resume` | la synthèse du dossier : 3 à 5 phrases, sans rien qui ne soit porté par un fait listé |
 | `moteurs` | 1 à 3 moteurs, chacun avec sa preuve chiffrée |
-| `pour`, `contre` | les faits, au moins un de chaque côté. Au total : 2 à 1 jour, 4 à 1 semaine, 5 à 2 semaines, 6 au-delà |
+| `pour`, `contre` | les faits, au moins un de chaque côté. Au total : 2 à 1 jour, 3 à 1 et 2 semaines, 4 au-delà. D'abord ce que les mesures ne voient pas |
 | `pas_plus_haut`, `pas_plus_bas` | pourquoi pas un cran de plus, pourquoi pas un cran de moins |
 | `bascule` | le fait daté ou le chiffre qui ferait changer ce biais (obligatoire sauf à 1 jour) |
-| `changement` | le fait nouveau, obligatoire quand le niveau change (sauf à 1 jour) |
-| `maintien` | la raison d'un écart d'un cran avec le calcul, sinon absent |
+| `changement` | le fait nouveau, obligatoire quand le solde des faits bouge de 3 points ou change de signe (sauf à 1 jour) |
 
 ## Un fait
 

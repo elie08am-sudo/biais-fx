@@ -1,8 +1,9 @@
 """Du raisonnement de Claude à la page web : contrôle, enregistrement, bilan.
 
     python scripts/page.py etat       # cases à remplir à ce passage, niveaux en place, réussite mesurée
-    python scripts/page.py verifier   # relit sortie/publication.json et liste tout ce qui ne va pas
-    python scripts/page.py publier    # écrit site/grille.json et site/cours.json (les cases refusées gardent l'ancienne version)
+    python scripts/page.py verifier   # relit sortie/publication.json, affiche les scores obtenus et tout ce qui ne va pas
+    python scripts/page.py publier    # recalcule les 56 scores et écrit site/ (les cases refusées gardent leurs anciens faits)
+    python scripts/page.py recalculer # la même chose sans nouveaux faits : seules les mesures bougent
     python scripts/page.py bilan      # les biais passés ont-ils eu raison ? (rafraîchit aussi l'onglet Journal)
     python scripts/page.py revue      # périodes closes où le biais s'est trompé et qui attendent une explication
     python scripts/page.py noter      # enregistre les explications de sortie/revue.json
@@ -21,7 +22,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import guide  # noqa: E402
 import journal  # noqa: E402
-from commun import DEVISES, NIVEAUX, SCORE_PAR_NOM, chemin, ecrire_json, lire_json  # noqa: E402
+import mesures  # noqa: E402
+from commun import DEVISES, SCORE_PAR_NOM, chemin, ecrire_json, lire_json  # noqa: E402
 
 # (id, nom, rythme affiché, âge en jours à partir duquel la case est due, durée en jours, âge maximal d'un fait)
 HORIZONS = [("1j", "1 jour", "chaque passage", 1, 1, 3), ("1s", "1 semaine", "chaque passage", 1, 7, 8),
@@ -29,13 +31,13 @@ HORIZONS = [("1j", "1 jour", "chaque passage", 1, 1, 3), ("1s", "1 semaine", "ch
             ("3m", "3 mois", "le dimanche", 7, 91, 60), ("6m", "6 mois", "chaque mois", 31, 182, 100),
             ("1a", "1 an", "chaque mois", 31, 365, 130)]
 H = {h[0]: h for h in HORIZONS}
-FAITS_MINI = {"1j": 2, "1s": 4, "2s": 5, "1m": 6, "3m": 6, "6m": 6, "1a": 6}
+FAITS_MINI = {"1j": 2, "1s": 3, "2s": 3, "1m": 4, "3m": 4, "6m": 4, "1a": 4}      # les séries sont déjà dans les mesures : ces faits-là disent le reste
 NOMS = {"USD": "Dollar américain", "EUR": "Euro", "GBP": "Livre sterling", "JPY": "Yen", "CHF": "Franc suisse",
         "CAD": "Dollar canadien", "AUD": "Dollar australien", "NZD": "Dollar néo-zélandais"}
 BANQUE_DEVISE = {"fed": "USD", "fomc": "USD", "bce": "EUR", "ecb": "EUR", "boe": "GBP", "boj": "JPY", "bns": "CHF", "snb": "CHF",
                  "boc": "CAD", "rba": "AUD", "rbnz": "NZD"}
 POIDS = {"fort": 3, "moyen": 2, "faible": 1, "nul": 0}
-PLAFOND_CANAL, SEUIL_PANIER, COURT_MAX = 3, 4, 180
+PLAFOND_CANAL, COURT_MAX = 3, 180
 INTERDITS = re.compile(r"\b(selon|d'après)\b", re.I)
 TECHNIQUE = re.compile(r"\b(RSI|MACD|Fibonacci|moyennes? mobiles?|chandeliers?|stochastique|ligne de tendance|surachet\w*|survend\w*)\b", re.I)
 PAGES = {"CBOE, VIX": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",      # séries lues mais jamais affichées sur la page
@@ -125,21 +127,48 @@ def niveau(x):
 
 # ================================================================ barème
 
-def total(faits):
-    """Somme des poids, plafonnée à 3 par canal : trois faits qui passent par le même canal ne comptent pas triple."""
+def total(faits, hid):
+    """Somme des poids, plafonnée à 3 par canal. Un fait tiré d'une donnée déjà mesurée à cette échéance ne compte pas deux fois."""
     par = {}
     for f in faits or []:
-        k = cle(f.get("canal"))
-        par[k] = par.get(k, 0) + POIDS.get(txt(f.get("poids")).lower(), 0)
+        if not mesures.deja_compte(txt(f.get("donnee")), hid):
+            k = cle(f.get("canal"))
+            par[k] = par.get(k, 0) + POIDS.get(txt(f.get("poids")).lower(), 0)
     return sum(min(PLAFOND_CANAL, v) for v in par.values())
 
 
-def calculer(case):
-    """(poids pour, poids contre, niveau calculé). Convention personnelle : solde 0 ou 1 -> 0, 2 à 3 -> 1, 4 à 6 -> 2, 7 et plus -> 3."""
-    p, c = total(case.get("pour")), total(case.get("contre"))
-    s = abs(p - c)
-    n = 0 if s <= 1 else 1 if s <= 3 else 2 if s <= 6 else 3
-    return p, c, n if p > c else -n
+def calculer(case, hid):
+    """(poids pour, poids contre) des faits qui comptent."""
+    return total(case.get("pour"), hid), total(case.get("contre"), hid)
+
+
+def noter_tout(neuves, vieilles):
+    """Scores des 56 cases : mesures du passage et faits les plus récents. -> {échéance: {devise: {score, mes, fts, detail, niveau, poids}}}"""
+    mes, res = mesures.du_passage(), {}
+    for hid, *_ in HORIZONS:
+        m, pds = mes.get(hid) or {}, {}
+        for d in DEVISES:
+            c = (neuves.get(d) or {}).get(hid) or (vieilles.get(d) or {}).get(hid) or {}
+            pds[d] = calculer(c, hid)
+        faits = {d: p - c for d, (p, c) in pds.items()}
+        sc = mesures.assembler({d: m[d]["pts"] for d in m}, faits)
+        res[hid] = {}
+        for d in DEVISES:
+            v = (vieilles.get(d) or {}).get(hid) or {}
+            res[hid][d] = {"score": sc[d], "mes": round(m[d]["pts"]) if m else 0, "fts": sc[d] - (round(m[d]["pts"]) if m else 0),       # la part des faits, face aux 7 autres elle aussi
+                           "niveau": mesures.niveau(sc[d], v.get("niveau") if "score" in v else None), "poids": list(pds[d]),
+                           "detail": [[mesures.MESURES[a][0], b, k, j] for a, b, k, j in (m[d]["l"] if m else [])]}
+    return res
+
+
+def raison(v, x):
+    """Ce qui a fait bouger un niveau quand le bot n'a pas nommé de fait nouveau : la composante qui a le plus changé."""
+    if "score" not in v:
+        return "Score recalculé avec les mesures chiffrées."
+    av = {a: k for a, _, k, _ in v.get("detail") or []}
+    ecarts = [(k - av.get(a, 0), f"{a} : {b}") for a, b, k, _ in x["detail"]] + [(x["fts"] - v.get("fts", 0), "Faits du passage")]
+    e, t = max(ecarts, key=lambda y: abs(y[0]))
+    return f"{t} ({mesures.fr(e, 0)} points)." if abs(e) >= 1 else "Les autres devises ont bougé."
 
 
 # ================================================================ données collectées
@@ -191,9 +220,6 @@ def verifier_case(dev, hid, c, ancienne, dico):
     """(erreurs bloquantes, avertissements) d'une case. Complète les faits qui citent une donnée collectée."""
     err, avis = [], []
     _, hnom, _, _, _, fait_max = H[hid]
-    n = niveau(c.get("niveau"))
-    if n is None:
-        err.append("« niveau » doit être un des 7 degrés")
     if not txt(c.get("court")) or len(txt(c["court"])) > COURT_MAX:
         err.append(f"« court » vide ou de plus de {COURT_MAX} caractères")
     if not txt(c.get("resume")):
@@ -251,14 +277,10 @@ def verifier_case(dev, hid, c, ancienne, dico):
                     + [txt(f.get("fait")) for s in ("pour", "contre") for f in c.get(s) or []])
     if TECHNIQUE.search(tout):
         err.append(f"analyse technique interdite (« {TECHNIQUE.search(tout)[0]} »)")
-    if n is not None and not err:
-        p, k, calc = calculer(c)
-        if abs(n - calc) >= 2:
-            err.append(f"le calcul donne {NIVEAUX[calc]} (pour {p}, contre {k}) mais la case dit {NIVEAUX[n]} : un poids est faux, ou le niveau l'est")
-        elif n != calc and not txt(c.get("maintien")):
-            err.append(f"le calcul donne {NIVEAUX[calc]} (pour {p}, contre {k}) : aligne le niveau, ou justifie l'écart d'un cran dans « maintien »")
-        if ancienne and hid != "1j" and int(ancienne["niveau"]) != n and not txt(c.get("changement")):
-            err.append(f"le biais passe de {NIVEAUX[int(ancienne['niveau'])]} à {NIVEAUX[n]} : nomme le fait nouveau dans « changement »")
+    if ancienne and hid != "1j" and not err and not txt(c.get("changement")):
+        x, y = (lambda z: z[0] - z[1])(calculer(c, hid)), (lambda z: z[0] - z[1])(calculer(ancienne, hid))
+        if abs(x - y) >= 3 or x * y < 0:
+            err.append(f"le solde des faits passe de {y:+d} à {x:+d} : nomme le fait nouveau dans « changement »")
     nb = len(c.get("pour") or []) + len(c.get("contre") or [])
     if nb < FAITS_MINI[hid]:
         avis.append(f"{nb} fait(s) seulement, {FAITS_MINI[hid]} attendus à cette échéance")
@@ -299,11 +321,6 @@ def controler(pub, vieille):
         abs_ = [d for d in l if hid not in (cases.get(d) or {})]
         if abs_:
             avis.append(f"{H[hid][1]} : case(s) due(s) et absente(s) : {', '.join(abs_)}")
-    # Poids ajustés après coup : des égalités parfaites partout, ou jamais un seul fait fort
-    for hid, hnom, *_ in HORIZONS:
-        t = [(total(c.get("pour")), total(c.get("contre"))) for c in ((bonnes.get(d) or {}).get(hid) for d in DEVISES) if c]
-        if len(t) >= 6 and sum(p == c and p > 0 for p, c in t) >= 5:
-            avis.append(f"{hnom} : {sum(p == c for p, c in t)} égalités parfaites sur {len(t)}. Les poids semblent ajustés au niveau : repèse chaque fait seul (CONSIGNE, étape 5)")
     f_ = [f for x in bonnes.values() for c in x.values() for s in ("pour", "contre") for f in c[s]]
     if len(f_) >= 60 and not any(txt(f["poids"]).lower() == "fort" for f in f_):
         avis.append(f"aucun fait fort sur {len(f_)} : relis la définition (METHODE, section 4 bis), puis confirme ou corrige")
@@ -311,17 +328,11 @@ def controler(pub, vieille):
     for f in f_:
         if txt(f["poids"]).lower() == "fort" and txt(f["canal"]).lower() in tromp:
             avis.append(f"canal « {txt(f['canal'])} » trompeur d'après le guide : pas de fait fort (« {txt(f['fait'])[:60]} »)")
-    # Le panier : un biais se mesure face aux 7 autres devises, donc les 8 se compensent
+    # Faits qui répètent une mesure : montrés, mais sans effet sur le score
     for hid, hnom, *_ in HORIZONS:
-        ns = [niveau(((bonnes.get(d) or {}).get(hid) or (vc.get(d) or {}).get(hid) or {}).get("niveau")) for d in DEVISES]
-        if None not in ns and abs(sum(ns)) >= SEUIL_PANIER and not txt((pub.get("coherence") or {}).get(hid)):
-            avis.append(f"{hnom} : la somme des 8 biais vaut {sum(ns):+d}. Trop de devises {'montent' if sum(ns) > 0 else 'baissent'} en même temps : "
-                        f"cherche celle qui en est la contrepartie, ou explique dans coherence.{hid}")
-    # Courte échéance opposée au fond
-    for dev in DEVISES:
-        g = {h: niveau(((bonnes.get(dev) or {}).get(h) or (vc.get(dev) or {}).get(h) or {}).get("niveau")) for h in ("1j", "1m")}
-        if None not in g.values() and abs(g["1j"] - g["1m"]) >= 3 and g["1j"] * g["1m"] < 0:
-            avis.append(f"{dev} : 1 jour ({g['1j']:+d}) et 1 mois ({g['1m']:+d}) s'opposent. Nomme l'événement du jour dans « resume »")
+        seules = [d for d in DEVISES if (c := (bonnes.get(d) or {}).get(hid)) and not any(calculer(c, hid))]
+        if len(seules) >= 5:
+            avis.append(f"{hnom} : aucun fait propre pour {', '.join(seules)}. Les mesures décident seules : cherche une décision, une surprise, un discours ou un rendez-vous que les séries ne voient pas")
     # Rendez-vous importants oubliés dans l'agenda
     vus = {(quand_iso(e.get("quand"))[:10], txt(e.get("devise"))) for e in pub.get("agenda") or []}
     cal = lire_json(os.path.join("donnees", "calendrier.json"), []) or []
@@ -414,6 +425,21 @@ def amorce_2s(dev):
     return pts
 
 
+def ecrire_scores(sc, eff):
+    """site/scores.json : les 56 scores de chaque passage, au premier jour dont le fixing suit la décision."""
+    j = lire_json(os.path.join("site", "scores.json"), None) or {"devises": DEVISES, "dates": [], "s": {}}
+    if j["dates"] and j["dates"][-1] == eff:
+        j["dates"].pop()
+        for x in j["s"].values():
+            x.pop()
+    j["dates"] = (j["dates"] + [eff])[-800:]
+    for hid, *_ in HORIZONS:
+        j["s"][hid] = (j["s"].get(hid, []) + [[sc[hid][d]["score"] for d in DEVISES]])[-800:]
+    with open(chemin("site", "scores.json.tmp"), "w", encoding="utf-8") as f:
+        json.dump(j, f, separators=(",", ":"))
+    os.replace(chemin("site", "scores.json.tmp"), chemin("site", "scores.json"))
+
+
 def ecrire_cours():
     """site/cours.json : fixings BCE depuis novembre 2025, en dollars par unité (le journal a besoin de toute l'histoire
     des biais). En cas de panne, l'ancien fichier reste."""
@@ -435,9 +461,19 @@ def charger():
     return lire_json(PUBLICATION, {}) or {}, lire_json(GRILLE, {}) or {}
 
 
+def montrer(sc, quels=None):
+    """Classement par échéance : score (mesures, faits)."""
+    print("\n| échéance | de la plus forte à la plus faible : score (mesures ; faits) |\n|---|---|")
+    for hid, hnom, *_ in HORIZONS:
+        if not quels or hid in quels:
+            print(f"| {hnom} | " + " · ".join(f"{d} {x['score']:+d} ({x['mes']:+d} ; {x['fts']:+d})" for d, x in sorted(sc[hid].items(), key=lambda y: -y[1]["score"])) + " |")
+
+
 def cmd_verifier():
-    bonnes, err, avis = controler(*charger())
+    pub, vieille = charger()
+    bonnes, err, avis = controler(pub, vieille)
     print(f"{sum(len(x) for x in bonnes.values())} case(s) valides.")
+    montrer(noter_tout(bonnes, vieille.get("cases") or {}), {h for x in (pub.get("cases") or {}).values() for h in x})
     for titre, l in (("À CORRIGER (la case ne sera pas publiée)", err), ("À REVOIR", avis)):
         if l:
             print(f"\n{titre} : {len(l)}\n" + "\n".join(f"- {x}" for x in l))
@@ -448,38 +484,53 @@ def cmd_verifier():
     sys.exit(3 if err else 0)
 
 
-def cmd_publier():
-    pub, vieille = charger()
-    bonnes, err, avis = controler(pub, vieille)
+def cmd_recalculer():
+    cmd_publier({})
+
+
+def cmd_publier(pub=None):
+    if pub is None:
+        pub, vieille = charger()
+        bonnes, err, avis = controler(pub, vieille)
+    else:
+        vieille, bonnes, err, avis = lire_json(GRILLE, {}) or {}, {}, [], []
     vc, auj, cases, histo, preuves = vieille.get("cases") or {}, AUJ.isoformat(), {}, [], []
     eff = journal.effet(MOMENT).isoformat()
+    sc = noter_tout(bonnes, vc)
     for dev in DEVISES:
         cases[dev] = {}
         for hid, _, _, du, _, _ in HORIZONS:
-            neuve, v = (bonnes.get(dev) or {}).get(hid), (vc.get(dev) or {}).get(hid)
-            if neuve is None:
-                if v:
-                    cases[dev][hid] = {**v, "perime": age(v.get("maj")) >= du}
+            neuve, v, x = (bonnes.get(dev) or {}).get(hid), (vc.get(dev) or {}).get(hid), sc[hid][dev]
+            if neuve is None and not v:
                 continue
-            n = niveau(neuve["niveau"])
-            p, c, _ = calculer(neuve)
+            c, n = neuve or v, x["niveau"]
             hist = points(((v or {}).get("historique") or (amorce_2s(dev) if hid == "2s" else [])) + [{"date": auj, "niveau": n, "effet": eff}])
-            faits = lambda s: [{k: f[k] for k in ("fait", "mecanisme", "poids", "canal", "source", "lien", "date", "donnee") if txt(f.get(k))} for f in neuve[s]]  # noqa: E731,B023
-            cases[dev][hid] = {**{k: txt(neuve.get(k)) for k in ("court", "resume", "pas_plus_haut", "pas_plus_bas", "bascule", "maintien", "changement") if txt(neuve.get(k))},
-                               "moteurs": [{"nom": txt(m["nom"]), "preuve": txt(m["preuve"])} for m in neuve["moteurs"] if txt(m.get("nom"))],
-                               "pour": faits("pour"), "contre": faits("contre"), "poids": [p, c], "niveau": n, "maj": auj, "revu": MOMENT.isoformat(timespec="minutes"), "depuis": hist[-1]["date"],
-                               "historique": hist, "perime": False}
-            histo.append({"date": auj, "effet": eff, "changement": txt(neuve.get("changement")), "devise": dev, "horizon": hid, "niveau": n, "pour": p, "contre": c, "court": txt(neuve["court"])})
-            preuves += [{"date": auj, "effet": eff, "devise": dev, "horizon": hid, "sens": 1 if s == "pour" else -1, "poids": f["poids"], "canal": f["canal"], "fait": f["fait"],
-                         "date_fait": f["date"], "source": f["source"], "lien": f.get("lien"), "donnee": f.get("donnee")} for s in ("pour", "contre") for f in neuve[s]]
+            chg = txt(neuve.get("changement")) if neuve else ""
+            if v and int(v["niveau"]) != n and not chg:
+                chg = raison(v, x)
+            faits = lambda s: [{**{k: f[k] for k in ("fait", "mecanisme", "poids", "canal", "source", "lien", "date", "donnee") if txt(f.get(k))},  # noqa: E731
+                                **({"mesure": 1} if mesures.deja_compte(txt(f.get("donnee")), hid) else {})} for f in c.get(s) or []]             # noqa: B023
+            cases[dev][hid] = {**{k: txt(c.get(k)) for k in ("court", "resume", "pas_plus_haut", "pas_plus_bas", "bascule") if txt(c.get(k))},
+                               **({"changement": chg or txt(c.get("changement"))} if chg or txt(c.get("changement")) else {}),
+                               "moteurs": [{"nom": txt(m["nom"]), "preuve": txt(m["preuve"])} for m in c.get("moteurs") or [] if txt(m.get("nom"))],
+                               "pour": faits("pour"), "contre": faits("contre"), **x, "maj": auj if neuve else v["maj"],
+                               **({"revu": MOMENT.isoformat(timespec="minutes")} if neuve else {"revu": v["revu"]} if v.get("revu") else {}),
+                               "depuis": hist[-1]["date"], "historique": hist, "perime": not neuve and age(v.get("maj")) >= du}
+            if neuve or "score" not in v or int(v["niveau"]) != n:
+                histo.append({"date": auj, "effet": eff, "changement": chg, "devise": dev, "horizon": hid, "niveau": n, "score": x["score"], "mesures": x["mes"],
+                              "pour": x["poids"][0], "contre": x["poids"][1], "court": txt(c.get("court"))})
+            if neuve:
+                preuves += [{"date": auj, "effet": eff, "devise": dev, "horizon": hid, "sens": 1 if s == "pour" else -1, "poids": f["poids"], "canal": f["canal"], "fait": f["fait"],
+                             "date_fait": f["date"], "source": f["source"], "lien": f.get("lien"), "donnee": f.get("donnee")} for s in ("pour", "contre") for f in neuve[s]]
+    ecrire_scores(sc, eff)
     tx, refus = taux(pub, vieille.get("taux"))
     ecrire_json(GRILLE, {"maj": paris().isoformat(timespec="minutes"), "horizons": [{"id": h[0], "nom": h[1], "cadence": h[2]} for h in HORIZONS],
-                         "devises": [{"code": d, "nom": NOMS[d]} for d in DEVISES], "cases": cases, "taux": tx, "agenda": agenda(pub, vieille.get("agenda"))})
+                         "devises": [{"code": d, "nom": NOMS[d]} for d in DEVISES], "cases": cases, "seuils": list(mesures.SEUILS), "taux": tx, "agenda": agenda(pub, vieille.get("agenda"))})
     if histo:
         faites = {(l["devise"], l["horizon"]) for l in histo}
-        garde = lambda nom: [l for l in lire_csv(nom) if (l.get("effet") or l["date"]) != eff or (l["devise"], l["horizon"]) not in faites]  # noqa: E731
-        ecrire_csv("grille_historique.csv", ["date", "effet", "devise", "horizon", "niveau", "pour", "contre", "court", "changement"], garde("grille_historique.csv") + histo)
-        ecrire_csv("preuves.csv", ["date", "effet", "devise", "horizon", "sens", "poids", "canal", "fait", "date_fait", "source", "lien", "donnee"], garde("preuves.csv") + preuves)
+        garde = lambda nom, f: [l for l in lire_csv(nom) if (l.get("effet") or l["date"]) != eff or (l["devise"], l["horizon"]) not in f]  # noqa: E731
+        ecrire_csv("grille_historique.csv", ["date", "effet", "devise", "horizon", "niveau", "score", "mesures", "pour", "contre", "court", "changement"], garde("grille_historique.csv", faites) + histo)
+        ecrire_csv("preuves.csv", ["date", "effet", "devise", "horizon", "sens", "poids", "canal", "fait", "date_fait", "source", "lien", "donnee"], garde("preuves.csv", {(l["devise"], l["horizon"]) for l in preuves}) + preuves)
     try:
         ecrire_cours()
         cours = "à jour"
@@ -487,7 +538,7 @@ def cmd_publier():
         cours = f"ÉCHEC ({e}), anciens cours gardés"
     ecrire_journal()
     vides = [f"{d} {h[1]}" for d in DEVISES for h in HORIZONS if h[0] not in cases[d]]
-    print(f"{len(histo)} case(s) publiées, {len(vides)} vide(s){' : ' + ', '.join(vides) if vides else ''}. Cours : {cours}. Réunions : {', '.join(sorted(tx)) or 'aucune'}.")
+    print(f"{sum(len(x) for x in bonnes.values())} case(s) publiées, 56 scores recalculés, {len(vides)} vide(s){' : ' + ', '.join(vides) if vides else ''}. Cours : {cours}. Réunions : {', '.join(sorted(tx)) or 'aucune'}.")
     if err or refus:
         print(f"\nREFUSÉ : {len(err + refus)}\n" + "\n".join(f"- {x}" for x in err + refus))
     if avis:
@@ -530,14 +581,14 @@ def ecrire_guide():
                                  lire_json("sources_etat.json", {}) or {}, MOMENT)
     ecrire_csv("regles.csv", guide.COLS_REGLES, regles)
     with open(chemin("GUIDE.md"), "w", encoding="utf-8") as f:
-        f.write(guide.en_texte(g))
+        f.write(guide.en_texte(g, lire_json(os.path.join("site", "test.json"), {})))
     ecrire_json(os.path.join("site", "guide.json"), g)
     return g
 
 
 def cmd_guide():
     g = ecrire_guide()
-    print(guide.en_texte(g))
+    print(guide.en_texte(g, lire_json(os.path.join("site", "test.json"), {})))
     att = [m for m in g["motifs"] if m["attente"]]
     if att:
         print(f"{len(att)} erreur(s) répétée(s) sans règle : écris sortie/regles.json (FORMATS.md), puis « regles ».")
@@ -657,7 +708,7 @@ def cmd_etat():
         l = []
         for hid, *_ in HORIZONS:
             v = (vc.get(d) or {}).get(hid)
-            l.append("vide" if not v else f"{v['niveau']:+d} depuis {v['depuis'][8:10]}/{v['depuis'][5:7]}, revu il y a {age(v['maj'])} j")
+            l.append("vide" if not v else f"{v.get('score', v['niveau']):+d} depuis {v['depuis'][8:10]}/{v['depuis'][5:7]}, revu il y a {age(v['maj'])} j")
         print(f"| {d} | " + " | ".join(l) + " |")
     print("\nCases dues : " + (" · ".join(f"{h[1]} ({'les 8' if len(a_faire[h[0]]) == 8 else ', '.join(a_faire[h[0]])})" for h in HORIZONS if h[0] in a_faire) or "aucune"))
     bl = {h: journal.bilan(x) for h, x in notes().items()}
@@ -668,7 +719,7 @@ def cmd_etat():
 
 
 if __name__ == "__main__":
-    cmds = {"etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier, "bilan": cmd_bilan, "revue": cmd_revue, "noter": cmd_noter, "guide": cmd_guide, "regles": cmd_regles}
+    cmds = {"etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier, "recalculer": cmd_recalculer, "bilan": cmd_bilan, "revue": cmd_revue, "noter": cmd_noter, "guide": cmd_guide, "regles": cmd_regles}
     if len(sys.argv) != 2 or sys.argv[1] not in cmds:
-        sys.exit("usage : python scripts/page.py [etat|verifier|publier|bilan|revue|noter|guide|regles]")
+        sys.exit("usage : python scripts/page.py [etat|verifier|publier|recalculer|bilan|revue|noter|guide|regles]")
     cmds[sys.argv[1]]()

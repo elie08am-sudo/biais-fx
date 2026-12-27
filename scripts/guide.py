@@ -145,7 +145,7 @@ def construire(notes, preuves, revues, controles, regles, sources, moment):
             "pannes": [{"n": s["nom"], "k": s["echecs_de_suite"]} for s in sources.values() if s.get("echecs_de_suite", 0) >= 3]}, regles
 
 
-def en_texte(g):
+def en_texte(g, test=None):
     noms = {"1j": "1 jour", "1s": "1 semaine", "2s": "2 semaines", "1m": "1 mois", "3m": "3 mois", "6m": "6 mois", "1a": "1 an"}
     t = [f"# GUIDE · {g['maj'][8:10]}/{g['maj'][5:7]}/{g['maj'][:4]} {g['maj'][11:16]}", "",
          "Refait par `scripts/guide.py` à chaque passage. Ne pas modifier à la main : ce serait effacé au passage suivant.", "", "## Règles à appliquer", ""]
@@ -159,6 +159,10 @@ def en_texte(g):
     t += ["", "## Erreurs répétées sans règle", ""] + ([f"- `{m['id']}` · {m['t']} ({m['n']})" for m in att] or ["Aucune."])
     t += ["", "## Où en est le bot", "", "| échéance | dans le sens | périodes closes | référence naïve | état |", "|---|---|---|---|---|"]
     t += [f"| {noms[e['h']]} | {e['ok']}/{e['n']} | {e['p']} | {'' if e['naif'] is None else str(round(e['naif'])) + ' %'} | {e['etat']} |" for e in g["echeances"]]
+    if (test or {}).get("h"):
+        t += ["", "## Mesures seules, rejouées sur le passé", "", "| échéance | dans le bon sens | intervalle à 95 % | les 2 premières moins les 2 dernières |", "|---|---|---|---|"]
+        t += [f"| {noms[h]} | {x['pct']} % | {x['bas']} à {x['haut']} % | {x['ecart']:+.2f} % par période |".replace(".", ",") for h, x in test["h"].items() if x.get("bas") is not None]
+        t += ["", "Là où l'intervalle contient 50 %, les mesures ne battent pas le hasard : un petit score n'y dit presque rien, et seul un fait net justifie d'insister."]
     if g["canaux"]:
         t += ["", "Canaux : " + ", ".join(f"{c['c']} {c['ok']}/{c['n']} ({c['etat']})" for c in g["canaux"]) + ". Un canal trompeur ne porte pas de fait fort."]
     if g["controles"]:

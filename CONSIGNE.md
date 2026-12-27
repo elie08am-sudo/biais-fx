@@ -23,8 +23,8 @@ Exécute `TZ=Europe/Paris date`, puis `python -m pip install --quiet openpyxl xl
 | Premier passage (grille vide) | les 56 cases |
 | Lundi à vendredi, matin et soir | `1j`, `1s`, `2s` pour les 8 devises, même si le passage précédent les a déjà faites |
 | Jour d'une décision de banque centrale | en plus : `1m` et `3m` de la devise concernée |
-| Samedi | aucune case. Étape 9 (bilan et leçons) seulement |
-| Dimanche matin | rien de plus que la collecte (étape 2), sauf nouvelle majeure du week-end |
+| Samedi | aucune case : `recalculer`, puis étape 9 (bilan et leçons) |
+| Dimanche matin | la collecte (étape 2) et `recalculer`, sauf nouvelle majeure du week-end |
 | Dimanche soir | `1j`, `1s`, `2s`, `1m`, `3m` pour les 8 devises |
 | Premier dimanche du mois, soir | les 56 cases |
 
@@ -38,7 +38,7 @@ Dans cet ordre, avec **10 minutes de délai** pour les deux premières commandes
 2. `python scripts/valeur.py` : le cours est-il là où ses moteurs disent qu'il devrait être ?
 3. `python scripts/donnees.py calendrier` : rendez-vous de la semaine et de la suivante, consensus et précédent.
 4. `python scripts/donnees.py bce` : mouvements de la veille face au panier.
-5. `python scripts/donnees.py moteurs` : quel moteur de marché chaque devise suit en ce moment.
+5. `python scripts/donnees.py moteurs` : quel moteur de marché chaque devise suit en ce moment. Puis `python scripts/mesures.py` : le classement que donnent les séries seules.
 6. `python scripts/sources.py fil 14` (36 le lundi matin et le dimanche soir) : une vingtaine de fils, dont FinancialJuice, investingLive et les banques centrales.
 
 Une source en panne n'arrête rien : sa dernière valeur reste affichée avec sa vraie date.
@@ -89,25 +89,27 @@ Un analyste n'est pas une source de fait. S'il avance un chiffre, va le vérifie
 5. **L'avocat du diable.** Écris le meilleur argument contraire. Si la réponse est faible, c'est qu'un poids est trop fort : corrige-le.
 6. **Ce qui ferait basculer.** Un fait daté ou un chiffre précis, vérifiable plus tard (`bascule`).
 
-**Peser, dans cet ordre.** 1. Donne son poids à chaque fait **isolément**, sans regarder les autres ni le total : peut-il à lui seul déplacer ce que le marché attend pendant la durée de la case ? 2. Seulement ensuite, additionne. 3. Lis le niveau. Ne choisis jamais le niveau d'abord, et n'ajoute pas un petit fait en face pour équilibrer. Quand le camp opposé n'a rien de sérieux, son meilleur argument reçoit le poids **nul** : il est affiché, il ne compte pas. Un neutre est une bonne réponse quand rien ne domine ; ce n'est pas une position de repli. À l'inverse, ne force pas un poids pour éviter un neutre.
+**Les mesures sont déjà faites.** `python scripts/mesures.py` affiche, par échéance, ce que disent les séries : taux, pricing, portage, risque, pétrole, positions, inflation, croissance, valorisation (METHODE, section 4 ter). Le script les compte lui-même. Ton travail commence là où elles s'arrêtent : **une décision, un vote, un discours, une surprise face au consensus, une loi, un choc, un rendez-vous à venir**. Un fait qui répète une mesure (clé `donnee` d'une série déjà mesurée) est affiché sans compter ; mets-en un ou deux si le lecteur en a besoin, pas plus. Quand les faits contredisent les mesures, c'est l'information la plus utile de la case : dis-le dans `resume`.
 
-**Le barème** est dans `METHODE.md`, section 4 bis : poids fort, moyen, faible ou nul, plafond de 3 par canal, et le solde donne le niveau. Le calcul décide. S'il paraît faux, c'est un poids qui l'est.
+**Peser, dans cet ordre.** 1. Donne son poids à chaque fait **isolément**, sans regarder les autres ni le total : peut-il à lui seul déplacer ce que le marché attend pendant la durée de la case ? 2. Seulement ensuite, additionne. 3. Lis le score que donne `verifier`. Ne vise jamais un score, et n'ajoute pas un petit fait en face pour équilibrer. Quand le camp opposé n'a rien de sérieux, son meilleur argument reçoit le poids **nul** : il est affiché, il ne compte pas. Ne force pas un poids pour grossir un petit score : un petit score est une bonne réponse quand rien ne domine.
 
-**Stabilité.** À partir de 1 semaine, un biais ne change que sur un fait nouveau ou un changement net du pricing, nommé dans `changement`. Pas de changement pour un mouvement de prix seul, ni parce que le texte se lit mieux autrement.
+**Le barème** est dans `METHODE.md`, sections 4 bis et 4 ter : poids fort, moyen, faible ou nul, plafond de 3 par canal, 8 points de score par unité de solde. Le script calcule les 56 scores à chaque passage, même pour les cases que tu n'as pas refaites. Tu n'écris jamais de niveau.
+
+**Stabilité.** À partir de 1 semaine, le solde de tes faits ne bouge de 3 points ou plus, ou ne change de signe, que sur un fait nouveau nommé dans `changement`. Pas de changement pour un mouvement de prix seul, ni parce que le texte se lit mieux autrement.
 
 **Lis `GUIDE.md` avant de fixer les niveaux**, et applique ses règles vivantes. Il est refait à chaque passage à partir des résultats : règles, erreurs qui se répètent, canaux fiables ou trompeurs, erreurs relevées au contrôle. Une règle dit comment peser ; elle ne fixe jamais un niveau d'avance.
 
-**Le panier.** Sur chaque échéance, la somme des 8 biais reste entre −3 et +3. Si cinq devises montent, une autre en est la contrepartie : trouve-la.
+**Le panier.** Le score est centré sur les 8 devises : si tes faits poussent tout le monde du même côté, ils s'annulent. Ce qui compte est ce qui distingue une devise des autres.
 
 ## 6. Écrire et vérifier
 
 1. Écris `sortie/publication.json` (schéma dans `FORMATS.md`), avec les cases traitées seulement. Beaucoup de cases : écris le fichier devise par devise avec un court script Python plutôt que d'un seul bloc.
-2. `python scripts/page.py verifier`. Tout ce qui est « à corriger » bloque la case ; tout ce qui est « à revoir » demande une correction ou une raison. Corrige et relance jusqu'à zéro blocage.
+2. `python scripts/page.py verifier`. Il affiche le classement obtenu par échéance, avec la part des mesures et celle des faits. **Relis `court` et `resume` à la lumière du score** : un texte qui dit « les deux côtés s'équilibrent » sous un score de −37 est à réécrire. Tout ce qui est « à corriger » bloque la case ; tout ce qui est « à revoir » demande une correction ou une raison. Corrige et relance jusqu'à zéro blocage.
 3. Relis trois cases au hasard comme un lecteur hostile : chaque phrase de `resume` est-elle portée par un fait listé ? Le chiffre est-il celui de la source ? La date est-elle celle de la publication ?
 
 ## 7. Publier
 
-`python scripts/page.py publier`. Les cases valides sont écrites, les cases refusées gardent leur version précédente. Il met aussi à jour les cours et l'agenda.
+`python scripts/page.py publier`. Les cases valides sont écrites, les cases refusées gardent leurs faits précédents, les 56 scores sont recalculés. Un passage sans case à écrire (samedi, dimanche matin) fait `python scripts/page.py recalculer` : les scores suivent les données du jour. Il met aussi à jour les cours et l'agenda.
 
 ## 7 bis. Expliquer les erreurs
 
@@ -126,7 +128,7 @@ Tu ne modifies jamais `GUIDE.md`, `regles.csv`, `METHODE.md`, `CONSIGNE.md` ni l
 ## 8. Sauvegarder
 
 1. Ajoute à `journal.md` : date, type de passage, les trois raisonnements les plus discutables et pourquoi tu as tranché ainsi, sources en échec. Garde 60 jours, déplace le reste dans `archives/journal-<année>-<mois>.md`.
-2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/`, `grille_historique.csv`, `preuves.csv`, `revues.csv`, `GUIDE.md`, `regles.csv`, `controles.csv`, `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
+2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/` (dont `scores.json` et, une fois par semaine, `test.json`), `grille_historique.csv`, `preuves.csv`, `revues.csv`, `GUIDE.md`, `regles.csv`, `controles.csv`, `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
 3. Si le push échoue, réessaie une fois, puis dis-le en tête du compte rendu.
 
 ## 9. Le samedi : prendre du recul
@@ -138,4 +140,4 @@ Tu ne modifies jamais `GUIDE.md`, `regles.csv`, `METHODE.md`, `CONSIGNE.md` ni l
 
 ## 10. Compte rendu
 
-Dans cet ordre : les problèmes (scripts, sources, push) ; les biais changés et le fait qui les a changés ; les règles du guide ajoutées, gardées ou retirées ; les cases refusées ou laissées en l'état ; le nombre de sources qui répondent. Dix lignes au plus.
+Dans cet ordre : les problèmes (scripts, sources, push) ; la devise la plus forte et la plus faible à 1 jour, 1 semaine et 1 mois, et ce qui les porte ; les biais changés et le fait qui les a changés ; le résultat du test des mesures quand il vient d'être refait ; les règles du guide ajoutées, gardées ou retirées ; les cases refusées ou laissées en l'état ; le nombre de sources qui répondent. Dix lignes au plus.

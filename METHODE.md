@@ -5,8 +5,9 @@ Chaque règle indique sa source, ou porte la mention **convention personnelle** 
 ## 1. Ce qu'est un biais
 
 - **Définition** : la force attendue d'une devise face aux 7 autres, sur une échéance donnée (de 1 jour à 1 an). *Convention personnelle.*
-- **Conséquence arithmétique** : chaque paire compte deux fois, une fois dans chaque sens. Sur les 8 devises, les biais se compensent donc à peu près : si cinq devises sont baissières, au moins une autre doit être nettement haussière. Une somme des 8 biais au-delà de ±4 signale une devise mal notée.
-- **Échelle** : Fortement haussier (+3) · Haussier (+2) · Faiblement haussier (+1) · Neutre (0) · Faiblement baissier (−1) · Baissier (−2) · Fortement baissier (−3).
+- **Conséquence arithmétique** : chaque paire compte deux fois, une fois dans chaque sens. Sur les 8 devises, les biais se compensent donc. Le calcul du score le garantit : il est centré sur les 8.
+- **Score** : de −100 à +100, calculé par le script (section 4 ter). La somme des 8 scores d'une échéance vaut zéro : il y a toujours une devise la plus forte et une plus faible. La taille des scores dit si l'écart entre elles veut dire quelque chose.
+- **Échelle** : le score donne un des sept degrés, neutre sous 8, faiblement de 8 à 27, haussier ou baissier de 28 à 55, fortement à partir de 56. Fortement haussier (+3) · Haussier (+2) · Faiblement haussier (+1) · Neutre (0) · Faiblement baissier (−1) · Baissier (−2) · Fortement baissier (−3).
 - **Camp** : haussier (+1 à +3), neutre (0), baissier (-1 à -3).
 - **Degrés**, *convention personnelle* destinée à rester cohérente d'un passage à l'autre :
   - **Faiblement** : léger avantage, ou moteurs partagés dont un seul penche nettement ;
@@ -106,7 +107,7 @@ Pour chaque devise, avant de décider, pose le meilleur argument haussier et le 
 |---|---|---|---|---|
 | Niveau | Neutre | Faiblement | Haussier ou baissier | Fortement |
 
-Un écart d'un cran avec ce calcul s'explique dans `maintien` ; un écart de deux crans est refusé. Les totaux sont affichés dans le dossier.
+Depuis le 27/12/2026, ce solde ne donne plus le niveau à lui seul : il vaut 8 points par unité dans le score (section 4 ter). Le tableau reste vrai quand les mesures sont à zéro.
 
 Ce que « fort » veut dire dépend de l'échéance : le fait doit pouvoir déplacer à lui seul ce que le marché attend **pendant la durée de la case**. Une surprise d'inflation est forte à 1 semaine et faible à 1 an ; un changement de cycle d'une banque centrale est l'inverse.
 
@@ -133,10 +134,43 @@ Un point fort ou moyen a toujours un moment où il agit pendant la durée de la 
 6. **écrasé par plus fort** : un autre point, plus fort, va en sens inverse ;
 7. **opinion seule** : un avis sans chiffre ni fait nouveau, ou une seule source.
 
+## 4 ter. Le score : mesures et faits
+
+**Pourquoi.** Jusqu'au 27/12/2026, un biais était un solde de faits arrondi à un degré. Un solde de 0 ou 1 donnait « neutre » : 33 cases sur 56 au premier passage, dont presque toutes celles de 1 jour à 2 semaines. Le neutre cachait qui était un peu plus fort que qui. Une fiche de score par facteurs ne s'arrondit pas et se classe.
+
+**Pratique suivie.** ING note chaque facteur en écarts types puis les additionne pour classer les devises ([ING, fiche de score FX](https://think.ing.com/articles/road-to-recovery-which-currencies-to-back-on-the-path-out-of-lockdown/)). State Street classe chaque devise du G10 selon des modèles tactiques et de fond ([State Street, commentaire mensuel](https://www.ssga.com/il/en_gb/institutional/insights/currency-commentary-february-2026)). MUFG tient un score par durée de détention ([MUFG, 22/10/2026](https://www.mufgresearch.com/fx/fx-quant-what-fx-signals-are-winning-22-october-2026/)).
+
+**Score = mesures (±50 au plus) + faits (±50 au plus), le tout centré sur les 8 devises.**
+
+- **Mesures** (`scripts/mesures.py`, aucun jugement du bot). Chaque mesure compare les 8 devises en écarts types bornés à ±2, avec un plancher qui évite de grossir des écarts minuscules.
+- **Faits** (jugés par le bot) : 8 points par unité de solde (section 4 bis). Ils disent ce qu'une série ne voit pas : une décision, un discours, une surprise, un rendez-vous, un choc. Un fait tiré d'une donnée déjà mesurée à la même échéance est affiché, mais ne compte pas une seconde fois.
+
+| Mesure | Échéances | Sens | Appui |
+|---|---|---|---|
+| Taux à 2 ans, variation (1 semaine, 1 mois, 3 mois) | 1 jour à 3 mois | hausse relative = plus forte | [Ang et Chen, 2010](https://drupalgsb-test.paas.cc.columbia.edu/sites/default/files-efs/pubfiles/3957/Yield%20Cuve%20Predictors%20of%20Foreign%20Exchange%20Returns.pdf) |
+| Pricing de la banque centrale, variation sur une semaine | 1 jour à 2 semaines | hausse = plus forte | section 2 |
+| Mouvements de taux attendus | 1 à 6 mois | plus de hausses = plus forte | section 2 bis |
+| Taux directeur (portage) | 1 semaine à 1 an | plus haut = plus forte | Barroso et Santa-Clara, 2015 |
+| Pente de la courbe | 1 à 6 mois | plus pentue = plus faible | [Chen et Tsang, 2013](https://faculty.washington.edu/yuchin/Papers/CT1v3.pdf) |
+| Climat de risque (VIX) | 1 jour à 1 mois | VIX en baisse : AUD, NZD, CAD, GBP ; en hausse : JPY, CHF, USD | fiches des devises ; Ranaldo et Söderlind, 2010 * |
+| Pétrole ; fer et cuivre | 1 jour à 3 mois ; 1 et 3 mois | pour le CAD, contre JPY et EUR ; pour l'AUD | Chen et Rogoff, 2003 * ; Ferraro, Rogoff et Rossi, 2015 * |
+| Écart à la juste valeur | 1 semaine à 1 mois | retour vers le modèle | section 3 ter |
+| Position extrême des fonds | 2 semaines, 1 mois | contre la foule, seulement au-dessus du centile 90 ou sous 10 | section 3 |
+| Inflation sous-jacente | 3 et 6 mois | plus haute = plus forte | Molodtsova et Papell, 2009 * |
+| Chômage, confiance, indicateur avancé : tendance sur 3 mois | 1 mois à 1 an | amélioration relative = plus forte | Dahlquist et Hasseltoft, 2020 * |
+| Croissance prévue | 6 mois, 1 an | plus haute = plus forte | section 6 bis |
+| Change réel ; parité de pouvoir d'achat | 6 mois et 1 an ; 1 an | devise bon marché = plus forte | Menkhoff et al., 2017 * ; Rogoff, 1996 |
+
+\* Référence connue, non rouverte lors de l'écriture de ce tableau.
+
+*Conventions personnelles* : les poids (1 ou ½), les planchers, les sensibilités au risque et au pétrole, l'échelle (22 points pour un écart type de la somme), les plafonds, les seuils des degrés. Ils sont fixés d'avance et **jamais ajustés sur le résultat du test** (section 7), sinon le test ne prouverait plus rien. La tendance du cours, que les banques comptent souvent, est exclue : ce système est fondamental.
+
+**Trois précautions.** Une mesure absente pour une devise compte zéro. S'il manque trop de mesures, le score est réduit, pas gonflé. Un degré ne change que si le score passe le seuil de 3 points.
+
 ## 5. Stabilité (anti-bruit)
 
 *Convention personnelle*, pour éviter qu'un passage contredise le précédent sans raison :
-- Hors revue complète, garde le biais précédent, sauf :
+- Le score bouge seul avec les mesures. Ce qui suit vaut pour **les faits** : hors revue complète, garde leurs poids, sauf :
   1. un fait nouveau, daté et important (décision ou changement de ton d'une banque centrale, surprise nette sur une donnée majeure, choc géopolitique, intervention) ;
   2. un changement net de ce que le marché price (par exemple une probabilité de prochaine réunion qui bouge de plus de 20 points, ou un chemin à 6 mois qui bouge de plus de 15 pb) ;
   3. une bascule de la majorité des avis, sur au moins 5 organisations.
@@ -145,7 +179,7 @@ Un point fort ou moyen a toujours un moment où il agit pendant la durée de la 
 - Un week-end sans fait nouveau ne change rien.
 - Pas de deuxième changement de camp pour une même devise le même jour, sauf décision de banque centrale ou fait officiel nouveau.
 - Au moindre doute, ne change rien. **Mais** après une vraie surprise contraire au biais, ne reste pas figé : réévalue.
-- Pendant les fêtes de fin d'année, la liquidité est faible : n'y change de camp que sur un fait officiel majeur. Cela veut dire **garder le biais en place**, pas passer à neutre : une faible liquidité n'est pas un argument.
+- Pendant les fêtes de fin d'année, la liquidité est faible : n'y change de camp que sur un fait officiel majeur. Cela veut dire **garder les faits en place** : une faible liquidité n'est pas un argument.
 
 ## 6. Les avis d'analystes
 
@@ -165,7 +199,7 @@ Chaque échéance reprend un type de publication que les desks produisent réell
 | 6 mois et 1 an | Prévisions trimestrielles et perspectives annuelles des banques | La divergence des cycles de taux sur 12 mois ; l'écart de croissance ; la valorisation (point moyen au plus : un écart de parité de pouvoir d'achat ne se résorbe qu'à moitié en 3 à 5 ans d'après Rogoff, 1996) | le premier dimanche du mois, ou après un changement de régime |
 
 Règles :
-- **À 1 jour**, sans rendez-vous ni nouvelle de la nuit, le biais est Neutre. Le mouvement de la veille seul n'est jamais une raison (section 5).
+- **À 1 jour**, sans rendez-vous ni nouvelle de la nuit, les faits valent zéro et les mesures décident seules : le classement existe, avec de petits scores. Le mouvement de la veille n'est jamais une raison (section 5).
 - **Au-delà de 3 mois**, aucun fait de la semaine n'est un point fort, sauf s'il change le cycle d'une banque centrale (premier geste d'un nouveau cycle, changement de mandat, intervention).
 - **Écart entre échéances** : un biais à 1 jour opposé de 3 crans ou plus au biais à 1 mois doit nommer, dans `resume`, l'événement du jour qui le justifie.
 - **Plus loin n'est pas plus sûr.** Les prévisions de change à 6 mois et 1 an battent rarement une marche aléatoire (Meese et Rogoff, 1983). Ces cases servent à situer le fond, pas à promettre une direction. Chaque case est enregistrée dans `grille_historique.csv` pour mesurer plus tard la réussite par échéance.
@@ -200,6 +234,8 @@ Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il éc
 - **Intervalle à 95 %**, à partir de 5 périodes closes. Une période compte comme une seule observation groupée : les 8 devises d'une même semaine bougent ensemble, ce ne sont pas 8 paris indépendants. S'il contient 50 %, le résultat ne se distingue pas du hasard.
 - **Neutre** : jugé à part. Il est pris en défaut quand la devise bouge plus que son mouvement normal sur cette durée (écart type des 120 derniers fixings). *Convention personnelle.*
 - **Cumul** : le mouvement quotidien dans le sens du biais, moyenne des devises non neutres. Ni frais, ni swap, ni taille de position : ce n'est pas un résultat de trading.
+
+**Les mesures, rejouées sur dix ans** (`site/test.json`, une fois par semaine). Le script recalcule les mesures dont l'historique existe à chaque date passée, avec les seules données déjà publiées ce jour-là, et compare au mouvement qui a suivi. Il manque le pricing, la juste valeur et les prévisions, et certaines séries ont été révisées depuis : le résultat est un ordre de grandeur. Un classement existe toujours ; ce test dit s'il vaut mieux que le hasard, échéance par échéance. À 1 jour, s'attendre à très peu.
 
 **Combien de temps avant de savoir ?** À 1 semaine, il faut plusieurs mois. À 3 mois, plus d'un an. À 1 an, des années.
 

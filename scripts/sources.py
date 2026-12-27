@@ -467,7 +467,7 @@ def l_bis(url, p):
     res = {}
     for l in lect:
         dev = zones.get(l[i_z].split(":")[0].strip()) if len(l) > max(i_z, i_d, i_v) else None
-        if dev and len(l[i_d]) == 10 and l[i_d] >= "2019":
+        if dev and len(l[i_d]) == 10 and l[i_d] >= str(AUJ.year - 10):
             d, v = date_de(l[i_d]), nombre(l[i_v])
             if d and v is not None:
                 res.setdefault(f"{p['fam']}_{dev}", {})[d] = v
@@ -632,7 +632,7 @@ fred("IRLTLT01NZM156N", "taux10_NZD", "NZD", "Rendement souverain à 10 ans (moy
 for d in TOUS:
     ind(f"directeur_{d}", d, "Taux directeur", "%", "directeur", M + L)
 src("bis_directeurs", "BRI, taux directeurs", "https://data.bis.org/topics/CBPOL",
-    "https://stats.bis.org/api/v1/data/WS_CBPOL/D.US+XM+GB+JP+CH+CA+AU+NZ/all?startPeriod=2020-01-01&format=csv",
+    f"https://stats.bis.org/api/v1/data/WS_CBPOL/D.US+XM+GB+JP+CH+CA+AU+NZ/all?startPeriod={AUJ.year - 10}-01-01&format=csv",
     l_bis, {"fam": "directeur", "secours": ["https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip"]}, "J")
 
 # Séries comparables : la source nationale passe en premier, l'OCDE complète les pays manquants.
@@ -1100,9 +1100,29 @@ def cmd_collecter():
                                                              "probabilites": PROBAS, "kalshi": KALSHI, "pricing": pr})
     ecrire_site(ind_, origine, etat, pr)
     ecrire_fiches(ind_, origine, pr)
+    mesurer(brut)
     ok = sum(1 for _, _, e in res if e["ok"])
     print(json.dumps({"sources_ok": ok, "sources": len(res), "indicateurs": len(ind_), "banques_pricees": sorted(PROBAS),
                       "en_echec": {s["id"]: e["err"] for s, _, e in res if not e["ok"]}}, ensure_ascii=False))
+
+
+def mesurer(brut):
+    """Séries utiles au score (donnees/series.json) et, une fois par semaine, les mesures rejouées sur dix ans (site/test.json).
+    Rien ici ne doit pouvoir arrêter la collecte."""
+    import mesures
+    s = {c: {d: v * INDIC[c]["f"] for d, v in transformer(x, INDIC[c]["tr"]).items() if v is not None} for c, x in brut.items()
+         if c in INDIC and INDIC[c]["freq"] != "A"}
+    mesures.garder(s)
+    ancien = lire_json(os.path.join("site", "test.json"), {}) or {}
+    if ancien.get("le") and (AUJ - dt.date.fromisoformat(ancien["le"])).days < 7:
+        return
+    try:
+        import valeur
+        t = mesures.tester(s, valeur.bce_historique(DEBUT + dt.timedelta(days=200)))
+        if t and t["h"]:
+            ecrire_json(os.path.join("site", "test.json"), t)
+    except Exception as e:  # noqa: BLE001 : le test est un plus, l'ancien reste affiché
+        print(f"  (test des mesures : {type(e).__name__} {e})", file=sys.stderr)
 
 
 def ecrire_site(ind_, origine, etat, pr):

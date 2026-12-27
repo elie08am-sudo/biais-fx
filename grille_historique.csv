@@ -1,57 +1,57 @@
-date,devise,horizon,niveau,pour,contre,court
-2026-12-27,USD,1j,0,1,1,"Lundi sans donnée américaine : la hausse de janvier (90 %) est connue, rien ne la teste avant le compte rendu du 30/12."
-2026-12-27,USD,1s,1,4,2,"Semaine du compte rendu du FOMC (30/12) : taux à 2 ans 4,85 %, +0,18 sur la semaine, Fed seule à monter."
-2026-12-27,USD,2s,0,4,3,"Taux à 2 ans en hausse et chômage bas, contre des données d'activité très sous les attentes : solde d'un point."
-2026-12-27,USD,1m,1,5,3,"La Fed seule à monter : +38 pb attendus à 3 mois et taux à 2 ans 4,85 %, contre une activité qui ralentit."
-2026-12-27,USD,3m,1,5,3,"+38 pb de hausses attendues à 3 mois, le plus fort des 8, contre un emploi qui cale (-6 milliers en novembre)."
-2026-12-27,USD,6m,0,4,5,"Fed ferme (+47 pb à 6 mois) et croissance supérieure, contre un déficit de 7,8 % du PIB et un dollar déjà cher."
-2026-12-27,USD,1a,-1,3,6,"Dollar 24 % au-dessus de sa parité de pouvoir d'achat et déficit de 7,8 % du PIB : le fond penche contre lui à un an."
-2026-12-27,EUR,1j,0,1,1,"Lundi sans donnée européenne majeure : taux à 2 ans en hausse contre pétrole plus cher, rien ne tranche."
-2026-12-27,EUR,1s,0,2,2,"Semaine de fêtes sans donnée européenne : la pause de février (88 %) est déjà dans les prix, les fonds sont vendeurs extrêmes."
-2026-12-27,EUR,2s,0,2,3,"Pause de la BCE pricée et euro peu rémunérateur (2 ans à 3,03 %), contre fonds vendeurs extrêmes : solde d'un point."
-2026-12-27,EUR,1m,-1,3,5,"BCE en pause en février pendant que la Fed monte ; inflation sous-jacente 2,4 %, la plus basse des 5 zones suivies."
-2026-12-27,EUR,3m,-1,3,5,"Hausse suivante de la BCE à pile ou face d'ici avril, contre +38 pb attendus pour la Fed à 3 mois ; gaz +35,9 % sur trois mois."
-2026-12-27,EUR,6m,0,3,4,"Inflation prévue 2,8 % qui finira par faire monter la BCE, contre une croissance de 1,2 % et une prime budgétaire française au plus haut."
-2026-12-27,EUR,1a,1,5,3,"Euro 20 % sous sa parité de pouvoir d'achat et excédent courant, contre une croissance de 1,2 % : léger avantage à un an."
-2026-12-27,GBP,1j,0,1,1,Lundi sans donnée britannique : rien ne teste le pari de février.
-2026-12-27,GBP,1s,0,2,2,Semaine de fêtes sans donnée britannique : le pari de février (73 %) reste exposé mais rien ne le teste.
-2026-12-27,GBP,2s,0,2,3,Pause surprise de la BoE (17/12) digérée ; pari de février à 73 % et fonds déjà vendeurs : solde d'un point.
-2026-12-27,GBP,1m,-1,3,5,"BoE en pause (5-4) mais hausse de février cotée 73 % : le pari est exposé, et les salaires ralentissent (3,4 %)."
-2026-12-27,GBP,3m,-1,3,5,+23 pb de hausses de la BoE pricées à 3 mois après une pause : un risque de retrait plus qu'un potentiel.
-2026-12-27,GBP,6m,-1,3,5,"Livre la plus chère du panier en change réel (+8,5 %), déficit courant et ménages qui se replient."
-2026-12-27,GBP,1a,-1,3,5,"Change réel 8,5 % au-dessus de sa moyenne, déficit courant de 3,2 % et croissance de 1,2 % : le fond penche contre la livre."
-2026-12-27,JPY,1j,0,1,1,"Lundi avec le résumé des opinions de la BoJ : la hausse de mars (67 %) peut avancer ou reculer, aucun sens ne domine."
-2026-12-27,JPY,1s,0,2,2,"Semaine de fêtes : hausse de mars cotée 67 %, inflation de Tokyo un dixième sous l'attente, pétrole +11,7 % sur la semaine."
-2026-12-27,JPY,2s,0,3,4,"Rapatriements japonais (-1567 Md¥ d'obligations étrangères vendues en 4 semaines) contre un écart de taux de -2,01 et aucun calendrier BoJ."
-2026-12-27,JPY,1m,1,6,4,"BoJ en cycle de hausses (+18 pb attendus à 3 mois) et rapatriements japonais, contre un écart de taux de -2,01."
-2026-12-27,JPY,3m,1,5,3,"+18 pb de hausses BoJ attendues d'ici mars et taux directeur +0,50 sur trois mois, contre un écart de taux de -2,01."
-2026-12-27,JPY,6m,1,6,3,"Yen 21,1 % sous sa moyenne de dix ans en change réel et BoJ en cycle de hausses : le fond penche pour lui à six mois."
-2026-12-27,JPY,1a,1,5,3,"Yen 33 % sous sa parité de pouvoir d'achat, excédent courant de 4,3 % et BoJ qui monte : avantage modeste à un an."
-2026-12-27,CHF,1j,0,1,1,"Incident maritime au large de Jubail le 27/12 contre un VIX à 14,8 : la demande de refuge reste faible."
-2026-12-27,CHF,1s,0,2,2,"Risque géopolitique en hausse (158) contre un VIX à 14,8 et un taux américain à 2 ans qui monte : rien ne tranche."
-2026-12-27,CHF,2s,0,2,3,"Taux américain à 2 ans en hausse et BNS sans hâte (statu quo de mars 58 %), contre un risque géopolitique élevé : solde d'un point."
-2026-12-27,CHF,1m,-1,3,6,"BNS à 0 % et pas pressée d'en sortir, contre +38 pb attendus pour la Fed : le franc finance les positions de portage."
-2026-12-27,CHF,3m,-1,3,5,"BNS à 0 % : +10 pb seulement attendus d'ici mars, contre +38 pb pour la Fed ; le refuge comme seul soutien."
-2026-12-27,CHF,6m,0,3,4,"Sortie du taux zéro pricée (+21 pb à 6 mois) et excédent courant de 6,5 %, contre un écart de taux de -3,25."
-2026-12-27,CHF,1a,0,3,4,Comptes les plus solides du panier contre un franc 34 % au-dessus de sa parité de pouvoir d'achat : équilibre à un an.
-2026-12-27,CAD,1j,0,1,1,Incident maritime au large de Jubail le 27/12 contre une BoC à l'arrêt (statu quo de janvier 88 %) : rien ne tranche lundi.
-2026-12-27,CAD,1s,0,3,3,"Pétrole +11,5 % sur la semaine, moteur du CAD, contre une BoC qui confirme l'attente (délibérations du 23/12)."
-2026-12-27,CAD,2s,0,3,3,"Pétrole en hausse contre inflation canadienne sous les attentes (tronquée 1,7 %) et BoC à l'arrêt : équilibre."
-2026-12-27,CAD,1m,-1,3,6,"BoC à l'arrêt après sa hausse du 09/12, inflation tronquée 1,7 % et chômage 6,4 %, contre un pétrole qui soutient."
-2026-12-27,CAD,3m,-1,3,5,"+7 pb attendus pour la BoC à 3 mois contre +38 pb pour la Fed ; matières premières -13,0 % sur trois mois."
-2026-12-27,CAD,6m,0,3,4,"CAD 6,4 % sous sa moyenne de dix ans en change réel contre une BoC à l'arrêt et un chômage de 6,4 % : équilibre."
-2026-12-27,CAD,1a,0,4,3,"CAD sous sa moyenne de dix ans (-6,4 %) et croissance de 1,7 %, contre une inflation prévue de 2,4 % qui garde la BoC prudente."
-2026-12-27,AUD,1j,0,1,1,"Bourse américaine +5,8 % sur la semaine contre une RBA immobile (statu quo de février 91 %) : rien ne tranche lundi."
-2026-12-27,AUD,1s,0,3,3,"Bourse en hausse et yuan au plus fort depuis 2022, contre la loi américaine sur les puces : équilibre avant les PMI chinois du 31/12."
-2026-12-27,AUD,2s,0,3,4,"Bourse et yuan pour l'AUD, contre une RBA qui ne s'engage pas (minutes du 22/12) et des tensions sur les puces : solde d'un point."
-2026-12-27,AUD,1m,-1,3,5,"Seule banque centrale avec une baisse pricée (-2 pb à 3 mois) et Chine qui ralentit, contre une Bourse qui porte l'AUD."
-2026-12-27,AUD,3m,-1,3,5,"Chine (indicateur avancé au centile 2), fer au plus bas de cinq ans et chômage en hausse (4,8 %), contre le portage le plus élevé."
-2026-12-27,AUD,6m,0,4,4,"Meilleur portage du panier et inflation prévue de 3,1 %, contre une Chine qui ralentit : équilibre à six mois."
-2026-12-27,AUD,1a,0,4,4,Portage le plus élevé contre un AUD 14 % au-dessus de sa parité de pouvoir d'achat et un déficit courant : équilibre à un an.
-2026-12-27,NZD,1j,0,1,1,"Bourse américaine +5,8 % sur la semaine contre un statu quo de la RBNZ en février (72 %) : rien ne tranche lundi."
-2026-12-27,NZD,1s,0,2,2,"Fonds vendeurs (-15,5 %) et Bourse en hausse, contre les tensions sur les puces avec la Chine : équilibre."
-2026-12-27,NZD,2s,0,3,2,"Bourse, yuan ferme et fonds vendeurs, contre les tensions sur les puces : solde d'un point."
-2026-12-27,NZD,1m,0,4,3,"RBNZ en cycle (+21 pb attendus à 3 mois) et fonds vendeurs, contre une Chine qui ralentit : solde d'un point."
-2026-12-27,NZD,3m,1,5,2,"+21 pb de hausses de la RBNZ attendues d'ici mars et entreprises au plus haut de confiance, contre une Chine qui ralentit."
-2026-12-27,NZD,6m,1,5,2,"Croissance prévue de 2,6 %, la plus forte des 8, et NZD 6,5 % sous sa moyenne de dix ans en change réel."
-2026-12-27,NZD,1a,0,4,3,"Croissance la plus forte des 8 contre des déficits courant (-3,4 %) et budgétaire (-3,3 %) : équilibre à un an."
+date,effet,devise,horizon,niveau,score,mesures,pour,contre,court,changement
+2026-12-27,2026-12-28,USD,1j,1,16,16,0,0,"Lundi sans donnée américaine : la hausse de janvier (90 %) est connue, rien ne la teste avant le compte rendu du 30/12.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,USD,1s,1,20,14,2,1,"Semaine du compte rendu du FOMC (30/12) : taux à 2 ans 4,85 %, +0,18 sur la semaine, Fed seule à monter.",
+2026-12-27,2026-12-28,USD,2s,1,16,11,2,2,"Taux à 2 ans en hausse et chômage bas, contre des données d'activité très sous les attentes : solde d'un point.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,USD,1m,1,26,24,0,2,"La Fed seule à monter : +38 pb attendus à 3 mois et taux à 2 ans 4,85 %, contre une activité qui ralentit.",
+2026-12-27,2026-12-28,USD,3m,1,13,29,0,3,"+38 pb de hausses attendues à 3 mois, le plus fort des 8, contre un emploi qui cale (-6 milliers en novembre).",
+2026-12-27,2026-12-28,USD,6m,1,13,38,0,4,"Fed ferme (+47 pb à 6 mois) et croissance supérieure, contre un déficit de 7,8 % du PIB et un dollar déjà cher.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,USD,1a,-1,-19,0,0,3,"Dollar 24 % au-dessus de sa parité de pouvoir d'achat et déficit de 7,8 % du PIB : le fond penche contre lui à un an.",
+2026-12-27,2026-12-28,EUR,1j,0,6,6,0,0,"Lundi sans donnée européenne majeure : taux à 2 ans en hausse contre pétrole plus cher, rien ne tranche.",
+2026-12-27,2026-12-28,EUR,1s,1,10,12,1,1,"Semaine de fêtes sans donnée européenne : la pause de février (88 %) est déjà dans les prix, les fonds sont vendeurs extrêmes.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,EUR,2s,1,8,11,0,1,"Pause de la BCE pricée et euro peu rémunérateur (2 ans à 3,03 %), contre fonds vendeurs extrêmes : solde d'un point.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,EUR,1m,-1,-13,1,1,5,"BCE en pause en février pendant que la Fed monte ; inflation sous-jacente 2,4 %, la plus basse des 5 zones suivies.",
+2026-12-27,2026-12-28,EUR,3m,-1,-12,-12,2,3,"Hausse suivante de la BCE à pile ou face d'ici avril, contre +38 pb attendus pour la Fed à 3 mois ; gaz +35,9 % sur trois mois.",
+2026-12-27,2026-12-28,EUR,6m,0,-1,-16,2,1,"Inflation prévue 2,8 % qui finira par faire monter la BCE, contre une croissance de 1,2 % et une prime budgétaire française au plus haut.",
+2026-12-27,2026-12-28,EUR,1a,1,16,3,2,1,"Euro 20 % sous sa parité de pouvoir d'achat et excédent courant, contre une croissance de 1,2 % : léger avantage à un an.",
+2026-12-27,2026-12-28,GBP,1j,-1,-8,0,0,1,Lundi sans donnée britannique : rien ne teste le pari de février.,Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,GBP,1s,1,12,14,1,1,Semaine de fêtes sans donnée britannique : le pari de février (73 %) reste exposé mais rien ne le teste.,Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,GBP,2s,-1,-27,-8,0,3,Pause surprise de la BoE (17/12) digérée ; pari de février à 73 % et fonds déjà vendeurs : solde d'un point.,Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,GBP,1m,-1,-15,7,0,5,"BoE en pause (5-4) mais hausse de février cotée 73 % : le pari est exposé, et les salaires ralentissent (3,4 %).",
+2026-12-27,2026-12-28,GBP,3m,1,16,24,2,4,+23 pb de hausses de la BoE pricées à 3 mois après une pause : un risque de retrait plus qu'un potentiel.,Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,GBP,6m,0,2,11,1,3,"Livre la plus chère du panier en change réel (+8,5 %), déficit courant et ménages qui se replient.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,GBP,1a,0,-5,-10,2,2,"Change réel 8,5 % au-dessus de sa moyenne, déficit courant de 3,2 % et croissance de 1,2 % : le fond penche contre la livre.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,JPY,1j,-2,-31,-23,0,1,"Lundi avec le résumé des opinions de la BoJ : la hausse de mars (67 %) peut avancer ou reculer, aucun sens ne domine.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,JPY,1s,-2,-37,-35,1,1,"Semaine de fêtes : hausse de mars cotée 67 %, inflation de Tokyo un dixième sous l'attente, pétrole +11,7 % sur la semaine.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,JPY,2s,0,-6,-11,2,2,"Rapatriements japonais (-1567 Md¥ d'obligations étrangères vendues en 4 semaines) contre un écart de taux de -2,01 et aucun calendrier BoJ.",
+2026-12-27,2026-12-28,JPY,1m,1,13,-13,3,2,"BoJ en cycle de hausses (+18 pb attendus à 3 mois) et rapatriements japonais, contre un écart de taux de -2,01.",
+2026-12-27,2026-12-28,JPY,3m,1,9,-15,2,0,"+18 pb de hausses BoJ attendues d'ici mars et taux directeur +0,50 sur trois mois, contre un écart de taux de -2,01.",
+2026-12-27,2026-12-28,JPY,6m,0,0,-23,2,0,"Yen 21,1 % sous sa moyenne de dix ans en change réel et BoJ en cycle de hausses : le fond penche pour lui à six mois.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,JPY,1a,1,13,16,1,2,"Yen 33 % sous sa parité de pouvoir d'achat, excédent courant de 4,3 % et BoJ qui monte : avantage modeste à un an.",
+2026-12-27,2026-12-28,CHF,1j,0,5,-2,1,0,"Incident maritime au large de Jubail le 27/12 contre un VIX à 14,8 : la demande de refuge reste faible.",
+2026-12-27,2026-12-28,CHF,1s,0,-4,-18,2,0,"Risque géopolitique en hausse (158) contre un VIX à 14,8 et un taux américain à 2 ans qui monte : rien ne tranche.",
+2026-12-27,2026-12-28,CHF,2s,0,-4,-17,1,0,"Taux américain à 2 ans en hausse et BNS sans hâte (statu quo de mars 58 %), contre un risque géopolitique élevé : solde d'un point.",
+2026-12-27,2026-12-28,CHF,1m,-1,-9,-27,2,2,"BNS à 0 % et pas pressée d'en sortir, contre +38 pb attendus pour la Fed : le franc finance les positions de portage.",
+2026-12-27,2026-12-28,CHF,3m,-1,-27,-27,2,3,"BNS à 0 % : +10 pb seulement attendus d'ici mars, contre +38 pb pour la Fed ; le refuge comme seul soutien.",
+2026-12-27,2026-12-28,CHF,6m,-1,-13,-28,2,1,"Sortie du taux zéro pricée (+21 pb à 6 mois) et excédent courant de 6,5 %, contre un écart de taux de -3,25.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,CHF,1a,-1,-17,-38,3,1,Comptes les plus solides du panier contre un franc 34 % au-dessus de sa parité de pouvoir d'achat : équilibre à un an.,Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,CAD,1j,1,9,1,1,0,Incident maritime au large de Jubail le 27/12 contre une BoC à l'arrêt (statu quo de janvier 88 %) : rien ne tranche lundi.,Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,CAD,1s,0,-5,-2,1,1,"Pétrole +11,5 % sur la semaine, moteur du CAD, contre une BoC qui confirme l'attente (délibérations du 23/12).",
+2026-12-27,2026-12-28,CAD,2s,-1,-10,-7,1,2,"Pétrole en hausse contre inflation canadienne sous les attentes (tronquée 1,7 %) et BoC à l'arrêt : équilibre.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,CAD,1m,0,-5,-7,1,3,"BoC à l'arrêt après sa hausse du 09/12, inflation tronquée 1,7 % et chômage 6,4 %, contre un pétrole qui soutient.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,CAD,3m,-2,-34,-26,0,2,"+7 pb attendus pour la BoC à 3 mois contre +38 pb pour la Fed ; matières premières -13,0 % sur trois mois.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,CAD,6m,-1,-14,-12,1,2,"CAD 6,4 % sous sa moyenne de dix ans en change réel contre une BoC à l'arrêt et un chômage de 6,4 % : équilibre.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,CAD,1a,0,5,8,1,2,"CAD sous sa moyenne de dix ans (-6,4 %) et croissance de 1,7 %, contre une inflation prévue de 2,4 % qui garde la BoC prudente.",
+2026-12-27,2026-12-28,AUD,1j,0,0,0,0,0,"Bourse américaine +5,8 % sur la semaine contre une RBA immobile (statu quo de février 91 %) : rien ne tranche lundi.",
+2026-12-27,2026-12-28,AUD,1s,0,6,16,1,2,"Bourse en hausse et yuan au plus fort depuis 2022, contre la loi américaine sur les puces : équilibre avant les PMI chinois du 31/12.",
+2026-12-27,2026-12-28,AUD,2s,1,27,30,1,2,"Bourse et yuan pour l'AUD, contre une RBA qui ne s'engage pas (minutes du 22/12) et des tensions sur les puces : solde d'un point.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,AUD,1m,0,7,13,0,3,"Seule banque centrale avec une baisse pricée (-2 pb à 3 mois) et Chine qui ralentit, contre une Bourse qui porte l'AUD.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,AUD,3m,1,20,20,1,2,"Chine (indicateur avancé au centile 2), fer au plus bas de cinq ans et chômage en hausse (4,8 %), contre le portage le plus élevé.",Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,AUD,6m,0,0,9,1,3,"Meilleur portage du panier et inflation prévue de 3,1 %, contre une Chine qui ralentit : équilibre à six mois.",
+2026-12-27,2026-12-28,AUD,1a,-1,-13,-10,1,2,Portage le plus élevé contre un AUD 14 % au-dessus de sa parité de pouvoir d'achat et un déficit courant : équilibre à un an.,Score recalculé avec les mesures chiffrées.
+2026-12-27,2026-12-28,NZD,1j,0,0,0,0,0,"Bourse américaine +5,8 % sur la semaine contre un statu quo de la RBNZ en février (72 %) : rien ne tranche lundi.",
+2026-12-27,2026-12-28,NZD,1s,0,-2,0,1,1,"Fonds vendeurs (-15,5 %) et Bourse en hausse, contre les tensions sur les puces avec la Chine : équilibre.",
+2026-12-27,2026-12-28,NZD,2s,0,-3,-8,1,1,"Bourse, yuan ferme et fonds vendeurs, contre les tensions sur les puces : solde d'un point.",
+2026-12-27,2026-12-28,NZD,1m,0,-3,3,0,3,"RBNZ en cycle (+21 pb attendus à 3 mois) et fonds vendeurs, contre une Chine qui ralentit : solde d'un point.",
+2026-12-27,2026-12-28,NZD,3m,1,15,7,1,1,"+21 pb de hausses de la RBNZ attendues d'ici mars et entreprises au plus haut de confiance, contre une Chine qui ralentit.",
+2026-12-27,2026-12-28,NZD,6m,1,13,22,0,2,"Croissance prévue de 2,6 %, la plus forte des 8, et NZD 6,5 % sous sa moyenne de dix ans en change réel.",
+2026-12-27,2026-12-28,NZD,1a,1,19,30,1,3,"Croissance la plus forte des 8 contre des déficits courant (-3,4 %) et budgétaire (-3,3 %) : équilibre à un an.",Score recalculé avec les mesures chiffrées.

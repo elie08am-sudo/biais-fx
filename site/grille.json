@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27T17:41+01:00",
+  "maj": "2026-12-27T19:45+01:00",
   "horizons": [
     {
       "id": "1j",
@@ -79,6 +79,7 @@
         "pas_plus_haut": "Aucune donnée ni discours prévu dans la journée.",
         "pas_plus_bas": "Le pricing de janvier reste élevé, pas de raison de vendre le dollar sur une journée sans nouvelle.",
         "bascule": "Une nouvelle géopolitique majeure du Golfe lundi.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Écart de taux à 2 ans",
@@ -94,7 +95,8 @@
             "source": "Polymarket, décisions de la Fed",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_USD"
+            "donnee": "reunions_USD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -106,20 +108,39 @@
             "source": "CBOE, VIX",
             "lien": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
             "date": "2026-12-24",
-            "donnee": "vix"
+            "donnee": "vix",
+            "mesure": 1
           }
         ],
+        "score": 16,
+        "mes": 16,
+        "fts": 0,
+        "niveau": 1,
         "poids": [
-          1,
-          1
+          0,
+          0
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,18 point sur une semaine",
+            15.9,
+            "2026-12-22"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.4,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -145,7 +166,8 @@
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
             "date": "2026-12-22",
-            "donnee": "taux2_USD"
+            "donnee": "taux2_USD",
+            "mesure": 1
           },
           {
             "fait": "Hausse de janvier pricée vers 85 % par CME FedWatch, inchangée après la PCE du 23/12",
@@ -185,20 +207,51 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           }
         ],
-        "poids": [
-          4,
-          2
-        ],
+        "score": 20,
+        "mes": 14,
+        "fts": 6,
         "niveau": 1,
+        "poids": [
+          2,
+          1
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,18 point sur une semaine",
+            14.8,
+            "2026-12-22"
+          ],
+          [
+            "Taux directeur",
+            "4,12 %",
+            6.5,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.3,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "face aux autres",
+            -5.8,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -209,6 +262,7 @@
         "pas_plus_haut": "La hausse de janvier est déjà intégrée et l'activité déçoit.",
         "pas_plus_bas": "Le taux à 2 ans à 4,85 % et l'emploi tendu empêchent de parier contre le dollar.",
         "bascule": "Une hausse de janvier sous 70 % ou au-dessus de 95 % après le compte rendu du 30/12.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Écart de taux à 2 ans",
@@ -224,7 +278,8 @@
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
             "date": "2026-12-22",
-            "donnee": "taux2_USD"
+            "donnee": "taux2_USD",
+            "mesure": 1
           },
           {
             "fait": "Hausse de janvier pricée vers 85 % par CME FedWatch, inchangée après la PCE du 23/12",
@@ -273,16 +328,52 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           }
         ],
+        "score": 16,
+        "mes": 11,
+        "fts": 5,
+        "niveau": 1,
         "poids": [
-          4,
-          3
+          2,
+          2
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,22 point sur un mois",
+            18.4,
+            "2026-12-22"
+          ],
+          [
+            "Taux directeur",
+            "4,12 %",
+            5.8,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "face aux autres",
+            -10.5,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
-        "depuis": "2026-12-27",
+        "depuis": "2026-12-19",
         "historique": [
           {
             "date": "2026-12-05",
@@ -291,10 +382,6 @@
           {
             "date": "2026-12-19",
             "niveau": 1
-          },
-          {
-            "date": "2026-12-27",
-            "niveau": 0
           }
         ],
         "perime": false
@@ -324,7 +411,8 @@
             "source": "Polymarket, décisions de la Fed",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_USD"
+            "donnee": "pricing3m_USD",
+            "mesure": 1
           },
           {
             "fait": "Taux américain à 2 ans 4,85 %, +0,18 sur une semaine, écart de +1,69 aux autres",
@@ -334,7 +422,8 @@
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
             "date": "2026-12-22",
-            "donnee": "taux2_USD"
+            "donnee": "taux2_USD",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 4,12 %, +1,47 au-dessus de la moyenne des 7 autres",
@@ -344,7 +433,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_USD"
+            "donnee": "directeur_USD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -375,20 +465,87 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_USD"
+            "donnee": "position_USD",
+            "mesure": 1
           }
         ],
-        "poids": [
-          5,
-          3
-        ],
+        "score": 26,
+        "mes": 24,
+        "fts": 2,
         "niveau": 1,
+        "poids": [
+          0,
+          2
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,22 point sur un mois",
+            14.0,
+            "2026-12-22"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+38 pb attendus",
+            7.1,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,12 %",
+            8.9,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,89 point du taux directeur",
+            1.0,
+            "2026-12-22"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            0.7,
+            "2026-11-30"
+          ],
+          [
+            "Écart à la juste valeur",
+            "face aux autres",
+            -4.0,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,1 point sur trois mois",
+            1.5,
+            "2026-11-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,15 sur trois mois",
+            -3.7,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -414,7 +571,8 @@
             "source": "Polymarket, décisions de la Fed",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_USD"
+            "donnee": "pricing3m_USD",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 4,12 %, +1,47 au-dessus de la moyenne des 7 autres",
@@ -424,7 +582,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_USD"
+            "donnee": "directeur_USD",
+            "mesure": 1
           },
           {
             "fait": "Inflation sous-jacente 2,9 % sur un an, +0,5 sur trois mois",
@@ -434,7 +593,8 @@
             "source": "FRED CPILFESL",
             "lien": "https://fred.stlouisfed.org/series/CPILFESL",
             "date": "2026-11-30",
-            "donnee": "core_USD"
+            "donnee": "core_USD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -469,17 +629,83 @@
             "donnee": "salaires_USD"
           }
         ],
+        "score": 13,
+        "mes": 29,
+        "fts": -16,
+        "niveau": 1,
         "poids": [
-          5,
+          0,
           3
         ],
-        "niveau": 1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,14 point sur trois mois",
+            1.9,
+            "2026-12-22"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+38 pb attendus",
+            14.2,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,12 %",
+            8.9,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,89 point du taux directeur",
+            1.0,
+            "2026-12-22"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            -0.1,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            0.6,
+            "2026-11-30"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,9 % sur un an",
+            3.6,
+            "2026-11-30"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,1 point sur trois mois",
+            1.5,
+            "2026-11-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,15 sur trois mois",
+            -3.7,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,07 sur trois mois",
+            1.2,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -490,6 +716,7 @@
         "pas_plus_haut": "Le dollar est déjà cher et le déficit est le pire des 8.",
         "pas_plus_bas": "La Fed reste la plus ferme et la croissance la plus forte après la Nouvelle-Zélande.",
         "bascule": "Un chemin de la Fed à 6 mois qui passe sous +25 pb, ou au-dessus de +75 pb.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Anticipations de la Fed",
@@ -505,7 +732,8 @@
             "source": "Polymarket, décisions de la Fed",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing6m_USD"
+            "donnee": "pricing6m_USD",
+            "mesure": 1
           },
           {
             "fait": "Croissance prévue par le FMI 2,3 % en 2027, 2e des 8",
@@ -515,7 +743,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_USD"
+            "donnee": "pib_USD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -537,7 +766,8 @@
             "source": "FRED RBUSBIS",
             "lien": "https://fred.stlouisfed.org/series/RBUSBIS",
             "date": "2026-11-30",
-            "donnee": "reer_USD"
+            "donnee": "reer_USD",
+            "mesure": 1
           },
           {
             "fait": "Prime de terme à 10 ans 0,88 %, centile 95 sur cinq ans",
@@ -560,17 +790,77 @@
             "donnee": "courant_USD"
           }
         ],
+        "score": 13,
+        "mes": 38,
+        "fts": -25,
+        "niveau": 1,
         "poids": [
-          4,
-          5
+          0,
+          4
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Mouvements de taux attendus",
+            "+47 pb attendus",
+            17.9,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,12 %",
+            8.4,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,89 point du taux directeur",
+            0.9,
+            "2026-12-22"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,9 % sur un an",
+            3.4,
+            "2026-11-30"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,1 point sur trois mois",
+            1.4,
+            "2026-11-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,15 sur trois mois",
+            -3.5,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,07 sur trois mois",
+            1.1,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "2,3 %",
+            12.0,
+            null
+          ],
+          [
+            "Change réel",
+            "+6,4 % de sa moyenne de dix ans",
+            -4.2,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -596,7 +886,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_USD"
+            "donnee": "pib_USD",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 4,12 %, +1,47 au-dessus de la moyenne des 7 autres",
@@ -606,7 +897,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_USD"
+            "donnee": "directeur_USD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -618,7 +910,8 @@
             "source": "FMI, parités de pouvoir d'achat",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "ppa_USD"
+            "donnee": "ppa_USD",
+            "mesure": 1
           },
           {
             "fait": "Change réel 6,4 % au-dessus de sa moyenne de dix ans",
@@ -628,7 +921,8 @@
             "source": "FRED RBUSBIS",
             "lien": "https://fred.stlouisfed.org/series/RBUSBIS",
             "date": "2026-11-30",
-            "donnee": "reer_USD"
+            "donnee": "reer_USD",
+            "mesure": 1
           },
           {
             "fait": "Solde budgétaire prévu -7,8 % du PIB, dernier des 8",
@@ -651,17 +945,59 @@
             "donnee": "courant_USD"
           }
         ],
-        "poids": [
-          3,
-          6
-        ],
+        "score": -19,
+        "mes": 0,
+        "fts": -19,
         "niveau": -1,
+        "poids": [
+          0,
+          3
+        ],
+        "detail": [
+          [
+            "Taux directeur",
+            "4,12 %",
+            5.0,
+            "2026-12-21"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,1 point sur trois mois",
+            1.7,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,07 sur trois mois",
+            1.3,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "2,3 %",
+            14.2,
+            null
+          ],
+          [
+            "Change réel",
+            "+6,4 % de sa moyenne de dix ans",
+            -10.0,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "+24 % de la parité",
+            -12.1,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -689,7 +1025,8 @@
             "source": "BCE, courbe des taux AAA",
             "lien": "https://data.ecb.europa.eu/",
             "date": "2026-12-23",
-            "donnee": "taux2_EUR"
+            "donnee": "taux2_EUR",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -701,20 +1038,39 @@
             "source": "FRED DCOILBRENTEU",
             "lien": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
             "date": "2026-12-22",
-            "donnee": "brent"
+            "donnee": "brent",
+            "mesure": 1
           }
         ],
-        "poids": [
-          1,
-          1
-        ],
+        "score": 6,
+        "mes": 6,
+        "fts": 0,
         "niveau": 0,
+        "poids": [
+          0,
+          0
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,16 point sur une semaine",
+            12.0,
+            "2026-12-23"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            -5.4,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -725,6 +1081,7 @@
         "pas_plus_haut": "Aucun rendez-vous de la semaine ne peut surprendre en faveur de l'euro.",
         "pas_plus_bas": "La pause de février est pricée à 88 % : rien de neuf à vendre.",
         "bascule": "Des inflations régionales du 30/12 nettement au-dessus des attentes, ou un Brent au-dessus de 100 $.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -750,7 +1107,8 @@
             "source": "BCE, indice CISS",
             "lien": "https://data.ecb.europa.eu/data/datasets/CISS",
             "date": "2026-12-18",
-            "donnee": "ciss"
+            "donnee": "ciss",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -771,20 +1129,51 @@
             "source": "FRED DCOILBRENTEU",
             "lien": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
             "date": "2026-12-22",
-            "donnee": "brent"
+            "donnee": "brent",
+            "mesure": 1
           }
         ],
+        "score": 10,
+        "mes": 12,
+        "fts": -2,
+        "niveau": 1,
         "poids": [
-          2,
-          2
+          1,
+          1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,16 point sur une semaine",
+            11.1,
+            "2026-12-23"
+          ],
+          [
+            "Taux directeur",
+            "2,50 %",
+            -1.7,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            -5.1,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−3,2 % face au dollar, z −3,5",
+            8.8,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -795,6 +1184,7 @@
         "pas_plus_haut": "Aucun catalyseur européen avant l'inflation de décembre début janvier.",
         "pas_plus_bas": "Les ventes des fonds sont déjà au plus haut de cinq ans.",
         "bascule": "Une inflation de décembre de la zone euro au-dessus de 4 %, ou une hausse de mars cotée au-delà de 70 %.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -810,7 +1200,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_EUR"
+            "donnee": "position_EUR",
+            "mesure": 1
           },
           {
             "fait": "Stress systémique en zone euro (CISS) à 0,015, centile 14",
@@ -820,7 +1211,8 @@
             "source": "BCE, indice CISS",
             "lien": "https://data.ecb.europa.eu/data/datasets/CISS",
             "date": "2026-12-18",
-            "donnee": "ciss"
+            "donnee": "ciss",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -841,7 +1233,8 @@
             "source": "FRED DCOILBRENTEU",
             "lien": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
             "date": "2026-12-22",
-            "donnee": "brent"
+            "donnee": "brent",
+            "mesure": 1
           },
           {
             "fait": "Taux à 2 ans de la zone euro 3,03 %, écart de -0,59 aux autres",
@@ -851,20 +1244,57 @@
             "source": "BCE, courbe des taux AAA",
             "lien": "https://data.ecb.europa.eu/",
             "date": "2026-12-23",
-            "donnee": "taux2_EUR"
+            "donnee": "taux2_EUR",
+            "mesure": 1
           }
         ],
+        "score": 8,
+        "mes": 11,
+        "fts": -3,
+        "niveau": 1,
         "poids": [
-          2,
-          3
+          0,
+          1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,00 point sur un mois",
+            -1.0,
+            "2026-12-23"
+          ],
+          [
+            "Taux directeur",
+            "2,50 %",
+            -1.5,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            -0.1,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−3,2 % face au dollar, z −3,5",
+            16.0,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -890,7 +1320,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_EUR"
+            "donnee": "position_EUR",
+            "mesure": 1
           },
           {
             "fait": "Indicateur avancé de l'OCDE 100,79, centile 93",
@@ -910,7 +1341,8 @@
             "source": "BCE, indice CISS",
             "lien": "https://data.ecb.europa.eu/data/datasets/CISS",
             "date": "2026-12-18",
-            "donnee": "ciss"
+            "donnee": "ciss",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -944,17 +1376,71 @@
             "donnee": "esi_EUR"
           }
         ],
+        "score": -13,
+        "mes": 1,
+        "fts": -14,
+        "niveau": -1,
         "poids": [
-          3,
+          1,
           5
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,00 point sur un mois",
+            -0.8,
+            "2026-12-23"
+          ],
+          [
+            "Taux directeur",
+            "2,50 %",
+            -2.4,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,79 point du taux directeur",
+            2.0,
+            "2026-12-23"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            -0.0,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            0.7,
+            "2026-11-30"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−3,2 % face au dollar, z −3,5",
+            6.1,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,12 sur trois mois",
+            -3.8,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -990,7 +1476,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "cli_EUR"
+            "donnee": "cli_EUR",
+            "mesure": 1
           },
           {
             "fait": "Stress systémique en zone euro (CISS) à 0,015, centile 14",
@@ -1021,7 +1508,8 @@
             "source": "Eurostat, IPCH",
             "lien": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr",
             "date": "2026-11-30",
-            "donnee": "core_EUR"
+            "donnee": "core_EUR",
+            "mesure": 1
           },
           {
             "fait": "Gaz européen +35,9 % sur trois mois",
@@ -1034,17 +1522,71 @@
             "donnee": "gaz_europe"
           }
         ],
-        "poids": [
-          3,
-          5
-        ],
+        "score": -12,
+        "mes": -12,
+        "fts": 0,
         "niveau": -1,
+        "poids": [
+          2,
+          3
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,19 point sur trois mois",
+            -4.8,
+            "2026-12-23"
+          ],
+          [
+            "Taux directeur",
+            "2,50 %",
+            -2.4,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,79 point du taux directeur",
+            2.0,
+            "2026-12-23"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            2.0,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            0.6,
+            "2026-11-30"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,4 % sur un an",
+            -7.1,
+            "2026-11-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,12 sur trois mois",
+            -3.8,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,10 sur trois mois",
+            1.6,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1080,7 +1622,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "cli_EUR"
+            "donnee": "cli_EUR",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue +1,3 % du PIB, 3e des 8",
@@ -1102,7 +1645,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_EUR"
+            "donnee": "pib_EUR",
+            "mesure": 1
           },
           {
             "fait": "Écart France-Allemagne à 10 ans 1,52 pt, centile 100",
@@ -1122,20 +1666,69 @@
             "source": "Eurostat, IPCH",
             "lien": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr",
             "date": "2026-11-30",
-            "donnee": "core_EUR"
+            "donnee": "core_EUR",
+            "mesure": 1
           }
         ],
-        "poids": [
-          3,
-          4
-        ],
+        "score": -1,
+        "mes": -16,
+        "fts": 15,
         "niveau": 0,
+        "poids": [
+          2,
+          1
+        ],
+        "detail": [
+          [
+            "Taux directeur",
+            "2,50 %",
+            -2.2,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,79 point du taux directeur",
+            1.9,
+            "2026-12-23"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,4 % sur un an",
+            -6.8,
+            "2026-11-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,12 sur trois mois",
+            -3.6,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,10 sur trois mois",
+            1.6,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,2 %",
+            -5.9,
+            null
+          ],
+          [
+            "Change réel",
+            "+0,3 % de sa moyenne de dix ans",
+            -1.0,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1161,7 +1754,8 @@
             "source": "FMI, parités de pouvoir d'achat",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "ppa_EUR"
+            "donnee": "ppa_EUR",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue +1,3 % du PIB, 3e des 8",
@@ -1191,7 +1785,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "cli_EUR"
+            "donnee": "cli_EUR",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1203,7 +1798,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_EUR"
+            "donnee": "pib_EUR",
+            "mesure": 1
           },
           {
             "fait": "Solde budgétaire prévu -3,6 % du PIB, 7e des 8",
@@ -1216,17 +1812,53 @@
             "donnee": "budget_EUR"
           }
         ],
-        "poids": [
-          5,
-          3
-        ],
+        "score": 16,
+        "mes": 3,
+        "fts": 13,
         "niveau": 1,
+        "poids": [
+          2,
+          1
+        ],
+        "detail": [
+          [
+            "Taux directeur",
+            "2,50 %",
+            -1.3,
+            "2026-12-21"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,10 sur trois mois",
+            1.8,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,2 %",
+            -7.0,
+            null
+          ],
+          [
+            "Change réel",
+            "+0,3 % de sa moyenne de dix ans",
+            -2.3,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "−20 % de la parité",
+            12.0,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1239,6 +1871,7 @@
         "pas_plus_haut": "Aucune donnée ne peut relancer le pari de hausse lundi.",
         "pas_plus_bas": "Aucune nouvelle défavorable du week-end.",
         "bascule": "Une nouvelle géopolitique majeure lundi.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pari sur la BoE de février",
@@ -1254,7 +1887,8 @@
             "source": "Banque d'Angleterre, courbe des gilts",
             "lien": "https://www.bankofengland.co.uk/statistics/yield-curves",
             "date": "2026-12-17",
-            "donnee": "taux2_GBP"
+            "donnee": "taux2_GBP",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1269,17 +1903,29 @@
             "donnee": "ois1_GBP"
           }
         ],
+        "score": -8,
+        "mes": 0,
+        "fts": -8,
+        "niveau": -1,
         "poids": [
-          1,
+          0,
           1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.4,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1290,6 +1936,7 @@
         "pas_plus_haut": "Le marché retire des hausses et le pari de février reste fragile.",
         "pas_plus_bas": "Les fonds sont déjà vendeurs et la livre reste bien rémunérée.",
         "bascule": "Un pricing de février qui passe sous 50 % ou au-dessus de 90 %.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pari sur la BoE de février",
@@ -1315,7 +1962,8 @@
             "source": "Banque d'Angleterre, courbe des gilts",
             "lien": "https://www.bankofengland.co.uk/statistics/yield-curves",
             "date": "2026-12-17",
-            "donnee": "taux2_GBP"
+            "donnee": "taux2_GBP",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1337,20 +1985,45 @@
             "source": "Polymarket, décisions de la BoE",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_GBP"
+            "donnee": "reunions_GBP",
+            "mesure": 1
           }
         ],
+        "score": 12,
+        "mes": 14,
+        "fts": -2,
+        "niveau": 1,
         "poids": [
-          2,
-          2
+          1,
+          1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux directeur",
+            "4,00 %",
+            5.8,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.3,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−1,7 % face au dollar, z −2,3",
+            8.8,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1361,6 +2034,7 @@
         "pas_plus_haut": "La pause du 17/12 pèse sur tout pari de hausse.",
         "pas_plus_bas": "La pause a déjà été digérée et les fonds sont vendeurs.",
         "bascule": "Un discours de la BoE qui valide ou exclut février avant le 10/01.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pari sur la BoE de février",
@@ -1376,7 +2050,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_GBP"
+            "donnee": "position_GBP",
+            "mesure": 1
           },
           {
             "fait": "Taux britannique à 2 ans 4,48 %, écart de +1,23 aux autres",
@@ -1386,7 +2061,8 @@
             "source": "Banque d'Angleterre, courbe des gilts",
             "lien": "https://www.bankofengland.co.uk/statistics/yield-curves",
             "date": "2026-12-17",
-            "donnee": "taux2_GBP"
+            "donnee": "taux2_GBP",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1417,16 +2093,52 @@
             "source": "Polymarket, décisions de la BoE",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_GBP"
+            "donnee": "reunions_GBP",
+            "mesure": 1
           }
         ],
+        "score": -27,
+        "mes": -8,
+        "fts": -19,
+        "niveau": -1,
         "poids": [
-          2,
+          0,
           3
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,30 point sur un mois",
+            -26.5,
+            "2026-12-17"
+          ],
+          [
+            "Taux directeur",
+            "4,00 %",
+            5.3,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−1,7 % face au dollar, z −2,3",
+            16.0,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
-        "depuis": "2026-12-27",
+        "depuis": "2026-12-17",
         "historique": [
           {
             "date": "2026-12-05",
@@ -1435,10 +2147,6 @@
           {
             "date": "2026-12-17",
             "niveau": -1
-          },
-          {
-            "date": "2026-12-27",
-            "niveau": 0
           }
         ],
         "perime": false
@@ -1464,7 +2172,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_GBP"
+            "donnee": "position_GBP",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 4,00 %, +1,32 au-dessus de la moyenne des autres",
@@ -1474,7 +2183,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-18",
-            "donnee": "directeur_GBP"
+            "donnee": "directeur_GBP",
+            "mesure": 1
           },
           {
             "fait": "Confiance des entreprises de l'OCDE 102,36, +2,82 sur trois mois",
@@ -1484,7 +2194,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "ent_GBP"
+            "donnee": "ent_GBP",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1528,17 +2239,83 @@
             "donnee": "men_GBP"
           }
         ],
+        "score": -15,
+        "mes": 7,
+        "fts": -22,
+        "niveau": -1,
         "poids": [
-          3,
+          0,
           5
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,30 point sur un mois",
+            -20.2,
+            "2026-12-17"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+23 pb attendus",
+            2.1,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,00 %",
+            8.0,
+            "2026-12-18"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +1,04 point du taux directeur",
+            -0.5,
+            "2026-12-17"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            0.7,
+            "2026-11-30"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−1,7 % face au dollar, z −2,3",
+            6.1,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,2 point sur trois mois",
+            4.0,
+            "2026-09-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+2,82 sur trois mois",
+            8.0,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1549,6 +2326,7 @@
         "pas_plus_haut": "L'inflation des services remonte et peut valider le pari.",
         "pas_plus_bas": "Le pricing ne recule qu'en partie tant que l'inflation reste au-dessus de 3 %.",
         "bascule": "Une hausse de février actée par la BoE avec un vote large, ou un pricing à 3 mois sous +10 pb.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pari sur la BoE de février",
@@ -1584,7 +2362,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "ent_GBP"
+            "donnee": "ent_GBP",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1596,7 +2375,8 @@
             "source": "Polymarket, décisions de la BoE",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_GBP"
+            "donnee": "pricing3m_GBP",
+            "mesure": 1
           },
           {
             "fait": "Pause de la BoE à 4,00 % le 17/12, vote 5-4, alors qu'une hausse était pricée vers 77 %",
@@ -1628,17 +2408,83 @@
             "donnee": "men_GBP"
           }
         ],
+        "score": 16,
+        "mes": 24,
+        "fts": -8,
+        "niveau": 1,
         "poids": [
-          3,
-          5
+          2,
+          4
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,05 point sur trois mois",
+            -2.0,
+            "2026-12-17"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+23 pb attendus",
+            4.2,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,00 %",
+            8.0,
+            "2026-12-18"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +1,04 point du taux directeur",
+            -0.5,
+            "2026-12-17"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            -0.1,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            0.6,
+            "2026-11-30"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,8 % sur un an",
+            1.0,
+            "2026-11-30"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,2 point sur trois mois",
+            4.0,
+            "2026-09-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+2,82 sur trois mois",
+            8.0,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,03 sur trois mois",
+            0.4,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1649,6 +2495,7 @@
         "pas_plus_haut": "Le portage reste parmi les plus élevés du panier.",
         "pas_plus_bas": "La BoE n'a pas fermé la porte aux hausses.",
         "bascule": "Deux hausses de la BoE pricées sur six mois, ou un change réel revenu sous 4 %.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Valorisation",
@@ -1664,7 +2511,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-18",
-            "donnee": "directeur_GBP"
+            "donnee": "directeur_GBP",
+            "mesure": 1
           },
           {
             "fait": "Inflation prévue par le FMI 2,8 % en 2027, 2e des 8",
@@ -1684,7 +2532,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "ent_GBP"
+            "donnee": "ent_GBP",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1696,7 +2545,8 @@
             "source": "FRED RBGBBIS",
             "lien": "https://fred.stlouisfed.org/series/RBGBBIS",
             "date": "2026-11-30",
-            "donnee": "reer_GBP"
+            "donnee": "reer_GBP",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue -3,2 % du PIB, 6e des 8",
@@ -1728,17 +2578,77 @@
             "date": "2026-12-17"
           }
         ],
+        "score": 2,
+        "mes": 11,
+        "fts": -9,
+        "niveau": 0,
         "poids": [
-          3,
-          5
+          1,
+          3
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Mouvements de taux attendus",
+            "+23 pb attendus",
+            2.1,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,00 %",
+            7.6,
+            "2026-12-18"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +1,04 point du taux directeur",
+            -0.5,
+            "2026-12-17"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,8 % sur un an",
+            0.9,
+            "2026-11-30"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,2 point sur trois mois",
+            3.8,
+            "2026-09-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+2,82 sur trois mois",
+            7.6,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,03 sur trois mois",
+            0.4,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,2 %",
+            -5.9,
+            null
+          ],
+          [
+            "Change réel",
+            "+8,5 % de sa moyenne de dix ans",
+            -5.3,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1749,6 +2659,7 @@
         "pas_plus_haut": "Le portage reste favorable et le budget n'est pas un problème.",
         "pas_plus_bas": "Une valorisation ne se corrige que lentement.",
         "bascule": "Une croissance prévue au-dessus de 1,8 %, ou une BoE qui relance un cycle de hausses.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Valorisation",
@@ -1764,7 +2675,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-18",
-            "donnee": "directeur_GBP"
+            "donnee": "directeur_GBP",
+            "mesure": 1
           },
           {
             "fait": "Solde budgétaire prévu -3,0 % du PIB, 4e des 8",
@@ -1796,7 +2708,8 @@
             "source": "FRED RBGBBIS",
             "lien": "https://fred.stlouisfed.org/series/RBGBBIS",
             "date": "2026-11-30",
-            "donnee": "reer_GBP"
+            "donnee": "reer_GBP",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue -3,2 % du PIB, 6e des 8",
@@ -1816,7 +2729,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_GBP"
+            "donnee": "pib_GBP",
+            "mesure": 1
           },
           {
             "fait": "Confiance des ménages de l'OCDE 98,35, -1,73 sur trois mois",
@@ -1829,17 +2743,59 @@
             "donnee": "men_GBP"
           }
         ],
+        "score": -5,
+        "mes": -10,
+        "fts": 5,
+        "niveau": 0,
         "poids": [
-          3,
-          5
+          2,
+          2
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux directeur",
+            "4,00 %",
+            4.5,
+            "2026-12-18"
+          ],
+          [
+            "Chômage, tendance",
+            "−0,2 point sur trois mois",
+            4.5,
+            "2026-09-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,03 sur trois mois",
+            0.5,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,2 %",
+            -7.0,
+            null
+          ],
+          [
+            "Change réel",
+            "+8,5 % de sa moyenne de dix ans",
+            -12.6,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "+2 % de la parité",
+            -0.1,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1852,6 +2808,7 @@
         "pas_plus_haut": "La BoJ n'a donné aucune date et l'inflation de Tokyo a déçu d'un dixième.",
         "pas_plus_bas": "Un résumé ferme pourrait avancer la hausse de mars.",
         "bascule": "Un résumé des opinions qui évoque une hausse rapprochée.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Anticipations de la BoJ",
@@ -1867,7 +2824,8 @@
             "source": "Polymarket, décisions de la BoJ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_JPY"
+            "donnee": "reunions_JPY",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -1881,17 +2839,35 @@
             "date": "2026-12-24"
           }
         ],
+        "score": -31,
+        "mes": -23,
+        "fts": -8,
+        "niveau": -2,
         "poids": [
-          1,
+          0,
           1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,03 point sur une semaine",
+            -14.2,
+            "2026-12-24"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            -8.3,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": -2,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1902,6 +2878,7 @@
         "pas_plus_haut": "La BoJ n'a donné aucun calendrier et le pétrole monte.",
         "pas_plus_bas": "Les fonds sont vendeurs et la BoJ promet de continuer.",
         "bascule": "Une hausse de mars qui passe au-dessus de 80 % ou sous 50 % après le résumé des opinions.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Anticipations de la BoJ",
@@ -1917,7 +2894,8 @@
             "source": "Polymarket, décisions de la BoJ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_JPY"
+            "donnee": "reunions_JPY",
+            "mesure": 1
           },
           {
             "fait": "Fonds vendeurs nets de yens à -4,9 % de l'intérêt ouvert",
@@ -1948,20 +2926,51 @@
             "source": "FRED DCOILBRENTEU",
             "lien": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
             "date": "2026-12-22",
-            "donnee": "brent"
+            "donnee": "brent",
+            "mesure": 1
           }
         ],
+        "score": -37,
+        "mes": -35,
+        "fts": -2,
+        "niveau": -2,
         "poids": [
-          2,
-          2
+          1,
+          1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,03 point sur une semaine",
+            -13.2,
+            "2026-12-24"
+          ],
+          [
+            "Taux directeur",
+            "1,50 %",
+            -6.7,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            -7.8,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−2,2 % face au dollar, z −1,8",
+            -5.8,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": -2,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -1997,7 +3006,8 @@
             "source": "Polymarket, décisions de la BoJ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_JPY"
+            "donnee": "reunions_JPY",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -2027,7 +3037,8 @@
             "source": "FRED DCOILBRENTEU",
             "lien": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
             "date": "2026-12-22",
-            "donnee": "brent"
+            "donnee": "brent",
+            "mesure": 1
           },
           {
             "fait": "Taux japonais à 2 ans 1,89 %, écart de -2,01 aux autres",
@@ -2037,14 +3048,50 @@
             "source": "Ministère des Finances du Japon, rendements",
             "lien": "https://www.mof.go.jp/english/policy/jgbs/",
             "date": "2026-12-24",
-            "donnee": "taux2_JPY"
+            "donnee": "taux2_JPY",
+            "mesure": 1
           }
         ],
-        "poids": [
-          3,
-          4
-        ],
+        "score": -6,
+        "mes": -11,
+        "fts": 5,
         "niveau": 0,
+        "poids": [
+          2,
+          2
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,11 point sur un mois",
+            8.6,
+            "2026-12-24"
+          ],
+          [
+            "Taux directeur",
+            "1,50 %",
+            -6.1,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            -0.1,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−2,2 % face au dollar, z −1,8",
+            -10.5,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
@@ -2058,7 +3105,8 @@
           },
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2084,7 +3132,8 @@
             "source": "Polymarket, décisions de la BoJ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_JPY"
+            "donnee": "pricing3m_JPY",
+            "mesure": 1
           },
           {
             "fait": "Hausse de la BoJ à 1,50 % le 18/12, vote 7-2, sans calendrier pour la suivante",
@@ -2113,7 +3162,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_JPY"
+            "donnee": "position_JPY",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -2125,7 +3175,8 @@
             "source": "Ministère des Finances du Japon, rendements",
             "lien": "https://www.mof.go.jp/english/policy/jgbs/",
             "date": "2026-12-24",
-            "donnee": "taux2_JPY"
+            "donnee": "taux2_JPY",
+            "mesure": 1
           },
           {
             "fait": "Achats nets d'actions étrangères par les résidents japonais : 1704 Md¥ sur quatre semaines",
@@ -2147,17 +3198,83 @@
             "date": "2026-12-24"
           }
         ],
-        "poids": [
-          6,
-          4
-        ],
+        "score": 13,
+        "mes": -13,
+        "fts": 26,
         "niveau": 1,
+        "poids": [
+          3,
+          2
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,11 point sur un mois",
+            6.6,
+            "2026-12-24"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+18 pb attendus",
+            0.7,
+            null
+          ],
+          [
+            "Taux directeur",
+            "1,50 %",
+            -9.3,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +1,27 point du taux directeur",
+            -2.9,
+            "2026-12-24"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            -0.1,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            0.7,
+            "2026-11-30"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−2,2 % face au dollar, z −1,8",
+            -4.0,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.0,
+            "2026-10-31"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,31 sur trois mois",
+            -3.0,
+            "2026-09-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2183,7 +3300,8 @@
             "source": "Polymarket, décisions de la BoJ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_JPY"
+            "donnee": "pricing3m_JPY",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 1,50 %, +0,50 sur trois mois",
@@ -2193,7 +3311,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_JPY"
+            "donnee": "directeur_JPY",
+            "mesure": 1
           },
           {
             "fait": "Ventes nettes d'obligations étrangères par les résidents japonais : -1567 Md¥ sur quatre semaines",
@@ -2225,7 +3344,8 @@
             "source": "Ministère des Finances du Japon, rendements",
             "lien": "https://www.mof.go.jp/english/policy/jgbs/",
             "date": "2026-12-24",
-            "donnee": "taux2_JPY"
+            "donnee": "taux2_JPY",
+            "mesure": 1
           },
           {
             "fait": "Brent à 93,05 $, +11,7 % sur une semaine",
@@ -2235,20 +3355,81 @@
             "source": "FRED DCOILBRENTEU",
             "lien": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
             "date": "2026-12-22",
-            "donnee": "brent"
+            "donnee": "brent",
+            "mesure": 1
           }
         ],
-        "poids": [
-          5,
-          3
-        ],
+        "score": 9,
+        "mes": -15,
+        "fts": 24,
         "niveau": 1,
+        "poids": [
+          2,
+          0
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,02 point sur trois mois",
+            -1.3,
+            "2026-12-24"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+18 pb attendus",
+            1.4,
+            null
+          ],
+          [
+            "Taux directeur",
+            "1,50 %",
+            -9.3,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +1,27 point du taux directeur",
+            -2.9,
+            "2026-12-24"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            3.1,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            0.6,
+            "2026-11-30"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.0,
+            "2026-10-31"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,31 sur trois mois",
+            -3.0,
+            "2026-09-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "−0,15 sur trois mois",
+            -2.6,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2259,6 +3440,7 @@
         "pas_plus_haut": "L'écart de taux à long terme reste de -1,59.",
         "pas_plus_bas": "La valorisation et le cycle de la BoJ vont dans le même sens.",
         "bascule": "Une BoJ qui marque une pause sur six mois, ou un taux à 10 ans japonais qui recule sous 2,4 %.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Valorisation",
@@ -2274,7 +3456,8 @@
             "source": "FRED RBJPBIS",
             "lien": "https://fred.stlouisfed.org/series/RBJPBIS",
             "date": "2026-11-30",
-            "donnee": "reer_JPY"
+            "donnee": "reer_JPY",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 1,50 %, +0,50 sur trois mois",
@@ -2284,7 +3467,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_JPY"
+            "donnee": "directeur_JPY",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue +4,3 % du PIB, 2e des 8",
@@ -2316,7 +3500,8 @@
             "source": "Ministère des Finances du Japon, rendements",
             "lien": "https://www.mof.go.jp/english/policy/jgbs/",
             "date": "2026-12-24",
-            "donnee": "taux10_JPY"
+            "donnee": "taux10_JPY",
+            "mesure": 1
           },
           {
             "fait": "Croissance prévue par le FMI 0,7 % en 2027, dernière des 8",
@@ -2326,20 +3511,75 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_JPY"
+            "donnee": "pib_JPY",
+            "mesure": 1
           }
         ],
+        "score": 0,
+        "mes": -23,
+        "fts": 23,
+        "niveau": 0,
         "poids": [
-          6,
-          3
+          2,
+          0
         ],
-        "niveau": 1,
+        "detail": [
+          [
+            "Mouvements de taux attendus",
+            "+18 pb attendus",
+            -0.6,
+            null
+          ],
+          [
+            "Taux directeur",
+            "1,50 %",
+            -8.8,
+            "2026-12-21"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +1,27 point du taux directeur",
+            -2.7,
+            "2026-12-24"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.0,
+            "2026-10-31"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,31 sur trois mois",
+            -2.8,
+            "2026-09-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "−0,15 sur trois mois",
+            -2.4,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "0,7 %",
+            -14.1,
+            null
+          ],
+          [
+            "Change réel",
+            "−21,1 % de sa moyenne de dix ans",
+            9.6,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2365,7 +3605,8 @@
             "source": "FMI, parités de pouvoir d'achat",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "ppa_JPY"
+            "donnee": "ppa_JPY",
+            "mesure": 1
           },
           {
             "fait": "Change réel du yen 21,1 % sous sa moyenne de dix ans, le plus bas des 8",
@@ -2375,7 +3616,8 @@
             "source": "FRED RBJPBIS",
             "lien": "https://fred.stlouisfed.org/series/RBJPBIS",
             "date": "2026-11-30",
-            "donnee": "reer_JPY"
+            "donnee": "reer_JPY",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue +4,3 % du PIB, 2e des 8",
@@ -2395,7 +3637,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_JPY"
+            "donnee": "directeur_JPY",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -2417,20 +3660,63 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_JPY"
+            "donnee": "pib_JPY",
+            "mesure": 1
           }
         ],
-        "poids": [
-          5,
-          3
-        ],
+        "score": 13,
+        "mes": 16,
+        "fts": -3,
         "niveau": 1,
+        "poids": [
+          1,
+          2
+        ],
+        "detail": [
+          [
+            "Taux directeur",
+            "1,50 %",
+            -5.2,
+            "2026-12-21"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.1,
+            "2026-10-31"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "−0,15 sur trois mois",
+            -2.9,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "0,7 %",
+            -16.6,
+            null
+          ],
+          [
+            "Change réel",
+            "−21,1 % de sa moyenne de dix ans",
+            22.7,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "−33 % de la parité",
+            19.4,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2469,20 +3755,33 @@
             "source": "CBOE, VIX",
             "lien": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
             "date": "2026-12-24",
-            "donnee": "vix"
+            "donnee": "vix",
+            "mesure": 1
           }
         ],
+        "score": 5,
+        "mes": -2,
+        "fts": 7,
+        "niveau": 0,
         "poids": [
           1,
-          1
+          0
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            -2.5,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2530,7 +3829,8 @@
             "source": "CBOE, VIX",
             "lien": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
             "date": "2026-12-24",
-            "donnee": "vix"
+            "donnee": "vix",
+            "mesure": 1
           },
           {
             "fait": "Taux américain à 2 ans 4,85 %, +0,18 sur une semaine",
@@ -2540,20 +3840,39 @@
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
             "date": "2026-12-22",
-            "donnee": "taux2_USD"
+            "donnee": "taux2_USD",
+            "mesure": 1
           }
         ],
+        "score": -4,
+        "mes": -18,
+        "fts": 14,
+        "niveau": 0,
         "poids": [
           2,
-          2
+          0
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux directeur",
+            "0,00 %",
+            -14.3,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            -2.4,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2589,7 +3908,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_CHF"
+            "donnee": "position_CHF",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -2601,7 +3921,8 @@
             "source": "CBOE, VIX",
             "lien": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
             "date": "2026-12-24",
-            "donnee": "vix"
+            "donnee": "vix",
+            "mesure": 1
           },
           {
             "fait": "Taux américain à 2 ans 4,85 %, +0,18 sur une semaine",
@@ -2611,7 +3932,8 @@
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
             "date": "2026-12-22",
-            "donnee": "taux2_USD"
+            "donnee": "taux2_USD",
+            "mesure": 1
           },
           {
             "fait": "Statu quo de la BNS le 18/03 coté 58 %, hausse 39 %",
@@ -2621,14 +3943,44 @@
             "source": "Polymarket, décisions de la BNS",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_CHF"
+            "donnee": "reunions_CHF",
+            "mesure": 1
           }
         ],
-        "poids": [
-          2,
-          3
-        ],
+        "score": -4,
+        "mes": -17,
+        "fts": 13,
         "niveau": 0,
+        "poids": [
+          1,
+          0
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,00 point sur un mois, interbancaire 3 mois",
+            -1.4,
+            "2026-11-30"
+          ],
+          [
+            "Taux directeur",
+            "0,00 %",
+            -12.9,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            -0.0,
+            "2026-12-22"
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
@@ -2642,7 +3994,8 @@
           },
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2678,7 +4031,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_CHF"
+            "donnee": "position_CHF",
+            "mesure": 1
           },
           {
             "fait": "Hausse de 25 pb de la BNS le 18/03 cotée 39 %",
@@ -2709,7 +4063,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_CHF"
+            "donnee": "directeur_CHF",
+            "mesure": 1
           },
           {
             "fait": "Taux américain à 2 ans 4,85 %, +0,18 sur une semaine",
@@ -2719,7 +4074,8 @@
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
             "date": "2026-12-22",
-            "donnee": "taux2_USD"
+            "donnee": "taux2_USD",
+            "mesure": 1
           },
           {
             "fait": "VIX à 14,8, -5,6 sur une semaine",
@@ -2729,20 +4085,69 @@
             "source": "CBOE, VIX",
             "lien": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
             "date": "2026-12-24",
-            "donnee": "vix"
+            "donnee": "vix",
+            "mesure": 1
           }
         ],
-        "poids": [
-          3,
-          6
-        ],
+        "score": -9,
+        "mes": -27,
+        "fts": 18,
         "niveau": -1,
+        "poids": [
+          2,
+          2
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,00 point sur un mois, interbancaire 3 mois",
+            -1.0,
+            "2026-11-30"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+10 pb attendus",
+            -2.2,
+            null
+          ],
+          [
+            "Taux directeur",
+            "0,00 %",
+            -19.6,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            -0.0,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            0.7,
+            "2026-11-30"
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,15 sur trois mois",
+            -3.7,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2768,7 +4173,8 @@
             "source": "Polymarket, décisions de la BNS",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_CHF"
+            "donnee": "pricing3m_CHF",
+            "mesure": 1
           },
           {
             "fait": "Risque géopolitique à 158, +12 sur une semaine",
@@ -2809,7 +4215,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_CHF"
+            "donnee": "directeur_CHF",
+            "mesure": 1
           },
           {
             "fait": "VIX à 14,8, -5,6 sur une semaine",
@@ -2822,17 +4229,59 @@
             "donnee": "vix"
           }
         ],
-        "poids": [
-          3,
-          5
-        ],
+        "score": -27,
+        "mes": -27,
+        "fts": 0,
         "niveau": -1,
+        "poids": [
+          2,
+          3
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,00 point sur trois mois, interbancaire 3 mois",
+            -0.9,
+            "2026-11-30"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+10 pb attendus",
+            -4.5,
+            null
+          ],
+          [
+            "Taux directeur",
+            "0,00 %",
+            -19.6,
+            "2026-12-21"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            0.9,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            0.6,
+            "2026-11-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,15 sur trois mois",
+            -3.7,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2843,6 +4292,7 @@
         "pas_plus_haut": "L'écart de taux reste le plus large du panier.",
         "pas_plus_bas": "Les comptes extérieurs et publics sont les meilleurs des 8.",
         "bascule": "Une BNS qui exclut toute hausse en 2027, ou une hausse actée en mars.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Taux américain à 2 ans (sens inverse)",
@@ -2858,7 +4308,8 @@
             "source": "Polymarket, décisions de la BNS",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing6m_CHF"
+            "donnee": "pricing6m_CHF",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue +6,5 % du PIB, 1re des 8",
@@ -2890,7 +4341,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_CHF"
+            "donnee": "directeur_CHF",
+            "mesure": 1
           },
           {
             "fait": "Taux interbancaire à 3 mois -0,04 %, le plus bas des 6",
@@ -2900,7 +4352,8 @@
             "source": "FRED IR3TIB01CHM156N",
             "lien": "https://fred.stlouisfed.org/series/IR3TIB01CHM156N",
             "date": "2026-11-30",
-            "donnee": "taux3m_CHF"
+            "donnee": "taux3m_CHF",
+            "mesure": 1
           },
           {
             "fait": "Inflation prévue par le FMI 0,8 % en 2027, la plus basse des 8",
@@ -2913,17 +4366,53 @@
             "donnee": "inflfmi_CHF"
           }
         ],
+        "score": -13,
+        "mes": -28,
+        "fts": 15,
+        "niveau": -1,
         "poids": [
-          3,
-          4
+          2,
+          1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Mouvements de taux attendus",
+            "+21 pb attendus",
+            0.8,
+            null
+          ],
+          [
+            "Taux directeur",
+            "0,00 %",
+            -18.7,
+            "2026-12-21"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+0,15 sur trois mois",
+            -3.5,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,2 %",
+            -5.9,
+            null
+          ],
+          [
+            "Change réel",
+            "+0,5 % de sa moyenne de dix ans",
+            -1.1,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -2934,6 +4423,7 @@
         "pas_plus_haut": "Le franc est déjà la devise la plus chère du panier.",
         "pas_plus_bas": "Les comptes les plus sains entretiennent la demande structurelle.",
         "bascule": "Une BNS qui intervient de nouveau sur le change, ou une sortie du taux zéro au-delà de 50 pb.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Valorisation",
@@ -2981,7 +4471,8 @@
             "source": "FMI, parités de pouvoir d'achat",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "ppa_CHF"
+            "donnee": "ppa_CHF",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 0,00 %, -3,25 sous la moyenne des autres",
@@ -2991,7 +4482,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-21",
-            "donnee": "directeur_CHF"
+            "donnee": "directeur_CHF",
+            "mesure": 1
           },
           {
             "fait": "Inflation prévue par le FMI 0,8 % en 2027, la plus basse des 8",
@@ -3004,17 +4496,47 @@
             "donnee": "inflfmi_CHF"
           }
         ],
+        "score": -17,
+        "mes": -38,
+        "fts": 21,
+        "niveau": -1,
         "poids": [
           3,
-          4
+          1
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux directeur",
+            "0,00 %",
+            -11.1,
+            "2026-12-21"
+          ],
+          [
+            "Croissance prévue",
+            "1,2 %",
+            -7.0,
+            null
+          ],
+          [
+            "Change réel",
+            "+0,5 % de sa moyenne de dix ans",
+            -2.6,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "+34 % de la parité",
+            -17.7,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3027,6 +4549,7 @@
         "pas_plus_haut": "La BoC ne prépare aucune hausse.",
         "pas_plus_bas": "Le pétrole peut monter sur les tensions du Golfe.",
         "bascule": "Une escalade dans le Golfe qui fait bondir le pétrole lundi.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -3053,20 +4576,39 @@
             "source": "Polymarket, décisions de la BoC",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_CAD"
+            "donnee": "reunions_CAD",
+            "mesure": 1
           }
         ],
+        "score": 9,
+        "mes": 1,
+        "fts": 8,
+        "niveau": 1,
         "poids": [
           1,
-          1
+          0
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,03 point sur une semaine",
+            -13.6,
+            "2026-12-24"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            14.8,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3096,7 +4638,8 @@
             "source": "FRED DCOILWTICO",
             "lien": "https://fred.stlouisfed.org/series/DCOILWTICO",
             "date": "2026-12-22",
-            "donnee": "wti"
+            "donnee": "wti",
+            "mesure": 1
           },
           {
             "fait": "Navire touché par un projectile à 69 milles au nord-est de Jubail le 27/12",
@@ -3126,7 +4669,8 @@
             "source": "Polymarket, décisions de la BoC",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_CAD"
+            "donnee": "reunions_CAD",
+            "mesure": 1
           },
           {
             "fait": "Taux canadien à 2 ans 3,24 %, écart de -0,32 aux autres",
@@ -3136,20 +4680,51 @@
             "source": "Banque du Canada, rendements",
             "lien": "https://www.bankofcanada.ca/valet/docs",
             "date": "2026-12-24",
-            "donnee": "taux2_CAD"
+            "donnee": "taux2_CAD",
+            "mesure": 1
           }
         ],
-        "poids": [
-          3,
-          3
-        ],
+        "score": -5,
+        "mes": -2,
+        "fts": -3,
         "niveau": 0,
+        "poids": [
+          1,
+          1
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,03 point sur une semaine",
+            -12.7,
+            "2026-12-24"
+          ],
+          [
+            "Taux directeur",
+            "2,75 %",
+            -0.5,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            13.8,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−0,2 % face au dollar, z −0,6",
+            -1.7,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3160,6 +4735,7 @@
         "pas_plus_haut": "L'écart de taux avec les États-Unis se creuse.",
         "pas_plus_bas": "Le pétrole reste ferme et la BoC est déjà pricée à l'arrêt.",
         "bascule": "Un WTI sous 80 $, ou une inflation de décembre au-dessus de 2,8 % début janvier.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -3179,7 +4755,8 @@
             "source": "FRED DCOILWTICO",
             "lien": "https://fred.stlouisfed.org/series/DCOILWTICO",
             "date": "2026-12-22",
-            "donnee": "wti"
+            "donnee": "wti",
+            "mesure": 1
           },
           {
             "fait": "Navire touché par un projectile à 69 milles au nord-est de Jubail le 27/12",
@@ -3218,16 +4795,52 @@
             "source": "Banque du Canada, rendements",
             "lien": "https://www.bankofcanada.ca/valet/docs",
             "date": "2026-12-24",
-            "donnee": "taux2_CAD"
+            "donnee": "taux2_CAD",
+            "mesure": 1
           }
         ],
+        "score": -10,
+        "mes": -7,
+        "fts": -3,
+        "niveau": -1,
         "poids": [
-          3,
-          3
+          1,
+          2
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,00 point sur un mois",
+            -1.0,
+            "2026-12-24"
+          ],
+          [
+            "Taux directeur",
+            "2,75 %",
+            -0.4,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.2,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−0,2 % face au dollar, z −0,6",
+            -3.1,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
-        "depuis": "2026-12-27",
+        "depuis": "2026-12-19",
         "historique": [
           {
             "date": "2026-12-05",
@@ -3248,10 +4861,6 @@
           {
             "date": "2026-12-19",
             "niveau": -1
-          },
-          {
-            "date": "2026-12-27",
-            "niveau": 0
           }
         ],
         "perime": false
@@ -3262,6 +4871,7 @@
         "pas_plus_haut": "Le pétrole monte et reste le premier moteur du CAD.",
         "pas_plus_bas": "La BoC est déjà pricée à l'arrêt : le marché n'a plus grand-chose à retirer.",
         "bascule": "Une inflation de décembre au-dessus de 2,8 %, ou un WTI au-dessus de 95 $.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -3281,7 +4891,8 @@
             "source": "FRED DCOILWTICO",
             "lien": "https://fred.stlouisfed.org/series/DCOILWTICO",
             "date": "2026-12-22",
-            "donnee": "wti"
+            "donnee": "wti",
+            "mesure": 1
           },
           {
             "fait": "Indicateur avancé de l'OCDE 101,51, 1er des 6",
@@ -3321,7 +4932,8 @@
             "source": "Banque du Canada, rendements",
             "lien": "https://www.bankofcanada.ca/valet/docs",
             "date": "2026-12-24",
-            "donnee": "taux2_CAD"
+            "donnee": "taux2_CAD",
+            "mesure": 1
           },
           {
             "fait": "Chômage 6,4 %, le plus haut des 5 pays suivis",
@@ -3331,20 +4943,81 @@
             "source": "OCDE, chômage",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "chom_CAD"
+            "donnee": "chom_CAD",
+            "mesure": 1
           }
         ],
+        "score": -5,
+        "mes": -7,
+        "fts": 2,
+        "niveau": 0,
         "poids": [
-          3,
-          6
+          1,
+          3
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,00 point sur un mois",
+            -0.8,
+            "2026-12-24"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+7 pb attendus",
+            -3.0,
+            null
+          ],
+          [
+            "Taux directeur",
+            "2,75 %",
+            -0.6,
+            "2026-12-18"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,95 point du taux directeur",
+            0.4,
+            "2026-12-24"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.1,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            -0.1,
+            "2026-11-30"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−0,2 % face au dollar, z −0,6",
+            -1.2,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.0,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3355,6 +5028,7 @@
         "pas_plus_haut": "Le pétrole a rebondi et l'activité reste au-dessus de sa tendance.",
         "pas_plus_bas": "Rien ne rapproche la BoC de la Fed d'ici mars.",
         "bascule": "Une hausse de la BoC pricée pour mars au-delà de 40 %.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -3374,7 +5048,8 @@
             "source": "FRED DCOILWTICO",
             "lien": "https://fred.stlouisfed.org/series/DCOILWTICO",
             "date": "2026-12-22",
-            "donnee": "wti"
+            "donnee": "wti",
+            "mesure": 1
           },
           {
             "fait": "Indicateur avancé de l'OCDE 101,51, 1er des 6",
@@ -3384,7 +5059,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "cli_CAD"
+            "donnee": "cli_CAD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -3396,7 +5072,8 @@
             "source": "Polymarket, décisions de la BoC",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_CAD"
+            "donnee": "pricing3m_CAD",
+            "mesure": 1
           },
           {
             "fait": "Inflation tronquée 1,7 %, centile 2 sur cinq ans",
@@ -3416,7 +5093,8 @@
             "source": "OCDE, chômage",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "chom_CAD"
+            "donnee": "chom_CAD",
+            "mesure": 1
           },
           {
             "fait": "Indice des matières premières de la BoC -13,0 % sur trois mois",
@@ -3429,17 +5107,77 @@
             "donnee": "bcpi"
           }
         ],
+        "score": -34,
+        "mes": -26,
+        "fts": -8,
+        "niveau": -2,
         "poids": [
-          3,
-          5
+          0,
+          2
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,15 point sur trois mois",
+            -3.9,
+            "2026-12-24"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+7 pb attendus",
+            -6.1,
+            null
+          ],
+          [
+            "Taux directeur",
+            "2,75 %",
+            -0.6,
+            "2026-12-18"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,95 point du taux directeur",
+            0.4,
+            "2026-12-24"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            -5.5,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            -0.1,
+            "2026-11-30"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,4 % sur un an",
+            -7.9,
+            "2026-11-30"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.0,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "−0,06 sur trois mois",
+            -1.1,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": -2,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3450,6 +5188,7 @@
         "pas_plus_haut": "La BoC ne remontera pas tant que l'inflation reste sous celle des autres.",
         "pas_plus_bas": "Le CAD est déjà bon marché.",
         "bascule": "Un chômage au-dessus de 7 %, ou une inflation tronquée revenue au-dessus de 2,5 %.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -3469,7 +5208,8 @@
             "source": "FRED RBCABIS",
             "lien": "https://fred.stlouisfed.org/series/RBCABIS",
             "date": "2026-11-30",
-            "donnee": "reer_CAD"
+            "donnee": "reer_CAD",
+            "mesure": 1
           },
           {
             "fait": "Indicateur avancé de l'OCDE 101,51, 1er des 6",
@@ -3479,7 +5219,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "cli_CAD"
+            "donnee": "cli_CAD",
+            "mesure": 1
           },
           {
             "fait": "Solde budgétaire prévu -2,4 % du PIB, 3e des 8",
@@ -3511,7 +5252,8 @@
             "source": "OCDE, chômage",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "chom_CAD"
+            "donnee": "chom_CAD",
+            "mesure": 1
           },
           {
             "fait": "BoC +25 pb à 2,75 % le 09/12, sans signal de nouvelles hausses",
@@ -3523,17 +5265,71 @@
             "date": "2026-12-09"
           }
         ],
+        "score": -14,
+        "mes": -12,
+        "fts": -2,
+        "niveau": -1,
         "poids": [
-          3,
-          4
+          1,
+          2
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Mouvements de taux attendus",
+            "+7 pb attendus",
+            -7.7,
+            null
+          ],
+          [
+            "Taux directeur",
+            "2,75 %",
+            -0.6,
+            "2026-12-18"
+          ],
+          [
+            "Pente de la courbe",
+            "10 ans à +0,95 point du taux directeur",
+            0.4,
+            "2026-12-24"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,4 % sur un an",
+            -7.5,
+            "2026-11-30"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.0,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "−0,06 sur trois mois",
+            -1.0,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,7 %",
+            2.2,
+            null
+          ],
+          [
+            "Change réel",
+            "−6,4 % de sa moyenne de dix ans",
+            2.6,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3559,7 +5355,8 @@
             "source": "FRED RBCABIS",
             "lien": "https://fred.stlouisfed.org/series/RBCABIS",
             "date": "2026-11-30",
-            "donnee": "reer_CAD"
+            "donnee": "reer_CAD",
+            "mesure": 1
           },
           {
             "fait": "Solde budgétaire prévu -2,4 % du PIB, 3e des 8",
@@ -3579,7 +5376,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_CAD"
+            "donnee": "pib_CAD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -3591,7 +5389,8 @@
             "source": "OCDE, chômage",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-11-30",
-            "donnee": "chom_CAD"
+            "donnee": "chom_CAD",
+            "mesure": 1
           },
           {
             "fait": "Inflation prévue par le FMI 2,4 % en 2027, 7e des 8",
@@ -3614,17 +5413,59 @@
             "donnee": "courant_CAD"
           }
         ],
-        "poids": [
-          4,
-          3
-        ],
+        "score": 5,
+        "mes": 8,
+        "fts": -3,
         "niveau": 0,
+        "poids": [
+          1,
+          2
+        ],
+        "detail": [
+          [
+            "Taux directeur",
+            "2,75 %",
+            -0.4,
+            "2026-12-18"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,0 point sur trois mois",
+            -1.1,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "−0,06 sur trois mois",
+            -1.2,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,7 %",
+            2.7,
+            null
+          ],
+          [
+            "Change réel",
+            "−6,4 % de sa moyenne de dix ans",
+            6.1,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "−1 % de la parité",
+            1.5,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3652,7 +5493,8 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -3664,20 +5506,33 @@
             "source": "Polymarket, décisions de la RBA",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_AUD"
+            "donnee": "reunions_AUD",
+            "mesure": 1
           }
         ],
-        "poids": [
-          1,
-          1
-        ],
+        "score": 0,
+        "mes": 0,
+        "fts": 0,
         "niveau": 0,
+        "poids": [
+          0,
+          0
+        ],
+        "detail": [
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.4,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3703,7 +5558,8 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           },
           {
             "fait": "Fixing du yuan à 6,7040 le 24/12, le plus fort depuis juillet 2022",
@@ -3733,7 +5589,8 @@
             "source": "Polymarket, décisions de la RBA",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_AUD"
+            "donnee": "reunions_AUD",
+            "mesure": 1
           },
           {
             "fait": "Fonds acheteurs nets d'AUD à 7,1 % de l'intérêt ouvert",
@@ -3746,17 +5603,41 @@
             "donnee": "position_AUD"
           }
         ],
-        "poids": [
-          3,
-          3
-        ],
+        "score": 6,
+        "mes": 16,
+        "fts": -10,
         "niveau": 0,
+        "poids": [
+          1,
+          2
+        ],
+        "detail": [
+          [
+            "Taux directeur",
+            "4,85 %",
+            10.1,
+            "2026-12-17"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.3,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−1,9 % face au dollar, z −1,8",
+            7.3,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3767,6 +5648,7 @@
         "pas_plus_haut": "Les tensions sur les puces et des fonds déjà acheteurs.",
         "pas_plus_bas": "La Bourse américaine reste le moteur.",
         "bascule": "Une baisse de plus de 5 % de la Bourse américaine, ou des PMI chinois sous 49.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -3782,7 +5664,8 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           },
           {
             "fait": "Fixing du yuan à 6,7040 le 24/12, le plus fort depuis juillet 2022",
@@ -3812,7 +5695,8 @@
             "source": "Polymarket, décisions de la RBA",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_AUD"
+            "donnee": "reunions_AUD",
+            "mesure": 1
           },
           {
             "fait": "Minutes de la RBA publiées le 22/12 : statu quo unanime à 4,85 %, scénarios plus serrés comme plus souples pour 2027",
@@ -3831,14 +5715,50 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_AUD"
+            "donnee": "position_AUD",
+            "mesure": 1
           }
         ],
+        "score": 27,
+        "mes": 30,
+        "fts": -3,
+        "niveau": 1,
         "poids": [
-          3,
-          4
+          1,
+          2
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,13 point sur un mois, interbancaire 3 mois",
+            10.5,
+            "2026-11-30"
+          ],
+          [
+            "Taux directeur",
+            "4,85 %",
+            9.1,
+            "2026-12-17"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−1,9 % face au dollar, z −1,8",
+            13.2,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
@@ -3856,7 +5776,8 @@
           },
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3867,6 +5788,7 @@
         "pas_plus_haut": "Tant que la Bourse monte, l'AUD résiste.",
         "pas_plus_bas": "La Chine ralentit et la RBA envisage des baisses.",
         "bascule": "Des PMI chinois au-dessus de 50, ou une baisse de la RBA en mars cotée au-delà de 30 %.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -3882,7 +5804,8 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 4,85 %, le plus élevé des 8",
@@ -3892,7 +5815,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-17",
-            "donnee": "directeur_AUD"
+            "donnee": "directeur_AUD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -3904,7 +5828,8 @@
             "source": "Polymarket, décisions de la RBA",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_AUD"
+            "donnee": "pricing3m_AUD",
+            "mesure": 1
           },
           {
             "fait": "Indicateur avancé de la Chine 96,49, centile 2 sur cinq ans",
@@ -3933,7 +5858,8 @@
             "source": "FRED PIORECRUSDM",
             "lien": "https://fred.stlouisfed.org/series/PIORECRUSDM",
             "date": "2026-11-30",
-            "donnee": "fer"
+            "donnee": "fer",
+            "mesure": 1
           },
           {
             "fait": "Confiance des ménages de l'OCDE 97,65, centile 2",
@@ -3946,17 +5872,71 @@
             "donnee": "men_AUD"
           }
         ],
+        "score": 7,
+        "mes": 13,
+        "fts": -6,
+        "niveau": 0,
         "poids": [
-          3,
-          5
+          0,
+          3
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,13 point sur un mois, interbancaire 3 mois",
+            8.0,
+            "2026-11-30"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "−2 pb attendus",
+            -6.2,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,85 %",
+            13.9,
+            "2026-12-17"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            -3.3,
+            "2026-11-30"
+          ],
+          [
+            "Écart à la juste valeur",
+            "−1,9 % face au dollar, z −1,8",
+            5.0,
+            null
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,1 point sur trois mois",
+            -3.5,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -3967,6 +5947,7 @@
         "pas_plus_haut": "L'inflation à 4,9 % empêche la RBA de baisser vite.",
         "pas_plus_bas": "La Chine ralentit et le chômage monte.",
         "bascule": "Une inflation trimestrielle de janvier au-dessus de 4 % en tronqué, ou un indicateur avancé chinois qui remonte.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -3982,7 +5963,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-17",
-            "donnee": "directeur_AUD"
+            "donnee": "directeur_AUD",
+            "mesure": 1
           },
           {
             "fait": "Inflation 4,9 % sur un an, la plus haute des 6",
@@ -3992,7 +5974,8 @@
             "source": "OCDE, prix à la consommation",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-10-31",
-            "donnee": "infl_AUD"
+            "donnee": "infl_AUD",
+            "mesure": 1
           },
           {
             "fait": "S&P 500 +5,8 % sur une semaine",
@@ -4014,7 +5997,8 @@
             "source": "Polymarket, décisions de la RBA",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_AUD"
+            "donnee": "pricing3m_AUD",
+            "mesure": 1
           },
           {
             "fait": "Indicateur avancé de la Chine 96,49, centile 2 sur cinq ans",
@@ -4034,7 +6018,8 @@
             "source": "FRED PIORECRUSDM",
             "lien": "https://fred.stlouisfed.org/series/PIORECRUSDM",
             "date": "2026-11-30",
-            "donnee": "fer"
+            "donnee": "fer",
+            "mesure": 1
           },
           {
             "fait": "Chômage 4,8 %, centile 98 sur cinq ans",
@@ -4044,7 +6029,8 @@
             "source": "RBA, tableau H5 (emploi)",
             "lien": "https://www.rba.gov.au/statistics/tables/",
             "date": "2026-11-30",
-            "donnee": "chom_AUD"
+            "donnee": "chom_AUD",
+            "mesure": 1
           },
           {
             "fait": "Confiance des ménages de l'OCDE 97,65, centile 2",
@@ -4057,17 +6043,71 @@
             "donnee": "men_AUD"
           }
         ],
+        "score": 20,
+        "mes": 20,
+        "fts": 0,
+        "niveau": 1,
         "poids": [
-          3,
-          5
+          1,
+          2
         ],
-        "niveau": -1,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,42 point sur trois mois, interbancaire 3 mois",
+            7.6,
+            "2026-11-30"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "−2 pb attendus",
+            -12.5,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,85 %",
+            13.9,
+            "2026-12-17"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            -0.1,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            -2.7,
+            "2026-11-30"
+          ],
+          [
+            "Inflation sous-jacente",
+            "3,6 % sur un an",
+            16.5,
+            "2026-10-31"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,1 point sur trois mois",
+            -3.5,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,03 sur trois mois",
+            0.4,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": -1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4093,7 +6133,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-17",
-            "donnee": "directeur_AUD"
+            "donnee": "directeur_AUD",
+            "mesure": 1
           },
           {
             "fait": "Taux interbancaire à 3 mois 4,93 %, 1er des 6",
@@ -4103,7 +6144,8 @@
             "source": "FRED IR3TIB01AUM156N",
             "lien": "https://fred.stlouisfed.org/series/IR3TIB01AUM156N",
             "date": "2026-11-30",
-            "donnee": "taux3m_AUD"
+            "donnee": "taux3m_AUD",
+            "mesure": 1
           },
           {
             "fait": "Inflation prévue par le FMI 3,1 % en 2027, la plus haute des 8",
@@ -4145,20 +6187,69 @@
             "source": "FRED RBAUBIS",
             "lien": "https://fred.stlouisfed.org/series/RBAUBIS",
             "date": "2026-11-30",
-            "donnee": "reer_AUD"
+            "donnee": "reer_AUD",
+            "mesure": 1
           }
         ],
-        "poids": [
-          4,
-          4
-        ],
+        "score": 0,
+        "mes": 9,
+        "fts": -9,
         "niveau": 0,
+        "poids": [
+          1,
+          3
+        ],
+        "detail": [
+          [
+            "Mouvements de taux attendus",
+            "−2 pb attendus",
+            -13.8,
+            null
+          ],
+          [
+            "Taux directeur",
+            "4,85 %",
+            13.2,
+            "2026-12-17"
+          ],
+          [
+            "Inflation sous-jacente",
+            "3,6 % sur un an",
+            15.7,
+            "2026-10-31"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,1 point sur trois mois",
+            -3.4,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,03 sur trois mois",
+            0.4,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,6 %",
+            0.6,
+            null
+          ],
+          [
+            "Change réel",
+            "+5,8 % de sa moyenne de dix ans",
+            -3.9,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4169,6 +6260,7 @@
         "pas_plus_haut": "L'AUD est cher et la Chine ralentit.",
         "pas_plus_bas": "Le portage reste le meilleur du panier.",
         "bascule": "Un cycle de baisses de la RBA de plus de 50 pb pricé pour 2027.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Écart de taux",
@@ -4184,7 +6276,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-17",
-            "donnee": "directeur_AUD"
+            "donnee": "directeur_AUD",
+            "mesure": 1
           },
           {
             "fait": "Taux interbancaire à 3 mois 4,93 %, 1er des 6",
@@ -4194,7 +6287,8 @@
             "source": "FRED IR3TIB01AUM156N",
             "lien": "https://fred.stlouisfed.org/series/IR3TIB01AUM156N",
             "date": "2026-11-30",
-            "donnee": "taux3m_AUD"
+            "donnee": "taux3m_AUD",
+            "mesure": 1
           },
           {
             "fait": "Inflation prévue par le FMI 3,1 % en 2027, la plus haute des 8",
@@ -4216,7 +6310,8 @@
             "source": "FMI, parités de pouvoir d'achat",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "ppa_AUD"
+            "donnee": "ppa_AUD",
+            "mesure": 1
           },
           {
             "fait": "Balance courante prévue -2,7 % du PIB",
@@ -4239,17 +6334,59 @@
             "donnee": "cli_CHN"
           }
         ],
+        "score": -13,
+        "mes": -10,
+        "fts": -3,
+        "niveau": -1,
         "poids": [
-          4,
-          4
+          1,
+          2
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux directeur",
+            "4,85 %",
+            7.8,
+            "2026-12-17"
+          ],
+          [
+            "Chômage, tendance",
+            "+0,1 point sur trois mois",
+            -4.0,
+            "2026-11-30"
+          ],
+          [
+            "Indicateur avancé, tendance",
+            "+0,03 sur trois mois",
+            0.5,
+            "2026-11-30"
+          ],
+          [
+            "Croissance prévue",
+            "1,6 %",
+            0.7,
+            null
+          ],
+          [
+            "Change réel",
+            "+5,8 % de sa moyenne de dix ans",
+            -9.2,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "+14 % de la parité",
+            -6.4,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": -1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4277,7 +6414,8 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -4289,20 +6427,33 @@
             "source": "Polymarket, décisions de la RBNZ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_NZD"
+            "donnee": "reunions_NZD",
+            "mesure": 1
           }
         ],
-        "poids": [
-          1,
-          1
-        ],
+        "score": 0,
+        "mes": 0,
+        "fts": 0,
         "niveau": 0,
+        "poids": [
+          0,
+          0
+        ],
+        "detail": [
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.4,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4328,7 +6479,8 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           },
           {
             "fait": "Fonds vendeurs nets de NZD à -15,5 % de l'intérêt ouvert",
@@ -4350,7 +6502,8 @@
             "source": "Polymarket, décisions de la RBNZ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_NZD"
+            "donnee": "reunions_NZD",
+            "mesure": 1
           },
           {
             "fait": "Trump le 24/12 : il signera la loi sur les exportations de puces vers la Chine",
@@ -4362,17 +6515,35 @@
             "date": "2026-12-24"
           }
         ],
-        "poids": [
-          2,
-          2
-        ],
+        "score": -2,
+        "mes": 0,
+        "fts": -2,
         "niveau": 0,
+        "poids": [
+          1,
+          1
+        ],
+        "detail": [
+          [
+            "Taux directeur",
+            "3,00 %",
+            0.8,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent +12 % sur une semaine",
+            0.3,
+            "2026-12-22"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4398,7 +6569,8 @@
             "source": "FRED SP500",
             "lien": "https://fred.stlouisfed.org/series/SP500",
             "date": "2026-12-23",
-            "donnee": "sp500"
+            "donnee": "sp500",
+            "mesure": 1
           },
           {
             "fait": "Fonds vendeurs nets de NZD à -15,5 % de l'intérêt ouvert",
@@ -4408,7 +6580,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_NZD"
+            "donnee": "position_NZD",
+            "mesure": 1
           },
           {
             "fait": "Fixing du yuan à 6,7040 le 24/12, le plus fort depuis juillet 2022",
@@ -4429,7 +6602,8 @@
             "source": "Polymarket, décisions de la RBNZ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "reunions_NZD"
+            "donnee": "reunions_NZD",
+            "mesure": 1
           },
           {
             "fait": "Trump le 24/12 : il signera la loi sur les exportations de puces vers la Chine",
@@ -4441,17 +6615,47 @@
             "date": "2026-12-24"
           }
         ],
-        "poids": [
-          3,
-          2
-        ],
+        "score": -3,
+        "mes": -8,
+        "fts": 5,
         "niveau": 0,
+        "poids": [
+          1,
+          1
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,06 point sur un mois, interbancaire 3 mois",
+            -6.3,
+            "2026-11-30"
+          ],
+          [
+            "Taux directeur",
+            "3,00 %",
+            0.7,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4477,7 +6681,8 @@
             "source": "Polymarket, décisions de la RBNZ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_NZD"
+            "donnee": "pricing3m_NZD",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 3,00 %, +0,25 sur un mois",
@@ -4487,7 +6692,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-18",
-            "donnee": "directeur_NZD"
+            "donnee": "directeur_NZD",
+            "mesure": 1
           },
           {
             "fait": "Fonds vendeurs nets de NZD à -15,5 % de l'intérêt ouvert",
@@ -4497,7 +6703,8 @@
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
             "date": "2026-12-21",
-            "donnee": "position_NZD"
+            "donnee": "position_NZD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -4531,17 +6738,65 @@
             "donnee": "core_NZD"
           }
         ],
+        "score": -3,
+        "mes": 3,
+        "fts": -6,
+        "niveau": 0,
         "poids": [
-          4,
+          0,
           3
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "−0,06 point sur un mois, interbancaire 3 mois",
+            -4.8,
+            "2026-11-30"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+21 pb attendus",
+            1.6,
+            null
+          ],
+          [
+            "Taux directeur",
+            "3,00 %",
+            1.1,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent +0 % sur un mois",
+            0.0,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −5 % sur un mois",
+            -0.1,
+            "2026-11-30"
+          ],
+          [
+            "Position extrême des fonds",
+            "",
+            0.0,
+            "2026-12-21"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+2,39 sur trois mois",
+            6.1,
+            "2026-09-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 0,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4567,7 +6822,8 @@
             "source": "Polymarket, décisions de la RBNZ",
             "lien": "https://polymarket.com/",
             "date": "2026-12-27",
-            "donnee": "pricing3m_NZD"
+            "donnee": "pricing3m_NZD",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 3,00 %, +0,25 sur un mois",
@@ -4577,7 +6833,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-18",
-            "donnee": "directeur_NZD"
+            "donnee": "directeur_NZD",
+            "mesure": 1
           },
           {
             "fait": "Confiance des entreprises de l'OCDE 102,84, centile 100",
@@ -4587,7 +6844,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-09-30",
-            "donnee": "ent_NZD"
+            "donnee": "ent_NZD",
+            "mesure": 1
           },
           {
             "fait": "Fonds vendeurs nets de NZD à -15,5 % de l'intérêt ouvert",
@@ -4619,20 +6877,69 @@
             "source": "OCDE, prix à la consommation",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-09-30",
-            "donnee": "core_NZD"
+            "donnee": "core_NZD",
+            "mesure": 1
           }
         ],
-        "poids": [
-          5,
-          2
-        ],
+        "score": 15,
+        "mes": 7,
+        "fts": 8,
         "niveau": 1,
+        "poids": [
+          1,
+          1
+        ],
+        "detail": [
+          [
+            "Taux à 2 ans, variation",
+            "+0,21 point sur trois mois, interbancaire 3 mois",
+            3.3,
+            "2026-11-30"
+          ],
+          [
+            "Mouvements de taux attendus",
+            "+21 pb attendus",
+            3.2,
+            null
+          ],
+          [
+            "Taux directeur",
+            "3,00 %",
+            1.1,
+            "2026-12-18"
+          ],
+          [
+            "Pétrole",
+            "Brent −19 % sur trois mois",
+            -0.1,
+            "2026-12-22"
+          ],
+          [
+            "Métaux",
+            "fer et cuivre −7 % sur trois mois",
+            -0.1,
+            "2026-11-30"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,5 % sur un an",
+            -6.1,
+            "2026-09-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+2,39 sur trois mois",
+            6.1,
+            "2026-09-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4658,7 +6965,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_NZD"
+            "donnee": "pib_NZD",
+            "mesure": 1
           },
           {
             "fait": "Confiance des entreprises de l'OCDE 102,84, centile 100",
@@ -4668,7 +6976,8 @@
             "source": "OCDE, indicateurs avancés et confiance",
             "lien": "https://data-explorer.oecd.org/",
             "date": "2026-09-30",
-            "donnee": "ent_NZD"
+            "donnee": "ent_NZD",
+            "mesure": 1
           },
           {
             "fait": "Change réel 6,5 % sous sa moyenne de dix ans, centile 2",
@@ -4678,7 +6987,8 @@
             "source": "FRED RBNZBIS",
             "lien": "https://fred.stlouisfed.org/series/RBNZBIS",
             "date": "2026-11-30",
-            "donnee": "reer_NZD"
+            "donnee": "reer_NZD",
+            "mesure": 1
           },
           {
             "fait": "Taux directeur 3,00 %, +0,25 sur un mois",
@@ -4688,7 +6998,8 @@
             "source": "BRI, taux directeurs",
             "lien": "https://data.bis.org/topics/CBPOL",
             "date": "2026-12-18",
-            "donnee": "directeur_NZD"
+            "donnee": "directeur_NZD",
+            "mesure": 1
           }
         ],
         "contre": [
@@ -4713,17 +7024,59 @@
             "donnee": "cli_CHN"
           }
         ],
+        "score": 13,
+        "mes": 22,
+        "fts": -9,
+        "niveau": 1,
         "poids": [
-          5,
+          0,
           2
         ],
-        "niveau": 1,
+        "detail": [
+          [
+            "Mouvements de taux attendus",
+            "+21 pb attendus",
+            1.1,
+            null
+          ],
+          [
+            "Taux directeur",
+            "3,00 %",
+            1.0,
+            "2026-12-18"
+          ],
+          [
+            "Inflation sous-jacente",
+            "2,5 % sur un an",
+            -5.8,
+            "2026-09-30"
+          ],
+          [
+            "Confiance des entreprises, tendance",
+            "+2,39 sur trois mois",
+            5.8,
+            "2026-09-30"
+          ],
+          [
+            "Croissance prévue",
+            "2,6 %",
+            16.9,
+            null
+          ],
+          [
+            "Change réel",
+            "−6,5 % de sa moyenne de dix ans",
+            2.6,
+            "2026-11-30"
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 1
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
@@ -4734,6 +7087,7 @@
         "pas_plus_haut": "Les déficits jumeaux.",
         "pas_plus_bas": "La croissance la plus forte du panier.",
         "bascule": "Une RBNZ qui monte au-delà de 3,75 %, ou une croissance chinoise qui décroche.",
+        "changement": "Score recalculé avec les mesures chiffrées.",
         "moteurs": [
           {
             "nom": "Croissance",
@@ -4749,7 +7103,8 @@
             "source": "FMI, croissance prévue par le fmi",
             "lien": "https://www.imf.org/external/datamapper",
             "date": "2026-12-27",
-            "donnee": "pib_NZD"
+            "donnee": "pib_NZD",
+            "mesure": 1
           },
           {
             "fait": "Change réel 6,5 % sous sa moyenne de dix ans, centile 2",
@@ -4759,7 +7114,8 @@
             "source": "FRED RBNZBIS",
             "lien": "https://fred.stlouisfed.org/series/RBNZBIS",
             "date": "2026-11-30",
-            "donnee": "reer_NZD"
+            "donnee": "reer_NZD",
+            "mesure": 1
           },
           {
             "fait": "Confiance des entreprises de l'OCDE 102,84, centile 100",
@@ -4804,23 +7160,58 @@
             "donnee": "budget_NZD"
           }
         ],
+        "score": 19,
+        "mes": 30,
+        "fts": -11,
+        "niveau": 1,
         "poids": [
-          4,
+          1,
           3
         ],
-        "niveau": 0,
+        "detail": [
+          [
+            "Taux directeur",
+            "3,00 %",
+            0.6,
+            "2026-12-18"
+          ],
+          [
+            "Croissance prévue",
+            "2,6 %",
+            20.0,
+            null
+          ],
+          [
+            "Change réel",
+            "−6,5 % de sa moyenne de dix ans",
+            6.1,
+            "2026-11-30"
+          ],
+          [
+            "Parité de pouvoir d'achat",
+            "−4 % de la parité",
+            3.3,
+            null
+          ]
+        ],
         "maj": "2026-12-27",
         "depuis": "2026-12-27",
         "historique": [
           {
             "date": "2026-12-27",
-            "niveau": 0
+            "niveau": 1,
+            "effet": "2026-12-28"
           }
         ],
         "perime": false
       }
     }
   },
+  "seuils": [
+    8,
+    28,
+    56
+  ],
   "taux": {
     "USD": {
       "banque": "Fed",

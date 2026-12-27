@@ -1,4 +1,4 @@
-# GUIDE · 27/12/2026 19:06
+# GUIDE · 27/12/2026 19:45
 
 Refait par `scripts/guide.py` à chaque passage. Ne pas modifier à la main : ce serait effacé au passage suivant.
 

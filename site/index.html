@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Grille des biais FX</title>
-<meta name="claude:search" content="Terminal de biais FX : huit devises, sept échéances de un jour à un an, score de −3 à +3. Grille à lentilles (biais, variation, preuves, cours, avis personnel), surface 3D, rejeu dans le temps, radar d'anomalies, matrice des paires et calendrier. Chaque case ouvre un dossier avec le cours coloré par le biais, les faits sourcés et les probabilités de taux. Verts très sombres, menthe et brique.">
+<meta name="claude:search" content="Classement fondamental des huit grandes devises sur sept échéances, de un jour à un an. Chaque colonne va de la plus forte à la plus faible, avec un score de −100 à +100 fait de mesures chiffrées et de faits sourcés. Suivi d'une devise d'une échéance à l'autre, rejeu dans le temps, matrice des paires, dossier par case, journal des biais face au mouvement réel. Verts très sombres, menthe et brique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -44,7 +44,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .places .ouvert i{background:var(--v4);box-shadow:0 0 0 3px rgba(142,182,155,.2)}
 .etat{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--v4);white-space:nowrap}
 .etat{height:34px;padding:0 8px;border-radius:5px}.etat:hover{background:var(--v2);color:var(--v5)}.etat.vieux{color:var(--br)}.etat b{font-weight:500}
-.demo{padding:3px 8px;border:1px solid var(--v3);border-radius:4px;color:var(--v5);font-size:13px;white-space:nowrap}
+.demo{flex:none;padding:3px 8px;border:1px solid var(--v3);border-radius:4px;color:var(--v5);font-size:13px;white-space:nowrap}
 .demo[hidden]{display:none}
 @media(max-width:1240px){.places{display:none}.etat{margin-left:auto}}
 @media(max-width:640px){.barre{flex-wrap:wrap;padding:9px 12px}.cmd{order:5;flex-basis:100%;max-width:none}.ns{display:none}.etat{padding:0}}
@@ -63,19 +63,19 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 
 <style>
 .desk[hidden]{display:none}.desk{display:grid;gap:1px;background:var(--v2);border-bottom:1px solid var(--v2)}
-.haut{display:grid;gap:1px;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);grid-template-rows:auto 1fr}
+.haut{display:grid;gap:1px;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
 .bas{display:grid;gap:1px;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,1.05fr)}
 .pan{background:var(--v0);display:flex;flex-direction:column}
-#p-grille{grid-row:span 2}
 .t{display:flex;align-items:center;gap:8px;min-height:46px;padding:6px 12px 6px 16px;border-bottom:1px solid var(--v2)}
 .t h2{font-size:14px}.t>.ic,.t h2+.ic{color:var(--v4)}.t .ech{color:var(--v4);font-size:13px}
 .t .d{margin-left:auto;display:flex;gap:2px;align-items:center}
 .b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:5px;color:var(--v4)}
-.b:hover,.b[aria-pressed=true]{background:var(--v2);color:var(--v5)}
+.b[hidden]{display:none}.b:hover,.b[aria-pressed=true]{background:var(--v2);color:var(--v5)}
 .seg{display:flex;gap:2px;flex-wrap:wrap}
 .seg button{display:flex;align-items:center;gap:7px;height:34px;padding:0 10px;border-radius:5px;color:var(--v4);font-size:13px;font-weight:500;white-space:nowrap}
 .seg button:hover{color:var(--v5)}.seg button[aria-pressed=true]{background:var(--v3);color:var(--v5)}
-@media(max-width:1180px){.haut{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}#p-grille{grid-column:1/-1;grid-row:auto}.bas{grid-template-columns:repeat(2,minmax(0,1fr))}#p-agenda{grid-column:1/-1}}
+@media(max-width:1100px){.haut{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1180px){.bas{grid-template-columns:repeat(2,minmax(0,1fr))}#p-agenda{grid-column:1/-1}}
 @media(max-width:720px){.haut,.bas{grid-template-columns:minmax(0,1fr)}.t{padding-left:12px}}
 @media(max-width:600px){.t .seg button:not([aria-pressed=true]) span{display:none}}
 
@@ -92,18 +92,47 @@ tbody tr.sur th b,thead th.sur button{color:var(--v5)}tbody tr.sur th span{color
 td{padding:0}
 .k{display:flex;align-items:center;justify-content:space-between;gap:6px;width:100%;height:46px;padding:0 10px;border-radius:4px;background:var(--f);color:var(--e);transition:background-color .28s,color .28s;overflow:hidden}
 .k b{font-weight:600;font-size:17px;white-space:nowrap}
-.k.pet b{font-size:15px}.k[data-pn] b::after{content:"";display:inline-block;margin-left:7px;vertical-align:middle;border:4.5px solid transparent}.k[data-pn=haut] b::after{border-bottom:7px solid #8EB69B;border-top:0}.k[data-pn=bas] b::after{border-top:7px solid #DE7C63;border-bottom:0}
+.k.pet b{font-size:15px}
 .k svg{width:46px;height:20px;flex:none;overflow:visible;fill:none;stroke:currentColor;stroke-width:1.5;opacity:.6}
 .k.lent svg{visibility:hidden}
 .k.tard{background-image:repeating-linear-gradient(135deg,rgba(218,241,222,.13) 0 2px,transparent 2px 7px)}
 .k.vide{background:none;box-shadow:inset 0 0 0 1px var(--v2);color:var(--v35)}
 tfoot th,tfoot td{color:var(--v4);font-size:13px;padding-top:4px}
 tfoot th span{margin:0;color:inherit}tfoot th .ic{display:none}tfoot td{padding-left:10px;white-space:nowrap}tfoot b{font-weight:500;font-size:14px;color:var(--v5)}tfoot span{margin-left:6px;color:var(--v35)}
-@media(min-width:1181px){.gr .k,tbody th button{height:56px}tbody th button{line-height:56px}#radar.tout{max-height:243px;overflow-y:auto}.mx tbody .k{height:34px}}
+@media(min-width:1181px){.gr .k,tbody th button{height:56px}tbody th button{line-height:56px}#radar.tout{max-height:330px;overflow-y:auto}.mx tbody .k{height:34px}}
 @media(min-width:1181px) and (max-width:1380px),(max-width:900px){.k svg{width:32px}th.dv{width:62px}tbody th span{display:none}}
 @media(max-width:600px){.gr{padding:6px 8px}table{border-spacing:2px}th.dv{width:42px}tbody th span,.k svg,tfoot span{display:none}tbody th b{font-size:14px}.k{padding:0;justify-content:center;height:44px}.k b{font-size:15px}.k.pet b{font-size:13px;font-weight:500}
 thead button{padding:0;text-align:center}thead button .l{display:none}thead button .c{display:inline}tfoot td{padding-left:0;text-align:center}tfoot th span{display:none}tfoot th .ic{display:block}tfoot b{font-size:13px}}
 
+.rg{padding:6px 10px 4px;flex:1;display:flex;flex-direction:column}.rg[hidden],.gr[hidden]{display:none}
+.rgt{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.rgt button{height:36px;margin:0 14px;border-radius:4px 4px 0 0;color:var(--v4);font-size:13px;font-weight:500;text-align:center;white-space:nowrap;border-bottom:2px solid var(--v2)}
+.rgt button:hover,.rgt button.sur{color:var(--v5)}.rgt button[aria-pressed=true]{color:var(--v5);border-bottom-color:var(--v5)}.rgt .c{display:none}
+.rgc{position:relative;flex:1;min-height:438px;margin-top:8px}
+.rgc svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;pointer-events:none}
+.rgc path{stroke:var(--v2);stroke-width:1.5;transition:stroke .15s}.rgc path.z{stroke:var(--v35);stroke-width:1;stroke-dasharray:2 4}
+.rgc path.on{stroke:var(--v5);stroke-width:2.5}
+.rgc .fd{position:absolute;top:-8px;bottom:0;background:var(--v1);opacity:.55;border-radius:0 0 6px 6px;transition:left .25s}
+.pl8{position:absolute;top:0;display:flex;align-items:center;justify-content:space-between;padding:0 10px;border-radius:5px;background:var(--f);color:var(--e);transition:transform .38s cubic-bezier(.2,.8,.2,1),background-color .28s,opacity .15s;white-space:nowrap;overflow:hidden}
+.pl8[hidden]{display:none}.pl8 b{font-weight:600;font-size:15px}.pl8 span{font:500 14px var(--mono)}
+.rgc.suit .pl8:not(.on){opacity:.28}.pl8.on{box-shadow:0 0 0 2px var(--v0),0 0 0 3.5px var(--v5);z-index:2}
+.pl8.tard{background-image:repeating-linear-gradient(135deg,rgba(218,241,222,.13) 0 2px,transparent 2px 7px)}
+.sv{display:flex;align-items:center;gap:2px;padding:4px 14px 0;color:var(--v35);font-size:13px;flex-wrap:wrap}.sv span{margin-right:8px}
+.sv button{height:32px;padding:0 9px;border-radius:5px;font:500 13px var(--mono);color:var(--v4)}.sv button:hover{color:var(--v5)}.sv button[aria-pressed=true]{background:var(--v3);color:var(--v5)}
+@media(max-width:900px){.rgt button{margin:0 7px}}
+@media(max-width:600px){.rg{padding:4px 4px 2px}.rgt button{margin:0 3px}.rgt .l{display:none}.rgt .c{display:inline}.pl8{flex-direction:column;justify-content:center;padding:0;line-height:1.1}.pl8 b{font-size:14px}.pl8 span{font-size:12.5px;letter-spacing:-.03em}.sv{padding:6px 8px 0}.sv span{display:none}.sv button{flex:1;padding:0;text-align:center}}
+.fo{flex:1;display:flex;flex-direction:column;padding:4px 0}
+.fo button{flex:1 1 50px;display:grid;grid-template-columns:44px minmax(0,1fr) 48px;gap:4px 12px;align-items:center;align-content:center;width:100%;min-height:50px;padding:5px 16px}
+.fo button:hover,.fo button.sur{background:var(--v1)}
+.fo b{font-weight:600;font-size:15px}.fo strong{font:500 15px var(--mono);text-align:right}
+.fo em{grid-column:2/-1;font-style:normal;color:var(--v4);font-size:13px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bx{position:relative;height:14px}.bx::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--v3)}
+.bx s{position:absolute;top:0;bottom:0;transition:left .3s,width .3s}.bx s.f{opacity:.5}.bx i{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--v5);transition:left .3s}
+.t .le{display:flex;gap:14px;color:var(--v4);font-size:13px;white-space:nowrap}.le span{display:flex;align-items:center;gap:6px}.le i{width:14px;height:10px;border-radius:2px;background:var(--v4)}.le span+span i{opacity:.5}
+#f-kpi{grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--v2);border-bottom:0}#f-kpi div{padding:9px 8px 10px 16px}#f-kpi b{font-size:19px}
+.ms{list-style:none}.ms li{display:grid;grid-template-columns:minmax(0,1fr) 120px 40px;gap:12px;align-items:center;min-height:38px;padding:4px 0;border-top:1px solid var(--v1)}.ms li:first-child{border-top:0}
+.ms small{display:block;color:var(--v35);font-size:13px;line-height:1.35}.ms strong{font:500 14px var(--mono);text-align:right}
+@media(max-width:600px){.fo button{padding:5px 12px;gap:0 10px}.ms li{grid-template-columns:minmax(0,1fr) 74px 36px}}
 .rj{display:flex;align-items:center;gap:8px;padding:6px 14px 10px 12px;margin-top:auto}
 .piste{position:relative;flex:1;height:38px}
 .piste svg{position:absolute;left:6px;top:0;width:calc(100% - 12px);height:100%;overflow:visible}
@@ -117,12 +146,13 @@ thead button{padding:0;text-align:center}thead button .l{display:none}thead butt
 </style>
 <main class="desk" id="vue-grille">
 <div class="haut">
-  <section class="pan" id="p-grille" aria-label="Grille des biais">
+  <section class="pan" id="p-grille" aria-label="Classement des devises par échéance">
     <div class="t">
       <div class="seg" id="lentilles" role="group" aria-label="Lentille"></div>
       <div class="d"><button class="b" id="tri" aria-pressed="false" aria-label="Trier par l'échéance active"><i data-ic="filter"></i></button></div>
     </div>
-    <div class="gr"><table><thead><tr id="tete"></tr></thead><tbody id="corps"></tbody><tfoot><tr id="reussite"></tr></tfoot></table></div>
+    <div class="rg" id="rg"><div class="rgt" id="rgt"></div><div class="rgc" id="rgc"></div><div class="sv" id="sv" role="group" aria-label="Suivre une devise"></div></div>
+    <div class="gr" id="gr-t" hidden><table><thead><tr id="tete"></tr></thead><tbody id="corps"></tbody><tfoot><tr id="reussite"></tr></tfoot></table></div>
     <div class="rj" id="rj">
       <button class="b" id="jouer" aria-label="Rejouer l'historique"><i data-ic="play"></i></button>
       <div class="piste"><svg id="densite" preserveAspectRatio="none" aria-hidden="true"></svg><input type="range" id="temps" min="0" max="1" value="1" aria-label="Date affichée"></div>
@@ -132,11 +162,6 @@ thead button{padding:0;text-align:center}thead button .l{display:none}thead butt
   </section>
 
 <style>
-#p-surface{position:relative}
-.vue{position:relative;height:330px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.vue canvas{position:absolute;inset:0;width:100%;height:100%}
-#p-surface.grand{position:fixed;inset:14px;z-index:30;border:1px solid var(--v3);border-radius:8px;box-shadow:0 0 0 100vmax rgba(2,14,14,.72)}
-#p-surface.grand .vue{height:auto;flex:1}
 .li{list-style:none}
 .li button{display:grid;grid-template-columns:16px minmax(0,1fr) auto;gap:2px 11px;align-items:center;width:100%;min-height:46px;padding:6px 16px;border-bottom:1px solid var(--v1)}
 .li button:hover{background:var(--v1)}
@@ -146,13 +171,10 @@ thead button{padding:0;text-align:center}thead button .l{display:none}thead butt
 .plus{padding:9px 16px;color:var(--v4);font-size:13px;font-weight:500}.plus:hover{color:var(--v5)}
 .rien{padding:14px 16px;color:var(--v35)}
 </style>
-  <section class="pan" id="p-surface" aria-label="Surface des biais">
-    <div class="t"><i data-ic="box"></i><h2>Surface</h2><div class="d"><button class="b" id="recadrer" aria-label="Recadrer"><i data-ic="rotate-ccw"></i></button><button class="b" id="agrandir" aria-label="Agrandir" aria-pressed="false"><i data-ic="maximize-2"></i></button></div></div>
-    <div class="vue" id="vue"><canvas id="c3d" role="img" aria-label="Surface des biais par devise et par échéance"></canvas></div>
-  </section>
-  <section class="pan" id="p-radar" aria-label="Radar">
-    <div class="t"><i data-ic="target"></i><h2>Radar</h2><span class="ech" id="n-radar"></span></div>
-    <ul class="li" id="radar"></ul>
+  <section class="pan" id="p-focus" aria-label="Échéance active">
+    <div class="t"><i data-ic="target"></i><h2 id="f-nom"></h2><div class="d le"><span><i></i>Mesures</span><span><i></i>Faits</span></div></div>
+    <div class="fo" id="focus"></div>
+    <div class="lec" id="f-kpi"></div>
   </section>
 </div>
 
@@ -162,10 +184,6 @@ thead button{padding:0;text-align:center}thead button .l{display:none}thead butt
 .mx th{font:500 13px var(--mono);height:28px;text-align:center}.mx tbody th{text-align:left;width:42px;color:var(--v4)}.mx thead th:first-child{width:42px}
 .mx .k{height:34px;padding:0;justify-content:center}.mx .k b{font-size:14px;font-weight:500}
 .mx td i{display:block;height:34px;border-radius:4px;background:linear-gradient(to top right,transparent calc(50% - .5px),var(--v2) 50%,transparent calc(50% + .5px))}
-.ec{padding:6px 0}
-.ec button{display:grid;grid-template-columns:76px minmax(0,1fr) 30px;gap:12px;align-items:center;width:100%;height:37px;padding:0 16px}
-.ec button:hover{background:var(--v1)}
-.ec b{font:500 14px var(--mono)}.ec strong{font-weight:600;text-align:right}
 .ax{position:relative;height:12px;background:linear-gradient(var(--v3),var(--v3)) center/1px 100% no-repeat}
 .ax s{position:absolute;top:0;bottom:0;border-radius:2px;transition:left .3s,width .3s}
 .ag button{grid-template-columns:52px minmax(0,1fr) auto}
@@ -176,9 +194,9 @@ thead button{padding:0;text-align:center}thead button .l{display:none}thead butt
     <div class="t"><i data-ic="grid"></i><h2>Paires</h2><span class="ech" data-ech></span></div>
     <div class="mx"><table id="matrice"></table></div>
   </section>
-  <section class="pan" id="p-ecarts" aria-label="Plus grands écarts">
-    <div class="t"><i data-ic="bar-chart-2"></i><h2>Plus grands écarts</h2><span class="ech" data-ech></span></div>
-    <div class="ec" id="ecarts"></div>
+  <section class="pan" id="p-radar" aria-label="Radar">
+    <div class="t"><i data-ic="compass"></i><h2>Radar</h2><span class="ech" id="n-radar"></span></div>
+    <ul class="li" id="radar"></ul>
   </section>
   <section class="pan" id="p-agenda" aria-label="Rendez-vous">
     <div class="t"><i data-ic="calendar"></i><h2>Rendez-vous</h2></div>
@@ -238,6 +256,7 @@ thead button{padding:0;text-align:center}thead button .l{display:none}thead butt
 .mt thead button{width:100%;height:26px;text-align:center;border-radius:4px;color:var(--v4);font:inherit}.mt thead button:hover{color:var(--v5)}.mt thead button[aria-pressed=true]{background:var(--v2);color:var(--v5)}
 .rz{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:43px;border-radius:4px;background:var(--rf,#0B2B26);color:var(--re,#769F8B);line-height:1.15;overflow:hidden}
 .rz b{font-weight:600;font-size:15px}.rz small{font:500 13px var(--mono);letter-spacing:-.03em}
+.dg{font-size:10.5px!important;letter-spacing:0;font-family:"IBM Plex Sans",system-ui,sans-serif!important}.rz .dg{line-height:18px}
 .rz.x{box-shadow:inset 0 0 0 2px #9A4E3D}.rz.c{background-image:repeating-linear-gradient(135deg,rgba(218,241,222,.13) 0 2px,transparent 2px 7px)}
 .rz.v{background:none;box-shadow:inset 0 0 0 1px var(--v2)}
 td.ici .rz{outline:1px solid var(--v4);outline-offset:1px}
@@ -253,7 +272,7 @@ td.ici .rz{outline:1px solid var(--v4);outline-offset:1px}
 .cu .lu{font:500 13px var(--mono);color:var(--v4);min-height:22px}.cu .lu b{color:var(--v5);font-weight:500}
 .fb{padding:6px 0 10px;flex:1;display:flex;flex-direction:column}
 .fb button{display:grid;grid-template-columns:86px minmax(0,1fr) 46px 62px;gap:12px;align-items:center;width:100%;flex:1 1 39px;min-height:39px;max-height:64px;padding:0 16px;overflow:hidden}
-.fb button:hover,.fb button[aria-pressed=true]{background:var(--v1)}.fb strong{font-weight:600;text-align:right}.fb em{font-style:normal;color:var(--v35);font-size:13px;text-align:right;white-space:nowrap}
+.fb button:hover,.fb button[aria-pressed=true]{background:var(--v1)}.fb strong{white-space:nowrap;font-weight:600;text-align:right}.fb em{font-style:normal;color:var(--v35);font-size:13px;text-align:right;white-space:nowrap}
 .fb .iv{position:relative;height:18px;background:linear-gradient(var(--v2),var(--v2)) 0 50%/100% 1px no-repeat}
 .fb .iv u{position:absolute;left:50%;top:-24px;bottom:-24px;width:1px;background:var(--v3)}.fb .iv s{position:absolute;top:7px;height:4px;border-radius:2px;background:var(--v3)}
 .fb .iv i{position:absolute;top:4px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--v5)}.fb .iv q{position:absolute;top:2px;width:2px;height:14px;background:var(--v35);quotes:none}
@@ -290,7 +309,7 @@ td.ici .rz{outline:1px solid var(--v4);outline-offset:1px}
 </div>
 <div class="j2">
   <section class="pan" aria-label="Cumul en suivant le biais"><div class="t"><i data-ic="trending-up"></i><h2>Cumul en suivant le biais</h2><span class="ech">sans frais</span></div><div class="cu"><div class="lu" id="j-lu"></div><div id="j-cu"></div></div></section>
-  <section class="pan" aria-label="Fiabilité par échéance"><div class="t"><i data-ic="check-circle"></i><h2>Fiabilité</h2><span class="ech">intervalle à 95 %</span></div><div class="fb" id="j-fb"></div></section>
+  <section class="pan" aria-label="Fiabilité par échéance"><div class="t"><i data-ic="check-circle"></i><h2>Fiabilité</h2><div class="d seg" id="j-ft" role="group" aria-label="Ce qui est jugé"><button data-ft="" aria-pressed="true">Biais</button><button data-ft="1" aria-pressed="false">Mesures, dix ans</button></div></div><div class="fb" id="j-fb"></div></section>
   <section class="pan" aria-label="Par force et par canal"><div class="t"><i data-ic="bar-chart-2"></i><h2>Force et canaux</h2></div><div class="pf" id="j-pf"></div></section>
 </div>
 <div class="j3">
@@ -357,7 +376,7 @@ td.ici .rz{outline:1px solid var(--v4);outline-offset:1px}
 .bulle.vu{opacity:1}.bulle h3{font-size:14px;margin-bottom:3px}.bulle small{display:block;margin-top:5px;font-size:13px;color:var(--v4)}
 
 .vis{position:fixed;left:0;top:0;z-index:60;pointer-events:none;opacity:0;transition:opacity .15s}
-.vise-ok .vis{opacity:1}.vise-ok.gra3 .coin,.vise-ok.gra .coin,.vise-ok.gra #hx,.vise-ok.gra #vx,.vise-ok.gra #croix{opacity:0;transition:none}
+.vise-ok .vis{opacity:1}.vise-ok.gra .coin,.vise-ok.gra #hx,.vise-ok.gra #vx,.vise-ok.gra #croix{opacity:0;transition:none}
 #hx{width:100vw;height:1px;background:rgba(142,182,155,.13)}#vx{width:1px;height:100vh;background:rgba(142,182,155,.13)}
 #croix{width:19px;height:19px;margin:-9.5px 0 0 -9.5px;mix-blend-mode:difference;background:linear-gradient(#fff,#fff) 50% 0/1.5px 7px no-repeat,linear-gradient(#fff,#fff) 50% 100%/1.5px 7px no-repeat,linear-gradient(#fff,#fff) 0 50%/7px 1.5px no-repeat,linear-gradient(#fff,#fff) 100% 50%/7px 1.5px no-repeat}
 #croix.pt{background:radial-gradient(circle,#fff 2.4px,transparent 3px)}
@@ -378,7 +397,6 @@ const I = {
 "search":"<circle cx='11' cy='11' r='8'/><line x1='21' y1='21' x2='16.65' y2='16.65'/>",
 "play":"<polygon points='5 3 19 12 5 21 5 3'/>",
 "pause":"<rect x='6' y='4' width='4' height='16'/><rect x='14' y='4' width='4' height='16'/>",
-"rotate-ccw":"<polyline points='1 4 1 10 7 10'/><path d='M3.51 15a9 9 0 1 0 2.13-9.36L1 10'/>",
 "skip-forward":"<polygon points='5 4 15 12 5 20 5 4'/><line x1='19' y1='5' x2='19' y2='19'/>",
 "grid":"<rect x='3' y='3' width='7' height='7'/><rect x='14' y='3' width='7' height='7'/><rect x='14' y='14' width='7' height='7'/><rect x='3' y='14' width='7' height='7'/>",
 "activity":"<polyline points='22 12 18 12 15 21 9 3 6 12 2 12'/>",
@@ -388,8 +406,6 @@ const I = {
 "chevron-left":"<polyline points='15 18 9 12 15 6'/>","chevron-right":"<polyline points='9 18 15 12 9 6'/>",
 "chevron-up":"<polyline points='18 15 12 9 6 15'/>","chevron-down":"<polyline points='6 9 12 15 18 9'/>",
 "x":"<line x1='18' y1='6' x2='6' y2='18'/><line x1='6' y1='6' x2='18' y2='18'/>",
-"maximize-2":"<polyline points='15 3 21 3 21 9'/><polyline points='9 21 3 21 3 15'/><line x1='21' y1='3' x2='14' y2='10'/><line x1='3' y1='21' x2='10' y2='14'/>",
-"minimize-2":"<polyline points='4 14 10 14 10 20'/><polyline points='20 10 14 10 14 4'/><line x1='14' y1='10' x2='21' y2='3'/><line x1='3' y1='21' x2='10' y2='14'/>",
 "calendar":"<rect x='3' y='4' width='18' height='18' rx='2' ry='2'/><line x1='16' y1='2' x2='16' y2='6'/><line x1='8' y1='2' x2='8' y2='6'/><line x1='3' y1='10' x2='21' y2='10'/>",
 "alert-circle":"<circle cx='12' cy='12' r='10'/><line x1='12' y1='8' x2='12' y2='12'/><line x1='12' y1='16' x2='12.01' y2='16'/>",
 "trending-up":"<polyline points='23 6 13.5 15.5 8.5 10.5 1 18'/><polyline points='17 6 23 6 23 12'/>",
@@ -402,7 +418,6 @@ const I = {
 "target":"<circle cx='12' cy='12' r='10'/><circle cx='12' cy='12' r='6'/><circle cx='12' cy='12' r='2'/>",
 "shuffle":"<polyline points='16 3 21 3 21 8'/><line x1='4' y1='20' x2='21' y2='3'/><polyline points='21 16 21 21 16 21'/><line x1='15' y1='15' x2='21' y2='21'/><line x1='4' y1='4' x2='9' y2='9'/>",
 "check-circle":"<path d='M22 11.08V12a10 10 0 1 1-5.93-9.14'/><polyline points='22 4 12 14.01 9 11.01'/>",
-"box":"<path d='M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z'/><polyline points='3.27 6.96 12 12.01 20.73 6.96'/><line x1='12' y1='22.08' x2='12' y2='12'/>",
 "database":"<ellipse cx='12' cy='5' rx='9' ry='3'/><path d='M21 12c0 1.66-4 3-9 3s-9-1.34-9-3'/><path d='M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5'/>",
 "book":"<path d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20'/><path d='M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'/>",
 "check":"<polyline points='20 6 9 17 4 12'/>","minus":"<line x1='5' y1='12' x2='19' y2='12'/>",
@@ -421,9 +436,19 @@ const NOMS = {"-3":"Fortement baissier","-2":"Baissier","-1":"Faiblement baissie
 const FOND = {"-3":"#DE7C63","-2":"#9A4E3D","-1":"#4A2D26","0":"#0F302A","1":"#235347","2":"#8EB69B","3":"#DAF1DE"};
 const ENCRE = {"-3":"#1F0D08","-2":"#FDEDE7","-1":"#F0BFB0","0":"#8EB69B","1":"#DAF1DE","2":"#051F20","3":"#051F20"};
 const TRAIT = {"-3":"#F09A80","-2":"#DE7C63","-1":"#B9705C","0":"#769F8B","1":"#8EB69B","2":"#B4D6BD","3":"#DAF1DE"};
+// Teinte continue du score : −100 brique, 0 vert sombre, +100 menthe claire. L'encre est la plus contrastée des deux.
+const ARRETS = [[-70,232,142,116],[-35,212,114,90],[-34,160,78,60],[-12,92,49,40],[-3,38,44,37],[0,15,48,42],[3,18,54,47],[12,35,83,71],[21,62,114,96],[22,112,160,134],[42,152,192,165],[70,218,241,222]];
+const lum = c => c.reduce((a,v,i) => { v /= 255; return a + [.2126,.7152,.0722][i]*(v <= .03928 ? v/12.92 : ((v+.055)/1.055)**2.4); }, 0);
+function teinteS(x) {
+  x = Math.max(-70, Math.min(70, x)); let i = 0; while (i < ARRETS.length-2 && x > ARRETS[i+1][0]) i++;
+  const a = ARRETS[i], b = ARRETS[i+1], t = (x-a[0])/(b[0]-a[0]), c = [1,2,3].map(k => Math.round(a[k]+(b[k]-a[k])*t)), l = lum(c);
+  return `--f:rgb(${c});--e:${(l+.05)/.0607 > .9/(l+.05) ? "#051F20" : x < 0 ? "#FDEDE7" : "#DAF1DE"}`;
+}
+const couleurS = x => { const m = /rgb\(([^)]+)\)/.exec(teinteS(x < 0 ? Math.min(x,-38) : Math.max(x,34))); return `rgb(${m[1]})`; };
 const borne = (x,a,b) => Math.max(a, Math.min(b, x));
 const teinte = n => `--f:${FOND[n]};--e:${ENCRE[n]}`;
 const signe = n => n > 0 ? "+" + n : n < 0 ? "−" + (-n) : "0";
+const deg = n => n ? (n > 0 ? "▲" : "▼").repeat(Math.abs(n)) : "="; // les sept degrés du journal
 const num = (x,d) => { const t = x.toFixed(d); return (+t === 0 ? t.replace("-","") : t).replace(".", ",").replace("-", "−"); };
 const sg = (x,d) => (+x.toFixed(d) > 0 ? "+" : "") + num(x,d);
 const pct = (x,d=2) => sg(x*100, d) + " %";
@@ -441,8 +466,8 @@ const PORTEE = {"1j":31,"1s":92,"2s":92,"1m":183,"3m":366,"6m":366,"1a":366};
 const VIEUX = {"1j":2,"1s":7,"2s":10,"1m":21,"3m":45,"6m":60,"1a":90}; // âge maximal du fait le plus récent, en jours (convention)
 const ORDRE = ["EUR","GBP","AUD","NZD","USD","CAD","CHF","JPY"];        // convention de cotation des paires
 
-let G = null, C = null, D = null, LN = {}, RJ = [];
-const S = {vue:"grille", lens:"biais", h:"1m", date:null, tri:false, vise:null, dos:null, ordre:[]};
+let G = null, C = null, D = null, SC = null, TE = null, LN = {}, RJ = []; // SC : scores de chaque passage ; TE : mesures rejouées sur le passé
+const S = {vue:"grille", lens:"rang", h:"1s", date:null, tri:false, vise:null, suivi:null, dos:null, ordre:[]};
 const nomH = h => G.horizons.find(x => x.id === h)?.nom || h;
 const caseDe = (d,h) => (G.cases[d] || {})[h];
 
@@ -450,6 +475,12 @@ const caseDe = (d,h) => (G.cases[d] || {})[h];
 let AVIS = {};
 try { AVIS = JSON.parse(localStorage.getItem("biaisfx-avis") || "{}") || {}; } catch { AVIS = {}; }
 const eff = p => p.effet || p.date; // premier jour dont le fixing suit la décision
+function score(d, h, date = S.date) { // score affiché ; avant le premier passage au nouveau calcul, le degré tient lieu de score
+  const c = caseDe(d,h); if (!c) return null;
+  if (!date) return Number.isFinite(c.score) ? c.score : Number.isInteger(c.niveau) ? c.niveau*20 : null;
+  const k = SC?.devises?.indexOf(d) ?? -1; if (k >= 0 && SC.s[h]) { let i = SC.dates.length-1; while (i >= 0 && SC.dates[i] > date) i--; if (i >= 0) return SC.s[h][i][k]; }
+  const n = niveauDans(c.historique, date); return n === null ? null : n*20;
+}
 const niveauDans = (pts, date) => { let n = null; for (const p of pts || []) { if (eff(p) > date) break; n = p.niveau; } return n; };
 const avisDe = (d,h,date) => niveauDans(AVIS[`${d}-${h}`], date || "9999");
 function donnerAvis(d,h,n) {
@@ -536,18 +567,19 @@ const dernierFait = c => [...(c.pour||[]), ...(c.contre||[])].map(f => String(f.
 const jourGrille = () => String(G.maj).slice(0,10);
 const paire = (a,b) => ORDRE.indexOf(a) <= ORDRE.indexOf(b) ? [a,b] : [b,a];
 const ecart = (a,b,h,date) => { const x = niveau(a,h,date), y = niveau(b,h,date); return x === null || y === null ? null : x - y; };
+const ecartS = (a,b,h,date) => { const x = score(a,h,date), y = score(b,h,date); return x === null || y === null ? null : x - y; }; // écart de score d'une paire
 const demi = e => e === 0 ? 0 : Math.sign(e) * borne(Math.ceil(Math.abs(e)/2), 1, 3); // écart de −6 à +6 ramené aux 7 teintes
 
 // ================================================================ grille et lentilles
-const LENTILLES = [["biais","Biais","layers"],["variation","Variation 7 j","activity"],["cours","Cours depuis","trending-up"],["preuves","Âge des preuves","clock"],["avis","Mon avis","edit-3"]];
+const LENTILLES = [["rang","Classement","bar-chart-2"],["biais","Tableau","grid"],["variation","Variation 7 j","activity"],["cours","Cours depuis","trending-up"],["preuves","Âge des preuves","clock"],["avis","Mon avis","edit-3"]];
 function lire(d, h) {
   const c = caseDe(d,h), n = niveau(d,h);
   if (!c || n === null) return null;
-  if (S.lens === "biais") return {t: signe(n), n};
+  if (S.lens === "biais") { const x = score(d,h); return {t: signe(x), s: x}; }
   if (S.lens === "variation") {
-    const fin = S.date || jourGrille(), av = niveau(d, h, isoDe(T(fin) - 7*864e5));
-    if (av === null) return {t:"—", n:0}; const e = n - av;
-    return {t: e ? signe(e) : "=", n: borne(e,-3,3)};
+    const fin = S.date || jourGrille(), av = score(d, h, isoDe(T(fin) - 7*864e5));
+    if (av === null) return {t:"—", n:0}; const e = score(d,h) - av;
+    return {t: e ? signe(e) : "=", s: e};
   }
   if (S.lens === "cours") {
     const p = depuis(d,h); if (p === null) return {t:"—", n:0, pet:1};
@@ -574,6 +606,9 @@ function batir() {
   S.ordre = G.devises.map(d => d.code);
   if (!G.horizons.some(h => h.id === S.h)) S.h = G.horizons[0].id;
   $("lentilles").innerHTML = LENTILLES.map(([id,n,i]) => `<button data-lens="${id}" aria-pressed="${id === S.lens}" aria-label="${n}">${ic(i)}<span>${n}</span></button>`).join("");
+  const hz = G.horizons.map(h => `<button data-col="${esc(h.id)}" aria-pressed="false" aria-label="${esc(h.nom)}"><span class="l">${esc(h.nom)}</span><span class="c">${esc(BREF[h.id] || h.nom)}</span></button>`).join("");
+  $("rgt").innerHTML = hz; $("rgc").innerHTML = `<div class="fd"></div><svg aria-hidden="true"></svg>` + G.horizons.map((h,i) => S.ordre.filter(d => caseDe(d,h.id)).map(d => `<button class="pl8" data-d="${esc(d)}" data-h="${esc(h.id)}" data-i="${i}"><b>${esc(d)}</b><span></span></button>`).join("")).join("");
+  $("sv").innerHTML = `<span>Suivre</span>` + S.ordre.map(d => `<button data-suivi="${esc(d)}" aria-pressed="false">${esc(d)}</button>`).join("");
   $("tete").innerHTML = `<th class="dv"></th>` + G.horizons.map(h => `<th data-h="${esc(h.id)}"><button data-col="${esc(h.id)}" aria-pressed="false" aria-label="${esc(h.nom)}"><span class="l">${esc(h.nom)}</span><span class="c">${esc(BREF[h.id] || h.nom)}</span></button></th>`).join("");
   $("corps").innerHTML = G.devises.map(v => `<tr data-r="${esc(v.code)}"><th class="dv" scope="row"><button data-dev="${esc(v.code)}"><b>${esc(v.code)}</b><span>${esc(v.nom)}</span></button></th>` + G.horizons.map(h => {
     const c = caseDe(v.code,h.id);
@@ -581,7 +616,8 @@ function batir() {
   // axe du rejeu
   let prem = "9999"; const chg = {};
   for (const d of G.devises) for (const h of G.horizons) (caseDe(d.code,h.id)?.historique || []).forEach((p,i) => { const x = eff(p) > jourGrille() ? jourGrille() : eff(p); if (x < prem) prem = x; if (i) chg[x] = (chg[x]||0) + 1; });
-  const dates = new Set([...(C?.dates || []).filter(x => x >= prem), ...Object.keys(chg), jourGrille()]);
+  if (SC?.dates?.length) prem = SC.dates[0] > jourGrille() ? jourGrille() : SC.dates[0]; // le rejeu commence avec les scores
+  const dates = new Set([...(C?.dates || []).filter(x => x >= prem), ...Object.keys(chg).filter(x => x >= prem), jourGrille()]);
   RJ = [...dates].filter(x => x <= jourGrille()).sort();
   $("temps").max = RJ.length - 1; $("temps").value = RJ.length - 1; $("temps").disabled = RJ.length < 2; $("jouer").disabled = RJ.length < 2;
   const mx = Math.max(1, ...Object.values(chg)), L = RJ.length;
@@ -594,11 +630,11 @@ function peindre() {
   document.querySelectorAll("#corps .k[data-d]").forEach(k => {
     const {d,h} = k.dataset, r = lire(d,h), c = caseDe(d,h), n = niveau(d,h);
     k.className = "k" + (!r || r.vide ? " vide" : "") + (S.lens !== "biais" || !r ? " lent" : "") + (r?.pet ? " pet" : "") + (c.perime && !S.date ? " tard" : "");
-    k.style.cssText = r && !r.vide ? teinte(r.n) + (r.oppose ? ";box-shadow:inset 0 0 0 2px var(--v5)" : "") : "";
+    k.style.cssText = r && !r.vide ? (r.s === undefined ? teinte(r.n) : teinteS(r.s)) + (r.oppose ? ";box-shadow:inset 0 0 0 2px var(--v5)" : "") : "";
     k.firstChild.textContent = r ? r.t : "—";
-    const e = S.lens === "biais" && !S.date && n === 0 && c.poids ? Math.sign(c.poids[0]-c.poids[1]) : 0; if (e) k.dataset.pn = e > 0 ? "haut" : "bas"; else delete k.dataset.pn; // un neutre qui penche
-    k.setAttribute("aria-label", `${d}, ${nomH(h)} : ${n === null ? "aucun biais" : NOMS[n]}`);
+    k.setAttribute("aria-label", `${d}, ${nomH(h)} : ${n === null ? "aucun biais" : `${signe(score(d,h))}, ${NOMS[n]}`}`);
   });
+  $("rg").hidden = S.lens !== "rang"; $("gr-t").hidden = S.lens === "rang"; $("tri").hidden = S.lens === "rang"; peindreRang(); peindreFocus();
   const src = S.lens === "avis" ? "moi" : "bot";
   $("reussite").innerHTML = `<th class="dv" scope="row" aria-label="Réussite">${ic("check-circle")}<span>Réussite</span></th>` + G.horizons.map(h => { const r = aCours() ? bilanP(noterP(src, h.id, iFin())) : {n:0};
     return `<td>${r.n >= 20 ? `<b>${num(r.pct,0)} %</b><span>n ${r.n}</span>` : `<b>—</b>`}</td>`; }).join("");
@@ -607,11 +643,51 @@ function peindre() {
   document.querySelectorAll("[data-ech]").forEach(e => { e.textContent = nomH(S.h); });
   const passe = !!S.date; $("rj").classList.toggle("passe", passe); $("direct").disabled = !passe;
   $("quand").textContent = jl(S.date || jourGrille());
-  viser3d(); peindrePaires();
+  peindrePaires();
 }
+const rangs = h => { const base = G.devises.map(d => d.code); return base.filter(d => score(d,h) !== null).sort((a,b) => score(b,h) - score(a,h) || base.indexOf(a) - base.indexOf(b)); };
+const JOUR0 = 20; // hauteur réservée au passage par zéro
+let POS = {};
+function peindreRang() { // chaque colonne : de la plus forte à la plus faible, coupée au passage par zéro
+  const hote = $("rgc"), W = hote.clientWidth, H = hote.clientHeight; if (!W || S.lens !== "rang") return;
+  const pas = (H - JOUR0)/8, ph = Math.min(44, pas - 8), col = W/G.horizons.length, mg = W < 620 ? 3 : W < 860 ? 8 : 15, L = {}; POS = {};
+  const zero = [];
+  G.horizons.forEach((h,i) => { const r = rangs(h.id), k = r.filter(d => score(d,h.id) >= 0).length; zero.push(k*pas + JOUR0/2 - 1);
+    r.forEach((d,j) => { const y = j*pas + (j >= k ? JOUR0 : 0) + (pas-ph)/2; (L[d] ??= []).push([i*col+mg, y+ph/2, (i+1)*col-mg]); POS[`${d}|${h.id}`] = [i*col+mg, y]; }); });
+  hote.querySelectorAll(".pl8").forEach(b => { const {d,h} = b.dataset, x = score(d,h), p = POS[`${d}|${h}`]; b.hidden = !p; if (!p) return;
+    b.style.cssText = `${teinteS(x)};width:${(col-2*mg).toFixed(1)}px;height:${ph.toFixed(1)}px;transform:translate(${p[0].toFixed(1)}px,${p[1].toFixed(1)}px)`;
+    b.classList.toggle("tard", !!caseDe(d,h).perime && !S.date); b.lastChild.textContent = signe(x); b.setAttribute("aria-label", `${d}, ${nomH(h)} : ${signe(x)}, ${NOMS[niveau(d,h) ?? 0]}`); });
+  const f = v => v.toFixed(1), k = G.horizons.findIndex(h => h.id === S.h);
+  hote.querySelector(".fd").style.cssText = `left:${f(k*col+Math.max(0,mg-7))}px;width:${f(col-2*Math.max(0,mg-7))}px`;
+  hote.querySelector("svg").innerHTML = `<path class="z" d="${zero.map((y,i) => `${i ? "L" : "M"}${f(i*col)} ${f(y)}L${f((i+1)*col)} ${f(y)}`).join("")}"/>` +
+    Object.entries(L).map(([d,l]) => `<path data-l="${d}" d="${l.slice(1).map((b,i) => { const a = l[i], m = (a[2]+b[0])/2; return `M${f(a[2])} ${f(a[1])}C${f(m)} ${f(a[1])} ${f(m)} ${f(b[1])} ${f(b[0])} ${f(b[1])}`; }).join("")}"/>`).join("");
+  suivre();
+}
+function suivre() { // la devise visée, sinon la devise épinglée, ressort dans toutes les colonnes
+  const d = S.vise?.d || S.suivi; $("rgc").classList.toggle("suit", !!d);
+  $("rgc").querySelectorAll(".pl8").forEach(b => b.classList.toggle("on", b.dataset.d === d));
+  document.querySelectorAll("#rgt [data-col]").forEach(b => b.classList.toggle("sur", S.vise?.h === b.dataset.col));
+  $("rgc").querySelectorAll("[data-l]").forEach(b => { b.classList.toggle("on", b.dataset.l === d); if (b.dataset.l === d) b.parentNode.append(b); });
+  $("focus").querySelectorAll("button").forEach(b => b.classList.toggle("sur", b.dataset.d === d));
+  document.querySelectorAll("[data-suivi]").forEach(b => b.setAttribute("aria-pressed", b.dataset.suivi === S.suivi));
+}
+function barres(m, f, x, max) { // mesures puis faits, empilés du même côté ou opposés, et le trait du score
+  const u = v => v/max*50, seg = (a,b,c) => { const g = Math.min(a,b), w = Math.abs(b-a); return w < .2 ? "" : `<s class="${c}" style="left:${50+u(g)}%;width:${u(w)}%;background:${couleurS(b-a)}"></s>`; };
+  return `<span class="bx">${m*f > 0 ? seg(0,m,"") + seg(m,m+f,"f") : seg(0,m,"") + seg(0,f,"f")}${x === null ? "" : `<i style="left:${50+u(borne(x,-max,max))}%"></i>`}</span>`;
+}
+function peindreFocus(h = S.h) {
+  const r = rangs(h), p = !!S.date, max = Math.max(50, ...r.map(d => { const c = caseDe(d,h); return p || c.mes === undefined ? Math.abs(score(d,h)) : Math.max(Math.abs(c.mes), Math.abs(c.fts), Math.abs(c.mes+c.fts), Math.abs(c.score)); }));
+  $("f-nom").textContent = nomH(h);
+  $("focus").innerHTML = r.map(d => { const c = caseDe(d,h), x = score(d,h), dc = !p && c.mes !== undefined;
+    return `<button data-d="${esc(d)}" data-h="${esc(h)}"><b>${esc(d)}</b>${barres(dc ? c.mes : x, dc ? c.fts : 0, dc ? x : null, max)}<strong>${signe(x)}</strong>${p ? "" : `<em>${esc(c.court)}</em>`}</button>`; }).join("");
+  const t = TE?.h?.[h], b = aCours() ? bilanP(noterP("bot", h, iFin())) : {n:0}, e = r.length ? score(r[0],h) - score(r.at(-1),h) : 0;
+  $("f-kpi").innerHTML = [["Écart", r.length ? e : "—", r.length ? `${esc(r[0])} à ${esc(r.at(-1))}` : "aucun score"], ["Réussite", b.n ? `${num(b.pct,0)} %` : "—", b.n ? `${b.ok} sur ${b.n}` : "aucune période close"],
+    ["Mesures, dix ans", t ? `${num(t.pct,0)} %` : "—", t && t.bas !== null ? `${num(t.bas,0)} à ${num(t.haut,0)} %` : "test à venir"]].map(([a,v,c]) => `<div><span>${a}</span><b>${v}</b><small>${c}</small></div>`).join("");
+}
+new ResizeObserver(() => { if (G) peindreRang(); }).observe($("rgc"));
 function trier() {
   const base = G.devises.map(d => d.code);
-  const val = d => { const r = S.lens === "avis" ? avisDe(d,S.h,S.date) : S.lens === "cours" ? depuis(d,S.h) : niveau(d,S.h); return r === null ? -99 : r; };
+  const val = d => { const r = S.lens === "avis" ? avisDe(d,S.h,S.date) : S.lens === "cours" ? depuis(d,S.h) : score(d,S.h); return r === null ? -999 : r; };
   S.ordre = S.tri ? [...base].sort((a,b) => val(b) - val(a) || base.indexOf(a) - base.indexOf(b)) : base;
   const trs = Object.fromEntries([...$("corps").children].map(r => [r.dataset.r, r]));
   const avant = Object.fromEntries(Object.entries(trs).map(([k,r]) => [k, r.offsetTop]));
@@ -623,15 +699,10 @@ function tout() { if (S.tri) trier(); peindre(); }
 
 // ================================================================ paires
 function peindrePaires() {
-  const cs = S.ordre;
+  const cs = S.lens === "rang" ? rangs(S.h) : S.ordre;
   $("matrice").innerHTML = `<thead><tr><th></th>${cs.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>` + cs.map(a => `<tr><th scope="row">${esc(a)}</th>` + cs.map(b => {
-    if (a === b) return `<td><i></i></td>`; const e = ecart(a,b,S.h);
-    return e === null ? `<td><div class="k vide"><b>—</b></div></td>` : `<td><button class="k" style="${teinte(demi(e))}" data-a="${esc(a)}" data-b="${esc(b)}" aria-label="${esc(a)} moins ${esc(b)} : ${signe(e)}"><b>${signe(e)}</b></button></td>`; }).join("") + `</tr>`).join("") + `</tbody>`;
-  const l = [];
-  for (let i = 0; i < ORDRE.length; i++) for (let j = i+1; j < ORDRE.length; j++) { const e = ecart(ORDRE[i],ORDRE[j],S.h); if (e) l.push([ORDRE[i],ORDRE[j],e]); }
-  l.sort((x,y) => Math.abs(y[2]) - Math.abs(x[2]));
-  $("ecarts").innerHTML = l.slice(0,8).map(([a,b,e]) => { const w = Math.abs(e)/6*50;
-    return `<button data-a="${a}" data-b="${b}"><b>${a}/${b}</b><span class="ax"><s style="left:${e > 0 ? 50 : 50-w}%;width:${w}%;background:${TRAIT[demi(e)]}"></s></span><strong>${signe(e)}</strong></button>`; }).join("") || `<p class="rien">Aucun écart.</p>`;
+    if (a === b) return `<td><i></i></td>`; const e = ecartS(a,b,S.h);
+    return e === null ? `<td><div class="k vide"><b>—</b></div></td>` : `<td><button class="k" style="${teinteS(e/1.41)}" data-a="${esc(a)}" data-b="${esc(b)}" aria-label="${esc(a)} moins ${esc(b)} : ${signe(e)}"><b>${signe(e)}</b></button></td>`; }).join("") + `</tr>`).join("") + `</tbody>`;
 }
 
 // ================================================================ radar
@@ -646,13 +717,13 @@ function radar() {
       const p = S.date ? null : depuis(d,h);
       if (p !== null && n && Math.sign(n)*p <= -.01 && (!pire || Math.abs(p) > Math.abs(pire[1]))) pire = [h,p,n];
       const pts = c.historique || [], der = pts.at(-1), av = pts.at(-2);
-      if (h !== "1j" && der && av && jours(der.date, auj) <= 7) L.push([3 - Math.abs(der.niveau-av.niveau)*.1, "shuffle", 0, d, h, "Biais changé", `le ${jm(der.date)}`, `${signe(av.niveau)} → ${signe(der.niveau)}`]);
+      if (h !== "1j" && der && av && jours(der.date, auj) <= 7) L.push([3 - Math.abs(der.niveau-av.niveau)*.1, "shuffle", 0, d, h, "Biais changé", `${NOMS[av.niveau].toLowerCase()} → ${NOMS[der.niveau].toLowerCase()}`, jm(der.date)]);
       const f = dernierFait(c); if (f && jours(f, String(c.maj).slice(0,10)) > VIEUX[h]) L.push([4, "clock", 0, d, h, "Preuves anciennes", `fait le plus récent le ${jm(f)}`, `${jours(f, auj)} j`]);
-      const m = avisDe(d,h); if (m !== null && m*n < 0) L.push([1.5, "edit-3", 0, d, h, "Avis opposé au bot", `bot ${signe(n)}`, signe(m)]);
+      const m = avisDe(d,h); if (m !== null && m*n < 0) L.push([1.5, "edit-3", 0, d, h, "Avis opposé au bot", `bot ${NOMS[n].toLowerCase()}`, NOMS[m].split(" ").at(-1)]);
     }
-    if (pire) L.push([1 - Math.abs(pire[1]), "trending-down", 1, d, pire[0], "Cours contre le biais", `${signe(pire[2])} depuis le ${jm(caseDe(d,pire[0]).depuis)}`, pct(pire[1],1)]);
+    if (pire) L.push([1 - Math.abs(pire[1]), "trending-down", 1, d, pire[0], "Cours contre le biais", `${NOMS[pire[2]].toLowerCase()} depuis le ${jm(caseDe(d,pire[0]).depuis)}`, pct(pire[1],1)]);
     const court = ["1s","2s","1m"].find(h => niveau(d,h,null)), long = ["1a","6m","3m"].find(h => niveau(d,h,null));
-    if (court && long && niveau(d,court,null)*niveau(d,long,null) < 0) L.push([2, "compass", 0, d, long, "Échéances opposées", `${signe(niveau(d,court,null))} à ${nomH(court)}, ${signe(niveau(d,long,null))} à ${nomH(long)}`]);
+    if (court && long && niveau(d,court,null)*niveau(d,long,null) < 0) L.push([2, "compass", 0, d, long, "Échéances opposées", `${signe(score(d,court,null))} à ${nomH(court)}, ${signe(score(d,long,null))} à ${nomH(long)}`]);
   }
   L.sort((a,b) => a[0] - b[0]);
   $("n-radar").textContent = L.length || "";
@@ -690,104 +761,6 @@ function horloge() {
   peindreAgenda();
 }
 
-// ================================================================ surface 3D
-const cv = $("c3d"), vue = $("vue"), cam = {W:0,H:0,dpr:1,s:0,ox:0,oy:0,yaw:-.52,pitch:.56,osc:0}, SUB = 5;
-let Z = null, ZC = null, sale = true, glisse = null, repos = 0, pts3 = [], visible3 = true;
-const RAMPE = [[-3,222,124,99],[-2,176,88,69],[-1,100,58,48],[0,24,62,54],[1,49,112,95],[2,142,182,155],[3,218,241,222]];
-function couleur(z, l) {
-  z = borne(z,-3,3); const i = Math.min(5, Math.floor(z+3)), a = RAMPE[i], b = RAMPE[i+1], t = z - a[0];
-  return `rgb(${[1,2,3].map(k => Math.round(borne((a[k]+(b[k]-a[k])*t)*l, 0, 255))).join()})`;
-}
-const cr = (a,b,c,d,t) => .5*((2*b) + (c-a)*t + (2*a-5*b+4*c-d)*t*t + (3*b-a-3*c+d)*t*t*t); // Catmull-Rom : passe par chaque biais
-function viser3d() {
-  if (!G) return;
-  Z = S.ordre.map(d => G.horizons.map(h => niveau(d,h.id) ?? 0));
-  if (!ZC || ZC.length !== Z.length) ZC = Z.map(r => r.map(() => 0));
-  if (calme) ZC = Z.map(r => [...r]); if (!cam.s) ajuster(); sale = true;
-}
-function proj(a, b, z) {
-  const nd = S.ordre.length, nh = G.horizons.length, s = cam.s, yaw = cam.yaw + cam.osc;
-  const x = (a-(nd-1)/2)*1.05, zz = (b-(nh-1)/2)*1.12, y = z*.5, c = Math.cos(yaw), n = Math.sin(yaw), X = x*c - zz*n, P = x*n + zz*c;
-  const cp = Math.cos(cam.pitch), sp = Math.sin(cam.pitch), prof = P*cp - y*sp, f = 24/(24+prof);
-  return [cam.ox + X*s*f, cam.oy - (y*cp + P*sp)*s*f, prof];
-}
-function ajuster() { // échelle et centre pour que la surface et ses étiquettes tiennent toujours
-  if (!cam.W || !G) return; const nd = S.ordre.length, nh = G.horizons.length, o = cam.osc; cam.s = 1; cam.ox = cam.oy = 0;
-  let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
-  for (const k of o === 0 && repos === Infinity ? [0] : [-.16,0,.16]) { cam.osc = k;
-    for (const i of [-.9,nd-.1]) for (const j of [-.9,nh-.1]) { const p = proj(i,j,-3.4); a = Math.min(a,p[0]); b = Math.max(b,p[0]); c = Math.min(c,p[1]); d = Math.max(d,p[1]); }
-    for (const i of [0,nd-1]) for (const j of [0,nh-1]) { const p = proj(i,j,2.2); c = Math.min(c,p[1]); } }
-  cam.osc = o; const m = cam.W < 420 ? 20 : 26; cam.s = Math.min((cam.W-2*m)/(b-a), (cam.H-34)/(d-c)); cam.ox = cam.W/2 - (a+b)/2*cam.s; cam.oy = cam.H/2 - (c+d)/2*cam.s;
-}
-function dessiner3d() {
-  if (!ZC || !cam.W) return;
-  const x = cv.getContext("2d"), nd = S.ordre.length, nh = G.horizons.length, na = (nd-1)*SUB, nb = (nh-1)*SUB;
-  x.setTransform(cam.dpr,0,0,cam.dpr,0,0); x.clearRect(0,0,cam.W,cam.H); x.lineJoin = "round";
-  const v = (i,j) => ZC[borne(i,0,nd-1)][borne(j,0,nh-1)];
-  const g = []; // hauteurs lissées
-  for (let i = 0; i <= na; i++) { const r = [], I0 = Math.min(nd-2, Math.floor(i/SUB)), u = i/SUB - I0;
-    for (let j = 0; j <= nb; j++) { const J0 = Math.min(nh-2, Math.floor(j/SUB)), w = j/SUB - J0;
-      const l = [-1,0,1,2].map(k => cr(v(I0-1,J0+k), v(I0,J0+k), v(I0+1,J0+k), v(I0+2,J0+k), u)); r.push(cr(...l, w)); } g.push(r); }
-  const P = g.map((r,i) => r.map((z,j) => proj(i/SUB, j/SUB, z)));
-  x.strokeStyle = "rgba(35,83,71,.75)"; x.lineWidth = 1; // sol
-  const seg = (p,q) => { x.beginPath(); x.moveTo(p[0],p[1]); x.lineTo(q[0],q[1]); x.stroke(); };
-  for (let a = 0; a < nd; a++) seg(proj(a,0,-3.4), proj(a,nh-1,-3.4));
-  for (let b = 0; b < nh; b++) seg(proj(0,b,-3.4), proj(nd-1,b,-3.4));
-  const F = [];
-  for (let i = 0; i < na; i++) for (let j = 0; j < nb; j++) {
-    const dx = (g[i+1][j]-g[i][j]+g[i+1][j+1]-g[i][j+1])*SUB/4, dy = (g[i][j+1]-g[i][j]+g[i+1][j+1]-g[i+1][j])*SUB/4;
-    const lum = borne(.98 + (-dx*.42 + dy*.3)/Math.sqrt(1+dx*dx+dy*dy)*.75, .55, 1.35);
-    F.push([(P[i][j][2]+P[i+1][j+1][2])/2, i, j, couleur((g[i][j]+g[i+1][j]+g[i][j+1]+g[i+1][j+1])/4, lum)]);
-  }
-  pts3 = [];
-  for (let a = 0; a < nd; a++) for (let b = 0; b < nh; b++) { if (niveau(S.ordre[a], G.horizons[b].id) === null) continue; const p = P[a*SUB][b*SUB]; pts3.push({a,b,x:p[0],y:p[1]}); F.push([p[2]-.35, a, b, null]); }
-  F.sort((p,q) => q[0] - p[0]);
-  for (const [,i,j,c] of F) {
-    if (c === null) { const p = P[i*SUB][j*SUB]; x.fillStyle = "#051F20"; x.beginPath(); x.arc(p[0],p[1],3.2,0,7); x.fill(); x.fillStyle = "#DAF1DE"; x.beginPath(); x.arc(p[0],p[1],1.9,0,7); x.fill(); continue; }
-    const A = P[i][j], B = P[i+1][j], D = P[i+1][j+1], E = P[i][j+1];
-    x.fillStyle = x.strokeStyle = c; x.lineWidth = .8; x.beginPath(); x.moveTo(A[0],A[1]); x.lineTo(B[0],B[1]); x.lineTo(D[0],D[1]); x.lineTo(E[0],E[1]); x.closePath(); x.fill(); x.stroke();
-    x.strokeStyle = "rgba(5,31,32,.5)"; x.lineWidth = 1; if (i%SUB === 0) seg(A,E); if (j%SUB === 0) seg(A,B);
-  }
-  const bas = (p,q) => p[2] < q[2] ? p : q; x.font = `500 ${cam.W < 420 ? 12 : 13}px "IBM Plex Mono",monospace`; x.textBaseline = "middle"; x.textAlign = "center";
-  const vi = S.vise ? [S.ordre.indexOf(S.vise.d), G.horizons.findIndex(h => h.id === S.vise.h)] : [-1,-1];
-  S.ordre.forEach((d,i) => { const p = bas(proj(i,-.8,-3.4), proj(i,nh-.2,-3.4)); x.fillStyle = i === vi[0] ? "#DAF1DE" : "#8EB69B"; x.fillText(d, p[0], p[1]); });
-  G.horizons.forEach((h,j) => { const p = bas(proj(-.8,j,-3.4), proj(nd-.2,j,-3.4)); x.fillStyle = j === vi[1] ? "#DAF1DE" : "#8EB69B"; x.fillText(BREF[h.id] || h.nom, p[0], p[1]); });
-  if (vi[0] >= 0 && vi[1] >= 0) {
-    const n = niveau(S.vise.d, S.vise.h), p = P[vi[0]*SUB][vi[1]*SUB], q = proj(vi[0],vi[1],-3.4);
-    x.strokeStyle = "rgba(218,241,222,.75)"; x.lineWidth = 1; x.setLineDash([3,3]); seg(p,q); x.setLineDash([]);
-    x.lineWidth = 1.6; x.strokeStyle = "#DAF1DE"; for (const [a,b] of [[-1,-1],[1,-1],[1,1],[-1,1]]) { x.beginPath(); x.moveTo(p[0]+a*10, p[1]+b*5); x.lineTo(p[0]+a*10, p[1]+b*10); x.lineTo(p[0]+a*5, p[1]+b*10); x.stroke(); }
-    if (n !== null) { x.fillStyle = "#DAF1DE"; x.font = '600 14px "IBM Plex Sans",sans-serif'; x.fillText(signe(n), p[0], p[1]-20); }
-  }
-}
-function cadrer() {
-  const r = vue.getBoundingClientRect(); if (!r.width) return; cam.dpr = Math.min(2, devicePixelRatio || 1); cam.W = r.width; cam.H = r.height;
-  cv.width = r.width*cam.dpr; cv.height = r.height*cam.dpr; ajuster(); sale = true; if (calme) dessiner3d();
-}
-const ro3 = new ResizeObserver(cadrer); ro3.observe(vue);
-const io3 = new IntersectionObserver(e => { visible3 = e[0].isIntersecting; }); io3.observe(vue);
-let tDer = 0;
-function boucle(t) {
-  if (Z && ZC) for (let i = 0; i < Z.length; i++) for (let j = 0; j < Z[i].length; j++) { const d = Z[i][j]-ZC[i][j]; if (Math.abs(d) > .004) { ZC[i][j] += d*.16; sale = true; } else if (d) { ZC[i][j] = Z[i][j]; sale = true; } }
-  if (visible3 && !glisse && t > repos && !S.dos && t - tDer > 32) { cam.osc = Math.sin(t/5200)*.16; sale = true; }
-  if (sale && visible3 && t - tDer > 15) { dessiner3d(); sale = false; tDer = t; }
-  requestAnimationFrame(boucle);
-}
-const pointer3 = e => { const r = cv.getBoundingClientRect(), px = e.clientX-r.left, py = e.clientY-r.top; let m = null, dm = 260; for (const p of pts3) { const d = (p.x-px)**2+(p.y-py)**2; if (d < dm) { dm = d; m = p; } } return m; };
-vue.addEventListener("pointerdown", e => { glisse = {x:e.clientX, y:e.clientY, yaw:cam.yaw+cam.osc, pitch:cam.pitch, b:false}; cam.yaw = glisse.yaw; cam.osc = 0; try { vue.setPointerCapture(e.pointerId); } catch {} });
-vue.addEventListener("pointermove", e => {
-  if (glisse) { const dx = e.clientX-glisse.x, dy = e.clientY-glisse.y; if (Math.abs(dx)+Math.abs(dy) > 4) { glisse.b = true; cacher(); }
-    if (glisse.b) { cam.yaw = glisse.yaw - dx*.008; cam.pitch = borne(glisse.pitch + dy*.006, .15, 1.35); repos = Infinity; ajuster(); sale = true; if (calme) dessiner3d(); } return; }
-  if (e.pointerType !== "mouse") return; const p = pointer3(e);
-  if (p) { repos = performance.now() + 1500; const d = S.ordre[p.a], h = G.horizons[p.b].id; if (S.vise?.d !== d || S.vise?.h !== h) { const r = cv.getBoundingClientRect(); montrer(d,h,{left:r.left+p.x-12,right:r.left+p.x+12,top:r.top+p.y-12,bottom:r.top+p.y+12}); } }
-  else if (S.vise) cacher();
-});
-vue.addEventListener("pointerup", e => { const g = glisse; glisse = null; if (g && !g.b) { const p = pointer3(e); if (p) ouvrir({d:S.ordre[p.a], h:G.horizons[p.b].id}); } });
-vue.addEventListener("pointercancel", () => { glisse = null; });
-vue.addEventListener("pointerleave", () => { if (!glisse) cacher(); });
-$("recadrer").onclick = () => { cam.yaw = -.52; cam.pitch = .56; cam.osc = 0; repos = 0; ajuster(); sale = true; if (calme) dessiner3d(); };
-function agrandir(v) { const p = $("p-surface"); v ??= !p.classList.contains("grand"); p.classList.toggle("grand", v); $("agrandir").setAttribute("aria-pressed", v); $("agrandir").innerHTML = ic(v ? "minimize-2" : "maximize-2"); cadrer(); }
-$("agrandir").onclick = () => agrandir();
-
 // ================================================================ bulle
 const bulle = $("bulle");
 function placer(html, r) {
@@ -797,15 +770,16 @@ function placer(html, r) {
 }
 function montrer(d, h, r) {
   const c = caseDe(d,h), n = niveau(d,h); if (!c || n === null) return cacher();
-  S.vise = {d,h}; const p = depuis(d,h), pr = prise(d,h);
-  placer(`<h3>${esc(d)} · ${esc(nomH(h))} · ${NOMS[n]}</h3>${S.date ? "" : `<p>${esc(c.court)}</p>`}<small>Depuis le ${jm(pr)}${p === null ? "" : ` · ${pct(p,1)} face au panier`}${c.poids && !S.date ? ` · pour ${c.poids[0]}, contre ${c.poids[1]}` : ""}</small>`, r);
-  surligner(); sale = true; if (calme) dessiner3d();
+  S.vise = {d,h}; if (S.lens === "rang" && innerWidth > 1100) { bulle.classList.remove("vu"); peindreFocus(h); return surligner(); }
+  const p = depuis(d,h), pr = prise(d,h);
+  placer(`<h3>${esc(d)} · ${esc(nomH(h))} · ${signe(score(d,h))} · ${NOMS[n]}</h3>${S.date ? "" : `<p>${esc(c.court)}</p>`}<small>${c.mes !== undefined && !S.date ? `Mesures ${signe(c.mes)} · faits ${signe(c.fts)}` : `Depuis le ${jm(pr)}`}${p === null ? "" : ` · ${pct(p,1)} face au panier`}</small>`, r);
+  surligner();
 }
 function surligner() {
   document.querySelectorAll("#corps tr").forEach(t => t.classList.toggle("sur", t.dataset.r === S.vise?.d));
-  document.querySelectorAll("#tete th").forEach(t => t.classList.toggle("sur", !!S.vise && t.dataset.h === S.vise.h));
+  document.querySelectorAll("#tete th").forEach(t => t.classList.toggle("sur", !!S.vise && t.dataset.h === S.vise.h)); suivre();
 }
-function cacher() { bulle.classList.remove("vu"); if (S.vise) { S.vise = null; surligner(); sale = true; if (calme) dessiner3d(); } }
+function cacher() { bulle.classList.remove("vu"); if (S.vise) { const h = S.vise.h; S.vise = null; if (h !== S.h && S.lens === "rang") peindreFocus(); surligner(); } }
 
 // ================================================================ graphique cours et biais
 function graphe(hote, o) { // o : ln (log du cours), lire(date) -> niveau, max (3 ou 6), base100, dec, portee, entree (date)
@@ -931,11 +905,11 @@ const TV = {oui:[["#235347","#DAF1DE"],["#5F9079","#051F20"],["#8EB69B","#051F20
 const tv = x => { const t = TV[x.v]?.[Math.abs(x.z) < .5 ? 0 : Math.abs(x.z) < 1.2 ? 1 : 2]; return t ? `--rf:${t[0]};--re:${t[1]}` : ""; };
 const DIT = {oui:"dans le sens", non:"contre", calme:"neutre, mouvement ordinaire", manque:"neutre, grand mouvement"}, ICV = {oui:"check", non:"x", calme:"minus", manque:"alert-circle"};
 const cause = (h,p,d) => JV.src === "bot" ? (J?.revues || []).find(x => x.h === h && x.p === p && x.d === d) : null;
-const score = l => { const n = l.filter(x => x.n); return n.length ? `${n.filter(ok1).length}/${n.length}` : "—"; };
+const reussis = l => { const n = l.filter(x => x.n); return n.length ? `${n.filter(ok1).length}/${n.length}` : "—"; };
 function choisirVue(v, ancrer) {
   S.vue = v; cacher(); pauser(); $("vue-grille").hidden = v !== "grille"; $("vue-journal").hidden = v !== "journal";
   document.querySelectorAll("[data-vue]").forEach(b => b.setAttribute("aria-pressed", b.dataset.vue === v));
-  if (v === "journal") journal(); else { cadrer(); sale = true; }
+  if (v === "journal") journal(); else peindreRang();
   if (ancrer) { try { history.replaceState(null, "", v === "journal" ? "#journal" : location.pathname + location.search); } catch { try { location.hash = v === "journal" ? "journal" : ""; } catch {} } scrollTo(0,0); }
 }
 function journal() {
@@ -952,8 +926,8 @@ function matrice2(P) {
   const cl = P.filter(p => p.fini);
   $("mat").innerHTML = `<table><thead><tr><th class="cd"></th>${V.map((p,k) => `<th><button data-p="${i0+k}" aria-pressed="${i0+k === JV.p}">${courtP(JV.h,p.id)}</button></th>`).join("")}<th class="tt">Total</th></tr></thead><tbody>` +
     G.devises.map(({code:d}) => `<tr><th class="cd" scope="row">${esc(d)}</th>${V.map((p,k) => { const x = p.l.find(y => y.d === d), c = `<td class="${i0+k === JV.p ? "ici" : ""}">`;
-      return x ? `${c}<button class="rz${x.v === "manque" ? " x" : ""}${p.fini ? "" : " c"}" style="${tv(x)}" data-p="${i0+k}" data-d="${esc(d)}" aria-label="${esc(d)}, ${longP(JV.h,p.id)} : biais ${signe(x.n)}, réel ${sg(x.mvt,2)} %, ${DIT[x.v]}"><b>${signe(x.n)}</b><small>${sg(x.mvt,1)}</small></button></td>` : `${c}<div class="rz v"></div></td>`; }).join("")}<th class="tt">${score(cl.flatMap(p => p.l.filter(x => x.d === d)))}</th></tr>`).join("") +
-    `</tbody><tfoot><tr><th class="cd"></th>${V.map(p => `<td>${score(p.l)}</td>`).join("")}<th class="tt" style="color:var(--v5)">${score(cl.flatMap(p => p.l))}</th></tr></tfoot></table>`;
+      return x ? `${c}<button class="rz${x.v === "manque" ? " x" : ""}${p.fini ? "" : " c"}" style="${tv(x)}" data-p="${i0+k}" data-d="${esc(d)}" aria-label="${esc(d)}, ${longP(JV.h,p.id)} : biais ${NOMS[x.n].toLowerCase()}, réel ${sg(x.mvt,2)} %, ${DIT[x.v]}"><b class="dg">${deg(x.n)}</b><small>${sg(x.mvt,1)}</small></button></td>` : `${c}<div class="rz v"></div></td>`; }).join("")}<th class="tt">${reussis(cl.flatMap(p => p.l.filter(x => x.d === d)))}</th></tr>`).join("") +
+    `</tbody><tfoot><tr><th class="cd"></th>${V.map(p => `<td>${reussis(p.l)}</td>`).join("")}<th class="tt" style="color:var(--v5)">${reussis(cl.flatMap(p => p.l))}</th></tr></tfoot></table>`;
 }
 const barre2 = (v, m) => { const w = Math.min(50, Math.abs(v)/m*50); return `<span class="ax"><s style="left:${v >= 0 ? 50 : 50-w}%;width:${w}%;background:${v >= 0 ? "#8EB69B" : "#DE7C63"}"></s></span>`; };
 function detail(P) {
@@ -962,8 +936,8 @@ function detail(P) {
   if (!p) { $("j-dp").innerHTML = ""; $("j-kpi").innerHTML = ""; return; }
   const m = Math.max(.3, ...p.l.map(x => Math.abs(x.mvt))), n = p.l.filter(x => x.n), nv = n.filter(x => x.naif);
   $("j-dp").innerHTML = [...p.l].sort((a,b) => b.mvt-a.mvt).map(x => { const c = cause(JV.h,p.id,x.d);
-    return `<button data-dos="${esc(x.d)}"><b>${esc(x.d)}</b><span class="bi" style="${teinte(x.n)}">${signe(x.n)}</span>${barre2(x.mvt,m)}<strong>${sg(x.mvt,2)} %</strong><span class="${x.v}" title="${DIT[x.v]}">${ic(ICV[x.v])}</span>${c ? `<p>${esc(c.t[0].toUpperCase()+c.t.slice(1))} : ${esc(c.c)}</p>` : ""}</button>`; }).join("");
-  $("j-kpi").innerHTML = [["Dans le sens", score(p.l), n.length < p.l.length ? `${p.l.length-n.length} neutre${p.l.length-n.length > 1 ? "s" : ""}` : ""], ["Mouvement moyen", n.length ? sg(moy(n.map(gain1)),2) + " %" : "—", "dans le sens du biais"],
+    return `<button data-dos="${esc(x.d)}"><b>${esc(x.d)}</b><span class="bi dg" style="${teinte(x.n)}">${deg(x.n)}</span>${barre2(x.mvt,m)}<strong>${sg(x.mvt,2)} %</strong><span class="${x.v}" title="${DIT[x.v]}">${ic(ICV[x.v])}</span>${c ? `<p>${esc(c.t[0].toUpperCase()+c.t.slice(1))} : ${esc(c.c)}</p>` : ""}</button>`; }).join("");
+  $("j-kpi").innerHTML = [["Dans le sens", reussis(p.l), n.length < p.l.length ? `${p.l.length-n.length} neutre${p.l.length-n.length > 1 ? "s" : ""}` : ""], ["Mouvement moyen", n.length ? sg(moy(n.map(gain1)),2) + " %" : "—", "dans le sens du biais"],
     ["Référence naïve", nv.length ? `${nv.filter(x => x.naif*x.mvt > 0).length}/${nv.length}` : "—", "même sens qu'avant"], ["Classement", p.ic === null ? "—" : sg(p.ic,2), "corrélation de rang"]].map(([t,v,u]) => `<div><span>${t}</span><b>${v}</b><small>${u}</small></div>`).join("");
 }
 function serieCumul(src, h) { // biais en vigueur chaque jour × mouvement du lendemain, moyenne des devises non neutres
@@ -986,13 +960,15 @@ function cumul() {
 }
 function lireCumul(i) { const c = CU; if (!c) return; const k = i ?? c.d.length-1, l = $("j-mi"); $("j-lu").innerHTML = `${jl(c.d[k])} · <b>${JV.src === "moi" ? "mon avis" : "biais"} ${sg(c.b[k],2)} %</b> · référence naïve ${sg(c.n[k],2)} %`;
   if (l) { l.setAttribute("visibility", i === null ? "hidden" : "visible"); l.setAttribute("x1", c.X(k)); l.setAttribute("x2", c.X(k)); } }
-function fiabilite() {
-  $("j-fb").innerHTML = G.horizons.map(h => { const b = bilanP(noterP(JV.src,h.id));
-    return `<button data-h="${esc(h.id)}" aria-pressed="${h.id === JV.h}"><span>${esc(h.nom)}</span><span class="iv"><u></u>${b.bas === undefined ? "" : `<s style="left:${b.bas}%;width:${b.haut-b.bas}%"></s>`}${b.naif != null ? `<q style="left:${b.naif}%" title="référence naïve"></q>` : ""}${b.n ? `<i style="left:${b.pct}%"></i>` : ""}</span><strong>${b.n ? num(b.pct,0) + " %" : "—"}</strong><em>${b.n ? `${b.ok}/${b.n}` : "en cours"}</em></button>`; }).join("");
+function fiabilite() { // les biais jugés en direct, ou les mesures chiffrées rejouées sur le passé
+  document.querySelectorAll("[data-ft]").forEach(b => b.setAttribute("aria-pressed", !!b.dataset.ft === !!JV.test));
+  $("j-fb").innerHTML = G.horizons.map(h => { const t = TE?.h?.[h.id], b = !JV.test ? bilanP(noterP(JV.src,h.id)) : t ? {pct:t.pct, bas:t.bas ?? undefined, haut:t.haut, naif:t.naif, n:t.n} : {n:0};
+    return `<button data-h="${esc(h.id)}" aria-pressed="${h.id === JV.h}"><span>${esc(h.nom)}</span><span class="iv"><u></u>${b.bas === undefined ? "" : `<s style="left:${b.bas}%;width:${b.haut-b.bas}%"></s>`}${b.naif != null ? `<q style="left:${b.naif}%" title="référence naïve"></q>` : ""}${b.n ? `<i style="left:${b.pct}%"></i>` : ""}</span><strong>${b.n ? num(b.pct, JV.test ? 1 : 0) + " %" : "—"}</strong><em>${JV.test ? (t ? `n ${t.periodes}` : "—") : b.n ? `${b.ok}/${b.n}` : "en cours"}</em></button>`; }).join("");
 }
+$("j-ft").addEventListener("click", e => { const b = e.target.closest("[data-ft]"); if (b) { JV.test = !!b.dataset.ft; fiabilite(); } });
 function forces(P) {
   const b = bilanP(P), f = Object.entries(b.force || {}), m = Math.max(.05, ...f.map(x => Math.abs(x[1][2]))), c = JV.src === "bot" ? (J?.canaux || []).filter(x => x.n >= 5).slice(0,8) : [];
-  $("j-pf").innerHTML = `<h3>Mouvement moyen selon la force · ${esc(nomH(JV.h))}</h3>` + (f.length ? f.map(([k,[ok,n,g]]) => `<div><span>±${k}</span>${barre2(g,m)}<strong>${sg(g,2)} %</strong><em>${ok}/${n}</em></div>`).join("") : `<p class="vz" style="padding-top:8px">Aucune période close.</p>`) +
+  $("j-pf").innerHTML = `<h3>Mouvement moyen selon la force · ${esc(nomH(JV.h))}</h3>` + (f.length ? f.map(([k,[ok,n,g]]) => `<div><span>${["","Faible","Net","Fort"][k]}</span>${barre2(g,m)}<strong>${sg(g,2)} %</strong><em>${ok}/${n}</em></div>`).join("") : `<p class="vz" style="padding-top:8px">Aucune période close.</p>`) +
     (c.length ? `<h3>Canaux · toutes échéances</h3>` + c.map(x => `<div><span>${esc(x.nom[0].toUpperCase()+x.nom.slice(1))}</span>${barre2(x.ok/x.n-.5,.5)}<strong>${num(x.ok/x.n*100,0)} %</strong><em>${x.ok}/${x.n}</em></div>`).join("") : "");
 }
 function changements() {
@@ -1004,7 +980,7 @@ function registre() {
   $("j-fd").innerHTML = ["", ...G.devises.map(x => x.code)].map(d => `<button data-dv="${d}" aria-pressed="${d === JV.dev}">${d || "Tout"}</button>`).join("");
   const L = changements().filter(x => x.h === JV.h && (!JV.dev || x.d === JV.dev)), V = JV.tout ? L : L.slice(0,8);
   $("j-reg").innerHTML = V.map(x => { let g = null; if (aCours()) { const s = (histoDe(JV.src,x.d,x.h) || []).find(p => eff(p) > x.e), i = iApres(x.e), k = s ? Math.min(iApres(eff(s)), C.dates.length-1) : C.dates.length-1; if (i < k) g = Math.exp(LN[x.d].panier[k]-LN[x.d].panier[i])-1; }
-    return `<li><button data-dos="${esc(x.d)}" data-h="${esc(x.h)}"><i>${jm(x.le)}</i><b>${esc(x.d)}<small>${esc(nomH(x.h))}</small></b><em>${x.de === null ? "—" : signe(x.de)} → ${x.a === null ? "—" : signe(x.a)}</em><span>${esc(x.r)}</span><strong style="color:${g === null || !x.a ? "var(--v4)" : g*x.a > 0 ? "#8EB69B" : "#DE7C63"}">${g === null ? "—" : pct(g,2)}</strong></button></li>`; }).join("") +
+    return `<li><button data-dos="${esc(x.d)}" data-h="${esc(x.h)}"><i>${jm(x.le)}</i><b>${esc(x.d)}<small>${esc(nomH(x.h))}</small></b><em class="dg">${x.de === null ? "—" : deg(x.de)} → ${x.a === null ? "—" : deg(x.a)}</em><span>${esc(x.r)}</span><strong style="color:${g === null || !x.a ? "var(--v4)" : g*x.a > 0 ? "#8EB69B" : "#DE7C63"}">${g === null ? "—" : pct(g,2)}</strong></button></li>`; }).join("") +
     (L.length > 8 ? `<li><button class="plus" data-plus style="display:block;min-height:40px;border:0">${JV.tout ? "Réduire" : `${L.length-8} de plus`}</button></li>` : "") || `<li class="rien">Aucun changement à cette échéance.</li>`;
 }
 function constats() {
@@ -1058,18 +1034,18 @@ $("j-cu").addEventListener("pointerleave", () => lireCumul(null));
 let lj = 0; new ResizeObserver(() => { const w = $("mat").clientWidth; if (w && w !== lj && S.vue === "journal") { lj = w; journal(); } }).observe($("mat"));
 function blocBilan(d, h) { // les derniers verdicts de la case, dans son dossier
   const P = noterP("bot",h), l = P.map(p => [p, p.l.find(x => x.d === d)]).filter(x => x[1]); if (!l.length) return "";
-  return bloc("book", `Biais contre réel<span class="tot">${score(l.filter(x => x[0].fini).map(x => x[1]))}</span>`, `<div class="sb">${l.slice(-18).map(([p,x]) => `<i class="${x.v === "manque" ? "x" : ""}" style="${tv(x)}${p.fini ? "" : ";opacity:.6"}" title="${longP(h,p.id)} : biais ${signe(x.n)}, réel ${sg(x.mvt,2)} %">${signe(x.n)}</i>`).join("")}</div>`);
+  return bloc("book", `Biais contre réel<span class="tot">${reussis(l.filter(x => x[0].fini).map(x => x[1]))}</span>`, `<div class="sb">${l.slice(-18).map(([p,x]) => `<i class="dg${x.v === "manque" ? " x" : ""}" style="${tv(x)}${p.fini ? "" : ";opacity:.6"}" title="${longP(h,p.id)} : biais ${NOMS[x.n].toLowerCase()}, réel ${sg(x.mvt,2)} %">${deg(x.n)}</i>`).join("")}</div>`);
 }
 
 // ================================================================ dossiers
 let finGraphe = null, retour = null;
 const faits = l => (l || []).length ? `<ul class="fa">${l.map(f => { const a = f.date ? jours(String(f.date).slice(0,10), jourGrille()) : null;
   const w = {fort:3,moyen:2,faible:1,nul:0}[f.poids];
-  return `<li>${esc(f.fait)}${f.mecanisme ? `<p>${esc(f.mecanisme)}</p>` : ""}<small>${w !== undefined ? `<span class="pds" role="img" aria-label="Poids ${esc(f.poids)}">${[1,2,3].map(k => `<i class="${k <= w ? "p" : ""}"></i>`).join("")}</span>` : ""}${f.canal ? `<span>${esc(f.canal)}</span>` : ""}<span>${/^https?:\/\//.test(f.lien || "") ? `<a href="${esc(f.lien)}" target="_blank" rel="noopener">${esc(f.source)}</a>` : esc(f.source)}</span>${f.date ? `<span class="${a <= 1 ? "frais" : ""}">${jm(String(f.date))}${a > 0 ? ` · ${a} j` : ""}</span>` : ""}</small></li>`; }).join("")}</ul>` : `<p class="rien" style="padding:0">Aucun fait.</p>`;
+  return `<li>${esc(f.fait)}${f.mecanisme ? `<p>${esc(f.mecanisme)}</p>` : ""}<small>${f.mesure ? `<span>déjà dans les mesures</span>` : w !== undefined ? `<span class="pds" role="img" aria-label="Poids ${esc(f.poids)}">${[1,2,3].map(k => `<i class="${k <= w ? "p" : ""}"></i>`).join("")}</span>` : ""}${f.canal ? `<span>${esc(f.canal)}</span>` : ""}<span>${/^https?:\/\//.test(f.lien || "") ? `<a href="${esc(f.lien)}" target="_blank" rel="noopener">${esc(f.source)}</a>` : esc(f.source)}</span>${f.date ? `<span class="${a <= 1 ? "frais" : ""}">${jm(String(f.date))}${a > 0 ? ` · ${a} j` : ""}</span>` : ""}</small></li>`; }).join("")}</ul>` : `<p class="rien" style="padding:0">Aucun fait.</p>`;
 const bloc = (i,t,c) => `<section class="bl"><h3>${ic(i)}${t}</h3>${c}</section>`;
 function frise(lireN, max) {
-  return `<div class="frise">${G.horizons.map(h => { const n = lireN(h.id), k = n === null ? 0 : max === 6 ? demi(n) : n;
-    return `<button data-vers="${esc(h.id)}" style="${teinte(k)}" aria-pressed="${h.id === S.dos.h}" aria-label="${esc(h.nom)}"><span><span class="l">${esc(h.nom.replace("semaines","sem.").replace("semaine","sem."))}</span><span class="c">${esc(BREF[h.id])}</span></span><b>${n === null ? "—" : signe(n)}</b></button>`; }).join("")}</div>`;
+  return `<div class="frise">${G.horizons.map(h => { const n = lireN(h.id);
+    return `<button data-vers="${esc(h.id)}" style="${teinteS((n ?? 0)/max)}" aria-pressed="${h.id === S.dos.h}" aria-label="${esc(h.nom)}"><span><span class="l">${esc(h.nom.replace("semaines","sem.").replace("semaine","sem."))}</span><span class="c">${esc(BREF[h.id])}</span></span><b>${n === null ? "—" : signe(n)}</b></button>`; }).join("")}</div>`;
 }
 const nav = p => `<nav>${p ? `<button class="b" data-nav="inv" aria-label="Inverser la paire">${ic("shuffle")}</button>` : `<button class="b" data-nav="-1" aria-label="Devise précédente">${ic("chevron-up")}</button><button class="b" data-nav="1" aria-label="Devise suivante">${ic("chevron-down")}</button>`}<button class="b" data-nav="x" aria-label="Fermer">${ic("x")}</button></nav>`;
 const lecture = l => `<div class="lec">${l.map(([t,v,s]) => `<div><span>${t}</span><b>${v}</b><small>${s}</small></div>`).join("")}</div>`;
@@ -1081,14 +1057,18 @@ function blocRdv(ds) {
   const l = (G.agenda || []).filter(e => ds.includes(e.devise) && e.quand && dans(e.quand)).slice(0,3); if (!l.length) return "";
   return bloc("calendar", "Prochains rendez-vous", `<ul class="fa">${l.map(e => `<li>${esc(e.evenement)}${e.attendu ? ` · ${esc(e.attendu)}` : ""}<small><span>${qd(e.quand)}</span><span class="frais">${dans(e.quand)}</span>${e.enjeu ? `<span>${esc(e.enjeu)}</span>` : ""}</small></li>`).join("")}</ul>`);
 }
+function blocMesures(c) {
+  const l = (c.detail || []).filter(x => x[1]).sort((a,b) => Math.abs(b[2]) - Math.abs(a[2])); if (!l.length) return ""; const max = Math.max(12, ...l.map(x => Math.abs(x[2])));
+  return bloc("bar-chart-2", `Mesures<span class="tot">${signe(c.mes)}</span>`, `<ul class="ms">${l.map(([a,b,k,j]) => `<li><span>${esc(a)}<small>${esc(b)}${j ? ` · ${jm(j)}` : ""}</small></span>${barres(k,0,null,max)}<strong>${signe(Math.round(k))}</strong></li>`).join("")}</ul>`);
+}
 function dossierCase({d,h}) {
   const c = caseDe(d,h), n = c.niveau, S0 = S.date; S.date = null;
-  const p = depuis(d,h), f = dernierFait(c), age = f ? Math.max(0, jours(f, jourGrille())) : null, tenu = jours(c.depuis, jourGrille()); S.date = S0;
+  const p = depuis(d,h), tenu = jours(c.depuis, jourGrille()); S.date = S0;
   const m = avisDe(d,h), nom = G.devises.find(x => x.code === d)?.nom || "";
-  $("dos").innerHTML = `<div class="dt"><div class="tl"><h2>${esc(d)}<small>${esc(nom)}</small></h2>${nav()}</div>${frise(x => niveau(d,x,null),3)}</div>` +
-    lecture([["Biais", signe(n), NOMS[n]], ["Pris le", jm(c.depuis), tenu > 0 ? `tenu ${tenu} j` : "nouveau"],
-      ["Cours depuis", p === null ? "—" : pct(p), "face aux 7 autres"], ["Preuve récente", age === null ? "—" : age === 0 ? "ce jour" : age + " j", `revu le ${jm(String(c.maj))}${c.perime ? ", en retard" : ""}`]]) +
-    `<div class="ct" id="gr"></div>` + bloc("file-text", "Synthèse", `<p>${esc(c.resume || c.court)}</p>`) +
+  $("dos").innerHTML = `<div class="dt"><div class="tl"><h2>${esc(d)}<small>${esc(nom)}</small></h2>${nav()}</div>${frise(x => score(d,x,null),1)}</div>` +
+    lecture([["Score", signe(score(d,h,null)), NOMS[n]], ["Mesures", c.mes === undefined ? "—" : signe(c.mes), "face aux 7 autres"], ["Faits", c.fts === undefined ? "—" : signe(c.fts), c.poids ? `${c.poids[0]} pour, ${c.poids[1]} contre` : ""],
+      ["Cours depuis", p === null ? "—" : pct(p), `${jm(c.depuis)}${tenu > 0 ? `, tenu ${tenu} j` : ""}`]]) +
+    `<div class="ct" id="gr"></div>` + bloc("file-text", "Synthèse", `<p>${esc(c.resume || c.court)}</p>`) + blocMesures(c) +
     (c.changement ? bloc("refresh-cw", "Ce qui a changé", `<p>${esc(c.changement)}</p>`) : "") +
     `<div class="duo"><section class="bl"><h3>${ic("arrow-up")}Pour la hausse${c.poids ? `<span class="tot">${c.poids[0]}</span>` : ""}</h3>${faits(c.pour)}</section><section class="bl"><h3>${ic("arrow-down")}Pour la baisse${c.poids ? `<span class="tot">${c.poids[1]}</span>` : ""}</h3>${faits(c.contre)}</section></div>` +
     ((c.moteurs||[]).length ? bloc("compass", "Moteurs", `<ul class="fa">${c.moteurs.map(x => `<li>${esc(x.nom)}<small>${esc(x.preuve)}</small></li>`).join("")}</ul>`) : "") +
@@ -1100,12 +1080,12 @@ function dossierCase({d,h}) {
   else $("gr").innerHTML = `<p class="rien">Cours indisponibles.</p>`;
 }
 function dossierPaire({a,b,h}) {
-  const e = ecart(a,b,h,null), ln = aCours() ? C.dates.map((_,i) => LN[a].usd[i] - LN[b].usd[i]) : null, der = ln ? Math.exp(ln.at(-1)) : null, dec = der === null ? 4 : der > 20 ? 2 : 4;
+  const e = ecartS(a,b,h,null), ln = aCours() ? C.dates.map((_,i) => LN[a].usd[i] - LN[b].usd[i]) : null, der = ln ? Math.exp(ln.at(-1)) : null, dec = der === null ? 4 : der > 20 ? 2 : 4;
   const i1 = ln ? iApres(isoDe(T(C.dates.at(-1)) - 30*864e5)) : 0, lireE = x => { const u = niveauDans(caseDe(a,h)?.historique,x), v = niveauDans(caseDe(b,h)?.historique,x); return u === null || v === null ? null : u-v; };
   let pr = null; for (const x of [...new Set([a,b].flatMap(k => (caseDe(k,h)?.historique||[]).map(p => p.date)))].sort()) if (pr === null || lireE(x) !== lireE(pr)) pr = x;
-  const cote = d => { const c = caseDe(d,h); return `<section class="bl"><h3><b>${esc(d)} ${c ? signe(c.niveau) : ""}</b></h3>${c ? `<p style="margin:0 0 12px">${esc(c.court)}</p>${faits([...(c.niveau < 0 ? c.contre : c.pour) || []].slice(0,3))}` : "En attente."}</section>`; };
-  $("dos").innerHTML = `<div class="dt"><div class="tl"><h2>${esc(a)}/${esc(b)}</h2>${nav(1)}</div>${frise(x => ecart(a,b,x,null),6)}</div>` +
-    lecture([["Écart de biais", e === null ? "—" : signe(e), `${esc(a)} ${signe(niveau(a,h,null) ?? 0)}, ${esc(b)} ${signe(niveau(b,h,null) ?? 0)}`], ["Pris le", jm(pr), pr ? `tenu ${jours(pr, jourGrille())} j` : ""],
+  const cote = d => { const c = caseDe(d,h); return `<section class="bl"><h3><b>${esc(d)} ${c ? signe(score(d,h,null)) : ""}</b></h3>${c ? `<p style="margin:0 0 12px">${esc(c.court)}</p>${faits([...(c.niveau < 0 ? c.contre : c.pour) || []].slice(0,3))}` : "En attente."}</section>`; };
+  $("dos").innerHTML = `<div class="dt"><div class="tl"><h2>${esc(a)}/${esc(b)}</h2>${nav(1)}</div>${frise(x => ecartS(a,b,x,null),1.41)}</div>` +
+    lecture([["Écart de score", e === null ? "—" : signe(e), `${esc(a)} ${signe(score(a,h,null) ?? 0)}, ${esc(b)} ${signe(score(b,h,null) ?? 0)}`], ["Pris le", jm(pr), pr ? `tenu ${jours(pr, jourGrille())} j` : ""],
       ["Cours", der === null ? "—" : num(der,dec), ln ? `fixing du ${jm(C.dates.at(-1))}` : ""], ["Sur 30 jours", ln ? pct(Math.exp(ln.at(-1)-ln[i1])-1) : "—", G.exemple ? "cours simulés" : "BCE"]]) +
     `<div class="ct" id="gr"></div><div class="duo">${cote(a)}${cote(b)}</div>` + blocTaux(a) + blocTaux(b) + blocRdv([a,b]);
   if (ln) finGraphe = graphe($("gr"), {ln, lire:lireE, max:6, base100:false, dec, portee:PORTEE[h] || 183, entree:pr, titre:`Cours ${a}/${b} avec l'écart de biais ${nomH(h)}`});
@@ -1114,7 +1094,7 @@ function dossierPaire({a,b,h}) {
 const ancre = o => o.a ? `${o.a}${o.b}-${o.h}`.toLowerCase() : `${o.d}-${o.h}`.toLowerCase();
 function ouvrir(o, garder) {
   if (o.a ? !(G.cases[o.a] && G.cases[o.b]) : !caseDe(o.d,o.h)) { const h = o.d && G.horizons.find(x => caseDe(o.d,x.id)); if (!h) return; o.h = h.id; }
-  cacher(); pauser(); agrandir(false); if (!S.dos) retour = document.activeElement; S.dos = o; finGraphe?.(); finGraphe = null;
+  cacher(); pauser(); if (!S.dos) retour = document.activeElement; S.dos = o; finGraphe?.(); finGraphe = null;
   const y = $("dos").scrollTop; o.a ? dossierPaire(o) : dossierCase(o); $("dos").scrollTop = garder ? y : 0;
   $("dos").classList.add("vu"); $("voile").classList.add("vu"); if (!garder) $("dos").querySelector("[data-nav=x]").focus({preventScroll:true});
   try { if (location.hash !== "#" + ancre(o)) location.hash = ancre(o); } catch {}
@@ -1163,12 +1143,12 @@ function proposer(q) {
   const Q = q.trim().toUpperCase(); if (!Q) return [];
   const L = [], codes = G.devises.map(d => d.code), hz = Object.keys(SYN).filter(k => new RegExp(`(^|\\s)${k}$`).test(Q)).map(k => SYN[k])[0], mots = Q.replace(/\s*\b\d[A-Z]$/,"").replace(/[\s/]/g,"");
   const ds = mots.match(/.{1,3}/g) || [], a = codes.includes(ds[0]) ? ds[0] : null, b = a && codes.includes(ds[1]) && ds[1] !== a ? ds[1] : null, hs = hz ? [hz] : [S.h, ...G.horizons.map(h => h.id).filter(h => h !== S.h)];
-  if (b) hs.forEach(h => L.push(["grid", `${a}/${b}`, nomH(h), signe(ecart(a,b,h,null) ?? 0), () => ouvrir({a,b,h})]));
-  else if (a && ds.length === 1) hs.forEach(h => caseDe(a,h) && L.push(["layers", a, nomH(h), signe(caseDe(a,h).niveau), () => ouvrir({d:a,h})]));
+  if (b) hs.forEach(h => L.push(["grid", `${a}/${b}`, nomH(h), signe(ecartS(a,b,h,null) ?? 0), () => ouvrir({a,b,h})]));
+  else if (a && ds.length === 1) hs.forEach(h => caseDe(a,h) && L.push(["layers", a, nomH(h), signe(score(a,h,null)), () => ouvrir({d:a,h})]));
   else if (!mots && hz) L.push(["clock", nomH(hz), "échéance active", "", () => { if (S.vue === "journal") return surH(hz); S.h = hz; tout(); }]);
-  if (!b && a && ds[1]) codes.filter(c => c.startsWith(ds[1]) && c !== a).forEach(c => L.push(["grid", `${a}/${c}`, nomH(hs[0]), signe(ecart(a,c,hs[0],null) ?? 0), () => ouvrir({a,b:c,h:hs[0]})]));
+  if (!b && a && ds[1]) codes.filter(c => c.startsWith(ds[1]) && c !== a).forEach(c => L.push(["grid", `${a}/${c}`, nomH(hs[0]), signe(ecartS(a,c,hs[0],null) ?? 0), () => ouvrir({a,b:c,h:hs[0]})]));
   if (!a) { G.devises.filter(d => d.code.startsWith(mots) || (mots.length > 2 && d.nom.toUpperCase().includes(Q))).forEach(d => L.push(["layers", d.code, d.nom, "", () => ouvrir({d:d.code,h:S.h})]));
-    if ("JOURNAL".startsWith(mots) && mots) L.push(["book","Journal","biais contre réel","",() => choisirVue("journal",true)]); if ("GRILLE".startsWith(mots) && mots) L.push(["grid","Grille","biais","",() => choisirVue("grille",true)]);
+    if ("JOURNAL".startsWith(mots) && mots) L.push(["book","Journal","biais contre réel","",() => choisirVue("journal",true)]); if ("GRILLE".startsWith(mots) && mots) L.push(["grid","Grille","classement","",() => choisirVue("grille",true)]);
     LENTILLES.filter(l => l[1].toUpperCase().includes(Q)).forEach(l => L.push([l[2], l[1], "lentille", "", () => { if (S.vue !== "grille") choisirVue("grille",true); S.lens = l[0]; tout(); }]));
     if (D && mots.length > 2) COMPARE.flatMap(x => x[1]).filter(x => x[1].toUpperCase().includes(Q)).forEach(x => L.push(["bar-chart-2", x[1], "comparateur", "", () => { if (S.vue !== "grille") choisirVue("grille",true); famille = x[0]; comparer(); $("p-compare").scrollIntoView({behavior: calme ? "auto" : "smooth", block:"center"}); }]));
     if (mots.length > 2) { const vus = new Set(); for (const d of codes) for (const h of G.horizons) for (const f of [...(caseDe(d,h.id)?.pour||[]), ...(caseDe(d,h.id)?.contre||[])]) { const t = `${f.fait} ${f.source}`; if (t.toUpperCase().includes(Q) && !vus.has(d+f.fait)) { vus.add(d+f.fait); L.push(["file-text", d, f.fait, jm(String(f.date||"")), () => ouvrir({d,h:h.id})]); } } } }
@@ -1194,18 +1174,22 @@ $("tri").onclick = () => { S.tri = !S.tri; trier(); peindre(); };
 $("corps").addEventListener("click", e => { const k = e.target.closest("button"); if (k) ouvrir({d:k.dataset.d || k.dataset.dev, h:k.dataset.h || S.h}); });
 $("radar").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; if (b.id === "r-plus") { radarTout = !radarTout; radar(); } else ouvrir({d:b.dataset.d, h:b.dataset.h}); });
 $("agenda").addEventListener("click", e => { const b = e.target.closest("button"); if (b) ouvrir({d:b.dataset.dev, h:"1s"}); });
-for (const id of ["matrice","ecarts"]) $(id).addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b) { const [x,y] = paire(b.dataset.a, b.dataset.b); ouvrir({a:x, b:y, h:S.h}); } });
+$("rgt").addEventListener("click", e => { const b = e.target.closest("[data-col]"); if (b) { S.h = b.dataset.col; tout(); } });
+$("rgc").addEventListener("click", e => { const b = e.target.closest(".pl8"); if (b) ouvrir({d:b.dataset.d, h:b.dataset.h}); });
+$("sv").addEventListener("click", e => { const b = e.target.closest("[data-suivi]"); if (b) { S.suivi = S.suivi === b.dataset.suivi ? null : b.dataset.suivi; suivre(); } });
+$("focus").addEventListener("click", e => { const b = e.target.closest("button"); if (b) ouvrir({d:b.dataset.d, h:b.dataset.h}); });
+$("matrice").addEventListener("click", e => { const b = e.target.closest("[data-a]"); if (b) { const [x,y] = paire(b.dataset.a, b.dataset.b); ouvrir({a:x, b:y, h:S.h}); } });
 const survol = e => { const z = e.target.closest?.("#mat .rz[data-d]"); if (z) { const p = noterP(JV.src,JV.h)[+z.dataset.p], x = p?.l.find(y => y.d === z.dataset.d); if (x) { const c = cause(JV.h,p.id,x.d); placer(`<h3>${esc(x.d)} · ${longP(JV.h,p.id)}</h3>${NOMS[x.n]}, réel ${sg(x.mvt,2)} %<small>${p.fini ? "" : "en cours · "}${DIT[x.v]} · ${num(Math.abs(x.z),1)} fois un mouvement normal</small>${c ? `<small>${esc(c.t)} : ${esc(c.c)}</small>` : ""}`, z.getBoundingClientRect()); } return; }
-  const k = e.target.closest?.("#corps .k[data-d]"); if (k) return montrer(k.dataset.d, k.dataset.h, k.getBoundingClientRect());
-  const m = e.target.closest?.("#matrice [data-a]"); if (m) { const {a,b} = m.dataset; placer(`<h3>${esc(a)}/${esc(b)} · ${esc(nomH(S.h))}</h3><small style="margin:0">${esc(a)} ${signe(niveau(a,S.h))} · ${esc(b)} ${signe(niveau(b,S.h))}</small>`, m.getBoundingClientRect()); } };
+  const k = e.target.closest?.("#corps .k[data-d],#rgc .pl8,#focus button"); if (k) return montrer(k.dataset.d, k.dataset.h, k.getBoundingClientRect());
+  const m = e.target.closest?.("#matrice [data-a]"); if (m) { const {a,b} = m.dataset; placer(`<h3>${esc(a)}/${esc(b)} · ${esc(nomH(S.h))}</h3><small style="margin:0">${esc(a)} ${signe(score(a,S.h))} · ${esc(b)} ${signe(score(b,S.h))}</small>`, m.getBoundingClientRect()); } };
 document.addEventListener("pointerover", e => { if (e.pointerType === "mouse") survol(e); });
-document.addEventListener("pointerout", e => { if (e.target.closest?.("#corps .k[data-d],#matrice [data-a],#mat .rz")) cacher(); });
+document.addEventListener("pointerout", e => { if (e.target.closest?.("#corps .k[data-d],#rgc .pl8,#focus button,#matrice [data-a],#mat .rz")) cacher(); });
 document.addEventListener("focusin", e => { if (e.target.matches?.(":focus-visible")) survol(e); });
-document.addEventListener("focusout", e => { if (e.target.closest?.("#corps .k,#matrice .k,#mat .rz")) cacher(); });
+document.addEventListener("focusout", e => { if (e.target.closest?.("#corps .k,#rgc .pl8,#focus button,#matrice .k,#mat .rz")) cacher(); });
 addEventListener("keydown", e => {
   const saisie = /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && e.target.type !== "range";
   if (e.key === "/" && !saisie) { e.preventDefault(); if (S.dos) fermer(); q.focus(); return; }
-  if (e.key === "Escape") { if (S.dos) fermer(); else agrandir(false); return; }
+  if (e.key === "Escape") { if (S.dos) fermer(); else if (S.suivi) { S.suivi = null; suivre(); } return; }
   if (saisie || e.target.type === "range" || e.altKey || e.ctrlKey || e.metaKey) return;
   const v = {ArrowLeft:[0,-1],ArrowRight:[0,1],ArrowUp:[-1,0],ArrowDown:[1,0]}[e.key];
   if (S.dos) {
@@ -1213,6 +1197,8 @@ addEventListener("keydown", e => {
     if (!v) return; e.preventDefault(); const hz = G.horizons.map(h => h.id);
     if (v[1]) ouvrir({...S.dos, h:hz[(hz.indexOf(S.dos.h)+v[1]+hz.length)%hz.length]}, true); else if (S.dos.d) voisin(v[0]); return;
   }
+  const j = document.activeElement?.closest?.("#rgc .pl8");
+  if (j && v) { e.preventDefault(); const hz = G.horizons.map(h => h.id), i = hz.indexOf(j.dataset.h)+v[1], r = rangs(j.dataset.h), d = v[0] ? r[r.indexOf(j.dataset.d)+v[0]] : j.dataset.d; $("rgc").querySelector(`.pl8[data-d="${d}"][data-h="${hz[i]}"]`)?.focus(); return; }
   const k = document.activeElement?.closest?.("#corps .k"); if (!k || !v) return; e.preventDefault();
   const tr = k.closest("tr"), td = k.closest("td"), l = v[0] ? $("corps").children[tr.sectionRowIndex+v[0]]?.cells[td.cellIndex] : tr.cells[td.cellIndex+v[1]]; l?.querySelector(".k[data-d]")?.focus();
 });
@@ -1236,7 +1222,7 @@ addEventListener("pointermove", e => {
   if (e.pointerType !== "mouse") return document.body.classList.remove("vise-ok");
   const neuf = !document.body.classList.contains("vise-ok"); sx = e.clientX; sy = e.clientY; if (neuf) { cur.x = sx-15; cur.y = sy-15; cur.w = cur.h = 30; }
   document.body.classList.add("vise-ok"); $("croix").style.transform = `translate(${sx}px,${sy}px)`; $("hx").style.transform = `translateY(${sy}px)`; $("vx").style.transform = `translateX(${sx}px)`;
-  document.body.classList.toggle("gra", !!e.target.closest?.(".gph")); document.body.classList.toggle("gra3", !!e.target.closest?.(".vue") && !!S.vise);
+  document.body.classList.toggle("gra", !!e.target.closest?.(".gph"));
   const c = e.target.closest?.("button:not(:disabled),a,.cmd label") || null; cible = c; $("croix").classList.toggle("pt", !!c); lancerVise();
 }, {passive:true});
 addEventListener("pointerdown", () => { serre = 1; lancerVise(); }, {passive:true});
@@ -1247,16 +1233,15 @@ document.documentElement.addEventListener("pointerleave", () => document.body.cl
 const lireJson = u => fetch(u, {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 async function charger() {
   let g, c = null, jo = null;
-  let x = null, gd = null; const lire2 = b => Promise.all(["cours","donnees","journal","guide"].map(n => lireJson(b + n + ".json").catch(() => null)));
-  try { g = await lireJson("grille.json"); [c,x,jo,gd] = await lire2(""); }
-  catch { g = await lireJson("exemple/grille.json"); [c,x,jo,gd] = await lire2("exemple/"); }
-  G = g; C = c; D = x?.series ? x : null; J = jo; GD = gd; NT = {}; preparerCours(); S.date = null; batir(); tout(); radar(); horloge(); comparer(); monde(); if (S.vue === "journal") journal();
+  let x = null, gd = null, sc = null, te = null; const lire2 = b => Promise.all(["cours","donnees","journal","guide","scores","test"].map(n => lireJson(b + n + ".json").catch(() => null)));
+  try { g = await lireJson("grille.json"); [c,x,jo,gd,sc,te] = await lire2(""); }
+  catch { g = await lireJson("exemple/grille.json"); [c,x,jo,gd,sc,te] = await lire2("exemple/"); }
+  G = g; C = c; D = x?.series ? x : null; J = jo; GD = gd; SC = sc; TE = te; NT = {}; preparerCours(); S.date = null; batir(); tout(); radar(); horloge(); comparer(); monde(); if (S.vue === "journal") journal();
 }
-charger().then(() => { cadrer(); depuisAncre(); if (calme) dessiner3d(); else requestAnimationFrame(boucle); })
+charger().then(depuisAncre)
   .catch(() => { $("p-grille").innerHTML = `<p class="rien">Aucune donnée. La page se lit depuis son adresse en ligne, après le premier passage du bot.</p>`; });
 horloge(); setInterval(horloge, 30000);
 setInterval(async () => { if (document.hidden || !G || S.dos || S.date || minuteur) return; try { const n = await lireJson("grille.json"); if (n.maj !== G.maj) await charger(); } catch {} }, 300000);
-document.fonts?.ready.then(() => { sale = true; });
 }
 </script>
 </body>
