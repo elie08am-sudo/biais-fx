@@ -13,11 +13,12 @@ Une page web qui tient à jour les biais fondamentaux de 8 devises sur 7 échéa
 | `scripts/journal.py` | le biais contre le mouvement réel : périodes, verdicts, statistiques |
 | `scripts/valeur.py`, `scripts/donnees.py` | juste valeur de court terme ; calendrier, moteurs, fixings |
 | `wrangler.jsonc` | ce que Cloudflare met en ligne : le dossier `site`, rien d'autre |
-| `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json`, `journal.json` |
+| `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json`, `journal.json`, `guide.json` |
 | `site/exemple/` | données d'exemple, affichées tant que le bot n'a rien écrit |
 | `grille_historique.csv`, `preuves.csv`, `revues.csv` | chaque biais, chaque fait et chaque erreur expliquée |
 | `probabilites.csv`, `indicateurs.csv` | probabilités de réunion et valeurs relevées, jour par jour |
 | `sources_etat.json`, `sources_corrections.json` | état de chaque source ; adresses corrigées |
-| `lecons.md`, `journal.md`, `bilans/` | ce que le bot apprend de ses erreurs |
+| `GUIDE.md`, `regles.csv`, `controles.csv` | ce que le bot apprend de ses erreurs, refait à chaque passage (`scripts/guide.py`) |
+| `journal.md`, `bilans/` | comptes rendus de chaque passage, bilans du mois |
 
 La fiabilité des biais n'est pas démontrée : le bilan du samedi sert à la mesurer. Ce n'est pas un conseil d'investissement.

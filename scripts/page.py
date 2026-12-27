@@ -6,8 +6,10 @@
     python scripts/page.py bilan      # les biais passés ont-ils eu raison ? (rafraîchit aussi l'onglet Journal)
     python scripts/page.py revue      # périodes closes où le biais s'est trompé et qui attendent une explication
     python scripts/page.py noter      # enregistre les explications de sortie/revue.json
+    python scripts/page.py guide      # refait GUIDE.md et dit quelles erreurs répétées attendent une règle
+    python scripts/page.py regles     # enregistre les règles de sortie/regles.json
 
-Fichiers à committer après « publier » : site/, grille_historique.csv, preuves.csv, revues.csv.
+Fichiers à committer après « publier » : site/, GUIDE.md et tous les .csv.
 """
 import csv
 import datetime as dt
@@ -17,6 +19,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import guide  # noqa: E402
 import journal  # noqa: E402
 from commun import DEVISES, NIVEAUX, SCORE_PAR_NOM, chemin, ecrire_json, lire_json  # noqa: E402
 
@@ -37,6 +40,7 @@ INTERDITS = re.compile(r"\b(selon|d'après)\b", re.I)
 TECHNIQUE = re.compile(r"\b(RSI|MACD|Fibonacci|moyennes? mobiles?|chandeliers?|stochastique|ligne de tendance|surachet\w*|survend\w*)\b", re.I)
 PAGES = {"CBOE, VIX": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",      # séries lues mais jamais affichées sur la page
          "FRED SP500": "https://fred.stlouisfed.org/series/SP500", "FRED BAMLH0A0HYM2": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"}
+INTERDITS_REGLE = re.compile(r"\b(toujours|jamais|d'office)\b.{0,40}\b(haussi\w+|baissi\w+)\b|\bverifier\b|sans source|ignorer? (le|les) contrôle", re.I)
 PUBLICATION = os.path.join("sortie", "publication.json")
 GRILLE = os.path.join("site", "grille.json")
 
@@ -87,6 +91,27 @@ def ecrire_csv(nom, cols, lignes):
         w.writeheader()
         w.writerows(lignes)
     os.replace(chemin(nom + ".tmp"), chemin(nom))
+
+
+def dues(cases):
+    """{échéance: devises à traiter à ce passage}, d'après le calendrier de CONSIGNE.md et non l'âge seul : le soir, les
+    échéances courtes sont refaites même si le matin les a déjà traitées."""
+    prevu, j, soir = set(), AUJ.weekday(), MOMENT.hour >= 14
+    if j < 5 or (j == 6 and soir):
+        prevu = {"1j", "1s", "2s"}
+    if j == 6 and soir:
+        prevu |= {"1m", "3m"} | ({"6m", "1a"} if AUJ.day <= 7 else set())
+    retard, res = {"1m": 9, "3m": 9, "6m": 38, "1a": 38}, {}
+    for hid, *_ in HORIZONS:
+        for d in DEVISES:
+            c = (cases.get(d) or {}).get(hid)
+            if c and txt(c.get("revu")):          # déjà refaite il y a moins de 4 heures : un second lancement à la main ne recommence pas tout
+                fraiche = (MOMENT - dt.datetime.fromisoformat(c["revu"])).total_seconds() < 4 * 3600
+            else:
+                fraiche = False
+            if not c or (hid in prevu and not fraiche) or (j != 5 and age(c.get("maj")) >= retard.get(hid, 10 ** 5)):
+                res.setdefault(hid, []).append(d)
+    return res
 
 
 def niveau(x):
@@ -270,11 +295,10 @@ def controler(pub, vieille):
             if not e:
                 bonnes.setdefault(dev, {})[hid] = c
     # Cases dues mais absentes
-    for dev in DEVISES:
-        for hid, hnom, _, du, _, _ in HORIZONS:
-            v = (vc.get(dev) or {}).get(hid)
-            if hid not in (cases.get(dev) or {}) and (not v or age(v.get("maj")) >= du):
-                avis.append(f"{dev} {hnom} : case due et absente")
+    for hid, l in dues(vc).items():
+        abs_ = [d for d in l if hid not in (cases.get(d) or {})]
+        if abs_:
+            avis.append(f"{H[hid][1]} : case(s) due(s) et absente(s) : {', '.join(abs_)}")
     # Poids ajustés après coup : des égalités parfaites partout, ou jamais un seul fait fort
     for hid, hnom, *_ in HORIZONS:
         t = [(total(c.get("pour")), total(c.get("contre"))) for c in ((bonnes.get(d) or {}).get(hid) for d in DEVISES) if c]
@@ -283,6 +307,10 @@ def controler(pub, vieille):
     f_ = [f for x in bonnes.values() for c in x.values() for s in ("pour", "contre") for f in c[s]]
     if len(f_) >= 60 and not any(txt(f["poids"]).lower() == "fort" for f in f_):
         avis.append(f"aucun fait fort sur {len(f_)} : relis la définition (METHODE, section 4 bis), puis confirme ou corrige")
+    tromp = {c["c"] for c in (lire_json(os.path.join("site", "guide.json"), {}) or {}).get("canaux", []) if c["etat"] == "trompeur"}
+    for f in f_:
+        if txt(f["poids"]).lower() == "fort" and txt(f["canal"]).lower() in tromp:
+            avis.append(f"canal « {txt(f['canal'])} » trompeur d'après le guide : pas de fait fort (« {txt(f['fait'])[:60]} »)")
     # Le panier : un biais se mesure face aux 7 autres devises, donc les 8 se compensent
     for hid, hnom, *_ in HORIZONS:
         ns = [niveau(((bonnes.get(d) or {}).get(hid) or (vc.get(d) or {}).get(hid) or {}).get("niveau")) for d in DEVISES]
@@ -413,6 +441,10 @@ def cmd_verifier():
     for titre, l in (("À CORRIGER (la case ne sera pas publiée)", err), ("À REVOIR", avis)):
         if l:
             print(f"\n{titre} : {len(l)}\n" + "\n".join(f"- {x}" for x in l))
+    n = {}
+    for m in err + avis:
+        n[guide.categorie(m)] = n.get(guide.categorie(m), 0) + 1
+    ecrire_csv("controles.csv", guide.COLS_CONTROLES, (lire_csv("controles.csv") + [{"date": AUJ.isoformat(), "categorie": c, "n": k} for c, k in n.items()])[-3000:])
     sys.exit(3 if err else 0)
 
 
@@ -435,7 +467,7 @@ def cmd_publier():
             faits = lambda s: [{k: f[k] for k in ("fait", "mecanisme", "poids", "canal", "source", "lien", "date", "donnee") if txt(f.get(k))} for f in neuve[s]]  # noqa: E731,B023
             cases[dev][hid] = {**{k: txt(neuve.get(k)) for k in ("court", "resume", "pas_plus_haut", "pas_plus_bas", "bascule", "maintien", "changement") if txt(neuve.get(k))},
                                "moteurs": [{"nom": txt(m["nom"]), "preuve": txt(m["preuve"])} for m in neuve["moteurs"] if txt(m.get("nom"))],
-                               "pour": faits("pour"), "contre": faits("contre"), "poids": [p, c], "niveau": n, "maj": auj, "depuis": hist[-1]["date"],
+                               "pour": faits("pour"), "contre": faits("contre"), "poids": [p, c], "niveau": n, "maj": auj, "revu": MOMENT.isoformat(timespec="minutes"), "depuis": hist[-1]["date"],
                                "historique": hist, "perime": False}
             histo.append({"date": auj, "effet": eff, "changement": txt(neuve.get("changement")), "devise": dev, "horizon": hid, "niveau": n, "pour": p, "contre": c, "court": txt(neuve["court"])})
             preuves += [{"date": auj, "effet": eff, "devise": dev, "horizon": hid, "sens": 1 if s == "pour" else -1, "poids": f["poids"], "canal": f["canal"], "fait": f["fait"],
@@ -488,7 +520,56 @@ def ecrire_journal():
     with open(chemin("site", "journal.json.tmp"), "w", encoding="utf-8") as f:
         json.dump(j, f, ensure_ascii=False, separators=(",", ":"))
     os.replace(chemin("site", "journal.json.tmp"), chemin("site", "journal.json"))
+    ecrire_guide()
     return j
+
+
+def ecrire_guide():
+    """GUIDE.md et site/guide.json, refaits à chaque publication, revue ou bilan."""
+    g, regles = guide.construire(notes(), lire_csv("preuves.csv"), lire_csv("revues.csv"), lire_csv("controles.csv"), lire_csv("regles.csv"),
+                                 lire_json("sources_etat.json", {}) or {}, MOMENT)
+    ecrire_csv("regles.csv", guide.COLS_REGLES, regles)
+    with open(chemin("GUIDE.md"), "w", encoding="utf-8") as f:
+        f.write(guide.en_texte(g))
+    ecrire_json(os.path.join("site", "guide.json"), g)
+    return g
+
+
+def cmd_guide():
+    g = ecrire_guide()
+    print(guide.en_texte(g))
+    att = [m for m in g["motifs"] if m["attente"]]
+    if att:
+        print(f"{len(att)} erreur(s) répétée(s) sans règle : écris sortie/regles.json (FORMATS.md), puis « regles ».")
+
+
+def cmd_regles():
+    """Une règle ne naît que d'un motif répété, repéré par le script. Douze règles vivantes au plus."""
+    props = lire_json(os.path.join("sortie", "regles.json"), None)
+    if not isinstance(props, list):
+        sys.exit("ERREUR : sortie/regles.json absent, ou ce n'est pas une liste")
+    g, regles, refus, n = ecrire_guide(), lire_csv("regles.csv"), [], 0
+    att = {m["id"] for m in g["motifs"] if m["attente"]}
+    for p in props:
+        m, dev, can = txt(p.get("motif")), [d for d in p.get("devises") or []], txt(p.get("canal")).lower()
+        vives = sum(r["statut"] != "retirée" for r in regles)
+        if m not in att:
+            refus.append(f"« {m} » n'est pas une erreur répétée en attente : une erreur isolée ne fait pas une règle")
+        elif not 30 <= len(txt(p.get("regle"))) <= 240 or any(d not in DEVISES for d in dev):
+            refus.append(f"« {m} » : règle de 30 à 240 caractères, devises parmi les 8")
+        elif INTERDITS_REGLE.search(txt(p.get("regle"))):
+            refus.append(f"« {m} » : une règle ne fixe pas un niveau d'avance et ne touche ni aux contrôles ni aux sources exigées")
+        elif vives >= guide.MAX_REGLES:
+            refus.append(f"« {m} » : déjà {guide.MAX_REGLES} règles vivantes, attends qu'une soit retirée")
+        else:
+            num = max([int(r["id"][1:]) for r in regles] or [0]) + 1
+            regles.append({"id": f"R{num}", "ne_le": AUJ.isoformat(), "motif": m, "devises": " ".join(dev), "canal": can, "regle": txt(p["regle"]), "statut": "à l'essai", "juge_le": ""})
+            att.discard(m)
+            n += 1
+    ecrire_csv("regles.csv", guide.COLS_REGLES, regles)
+    ecrire_guide()
+    print(f"{n} règle(s) à l'essai." + ("\nREFUSÉ :\n" + "\n".join(f"- {x}" for x in refus) if refus else ""))
+    sys.exit(3 if refus else 0)
 
 
 def cmd_bilan():
@@ -568,18 +649,17 @@ def cmd_noter():
 
 def cmd_etat():
     g = lire_json(GRILLE, {}) or {}
-    vc, dues = g.get("cases") or {}, {}
+    vc = g.get("cases") or {}
+    a_faire = dues(vc)
     print(f"{AUJ:%d/%m/%Y}, dernière publication : {txt(g.get('maj'))[:16] or 'jamais'}\n")
     print("| devise | " + " | ".join(h[1] for h in HORIZONS) + " |\n" + "|---" * 8 + "|")
     for d in DEVISES:
         l = []
-        for hid, _, _, du, _, _ in HORIZONS:
+        for hid, *_ in HORIZONS:
             v = (vc.get(d) or {}).get(hid)
-            if not v or age(v["maj"]) >= du:
-                dues.setdefault(hid, []).append(d)
             l.append("vide" if not v else f"{v['niveau']:+d} depuis {v['depuis'][8:10]}/{v['depuis'][5:7]}, revu il y a {age(v['maj'])} j")
         print(f"| {d} | " + " | ".join(l) + " |")
-    print("\nCases dues : " + (" · ".join(f"{h[1]} ({'les 8' if len(dues[h[0]]) == 8 else ', '.join(dues[h[0]])})" for h in HORIZONS if h[0] in dues) or "aucune"))
+    print("\nCases dues : " + (" · ".join(f"{h[1]} ({'les 8' if len(a_faire[h[0]]) == 8 else ', '.join(a_faire[h[0]])})" for h in HORIZONS if h[0] in a_faire) or "aucune"))
     bl = {h: journal.bilan(x) for h, x in notes().items()}
     if any(b["n"] for b in bl.values()):
         print("Réussite mesurée : " + " · ".join(f"{h} {b['ok']}/{b['n']}" for h, b in bl.items() if b["n"]))
@@ -588,7 +668,7 @@ def cmd_etat():
 
 
 if __name__ == "__main__":
-    cmds = {"etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier, "bilan": cmd_bilan, "revue": cmd_revue, "noter": cmd_noter}
+    cmds = {"etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier, "bilan": cmd_bilan, "revue": cmd_revue, "noter": cmd_noter, "guide": cmd_guide, "regles": cmd_regles}
     if len(sys.argv) != 2 or sys.argv[1] not in cmds:
-        sys.exit("usage : python scripts/page.py [etat|verifier|publier|bilan|revue|noter]")
+        sys.exit("usage : python scripts/page.py [etat|verifier|publier|bilan|revue|noter|guide|regles]")
     cmds[sys.argv[1]]()

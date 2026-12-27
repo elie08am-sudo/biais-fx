@@ -264,11 +264,15 @@ td.ici .rz{outline:1px solid var(--v4);outline-offset:1px}
 .rg2 li:first-child>button{border-top:0}.rg2 button:hover{background:var(--v1)}.rg2 i{font:500 13px var(--mono);font-style:normal;color:var(--v4)}.rg2 b{font-weight:500}.rg2 b small{font-size:13px;color:var(--v35);font-weight:400;margin-left:6px}
 .rg2 em{font:500 14px var(--mono);font-style:normal;white-space:nowrap}.rg2 span{color:var(--v4);font-size:13px;line-height:1.4}.rg2 strong{font-weight:600;text-align:right;white-space:nowrap}
 .vz{padding:26px 16px;color:var(--v4)}
+.gd{list-style:none;padding:4px 0 8px}.gd li{display:grid;grid-template-columns:34px 84px minmax(0,1fr) 96px;gap:6px 14px;align-items:baseline;padding:11px 16px;border-top:1px solid var(--v1)}.gd li:first-child{border-top:0}
+.gd i{font:500 13px var(--mono);font-style:normal;color:var(--v35)}.gd u{text-decoration:none;font-size:13px;font-weight:500;color:var(--v4)}.gd u.g{color:#8EB69B}.gd u.x{color:#DE7C63}.gd p{line-height:1.45}.gd p small{display:block;font-size:13px;color:var(--v35);margin-top:2px}
+.gd strong{font-weight:600;text-align:right;white-space:nowrap}.gd strong small{display:block;font-weight:400;font-size:13px;color:var(--v35)}.gd li.x p{color:var(--v4);text-decoration:line-through;text-decoration-color:var(--v3)}.gd li.x p small{text-decoration:none;display:inline-block}
+.gd.er li{grid-template-columns:minmax(0,1fr) auto}.gd.er strong{color:var(--v5)}
 .sb{display:flex;gap:3px;flex-wrap:wrap}.sb i{display:grid;place-items:center;width:30px;height:26px;border-radius:4px;background:var(--rf,#0B2B26);color:var(--re,#769F8B);font-style:normal;font-weight:600;font-size:13px}.sb i.x{box-shadow:inset 0 0 0 2px #9A4E3D}
 @media(max-width:1180px){.j1,.j3{grid-template-columns:minmax(0,1fr)}.j2{grid-template-columns:repeat(2,minmax(0,1fr))}.j2>:first-child{grid-column:1/-1}}
 @media(max-width:900px){.rt{flex-wrap:wrap}.rt .d{margin-left:0;flex:1 1 100%;justify-content:space-between}}
 @media(max-width:720px){.j2{grid-template-columns:minmax(0,1fr)}.mt{padding:8px 8px 10px}.mt table{border-spacing:2px}.mt th.cd{width:38px}.mt th.tt{width:40px}.mt th,.mt tfoot td{letter-spacing:-.05em}.lg{padding:0 8px 10px}.dp>button{grid-template-columns:38px 32px minmax(0,1fr) 62px 18px;gap:9px;padding:4px 12px}
-.rg2 li>button{grid-template-columns:48px minmax(0,1fr) 70px 62px;gap:4px 10px;padding:8px 12px}.rg2 span{grid-column:1/-1;order:5}}
+.rg2 li>button{grid-template-columns:48px minmax(0,1fr) 70px 62px;gap:4px 10px;padding:8px 12px}.rg2 span{grid-column:1/-1;order:5}.gd:not(.er) li{grid-template-columns:30px minmax(0,1fr) auto;padding:11px 12px}.gd:not(.er) li p{grid-column:1/-1;order:5}}
 @media(max-width:640px){.vues button{padding:0 8px}.vues .ic{display:none}}
 </style>
 <main class="desk" id="vue-journal" hidden>
@@ -292,6 +296,10 @@ td.ici .rz{outline:1px solid var(--v4);outline-offset:1px}
 <div class="j3">
   <section class="pan" aria-label="Registre des changements"><div class="t rt"><i data-ic="list"></i><h2>Registre</h2><div class="d"><div class="seg" id="j-fd" role="group" aria-label="Devise"></div><button class="b" id="j-csv" aria-label="Exporter en CSV"><i data-ic="download"></i></button></div></div><ul class="rg2" id="j-reg"></ul></section>
   <section class="pan" aria-label="Constats"><div class="t"><i data-ic="compass"></i><h2>Constats</h2></div><ul class="li" id="j-co"></ul></section>
+</div>
+<div class="j3" id="j-gd" hidden>
+  <section class="pan" aria-label="Guide du bot"><div class="t"><i data-ic="book"></i><h2>Guide du bot</h2><span class="ech" id="gd-maj"></span></div><ul class="gd" id="gd-regles"></ul></section>
+  <section class="pan" aria-label="Erreurs qui se répètent"><div class="t"><i data-ic="alert-circle"></i><h2>Erreurs qui se répètent</h2><span class="ech" id="gd-n"></span></div><ul class="gd er" id="gd-er"></ul></section>
 </div>
 </main>
 
@@ -480,7 +488,7 @@ function depuis(d,h) { // variation face au panier depuis la prise du biais, pre
 }
 // ---- biais contre réel : mêmes règles que scripts/journal.py
 const NBFIX = {"1j":1,"1s":5,"2s":10,"1m":21,"3m":63,"6m":126,"1a":252};
-let NT = {}, J = null; // NT : périodes notées, gardées en mémoire ; J : journal.json
+let NT = {}, J = null, GD = null; // GD : le guide du bot ; NT : périodes notées, gardées en mémoire ; J : journal.json
 const histoDe = (src,d,h) => src === "moi" ? AVIS[`${d}-${h}`] : caseDe(d,h)?.historique;
 function bornesP(h, iso) { // [premier jour, premier jour de la période suivante]
   const j = 864e5; if (h === "1j") return [iso, isoDe(T(iso)+j)];
@@ -932,10 +940,11 @@ function choisirVue(v, ancrer) {
 }
 function journal() {
   if (!G) return;
+  if (!JV.vu) { JV.vu = 1; if (!noterP("bot", JV.h).length) JV.h = G.horizons.find(h => noterP("bot", h.id).length)?.id || JV.h; } // à la première ouverture : une échéance qui a des résultats
   $("j-hz").innerHTML = G.horizons.map(h => `<button data-h="${esc(h.id)}" aria-pressed="${h.id === JV.h}" aria-label="${esc(h.nom)}">${esc(h.nom)}</button>`).join("");
   document.querySelectorAll("[data-src]").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === JV.src));
   const P = noterP(JV.src, JV.h); if (JV.p === null || JV.p >= P.length) JV.p = P.length ? P.length-1 : null;
-  matrice2(P); detail(P); cumul(); fiabilite(); forces(P); registre(); constats();
+  matrice2(P); detail(P); cumul(); fiabilite(); forces(P); registre(); constats(); guideBot();
 }
 function matrice2(P) {
   const W = $("mat").clientWidth, tel = W < 520, N = Math.max(3, Math.floor((W - (tel ? 96 : 130))/(tel ? 47 : 58))), i0 = Math.max(0, Math.min(P.length-N, JV.p)), V = P.slice(i0, i0+N);
@@ -1015,6 +1024,14 @@ function constats() {
   L.sort((a,b) => a[0]-b[0] || (b[3] === JV.h) - (a[3] === JV.h));
   const vus = {}, U = L.filter(x => x[7] || !vus[x[4]] && (vus[x[4]] = 1)); // un seul constat général de chaque sorte, l'échéance affichée d'abord
   $("j-co").innerHTML = U.slice(0,9).map(([,i,al,h,t,s1,v,d]) => `<li><button class="${al ? "al" : ""}" data-h="${esc(h)}" ${d ? `data-dv="${esc(d)}"` : ""}>${ic(i)}<span><b>${esc(t)}</b><em>${esc(s1)}</em></span><strong>${esc(v)}</strong></button></li>`).join("") || `<li class="rien">Pas encore assez de périodes closes.</li>`;
+}
+function guideBot() {
+  $("j-gd").hidden = !GD || JV.src === "moi"; if ($("j-gd").hidden) return;
+  const R = [...GD.regles].sort((a,b) => (a.statut === "retirée") - (b.statut === "retirée") || (b.ne_le < a.ne_le ? -1 : 1)), v = R.filter(x => x.statut !== "retirée").length;
+  $("gd-maj").textContent = `mis à jour ${jl(GD.maj)} ${GD.maj.slice(11,16)}`;
+  $("gd-regles").innerHTML = R.slice(0, v+4).map(x => `<li class="${x.statut === "retirée" ? "x" : ""}"><i>${esc(x.id)}</i><u class="${x.statut === "gardée" ? "g" : x.statut === "retirée" ? "x" : ""}">${esc(x.statut)}</u><p>${esc(x.regle)}<small>${esc([x.devises || "Toutes devises", x.canal, `depuis le ${jm(x.ne_le)}`].filter(Boolean).join(" · "))}</small></p><strong>${+x.apres_n ? `${x.apres_ok}/${x.apres_n}` : "—"}<small>${+x.avant_n ? `avant ${x.avant_ok}/${x.avant_n}` : "depuis la règle"}</small></strong></li>`).join("") || `<li class="rien">Aucune règle.</li>`;
+  const E = [...GD.motifs.map(m => [m.t, m.attente ? "sans règle pour l'instant" : "une règle est en place", m.n]), ...GD.canaux.filter(c => c.etat === "fiable").map(c => [`Canal « ${c.c} » fiable`, "les faits pointent dans le bon sens", `${c.ok}/${c.n}`]), ...GD.controles.slice(0,5).map(([c,n]) => [c[0].toUpperCase()+c.slice(1), "relevé au contrôle, 7 jours", n]), ...GD.pannes.map(p => [p.n, "source en panne", `${p.k} passages`])];
+  $("gd-n").textContent = E.length || ""; $("gd-er").innerHTML = E.map(([t,u,n]) => `<li><p>${esc(t)}<small>${esc(u)}</small></p><strong>${esc(n)}</strong></li>`).join("") || `<li class="rien">Aucune erreur répétée.</li>`;
 }
 function exporter() {
   const f = (x,d) => x.toFixed(d).replace(".",","), L = [["biais de","échéance","période","début","fin","état","devise","biais","réel %","mouvement normal ×","référence naïve","verdict","cause"]];
@@ -1230,10 +1247,10 @@ document.documentElement.addEventListener("pointerleave", () => document.body.cl
 const lireJson = u => fetch(u, {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 async function charger() {
   let g, c = null, jo = null;
-  let x = null; const lire2 = b => Promise.all(["cours","donnees","journal"].map(n => lireJson(b + n + ".json").catch(() => null)));
-  try { g = await lireJson("grille.json"); [c,x,jo] = await lire2(""); }
-  catch { g = await lireJson("exemple/grille.json"); [c,x,jo] = await lire2("exemple/"); }
-  G = g; C = c; D = x?.series ? x : null; J = jo; NT = {}; preparerCours(); S.date = null; batir(); tout(); radar(); horloge(); comparer(); monde(); if (S.vue === "journal") journal();
+  let x = null, gd = null; const lire2 = b => Promise.all(["cours","donnees","journal","guide"].map(n => lireJson(b + n + ".json").catch(() => null)));
+  try { g = await lireJson("grille.json"); [c,x,jo,gd] = await lire2(""); }
+  catch { g = await lireJson("exemple/grille.json"); [c,x,jo,gd] = await lire2("exemple/"); }
+  G = g; C = c; D = x?.series ? x : null; J = jo; GD = gd; NT = {}; preparerCours(); S.date = null; batir(); tout(); radar(); horloge(); comparer(); monde(); if (S.vue === "journal") journal();
 }
 charger().then(() => { cadrer(); depuisAncre(); if (calme) dessiner3d(); else requestAnimationFrame(boucle); })
   .catch(() => { $("p-grille").innerHTML = `<p class="rien">Aucune donnée. La page se lit depuis son adresse en ligne, après le premier passage du bot.</p>`; });

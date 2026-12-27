@@ -1,0 +1,96 @@
+{
+"maj": "2026-12-17T07:24+01:00",
+"exemple": true,
+"echeances": [],
+"regles": [
+{
+"id": "R1",
+"ne_le": "2026-10-19",
+"motif": "",
+"devises": "",
+"canal": "emploi",
+"regle": "Un chiffre d'emploi conforme au consensus reçoit le poids nul : seule une surprise ou une révision compte.",
+"statut": "gardée",
+"avant_ok": 14,
+"avant_n": 34,
+"apres_ok": 27,
+"apres_n": 45,
+"juge_le": ""
+},
+{
+"id": "R2",
+"ne_le": "2026-11-23",
+"motif": "",
+"devises": "EUR GBP",
+"canal": "positionnement",
+"regle": "Une position extrême des fonds, sans rendez-vous daté qui puisse surprendre la foule, reste un argument faible.",
+"statut": "à l'essai",
+"avant_ok": 11,
+"avant_n": 26,
+"apres_ok": 8,
+"apres_n": 15,
+"juge_le": ""
+},
+{
+"id": "R3",
+"ne_le": "2026-12-07",
+"motif": "",
+"devises": "NZD",
+"canal": "",
+"regle": "Vérifier la date de la dernière cotation de la RBNZ avant de lui donner un poids moyen.",
+"statut": "à l'essai",
+"avant_ok": 2,
+"avant_n": 9,
+"apres_ok": 1,
+"apres_n": 3,
+"juge_le": ""
+},
+{
+"id": "R4",
+"ne_le": "2026-10-05",
+"motif": "",
+"devises": "AUD",
+"canal": "demande chinoise",
+"regle": "Compter toute donnée chinoise comme un argument moyen pour le dollar australien.",
+"statut": "retirée",
+"avant_ok": 9,
+"avant_n": 17,
+"apres_ok": 8,
+"apres_n": 22,
+"juge_le": ""
+}
+],
+"motifs": [
+{
+"id": "cause:NZD:autre moteur",
+"t": "NZD : même cause d'erreur, « autre moteur »",
+"n": "4",
+"attente": true
+},
+{
+"id": "canal:emploi",
+"t": "Canal « emploi » : les faits pointent souvent dans le mauvais sens",
+"n": "31/82",
+"attente": false
+}
+],
+"canaux": [
+{
+"c": "anticipations de taux",
+"ok": 61,
+"n": 98,
+"etat": "fiable"
+}
+],
+"controles": [
+[
+"fait trop ancien",
+6
+],
+[
+"chiffre inexact",
+3
+]
+],
+"pannes": []
+}

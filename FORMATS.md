@@ -75,6 +75,17 @@ Une liste, une entrée par ligne affichée par `page.py revue` :
 
 `type` : `fait faux`, `mécanisme faux`, `déjà pricé`, `autre moteur` ou `choc imprévu`. `cause` : un fait daté, 20 à 240 caractères, affiché dans l'onglet Journal.
 
+## Les règles du guide (`sortie/regles.json`)
+
+Une liste, une entrée par erreur répétée que `page.py guide` a signalée :
+
+```json
+[{"motif": "canal:emploi", "devises": [], "canal": "emploi",
+  "regle": "Un chiffre d'emploi conforme au consensus reçoit le poids nul ; seule une surprise ou une révision compte."}]
+```
+
+`motif` : l'identifiant exact affiché. `devises` : codes concernés, vide pour toutes. `canal` : vide si la règle vise la devise entière. `regle` : 30 à 240 caractères, sur la façon de peser.
+
 ## L'agenda
 
 Les rendez-vous des deux prochaines semaines pour les 8 devises, et la prochaine décision de chaque banque centrale. `quand` à l'heure de Paris. `attendu` : le consensus ou la probabilité. `enjeu` : ce que ce rendez-vous peut changer, en quelques mots. Tous les rendez-vous d'importance forte du calendrier doivent y être.

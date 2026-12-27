@@ -145,7 +145,7 @@ Un point fort ou moyen a toujours un moment où il agit pendant la durée de la 
 - Un week-end sans fait nouveau ne change rien.
 - Pas de deuxième changement de camp pour une même devise le même jour, sauf décision de banque centrale ou fait officiel nouveau.
 - Au moindre doute, ne change rien. **Mais** après une vraie surprise contraire au biais, ne reste pas figé : réévalue.
-- Pendant les fêtes de fin d'année, la liquidité est faible : n'y change de camp que sur un fait officiel majeur.
+- Pendant les fêtes de fin d'année, la liquidité est faible : n'y change de camp que sur un fait officiel majeur. Cela veut dire **garder le biais en place**, pas passer à neutre : une faible liquidité n'est pas un argument.
 
 ## 6. Les avis d'analystes
 
@@ -202,3 +202,5 @@ Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il éc
 - **Cumul** : le mouvement quotidien dans le sens du biais, moyenne des devises non neutres. Ni frais, ni swap, ni taille de position : ce n'est pas un résultat de trading.
 
 **Combien de temps avant de savoir ?** À 1 semaine, il faut plusieurs mois. À 3 mois, plus d'un an. À 1 an, des années.
+
+**Le guide** *(conventions personnelles)*. À chaque passage, `scripts/guide.py` relit les résultats et refait `GUIDE.md`. Il ne réagit pas à une erreur isolée : un biais juste 55 fois sur 100 se trompe 45 fois, et corriger la méthode après chaque erreur revient à apprendre du hasard. Une règle ne naît que d'un motif répété (une devise sous 35 % sur 15 biais ou plus, un canal sous 40 % sur 25, la même cause trois fois en trois mois, des neutres pris en défaut, des biais appuyés qui ne font pas mieux). Elle reste à l'essai jusqu'à 20 observations. Ensuite, elle est gardée si les biais qu'elle concerne atteignent 55 % sans faire moins bien qu'avant, retirée s'ils tombent à 45 % ou se dégradent, ou si 40 observations ne montrent rien. Vingt observations restent peu : une règle « gardée » est utile jusqu'ici, pas prouvée.

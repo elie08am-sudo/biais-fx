@@ -382,7 +382,7 @@ def l_valeur(url, p):
     for mat in ("2", "10"):
         if mat in conf:
             try:
-                res[f"taux{mat}_{p['dev']}"] = valeur.serie_taux(conf[mat], DEBUT)
+                res[f"taux{mat}_{p['dev']}"] = valeur.serie_taux(conf[mat], DEBUT, p.get("age", 10))
             except RuntimeError as e:
                 if mat == "2":
                     raise
@@ -450,7 +450,7 @@ def l_ormuz(url, p):
 
 
 def l_gdelt(url, p):
-    j = json.loads(texte(url, pause=6.5))
+    j = json.loads(texte(url, pause=12))
     d = (j.get("timeline") or [{}])[0].get("data") or []
     return {p["cle"]: {date_de(x["date"][:8]): float(x["value"]) for x in d if date_de(x["date"][:8])}}
 
@@ -482,13 +482,13 @@ def l_cftc(url, p):
 # ================================================================ probabilités de réunion (marchés de prédiction)
 
 BANQUES = {"USD": ("Fed", "fed decision in", r"^(us-)?fed-(interest-rates|decision)"),
-           "EUR": ("BCE", "ecb decision in", r"^(ecb|european-central-bank)-.*decision"),
-           "GBP": ("BoE", "bank of england decision in", r"^bank-of-england-decision"),
-           "JPY": ("BoJ", "bank of japan decision in", r"^bank-of-japan-decision"),
-           "CHF": ("BNS", "swiss national bank decision in", r"^(swiss-national-bank|snb)-.*decision"),
-           "CAD": ("BoC", "bank of canada decision in", r"^bank-of-canada-decision"),
-           "AUD": ("RBA", "reserve bank of australia decision in", r"^(reserve-bank-of-australia|rba)-.*decision"),
-           "NZD": ("RBNZ", "reserve bank of new zealand decision in", r"^(reserve-bank-of-new-zealand|rbnz)-.*decision")}
+           "EUR": ("BCE", "ecb decision in", r"^(ecb|european-central-bank)-.*(decision|interest-rates)"),
+           "GBP": ("BoE", "bank of england decision in", r"^(bank-of-england|boe)-.*(decision|interest-rates)"),
+           "JPY": ("BoJ", "bank of japan decision in", r"^(bank-of-japan|boj)-.*(decision|interest-rates)"),
+           "CHF": ("BNS", "swiss national bank decision in", r"^(swiss-national-bank|snb)-.*(decision|interest-rates)"),
+           "CAD": ("BoC", "bank of canada decision in", r"^(bank-of-canada|boc)-.*(decision|interest-rates)"),
+           "AUD": ("RBA", "reserve bank of australia decision in", r"^(reserve-bank-of-australia|rba)-.*(decision|interest-rates)"),
+           "NZD": ("RBNZ", "reserve bank of new zealand decision in", r"^(reserve-bank-of-new-zealand|rbnz)-.*(decision|interest-rates)")}
 VOLUME_MINI = 20000   # sous ce volume échangé (en dollars), la cotation est signalée peu liquide (convention personnelle)
 
 
@@ -612,15 +612,21 @@ fred("DGS10", "taux10_USD", "USD", "Rendement souverain à 10 ans", "%", "taux10
 for d, nom, page in (("EUR", "BCE, courbe des taux AAA", "https://data.ecb.europa.eu/"),
                      ("JPY", "Ministère des Finances du Japon, rendements", "https://www.mof.go.jp/english/policy/jgbs/"),
                      ("CAD", "Banque du Canada, rendements", "https://www.bankofcanada.ca/valet/docs"),
-                     ("AUD", "RBA, rendements", "https://www.rba.gov.au/statistics/tables/"), ("CHF", "BNS, rendements", "https://data.snb.ch/"),
-                     ("NZD", "RBNZ, rendements", "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/wholesale-interest-rates")):
-    src(f"rendements_{d}", nom, page, "", l_valeur, {"dev": d}, "J")
+                     ("AUD", "RBA, rendements", "https://www.rba.gov.au/statistics/tables/"), ("CHF", "BNS, rendements", "https://data.snb.ch/")):
+    # La RBA et la BNS publient avec retard : la valeur est gardée avec sa vraie date. NZD : la RBNZ refuse les robots.
+    src(f"rendements_{d}", nom, page, "", l_valeur, {"dev": d, "age": {"AUD": 20, "CHF": 45}.get(d, 10)}, "J")
+INDIC["taux2_CHF"]["h"] = M          # un rendement vieux de plusieurs semaines ne porte pas une échéance courte
 src("boe_courbes", "Banque d'Angleterre, courbe des gilts", "https://www.bankofengland.co.uk/statistics/yield-curves",
     BOE_DERNIER, l_boe_courbes, {}, "J")
 ind("ois1_GBP", "GBP", "Taux OIS à 1 an (SONIA)", "%", "ois", J + M)
 src("boe_ois", "Banque d'Angleterre, courbe OIS", "https://www.bankofengland.co.uk/statistics/yield-curves",
     BOE_DERNIER, l_boe_ois, {}, "J")
-for d, c in {"USD": "US", "EUR": "EZ", "GBP": "GB", "JPY": "JP", "CHF": "CH", "CAD": "CA", "AUD": "AU", "NZD": "NZ"}.items():
+ind("taux3m_EUR", "EUR", "Taux interbancaire à 3 mois", "%", "taux3m", M + L, freq="M")      # séries arrêtées sur FRED en janvier 2026
+ind("taux3m_GBP", "GBP", "Taux interbancaire à 3 mois", "%", "taux3m", M + L, freq="M")
+src("bce_euribor", "BCE, Euribor 3 mois", "https://data.ecb.europa.eu/",
+    f"https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.EURIBOR3MD_.HSTA?format=csvdata&startPeriod={AUJ.year - 10}-01", l_ecb,
+    {"cle": "taux3m_EUR", "freq": "M"}, "M")
+for d, c in {"USD": "US", "JPY": "JP", "CHF": "CH", "CAD": "CA", "AUD": "AU", "NZD": "NZ"}.items():
     fred(f"IR3TIB01{c}M156N", f"taux3m_{d}", d, "Taux interbancaire à 3 mois", "%", "taux3m", M + L, freq="M")
 fred("IRLTLT01NZM156N", "taux10_NZD", "NZD", "Rendement souverain à 10 ans (moyenne du mois)", "%", "taux10", M + L, freq="M")
 for d in TOUS:
@@ -781,6 +787,9 @@ src("ocde_prix", "OCDE, prix à la consommation", "https://data-explorer.oecd.or
 src("ocde_chomage", "OCDE, chômage", "https://data-explorer.oecd.org/",
     f"{OCDE}OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,/{ZL}..PT_LF_SUB._Z.Y._T.Y_GE15..M?startPeriod={AUJ.year - 6}&dimensionAtObservation=AllDimensions&format=csvfile",
     l_ocde, {"par": None, "zones": Z, "familles": {"": "chom"}}, "M")
+src("ocde_taux3m", "OCDE, taux à 3 mois", "https://data-explorer.oecd.org/",
+    f"{OCDE}OECD.SDD.STES,DSD_STES@DF_FINMARK,/{ZL}.M.IR3TIB......?startPeriod={AUJ.year - 6}&dimensionAtObservation=AllDimensions&format=csvfile",
+    l_ocde, {"par": "MEASURE", "zones": Z, "familles": {"IR3TIB": "taux3m"}}, "M")
 src("ocde_avances", "OCDE, indicateurs avancés et confiance", "https://data-explorer.oecd.org/",
     f"{OCDE}OECD.SDD.STES,DSD_STES@DF_CLI,/{ZL}+G4E+CHN.M.LI+BCICP+CCICP...AA...H?startPeriod={AUJ.year - 6}&dimensionAtObservation=AllDimensions&format=csvfile",
     l_ocde, {"par": "MEASURE", "zones": {**Z, "G4E": "EUR", "CHN": "CHN"}, "familles": {"LI": "cli", "BCICP": "ent", "CCICP": "men"}}, "M")
@@ -823,8 +832,8 @@ FILS = [("FinancialJuice", "https://www.financialjuice.com/feed.ashx?xy=rss"), (
         ("BoJ", "https://www.boj.or.jp/en/rss/whatsnew.xml"), ("BNS", "https://www.snb.ch/public/en/rss/pressrel"),
         ("BoC", "https://www.bankofcanada.ca/content_type/press-releases/feed/"), ("BoC, discours", "https://www.bankofcanada.ca/content_type/speeches/feed/"),
         ("RBA", "https://www.rba.gov.au/rss/rss-cb-media-releases.xml"), ("RBA, discours", "https://www.rba.gov.au/rss/rss-cb-speeches.xml"),
-        ("RBNZ", "https://www.rbnz.govt.nz/feeds/news"), ("BLS", "https://www.bls.gov/feed/bls_latest.rss"),
-        ("BEA", "https://apps.bea.gov/rss/rss.xml"), ("Statistique Canada", "https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/rss-eng.xml"),
+        ("RBNZ", "https://www.rbnz.govt.nz/feeds/news"),
+        ("BEA", "https://apps.bea.gov/rss/rss.xml"),
         ("Eurostat", "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss"),
         ("BRI, discours", "https://www.bis.org/doclist/cbspeeches.rss")]
 
@@ -920,7 +929,7 @@ def executer(s):
             if not series:
                 raise RuntimeError("réponse reçue mais aucune donnée lisible")
             recent = max(max(x) for x in series.values())
-            if (AUJ - recent).days > AGE_MAX[s["freq"]]:
+            if (AUJ - recent).days > s["params"].get("age", AGE_MAX[s["freq"]]):
                 raise RuntimeError(f"dernière donnée trop ancienne ({recent.isoformat()})")
         else:
             recent = AUJ
@@ -1054,7 +1063,7 @@ def cmd_collecter():
     for cle, x in brut.items():
         if cle in INDIC:
             r = resumer(cle, x)
-            if r and r["age"] <= AGE_MAX[INDIC[cle]["freq"]]:
+            if r and r["age"] <= origine[cle]["params"].get("age", AGE_MAX[INDIC[cle]["freq"]]):
                 ind_[cle] = r
     # Source en panne aujourd'hui : la dernière valeur affichée reste, avec sa vraie date, tant qu'elle n'est pas périmée
     for cle, x in ((lire_json(os.path.join("site", "donnees.json"), {}) or {}).get("series") or {}).items():

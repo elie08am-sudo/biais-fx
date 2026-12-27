@@ -1,6 +1,6 @@
 # SOURCES
 
-Tout est gratuit et **sans clé**. ✅ réponse lue en direct le 27/12/2026 · ◻ adresse documentée, jamais testée depuis le bot : le premier passage le dira. L'état réel de chaque source est dans `sources_etat.json` et sur la page (clic sur l'heure de mise à jour).
+Tout est gratuit et **sans clé**. ✅ réponse lue en direct le 27/12/2026 · ◻ adresse documentée. Au premier passage du bot, le 27/12/2026, 99 sources sur 107 ont répondu. L'état réel de chaque source est dans `sources_etat.json` et sur la page (clic sur l'heure de mise à jour).
 
 Une source qui échoue se corrige dans `sources_corrections.json` (CONSIGNE, étape 3), sans toucher au code.
 
@@ -10,7 +10,7 @@ Une source qui échoue se corrige dans `sources_corrections.json` (CONSIGNE, ét
 |---|---|---|---|---|
 | Polymarket, API publique | probabilités de chaque réunion à venir, pour les 8 banques centrales | toutes | continu | ✅ BoJ et BoC lues ; les autres ◻ |
 | Kalshi, API publique | contrôle de la Fed | toutes | continu | ✅ l'API, ◻ la série de la Fed |
-| FRED (Fed de Saint-Louis), CSV | environ 60 séries : courbe américaine, taux réel, prime de terme, GDPNow, chômage hebdomadaire, emploi, salaires, inflation, ventes, stress, dollar large, pétrole, gaz, cuivre, fer, taux à 3 mois des 8 pays, change réel BRI des 8 pays | toutes | jour à mois | ◻ (format déjà utilisé) |
+| FRED (Fed de Saint-Louis), CSV | environ 60 séries : courbe américaine, taux réel, prime de terme, GDPNow, chômage hebdomadaire, emploi, salaires, inflation, ventes, stress, dollar large, pétrole, gaz, cuivre, fer, taux à 3 mois (six pays : ceux de la zone euro et du Royaume-Uni sont arrêtés, remplacés par la BCE et l'OCDE), change réel BRI des 8 pays | toutes | jour à mois | ◻ (format déjà utilisé) |
 | BCE | courbe AAA à 2 et 10 ans, stress CISS, fixings | 1 j à 3 m | jour | ◻ |
 | Banque d'Angleterre | courbes des gilts et OIS (fichiers zip) | 1 j à 3 m | jour | ✅ les adresses ; pas de mise à jour avant le 4 janvier |
 | Banque du Japon, API ouverte en février 2026 | USD/JPY à Tokyo, taux au jour le jour | 1 j à 3 m | jour | ✅ la première, ◻ la seconde |
@@ -29,11 +29,11 @@ Une source qui échoue se corrige dans `sources_corrections.json` (CONSIGNE, ét
 | FMI PortWatch | navires dans le détroit d'Ormuz | 1 j à 1 m | semaine | ◻ |
 | GDELT | part des articles sur Ormuz, les droits de douane, l'intervention sur le yen | 1 j à 2 s | jour | ◻ |
 
-Une vingtaine de fils (`sources.py fil`) : FinancialJuice ✅ (100 titres, environ trois jours), investingLive, ActionForex, et les flux de la Fed, de la BCE, de la BoE, de la BoJ, de la BNS, de la BoC, de la RBA, de la RBNZ, de la BRI, du BLS, du BEA, de Statistique Canada et d'Eurostat ◻.
+Une vingtaine de fils (`sources.py fil`) : FinancialJuice ✅ (100 titres, environ trois jours), investingLive, ActionForex, et les flux de la Fed, de la BCE, de la BoE, de la BoJ, de la BNS, de la BoC, de la RBA, de la RBNZ, de la BRI, du BEA et d'Eurostat ✅ (18 fils ; ceux du BLS et de Statistique Canada refusent le bot).
 
 **Droits.** Les séries sous licence (VIX, S&P 500, prime du haut rendement) sont lues par le bot mais jamais affichées sur la page. Les titres des fils ne sont jamais recopiés.
 
-**Trous connus.** Le rendement néo-zélandais quotidien : la RBNZ refuse les robots, la fiche NZD utilise les moyennes mensuelles. La volatilité implicite et les risk reversals des options de change, les indices de surprises des banques et les prévisions de change des banques n'ont pas de source gratuite.
+**Trous connus.** Le rendement néo-zélandais quotidien : la RBNZ refuse les robots, la fiche NZD utilise les moyennes mensuelles. La BNS publie ses rendements avec plusieurs semaines de retard, la RBA avec une à deux semaines : la vraie date est affichée, et le CHF n'a pas de rendement pour les échéances courtes. La volatilité implicite et les risk reversals des options de change, les indices de surprises des banques et les prévisions de change des banques n'ont pas de source gratuite.
 
 ## 2. Autres scripts
 

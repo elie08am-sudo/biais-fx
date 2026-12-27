@@ -232,7 +232,7 @@ def sources():
     return s
 
 
-def serie_taux(conf, debut):
+def serie_taux(conf, debut, age_max=10):
     if not conf or not conf.get("urls"):
         raise RuntimeError("pas d'adresse")
     serie = {}
@@ -258,7 +258,7 @@ def serie_taux(conf, debut):
     sauts = sum(1 for a, b in zip(jours, jours[1:]) if abs(serie[b] - serie[a]) > 0.6)
     if sauts > 3:
         raise RuntimeError(f"{sauts} sauts de plus de 60 pb en un jour : série probablement mélangée")
-    if (dt.date.today() - jours[-1]).days > 10:
+    if (dt.date.today() - jours[-1]).days > age_max:
         raise RuntimeError(f"dernière valeur trop ancienne ({jours[-1].isoformat()})")
     return serie
 

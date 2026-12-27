@@ -21,7 +21,7 @@ Exécute `TZ=Europe/Paris date`, puis `python -m pip install --quiet openpyxl xl
 | Moment (heure de Paris) | À faire |
 |---|---|
 | Premier passage (grille vide) | les 56 cases |
-| Lundi à vendredi, matin et soir | `1j`, `1s`, `2s` pour les 8 devises |
+| Lundi à vendredi, matin et soir | `1j`, `1s`, `2s` pour les 8 devises, même si le passage précédent les a déjà faites |
 | Jour d'une décision de banque centrale | en plus : `1m` et `3m` de la devise concernée |
 | Samedi | aucune case. Étape 9 (bilan et leçons) seulement |
 | Dimanche matin | rien de plus que la collecte (étape 2), sauf nouvelle majeure du week-end |
@@ -95,7 +95,7 @@ Un analyste n'est pas une source de fait. S'il avance un chiffre, va le vérifie
 
 **Stabilité.** À partir de 1 semaine, un biais ne change que sur un fait nouveau ou un changement net du pricing, nommé dans `changement`. Pas de changement pour un mouvement de prix seul, ni parce que le texte se lit mieux autrement.
 
-**Relis `lecons.md`** avant de fixer les niveaux.
+**Lis `GUIDE.md` avant de fixer les niveaux**, et applique ses règles vivantes. Il est refait à chaque passage à partir des résultats : règles, erreurs qui se répètent, canaux fiables ou trompeurs, erreurs relevées au contrôle. Une règle dit comment peser ; elle ne fixe jamais un niveau d'avance.
 
 **Le panier.** Sur chaque échéance, la somme des 8 biais reste entre −3 et +3. Si cinq devises montent, une autre en est la contrepartie : trouve-la.
 
@@ -115,20 +115,27 @@ Un analyste n'est pas une source de fait. S'il avance un chiffre, va le vérifie
 
 Pour chaque ligne, trouve ce qui a dominé sur ces dates (fil, presse, données de la collecte) et écris `sortie/revue.json` (`FORMATS.md`), puis `python scripts/page.py noter`. Une cause est un fait daté, pas une excuse : « Le pétrole a pris 9 % après l'incident du 12/01 », pas « le marché a été volatil ». Si tu ne trouves rien, le type est « autre moteur » et la cause dit que rien n'a été identifié. **Ne change jamais un biais passé** : le journal ne vaut que s'il garde les erreurs.
 
+## 7 ter. Mettre le guide à jour
+
+`python scripts/page.py guide`, à chaque passage. Il refait `GUIDE.md` et liste les **erreurs répétées sans règle**. Le plus souvent il n'y en a aucune : passe à la suite.
+
+Pour chacune, relis les cas concernés (`python scripts/page.py bilan`, `revues.csv`, `preuves.csv`), trouve ce qu'ils ont en commun, et écris une règle dans `sortie/regles.json` (`FORMATS.md`), puis `python scripts/page.py regles`. Une bonne règle change un poids ou une vérification (« ne pas compter X tant que Y ») ; elle ne dit jamais qu'une devise monte ou baisse. Si les cas n'ont rien en commun, n'écris rien : c'est le hasard.
+
+Tu ne modifies jamais `GUIDE.md`, `regles.csv`, `METHODE.md`, `CONSIGNE.md` ni les scripts pour suivre un résultat. Le script juge les règles : à l'essai jusqu'à 20 observations, puis gardée ou retirée. Un défaut de la méthode ou d'un script se signale en tête du compte rendu.
+
 ## 8. Sauvegarder
 
 1. Ajoute à `journal.md` : date, type de passage, les trois raisonnements les plus discutables et pourquoi tu as tranché ainsi, sources en échec. Garde 60 jours, déplace le reste dans `archives/journal-<année>-<mois>.md`.
-2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/`, `grille_historique.csv`, `preuves.csv`, `revues.csv` (s'il existe), `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
+2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/`, `grille_historique.csv`, `preuves.csv`, `revues.csv`, `GUIDE.md`, `regles.csv`, `controles.csv`, `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
 3. Si le push échoue, réessaie une fois, puis dis-le en tête du compte rendu.
 
-## 9. Le samedi : apprendre
+## 9. Le samedi : prendre du recul
 
-1. `python scripts/page.py bilan` : réussite par échéance, par devise, par force et par canal, avec son intervalle et la référence naïve. Il rafraîchit aussi l'onglet Journal : pousse `site/` ensuite.
-2. Relis `revues.csv` : quelle cause d'erreur revient, sur quelle devise, par quel canal ?
-3. Ajoute à `lecons.md` les erreurs **qui se répètent** (deux fois au moins sur le même canal ou la même devise) : « date · devise · erreur · règle désormais ». Supprime une leçon que la suite contredit. 60 lignes au plus.
-4. Un canal sous 45 % de réussite avec plus de 40 observations perd un cran de poids jusqu'à ce qu'il remonte. Écris-le dans `lecons.md`. *Convention personnelle.* Tant que l'intervalle d'une échéance contient 50 %, n'en tire aucune règle : c'est du bruit.
-5. Premier samedi du mois : `bilans/<année>-<mois>.md`, avec les trois plus grosses erreurs et leur cause.
+1. `python scripts/page.py bilan` : réussite par échéance, par devise, par force et par canal, avec son intervalle et la référence naïve.
+2. Les étapes 7 bis (revue) et 7 ter (guide).
+3. Tant que l'intervalle d'une échéance contient 50 %, n'en tire aucune conclusion : c'est du bruit.
+4. Premier samedi du mois : `bilans/<année>-<mois>.md`, avec les trois plus grosses erreurs, leur cause, et ce que chaque règle du guide a changé.
 
 ## 10. Compte rendu
 
-Dans cet ordre : les problèmes (scripts, sources, push) ; les biais changés et le fait qui les a changés ; les cases refusées ou laissées en l'état ; le nombre de sources qui répondent. Dix lignes au plus.
+Dans cet ordre : les problèmes (scripts, sources, push) ; les biais changés et le fait qui les a changés ; les règles du guide ajoutées, gardées ou retirées ; les cases refusées ou laissées en l'état ; le nombre de sources qui répondent. Dix lignes au plus.
