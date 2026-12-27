@@ -57,12 +57,23 @@ Les chiffres de cet exemple sont fictifs.
 - `fait` : le chiffre et son point de comparaison, ou la décision, ou la déclaration exacte. Jamais « selon X » ni « d'après X ».
 - `mecanisme` : une phrase, par où ce fait atteint la devise.
 - `canal` : ce par quoi il agit, en deux ou trois mots, toujours écrits pareil (« anticipations BoJ », « inflation », « emploi », « activité », « risque », « matières premières », « positionnement », « commerce extérieur », « valorisation », « budget », « interventions »). Deux faits du même canal dans le même sens comptent au plus 3 à eux deux.
-- `poids` : fort, moyen ou faible (`METHODE.md`, section 4 bis).
+- `poids` : fort, moyen, faible ou nul (`METHODE.md`, section 4 bis). `nul` : le meilleur argument du camp opposé quand il ne pèse rien ; il est affiché sans compter.
 - **D'où il vient**, une des deux formes :
   - `donnee` : la clé d'un indicateur de la fiche (première colonne), ou `reunions_<DEV>`, `pricing3m_<DEV>`, `pricing6m_<DEV>`. Le script ajoute la source, le lien et la date, et **vérifie que le chiffre du texte est bien celui de la collecte** ;
   - `source`, `lien` (adresse https complète) et `date` (date de publication, AAAA-MM-JJ) pour un fait lu en ligne.
 
 Âge maximal d'un fait lu en ligne, en jours : 3 à 1 jour, 8 à 1 semaine, 14 à 2 semaines, 35 à 1 mois, 60 à 3 mois, 100 à 6 mois, 130 à 1 an. Une donnée mensuelle de la collecte ne peut porter une échéance courte que dans les trois jours qui suivent sa parution (« Valeurs nouvelles » dans la fiche).
+
+## Les explications d'erreurs (`sortie/revue.json`)
+
+Une liste, une entrée par ligne affichée par `page.py revue` :
+
+```json
+[{"horizon": "1s", "periode": "2027-01-04", "devise": "USD", "type": "autre moteur",
+  "cause": "Les PMI du 06/01 ont fait passer la hausse de janvier de 79 à 48 %."}]
+```
+
+`type` : `fait faux`, `mécanisme faux`, `déjà pricé`, `autre moteur` ou `choc imprévu`. `cause` : un fait daté, 20 à 240 caractères, affiché dans l'onglet Journal.
 
 ## L'agenda
 

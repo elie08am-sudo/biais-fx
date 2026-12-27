@@ -1,6 +1,6 @@
 # Biais FX
 
-Une page web qui tient à jour les biais fondamentaux de 8 devises sur 7 échéances, de 1 jour à 1 an. Deux fois par jour, une tâche planifiée Claude collecte plus de 100 sources officielles gratuites, raisonne, écrit la grille et la pousse ici. Cloudflare Pages met la page en ligne à chaque envoi.
+Une page web qui tient à jour les biais fondamentaux de 8 devises sur 7 échéances, de 1 jour à 1 an. Deux fois par jour, une tâche planifiée Claude collecte plus de 100 sources officielles gratuites, raisonne, écrit la grille et la pousse ici. Cloudflare met la page en ligne à chaque envoi.
 
 | Fichier | Rôle |
 |---|---|
@@ -9,11 +9,13 @@ Une page web qui tient à jour les biais fondamentaux de 8 devises sur 7 échéa
 | `FORMATS.md` | la forme exacte de ce que le bot écrit |
 | `SOURCES.md` | d'où viennent les données, ce qui est vérifié et ce qui manque |
 | `scripts/sources.py` | la collecte, les fiches par devise, les fils d'actualité |
-| `scripts/page.py` | contrôle des biais, publication, bilan |
+| `scripts/page.py` | contrôle des biais, publication, bilan, explication des erreurs |
+| `scripts/journal.py` | le biais contre le mouvement réel : périodes, verdicts, statistiques |
 | `scripts/valeur.py`, `scripts/donnees.py` | juste valeur de court terme ; calendrier, moteurs, fixings |
-| `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json` |
+| `wrangler.jsonc` | ce que Cloudflare met en ligne : le dossier `site`, rien d'autre |
+| `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json`, `journal.json` |
 | `site/exemple/` | données d'exemple, affichées tant que le bot n'a rien écrit |
-| `grille_historique.csv`, `preuves.csv` | chaque biais et chaque fait, pour mesurer la réussite |
+| `grille_historique.csv`, `preuves.csv`, `revues.csv` | chaque biais, chaque fait et chaque erreur expliquée |
 | `probabilites.csv`, `indicateurs.csv` | probabilités de réunion et valeurs relevées, jour par jour |
 | `sources_etat.json`, `sources_corrections.json` | état de chaque source ; adresses corrigées |
 | `lecons.md`, `journal.md`, `bilans/` | ce que le bot apprend de ses erreurs |

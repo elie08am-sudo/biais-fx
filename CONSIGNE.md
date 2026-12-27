@@ -89,7 +89,9 @@ Un analyste n'est pas une source de fait. S'il avance un chiffre, va le vérifie
 5. **L'avocat du diable.** Écris le meilleur argument contraire. Si la réponse est faible, c'est qu'un poids est trop fort : corrige-le.
 6. **Ce qui ferait basculer.** Un fait daté ou un chiffre précis, vérifiable plus tard (`bascule`).
 
-**Le barème** est dans `METHODE.md`, section 4 bis : poids fort, moyen ou faible, plafond de 3 par canal, et le solde donne le niveau. Le calcul décide. S'il paraît faux, c'est un poids qui l'est.
+**Peser, dans cet ordre.** 1. Donne son poids à chaque fait **isolément**, sans regarder les autres ni le total : peut-il à lui seul déplacer ce que le marché attend pendant la durée de la case ? 2. Seulement ensuite, additionne. 3. Lis le niveau. Ne choisis jamais le niveau d'abord, et n'ajoute pas un petit fait en face pour équilibrer. Quand le camp opposé n'a rien de sérieux, son meilleur argument reçoit le poids **nul** : il est affiché, il ne compte pas. Un neutre est une bonne réponse quand rien ne domine ; ce n'est pas une position de repli. À l'inverse, ne force pas un poids pour éviter un neutre.
+
+**Le barème** est dans `METHODE.md`, section 4 bis : poids fort, moyen, faible ou nul, plafond de 3 par canal, et le solde donne le niveau. Le calcul décide. S'il paraît faux, c'est un poids qui l'est.
 
 **Stabilité.** À partir de 1 semaine, un biais ne change que sur un fait nouveau ou un changement net du pricing, nommé dans `changement`. Pas de changement pour un mouvement de prix seul, ni parce que le texte se lit mieux autrement.
 
@@ -107,18 +109,24 @@ Un analyste n'est pas une source de fait. S'il avance un chiffre, va le vérifie
 
 `python scripts/page.py publier`. Les cases valides sont écrites, les cases refusées gardent leur version précédente. Il met aussi à jour les cours et l'agenda.
 
+## 7 bis. Expliquer les erreurs
+
+`python scripts/page.py revue`, après « publier ». Il liste les biais qui se sont trompés sur une période qui vient de se clore (semaine, quinzaine, mois, trimestre, semestre, année), avec les faits qui les portaient. Le plus souvent la liste est vide, sauf le lundi soir et en début de mois.
+
+Pour chaque ligne, trouve ce qui a dominé sur ces dates (fil, presse, données de la collecte) et écris `sortie/revue.json` (`FORMATS.md`), puis `python scripts/page.py noter`. Une cause est un fait daté, pas une excuse : « Le pétrole a pris 9 % après l'incident du 12/01 », pas « le marché a été volatil ». Si tu ne trouves rien, le type est « autre moteur » et la cause dit que rien n'a été identifié. **Ne change jamais un biais passé** : le journal ne vaut que s'il garde les erreurs.
+
 ## 8. Sauvegarder
 
 1. Ajoute à `journal.md` : date, type de passage, les trois raisonnements les plus discutables et pourquoi tu as tranché ainsi, sources en échec. Garde 60 jours, déplace le reste dans `archives/journal-<année>-<mois>.md`.
-2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/`, `grille_historique.csv`, `preuves.csv`, `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
+2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/`, `grille_historique.csv`, `preuves.csv`, `revues.csv` (s'il existe), `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
 3. Si le push échoue, réessaie une fois, puis dis-le en tête du compte rendu.
 
 ## 9. Le samedi : apprendre
 
-1. `python scripts/page.py bilan` : réussite par échéance, par devise et par canal, comparée à une référence naïve.
-2. Pour chaque biais non neutre à 1 semaine qui s'est trompé cette semaine : mauvais fait, mauvais mécanisme, déjà pricé, ou autre chose a dominé (quoi) ?
+1. `python scripts/page.py bilan` : réussite par échéance, par devise, par force et par canal, avec son intervalle et la référence naïve. Il rafraîchit aussi l'onglet Journal : pousse `site/` ensuite.
+2. Relis `revues.csv` : quelle cause d'erreur revient, sur quelle devise, par quel canal ?
 3. Ajoute à `lecons.md` les erreurs **qui se répètent** (deux fois au moins sur le même canal ou la même devise) : « date · devise · erreur · règle désormais ». Supprime une leçon que la suite contredit. 60 lignes au plus.
-4. Un canal sous 45 % de réussite avec plus de 20 observations distinctes perd un cran de poids jusqu'à ce qu'il remonte. Écris-le dans `lecons.md`. *Convention personnelle.*
+4. Un canal sous 45 % de réussite avec plus de 40 observations perd un cran de poids jusqu'à ce qu'il remonte. Écris-le dans `lecons.md`. *Convention personnelle.* Tant que l'intervalle d'une échéance contient 50 %, n'en tire aucune règle : c'est du bruit.
 5. Premier samedi du mois : `bilans/<année>-<mois>.md`, avec les trois plus grosses erreurs et leur cause.
 
 ## 10. Compte rendu

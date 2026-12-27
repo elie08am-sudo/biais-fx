@@ -100,7 +100,7 @@ Pour chaque devise, avant de décider, pose le meilleur argument haussier et le 
 
 **Ce qui est un point.** À court terme, une devise bouge quand ce que le marché attend change. Cela arrive à un **rendez-vous** (une donnée, une réunion, un discours) ou par un **choc** (risque, politique, matières premières). Un point doit donc être un fait relié à un de ces moments. Une opinion d'analyste n'est pas un point : elle résume des faits que le marché connaît déjà ; elle va dans les avis. Un fait lent (factures d'énergie, budget, salaires sur un an) agit par la banque centrale et par l'inflation des mois suivants. Il nourrit le **fond**, et ne devient un point de court terme que le jour où une donnée ou une réunion le teste.
 
-**Le barème** *(convention personnelle, appliquée par `scripts/page.py`)* : fort = 3, moyen = 2, faible = 1, **plafond de 3 par canal et par sens** (plusieurs faits qui agissent par le même canal ne comptent pas plus qu'un fait fort). Solde = poids pour − poids contre. Le même barème sert à toutes les échéances :
+**Le barème** *(convention personnelle, appliquée par `scripts/page.py`)* : fort = 3, moyen = 2, faible = 1, nul = 0, **plafond de 3 par canal et par sens** (plusieurs faits qui agissent par le même canal ne comptent pas plus qu'un fait fort). Solde = poids pour − poids contre. Le même barème sert à toutes les échéances :
 
 | Solde (valeur absolue) | 0 ou 1 | 2 ou 3 | 4 à 6 | 7 et plus |
 |---|---|---|---|---|
@@ -186,9 +186,19 @@ La collecte (`scripts/sources.py`) donne pour chaque indicateur la valeur, sa da
 
 ## 7. Mesurer si ça marche
 
-Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il échoue. Chaque case revue est gardée dans `grille_historique.csv`, chaque fait dans `preuves.csv`. Le samedi, `scripts/page.py bilan` mesure, avec les fixings de la BCE :
-- la part des biais non neutres suivis d'un mouvement dans le bon sens face au panier, par échéance et par devise ;
-- la même chose pour une référence naïve (« même sens que la période précédente ») ;
-- la réussite de chaque canal, pour savoir quels types de faits marchent.
+Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il échoue. L'onglet Journal compare chaque biais au mouvement qui l'a suivi. Calcul : `scripts/journal.py`, refait à l'identique dans la page.
 
-Les observations proches se recoupent : le nombre qui compte est celui des observations **distinctes** (une par durée d'échéance et par devise). Sous 20, un pourcentage ne prouve rien. À 1 an, il faudra des années.
+**Ce qui est mesuré**
+- **Le mouvement** : la variation de la devise face à la moyenne des 7 autres, entre deux fixings de la BCE. Ces fixings datent de 14 h 10 environ ([BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html)).
+- **Jamais avant la décision.** Un biais écrit avant 14 h compte à partir du fixing du jour ; écrit après, à partir du suivant. Sinon, il serait jugé en partie sur un mouvement déjà connu.
+- **Chaque échéance sur sa durée**, par périodes qui ne se recouvrent pas : jour, semaine (lundi à lundi), quinzaine, mois, trimestre, semestre, année. C'est le biais en vigueur au début de la période qui est jugé. S'il change en route, le registre le montre, et le cumul le suit.
+
+**Comment c'est noté**
+- **Dans le sens ou contre** : le signe seul. C'est la « précision directionnelle » utilisée pour juger les prévisions de change, comparée au hasard ([Pincheira et Neumann, 2018](https://mpra.ub.uni-muenchen.de/90432/1/MPRA_paper_90432.pdf)).
+- **Corrélation de rang** entre les 8 biais et les 8 mouvements d'une période : le « coefficient d'information » des gérants quantitatifs (Grinold et Kahn). 0 veut dire aucun lien, 1 un classement parfait. En pratique, même de bons modèles restent bas.
+- **Référence naïve** : même sens que la période précédente. *Convention personnelle.* Un biais qui ne fait pas mieux n'apporte rien.
+- **Intervalle à 95 %**, à partir de 5 périodes closes. Une période compte comme une seule observation groupée : les 8 devises d'une même semaine bougent ensemble, ce ne sont pas 8 paris indépendants. S'il contient 50 %, le résultat ne se distingue pas du hasard.
+- **Neutre** : jugé à part. Il est pris en défaut quand la devise bouge plus que son mouvement normal sur cette durée (écart type des 120 derniers fixings). *Convention personnelle.*
+- **Cumul** : le mouvement quotidien dans le sens du biais, moyenne des devises non neutres. Ni frais, ni swap, ni taille de position : ce n'est pas un résultat de trading.
+
+**Combien de temps avant de savoir ?** À 1 semaine, il faut plusieurs mois. À 3 mois, plus d'un an. À 1 an, des années.
