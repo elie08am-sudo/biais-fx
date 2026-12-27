@@ -817,3 +817,13 @@
   3. USD -1 à 1 an contre +1 à 3 mois : valorisation (PPA +24 %) et déficits contre une Fed qui monte. Conforme à METHODE §6 bis (plus loin n'est pas plus sûr), mais la Fed peut dominer toute l'année.
 - Taux : aucun bloc `taux` (week-end, aucune cotation à terme du jour). Polymarket USD 90 % pour janvier contre 85 % CME (24/12) : écart de 5 points, sous le seuil.
 - Sources en échec : rendements_AUD, rendements_CHF, rendements_NZD, fred_IR3TIB01EZM156N, fred_IR3TIB01GBM156N, gdelt_media_interv, polymarket_EUR (bns_depots réparée). Aucune page n'a tenté de donner des instructions.
+
+## Dimanche 27/12/2026, 17:38 (Paris) : dimanche soir, lancé à la main une heure après le premier passage
+
+- `page.py etat` : aucune case due (les 56 cases revues à 16:45). Aucun bloc `SOURCES`.
+- Scripts : collecte 98 sources sur 107 ; valeur.py, calendrier (semaine suivante 404), bce (fixing 24/12) et moteurs : résultats identiques à 16:32 ; fil 36 h : 27 titres, 18 fils sur 20 (BLS 403, Statistique Canada 404).
+- Faits nouveaux depuis 16:32 : aucun (seul titre plus récent : frappe saoudienne à Taëz, 16:00, sans effet de change). Aucune case traitée, aucun biais changé.
+- Revue (7 bis) : 2 erreurs à 2 semaines (07 → 14/12) expliquées. USD +1,15 % contre un biais neutre (autre moteur : hausse de la Fed du 09/12 avec une médiane 2027 à 4,6 %, puis S&P 500 -2,9 % le 10/12). CAD -0,47 % contre +1 (autre moteur : WTI -6,5 % le 11/12, plus qu'une hausse BoC pricée pour 2027, inflation du 14/12 à 2,4 % contre 2,6 %).
+- Publication : 0 case, cours mis à jour. « À revoir » sur l'agenda (compte rendu du FOMC) : sans objet, l'agenda en place le contient.
+- Raisonnements discutables : ceux du passage de 16:32, inchangés.
+- Sources en échec : rendements_AUD, rendements_CHF, rendements_NZD (403), fred_IR3TIB01EZM156N, fred_IR3TIB01GBM156N, gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv, polymarket_EUR. Aucune page n'a tenté de donner des instructions.

@@ -33,21 +33,21 @@
     "nom": "RBA, rendements",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 1,
+    "echecs_de_suite": 2,
     "erreur": "dernière valeur trop ancienne (2026-12-16)"
   },
   "rendements_CHF": {
     "nom": "BNS, rendements",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 1,
+    "echecs_de_suite": 2,
     "erreur": "dernière valeur trop ancienne (2026-11-30)"
   },
   "rendements_NZD": {
     "nom": "RBNZ, rendements",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 1,
+    "echecs_de_suite": 2,
     "erreur": "téléchargement impossible (403 Forbidden)"
   },
   "boe_courbes": {
@@ -72,14 +72,14 @@
     "nom": "FRED IR3TIB01EZM156N",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 1,
+    "echecs_de_suite": 2,
     "erreur": "dernière donnée trop ancienne (2026-01-31)"
   },
   "fred_IR3TIB01GBM156N": {
     "nom": "FRED IR3TIB01GBM156N",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 1,
+    "echecs_de_suite": 2,
     "erreur": "dernière donnée trop ancienne (2026-01-31)"
   },
   "fred_IR3TIB01JPM156N": {
@@ -360,22 +360,24 @@
   },
   "gdelt_media_ormuz": {
     "nom": "GDELT, détroit d'Ormuz",
-    "ok": true,
+    "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 0
+    "echecs_de_suite": 1,
+    "erreur": "HTTP 429"
   },
   "gdelt_media_douane": {
     "nom": "GDELT, droits de douane",
-    "ok": true,
+    "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 0
+    "echecs_de_suite": 1,
+    "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "gdelt_media_interv": {
     "nom": "GDELT, intervention sur le yen",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 1,
-    "erreur": "connexion impossible ([Errno 104] Connection reset by peer)"
+    "echecs_de_suite": 2,
+    "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "eurostat_ipch": {
     "nom": "Eurostat, IPCH",
@@ -603,7 +605,7 @@
     "nom": "Polymarket, décisions de la BCE",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 1,
+    "echecs_de_suite": 2,
     "erreur": "aucune réunion à venir reconnue"
   },
   "polymarket_GBP": {

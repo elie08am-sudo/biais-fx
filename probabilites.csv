@@ -1,24 +1,54 @@
 date,devise,banque,reunion,issue,probabilite,attendu_pb,volume,source
-2026-12-27,USD,Fed,2027-01-28,baisse 50 pb ou plus,0.5,22.5,26153145,Polymarket
-2026-12-27,USD,Fed,2027-01-28,baisse 25 pb,0.3,22.5,26153145,Polymarket
-2026-12-27,USD,Fed,2027-01-28,statu quo,8.5,22.5,26153145,Polymarket
-2026-12-27,USD,Fed,2027-01-28,hausse 25 pb,90.0,22.5,26153145,Polymarket
-2026-12-27,USD,Fed,2027-01-28,hausse 50 pb ou plus,0.6,22.5,26153145,Polymarket
-2026-12-27,USD,Fed,2027-03-18,baisse 50 pb ou plus,0.8,15.1,1612402,Polymarket
-2026-12-27,USD,Fed,2027-03-18,baisse 25 pb,2.8,15.1,1612402,Polymarket
-2026-12-27,USD,Fed,2027-03-18,statu quo,32.4,15.1,1612402,Polymarket
-2026-12-27,USD,Fed,2027-03-18,hausse 25 pb,63.2,15.1,1612402,Polymarket
-2026-12-27,USD,Fed,2027-03-18,hausse 50 pb ou plus,0.7,15.1,1612402,Polymarket
-2026-12-27,USD,Fed,2027-04-28,baisse 50 pb ou plus,1.6,4.0,416140,Polymarket
-2026-12-27,USD,Fed,2027-04-28,baisse 25 pb,8.4,4.0,416140,Polymarket
-2026-12-27,USD,Fed,2027-04-28,statu quo,63.6,4.0,416140,Polymarket
-2026-12-27,USD,Fed,2027-04-28,hausse 25 pb,25.1,4.0,416140,Polymarket
-2026-12-27,USD,Fed,2027-04-28,hausse 50 pb ou plus,1.2,4.0,416140,Polymarket
-2026-12-27,USD,Fed,2027-06-09,baisse 50 pb ou plus,1.8,5.7,177498,Polymarket
-2026-12-27,USD,Fed,2027-06-09,baisse 25 pb,4.5,5.7,177498,Polymarket
-2026-12-27,USD,Fed,2027-06-09,statu quo,63.6,5.7,177498,Polymarket
-2026-12-27,USD,Fed,2027-06-09,hausse 25 pb,29.3,5.7,177498,Polymarket
-2026-12-27,USD,Fed,2027-06-09,hausse 50 pb ou plus,0.9,5.7,177498,Polymarket
+2026-12-27,USD,Fed,2027-01-28,baisse 50 pb ou plus,0.5,22.5,26170986,Polymarket
+2026-12-27,USD,Fed,2027-01-28,baisse 25 pb,0.3,22.5,26170986,Polymarket
+2026-12-27,USD,Fed,2027-01-28,statu quo,8.5,22.5,26170986,Polymarket
+2026-12-27,USD,Fed,2027-01-28,hausse 25 pb,90.0,22.5,26170986,Polymarket
+2026-12-27,USD,Fed,2027-01-28,hausse 50 pb ou plus,0.6,22.5,26170986,Polymarket
+2026-12-27,USD,Fed,2027-03-18,baisse 50 pb ou plus,0.8,15.0,1613445,Polymarket
+2026-12-27,USD,Fed,2027-03-18,baisse 25 pb,3.0,15.0,1613445,Polymarket
+2026-12-27,USD,Fed,2027-03-18,statu quo,32.3,15.0,1613445,Polymarket
+2026-12-27,USD,Fed,2027-03-18,hausse 25 pb,63.1,15.0,1613445,Polymarket
+2026-12-27,USD,Fed,2027-03-18,hausse 50 pb ou plus,0.7,15.0,1613445,Polymarket
+2026-12-27,USD,Fed,2027-04-28,baisse 50 pb ou plus,1.6,4.0,416178,Polymarket
+2026-12-27,USD,Fed,2027-04-28,baisse 25 pb,8.4,4.0,416178,Polymarket
+2026-12-27,USD,Fed,2027-04-28,statu quo,63.6,4.0,416178,Polymarket
+2026-12-27,USD,Fed,2027-04-28,hausse 25 pb,25.2,4.0,416178,Polymarket
+2026-12-27,USD,Fed,2027-04-28,hausse 50 pb ou plus,1.2,4.0,416178,Polymarket
+2026-12-27,USD,Fed,2027-06-09,baisse 50 pb ou plus,1.8,5.9,177531,Polymarket
+2026-12-27,USD,Fed,2027-06-09,baisse 25 pb,4.4,5.9,177531,Polymarket
+2026-12-27,USD,Fed,2027-06-09,statu quo,63.2,5.9,177531,Polymarket
+2026-12-27,USD,Fed,2027-06-09,hausse 25 pb,29.6,5.9,177531,Polymarket
+2026-12-27,USD,Fed,2027-06-09,hausse 50 pb ou plus,0.9,5.9,177531,Polymarket
+2026-12-27,JPY,BoJ,2027-01-22,baisse 50 pb ou plus,0.1,1.2,62022,Polymarket
+2026-12-27,JPY,BoJ,2027-01-22,baisse 25 pb,0.1,1.2,62022,Polymarket
+2026-12-27,JPY,BoJ,2027-01-22,statu quo,95.8,1.2,62022,Polymarket
+2026-12-27,JPY,BoJ,2027-01-22,hausse 25 pb,2.3,1.2,62022,Polymarket
+2026-12-27,JPY,BoJ,2027-01-22,hausse 50 pb ou plus,1.5,1.2,62022,Polymarket
+2026-12-27,JPY,BoJ,2027-03-18,baisse 50 pb ou plus,0.5,17.3,53279,Polymarket
+2026-12-27,JPY,BoJ,2027-03-18,baisse 25 pb,0.8,17.3,53279,Polymarket
+2026-12-27,JPY,BoJ,2027-03-18,statu quo,29.6,17.3,53279,Polymarket
+2026-12-27,JPY,BoJ,2027-03-18,hausse 25 pb,67.3,17.3,53279,Polymarket
+2026-12-27,JPY,BoJ,2027-03-18,hausse 50 pb ou plus,1.9,17.3,53279,Polymarket
+2026-12-27,JPY,BoJ,2027-04-28,baisse 50 pb ou plus,1.6,6.4,51704,Polymarket
+2026-12-27,JPY,BoJ,2027-04-28,baisse 25 pb,1.3,6.4,51704,Polymarket
+2026-12-27,JPY,BoJ,2027-04-28,statu quo,68.3,6.4,51704,Polymarket
+2026-12-27,JPY,BoJ,2027-04-28,hausse 25 pb,27.4,6.4,51704,Polymarket
+2026-12-27,JPY,BoJ,2027-04-28,hausse 50 pb ou plus,1.4,6.4,51704,Polymarket
+2026-12-27,NZD,RBNZ,2027-02-10,baisse 50 pb ou plus,0.3,6.9,77088,Polymarket
+2026-12-27,NZD,RBNZ,2027-02-10,baisse 25 pb,0.2,6.9,77088,Polymarket
+2026-12-27,NZD,RBNZ,2027-02-10,statu quo,71.6,6.9,77088,Polymarket
+2026-12-27,NZD,RBNZ,2027-02-10,hausse 25 pb,27.6,6.9,77088,Polymarket
+2026-12-27,NZD,RBNZ,2027-02-10,hausse 50 pb ou plus,0.4,6.9,77088,Polymarket
+2026-12-27,NZD,RBNZ,2027-03-17,baisse 50 pb ou plus,0.6,14.2,72200,Polymarket
+2026-12-27,NZD,RBNZ,2027-03-17,baisse 25 pb,2.6,14.2,72200,Polymarket
+2026-12-27,NZD,RBNZ,2027-03-17,statu quo,37.8,14.2,72200,Polymarket
+2026-12-27,NZD,RBNZ,2027-03-17,hausse 25 pb,57.7,14.2,72200,Polymarket
+2026-12-27,NZD,RBNZ,2027-03-17,hausse 50 pb ou plus,1.4,14.2,72200,Polymarket
+2026-12-27,NZD,RBNZ,2027-05-05,baisse 50 pb ou plus,0.7,8.0,20606,Polymarket
+2026-12-27,NZD,RBNZ,2027-05-05,baisse 25 pb,0.4,8.0,20606,Polymarket
+2026-12-27,NZD,RBNZ,2027-05-05,statu quo,66.6,8.0,20606,Polymarket
+2026-12-27,NZD,RBNZ,2027-05-05,hausse 25 pb,31.0,8.0,20606,Polymarket
+2026-12-27,NZD,RBNZ,2027-05-05,hausse 50 pb ou plus,1.3,8.0,20606,Polymarket
 2026-12-27,CAD,BoC,2027-01-27,baisse 50 pb ou plus,0.1,2.8,57879,Polymarket
 2026-12-27,CAD,BoC,2027-01-27,baisse 25 pb,0.1,2.8,57879,Polymarket
 2026-12-27,CAD,BoC,2027-01-27,statu quo,88.2,2.8,57879,Polymarket
@@ -29,74 +59,14 @@ date,devise,banque,reunion,issue,probabilite,attendu_pb,volume,source
 2026-12-27,CAD,BoC,2027-03-03,statu quo,75.9,4.6,55374,Polymarket
 2026-12-27,CAD,BoC,2027-03-03,hausse 25 pb,19.9,4.6,55374,Polymarket
 2026-12-27,CAD,BoC,2027-03-03,hausse 50 pb ou plus,1.5,4.6,55374,Polymarket
-2026-12-27,CAD,BoC,2027-04-28,baisse 50 pb ou plus,5.0,4.8,15606,Polymarket
-2026-12-27,CAD,BoC,2027-04-28,baisse 25 pb,0.5,4.8,15606,Polymarket
-2026-12-27,CAD,BoC,2027-04-28,statu quo,68.5,4.8,15606,Polymarket
-2026-12-27,CAD,BoC,2027-04-28,hausse 25 pb,22.0,4.8,15606,Polymarket
-2026-12-27,CAD,BoC,2027-04-28,hausse 50 pb ou plus,3.9,4.8,15606,Polymarket
-2026-12-27,NZD,RBNZ,2027-02-10,baisse 50 pb ou plus,0.3,6.9,77088,Polymarket
-2026-12-27,NZD,RBNZ,2027-02-10,baisse 25 pb,0.2,6.9,77088,Polymarket
-2026-12-27,NZD,RBNZ,2027-02-10,statu quo,71.6,6.9,77088,Polymarket
-2026-12-27,NZD,RBNZ,2027-02-10,hausse 25 pb,27.6,6.9,77088,Polymarket
-2026-12-27,NZD,RBNZ,2027-02-10,hausse 50 pb ou plus,0.4,6.9,77088,Polymarket
-2026-12-27,NZD,RBNZ,2027-03-17,baisse 50 pb ou plus,0.6,14.1,72200,Polymarket
-2026-12-27,NZD,RBNZ,2027-03-17,baisse 25 pb,2.6,14.1,72200,Polymarket
-2026-12-27,NZD,RBNZ,2027-03-17,statu quo,38.2,14.1,72200,Polymarket
-2026-12-27,NZD,RBNZ,2027-03-17,hausse 25 pb,57.2,14.1,72200,Polymarket
-2026-12-27,NZD,RBNZ,2027-03-17,hausse 50 pb ou plus,1.4,14.1,72200,Polymarket
-2026-12-27,NZD,RBNZ,2027-05-05,baisse 50 pb ou plus,0.7,7.8,20606,Polymarket
-2026-12-27,NZD,RBNZ,2027-05-05,baisse 25 pb,0.4,7.8,20606,Polymarket
-2026-12-27,NZD,RBNZ,2027-05-05,statu quo,67.1,7.8,20606,Polymarket
-2026-12-27,NZD,RBNZ,2027-05-05,hausse 25 pb,30.5,7.8,20606,Polymarket
-2026-12-27,NZD,RBNZ,2027-05-05,hausse 50 pb ou plus,1.3,7.8,20606,Polymarket
-2026-12-27,JPY,BoJ,2027-01-22,baisse 50 pb ou plus,0.1,1.2,62022,Polymarket
-2026-12-27,JPY,BoJ,2027-01-22,baisse 25 pb,0.1,1.2,62022,Polymarket
-2026-12-27,JPY,BoJ,2027-01-22,statu quo,95.9,1.2,62022,Polymarket
-2026-12-27,JPY,BoJ,2027-01-22,hausse 25 pb,2.3,1.2,62022,Polymarket
-2026-12-27,JPY,BoJ,2027-01-22,hausse 50 pb ou plus,1.5,1.2,62022,Polymarket
-2026-12-27,JPY,BoJ,2027-03-18,baisse 50 pb ou plus,0.5,17.2,53279,Polymarket
-2026-12-27,JPY,BoJ,2027-03-18,baisse 25 pb,0.8,17.2,53279,Polymarket
-2026-12-27,JPY,BoJ,2027-03-18,statu quo,30.1,17.2,53279,Polymarket
-2026-12-27,JPY,BoJ,2027-03-18,hausse 25 pb,66.8,17.2,53279,Polymarket
-2026-12-27,JPY,BoJ,2027-03-18,hausse 50 pb ou plus,1.9,17.2,53279,Polymarket
-2026-12-27,JPY,BoJ,2027-04-28,baisse 50 pb ou plus,1.6,6.4,51704,Polymarket
-2026-12-27,JPY,BoJ,2027-04-28,baisse 25 pb,1.3,6.4,51704,Polymarket
-2026-12-27,JPY,BoJ,2027-04-28,statu quo,68.3,6.4,51704,Polymarket
-2026-12-27,JPY,BoJ,2027-04-28,hausse 25 pb,27.4,6.4,51704,Polymarket
-2026-12-27,JPY,BoJ,2027-04-28,hausse 50 pb ou plus,1.4,6.4,51704,Polymarket
-2026-12-27,CHF,BNS,2027-03-18,baisse 50 pb ou plus,0.6,9.9,103147,Polymarket
-2026-12-27,CHF,BNS,2027-03-18,baisse 25 pb,0.8,9.9,103147,Polymarket
-2026-12-27,CHF,BNS,2027-03-18,statu quo,58.2,9.9,103147,Polymarket
-2026-12-27,CHF,BNS,2027-03-18,hausse 25 pb,39.2,9.9,103147,Polymarket
-2026-12-27,CHF,BNS,2027-03-18,hausse 50 pb ou plus,1.2,9.9,103147,Polymarket
-2026-12-27,CHF,BNS,2027-06-24,baisse 50 pb ou plus,4.5,10.9,107958,Polymarket
-2026-12-27,CHF,BNS,2027-06-24,baisse 25 pb,2.7,10.9,107958,Polymarket
-2026-12-27,CHF,BNS,2027-06-24,statu quo,38.5,10.9,107958,Polymarket
-2026-12-27,CHF,BNS,2027-06-24,hausse 25 pb,53.3,10.9,107958,Polymarket
-2026-12-27,CHF,BNS,2027-06-24,hausse 50 pb ou plus,1.1,10.9,107958,Polymarket
-2026-12-27,CHF,BNS,2027-09-23,baisse 50 pb ou plus,0.7,5.8,33585,Polymarket
-2026-12-27,CHF,BNS,2027-09-23,baisse 25 pb,1.7,5.8,33585,Polymarket
-2026-12-27,CHF,BNS,2027-09-23,statu quo,72.4,5.8,33585,Polymarket
-2026-12-27,CHF,BNS,2027-09-23,hausse 25 pb,24.1,5.8,33585,Polymarket
-2026-12-27,CHF,BNS,2027-09-23,hausse 50 pb ou plus,1.1,5.8,33585,Polymarket
-2026-12-27,GBP,BoE,2027-02-04,baisse 50 pb ou plus,0.5,19.0,102127,Polymarket
-2026-12-27,GBP,BoE,2027-02-04,baisse 25 pb,0.8,19.0,102127,Polymarket
-2026-12-27,GBP,BoE,2027-02-04,statu quo,23.4,19.0,102127,Polymarket
-2026-12-27,GBP,BoE,2027-02-04,hausse 25 pb,72.9,19.0,102127,Polymarket
-2026-12-27,GBP,BoE,2027-02-04,hausse 50 pb ou plus,2.4,19.0,102127,Polymarket
-2026-12-27,GBP,BoE,2027-03-18,baisse 50 pb ou plus,3.3,3.7,59173,Polymarket
-2026-12-27,GBP,BoE,2027-03-18,baisse 25 pb,1.6,3.7,59173,Polymarket
-2026-12-27,GBP,BoE,2027-03-18,statu quo,73.9,3.7,59173,Polymarket
-2026-12-27,GBP,BoE,2027-03-18,hausse 25 pb,19.6,3.7,59173,Polymarket
-2026-12-27,GBP,BoE,2027-03-18,hausse 50 pb ou plus,1.6,3.7,59173,Polymarket
-2026-12-27,GBP,BoE,2027-04-29,baisse 50 pb ou plus,1.0,9.4,52470,Polymarket
-2026-12-27,GBP,BoE,2027-04-29,baisse 25 pb,2.5,9.4,52470,Polymarket
-2026-12-27,GBP,BoE,2027-04-29,statu quo,55.3,9.4,52470,Polymarket
-2026-12-27,GBP,BoE,2027-04-29,hausse 25 pb,40.7,9.4,52470,Polymarket
-2026-12-27,GBP,BoE,2027-04-29,hausse 50 pb ou plus,0.6,9.4,52470,Polymarket
+2026-12-27,CAD,BoC,2027-04-28,baisse 50 pb ou plus,5.1,4.7,15606,Polymarket
+2026-12-27,CAD,BoC,2027-04-28,baisse 25 pb,0.5,4.7,15606,Polymarket
+2026-12-27,CAD,BoC,2027-04-28,statu quo,68.7,4.7,15606,Polymarket
+2026-12-27,CAD,BoC,2027-04-28,hausse 25 pb,22.1,4.7,15606,Polymarket
+2026-12-27,CAD,BoC,2027-04-28,hausse 50 pb ou plus,3.6,4.7,15606,Polymarket
 2026-12-27,AUD,RBA,2027-02-09,baisse 50 pb ou plus,1.1,-0.7,95784,Polymarket
-2026-12-27,AUD,RBA,2027-02-09,baisse 25 pb,5.0,-0.7,95784,Polymarket
-2026-12-27,AUD,RBA,2027-02-09,statu quo,90.7,-0.7,95784,Polymarket
+2026-12-27,AUD,RBA,2027-02-09,baisse 25 pb,4.8,-0.7,95784,Polymarket
+2026-12-27,AUD,RBA,2027-02-09,statu quo,91.0,-0.7,95784,Polymarket
 2026-12-27,AUD,RBA,2027-02-09,hausse 25 pb,2.0,-0.7,95784,Polymarket
 2026-12-27,AUD,RBA,2027-02-09,hausse 50 pb ou plus,1.2,-0.7,95784,Polymarket
 2026-12-27,AUD,RBA,2027-03-23,baisse 50 pb ou plus,1.9,-1.4,28371,Polymarket
@@ -104,8 +74,38 @@ date,devise,banque,reunion,issue,probabilite,attendu_pb,volume,source
 2026-12-27,AUD,RBA,2027-03-23,statu quo,91.6,-1.4,28371,Polymarket
 2026-12-27,AUD,RBA,2027-03-23,hausse 25 pb,1.9,-1.4,28371,Polymarket
 2026-12-27,AUD,RBA,2027-03-23,hausse 50 pb ou plus,0.3,-1.4,28371,Polymarket
-2026-12-27,AUD,RBA,2027-05-04,baisse 50 pb ou plus,1.5,-3.4,10461,Polymarket
-2026-12-27,AUD,RBA,2027-05-04,baisse 25 pb,21.8,-3.4,10461,Polymarket
-2026-12-27,AUD,RBA,2027-05-04,statu quo,66.5,-3.4,10461,Polymarket
-2026-12-27,AUD,RBA,2027-05-04,hausse 25 pb,9.1,-3.4,10461,Polymarket
-2026-12-27,AUD,RBA,2027-05-04,hausse 50 pb ou plus,1.0,-3.4,10461,Polymarket
+2026-12-27,AUD,RBA,2027-05-04,baisse 50 pb ou plus,1.4,-4.0,10461,Polymarket
+2026-12-27,AUD,RBA,2027-05-04,baisse 25 pb,22.4,-4.0,10461,Polymarket
+2026-12-27,AUD,RBA,2027-05-04,statu quo,68.3,-4.0,10461,Polymarket
+2026-12-27,AUD,RBA,2027-05-04,hausse 25 pb,6.8,-4.0,10461,Polymarket
+2026-12-27,AUD,RBA,2027-05-04,hausse 50 pb ou plus,1.1,-4.0,10461,Polymarket
+2026-12-27,GBP,BoE,2027-02-04,baisse 50 pb ou plus,0.5,18.9,102127,Polymarket
+2026-12-27,GBP,BoE,2027-02-04,baisse 25 pb,0.8,18.9,102127,Polymarket
+2026-12-27,GBP,BoE,2027-02-04,statu quo,23.5,18.9,102127,Polymarket
+2026-12-27,GBP,BoE,2027-02-04,hausse 25 pb,73.0,18.9,102127,Polymarket
+2026-12-27,GBP,BoE,2027-02-04,hausse 50 pb ou plus,2.2,18.9,102127,Polymarket
+2026-12-27,GBP,BoE,2027-03-18,baisse 50 pb ou plus,3.1,3.8,59173,Polymarket
+2026-12-27,GBP,BoE,2027-03-18,baisse 25 pb,1.6,3.8,59173,Polymarket
+2026-12-27,GBP,BoE,2027-03-18,statu quo,74.0,3.8,59173,Polymarket
+2026-12-27,GBP,BoE,2027-03-18,hausse 25 pb,19.6,3.8,59173,Polymarket
+2026-12-27,GBP,BoE,2027-03-18,hausse 50 pb ou plus,1.7,3.8,59173,Polymarket
+2026-12-27,GBP,BoE,2027-04-29,baisse 50 pb ou plus,1.0,9.4,52470,Polymarket
+2026-12-27,GBP,BoE,2027-04-29,baisse 25 pb,2.5,9.4,52470,Polymarket
+2026-12-27,GBP,BoE,2027-04-29,statu quo,55.3,9.4,52470,Polymarket
+2026-12-27,GBP,BoE,2027-04-29,hausse 25 pb,40.7,9.4,52470,Polymarket
+2026-12-27,GBP,BoE,2027-04-29,hausse 50 pb ou plus,0.6,9.4,52470,Polymarket
+2026-12-27,CHF,BNS,2027-03-18,baisse 50 pb ou plus,0.6,9.8,103147,Polymarket
+2026-12-27,CHF,BNS,2027-03-18,baisse 25 pb,0.8,9.8,103147,Polymarket
+2026-12-27,CHF,BNS,2027-03-18,statu quo,58.9,9.8,103147,Polymarket
+2026-12-27,CHF,BNS,2027-03-18,hausse 25 pb,38.3,9.8,103147,Polymarket
+2026-12-27,CHF,BNS,2027-03-18,hausse 50 pb ou plus,1.4,9.8,103147,Polymarket
+2026-12-27,CHF,BNS,2027-06-24,baisse 50 pb ou plus,4.5,10.9,107958,Polymarket
+2026-12-27,CHF,BNS,2027-06-24,baisse 25 pb,2.7,10.9,107958,Polymarket
+2026-12-27,CHF,BNS,2027-06-24,statu quo,38.5,10.9,107958,Polymarket
+2026-12-27,CHF,BNS,2027-06-24,hausse 25 pb,53.3,10.9,107958,Polymarket
+2026-12-27,CHF,BNS,2027-06-24,hausse 50 pb ou plus,1.1,10.9,107958,Polymarket
+2026-12-27,CHF,BNS,2027-09-23,baisse 50 pb ou plus,1.5,5.5,33900,Polymarket
+2026-12-27,CHF,BNS,2027-09-23,baisse 25 pb,1.9,5.5,33900,Polymarket
+2026-12-27,CHF,BNS,2027-09-23,statu quo,71.2,5.5,33900,Polymarket
+2026-12-27,CHF,BNS,2027-09-23,hausse 25 pb,23.7,5.5,33900,Polymarket
+2026-12-27,CHF,BNS,2027-09-23,hausse 50 pb ou plus,1.6,5.5,33900,Polymarket

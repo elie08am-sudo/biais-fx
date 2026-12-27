@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27T16:45+01:00",
+  "maj": "2026-12-27T17:41+01:00",
   "horizons": [
     {
       "id": "1j",
@@ -4888,7 +4888,7 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 95.9,
+          "actuel": 95.8,
           "semaine": null
         },
         {
@@ -4912,17 +4912,17 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 58.2,
+          "actuel": 58.9,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 39.2,
+          "actuel": 38.3,
           "semaine": null
         },
         {
           "issue": "hausse 50 pb ou plus",
-          "actuel": 1.2,
+          "actuel": 1.4,
           "semaine": null
         }
       ]
@@ -4936,17 +4936,17 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 23.4,
+          "actuel": 23.5,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 72.9,
+          "actuel": 73.0,
           "semaine": null
         },
         {
           "issue": "hausse 50 pb ou plus",
-          "actuel": 2.4,
+          "actuel": 2.2,
           "semaine": null
         }
       ]
@@ -4965,12 +4965,12 @@
         },
         {
           "issue": "baisse 25 pb",
-          "actuel": 5.0,
+          "actuel": 4.8,
           "semaine": null
         },
         {
           "issue": "statu quo",
-          "actuel": 90.7,
+          "actuel": 91.0,
           "semaine": null
         },
         {
