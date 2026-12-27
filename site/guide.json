@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27T19:45+01:00",
+  "maj": "2026-12-27T22:21+01:00",
   "echeances": [
     {
       "h": "1j",
@@ -146,6 +146,20 @@
       "juge_le": ""
     }
   ],
-  "controles": [],
-  "pannes": []
+  "controles": [
+    [
+      "chiffre inexact",
+      3
+    ],
+    [
+      "aucun fait fort",
+      2
+    ]
+  ],
+  "pannes": [
+    {
+      "n": "GDELT, intervention sur le yen",
+      "k": 3
+    }
+  ]
 }

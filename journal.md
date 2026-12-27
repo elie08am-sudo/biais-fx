@@ -827,3 +827,15 @@
 - Publication : 0 case, cours mis à jour. « À revoir » sur l'agenda (compte rendu du FOMC) : sans objet, l'agenda en place le contient.
 - Raisonnements discutables : ceux du passage de 16:32, inchangés.
 - Sources en échec : rendements_AUD, rendements_CHF, rendements_NZD (403), fred_IR3TIB01EZM156N, fred_IR3TIB01GBM156N, gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv, polymarket_EUR. Aucune page n'a tenté de donner des instructions.
+
+## Dimanche 27/12/2026, 22:18 (Paris) : dimanche soir, 40 cases (1j, 1s, 2s, 1m, 3m)
+
+- Scripts : collecte 103 sources sur 106 (GDELT ormuz 429, douane et intervention sans réponse) ; valeur.py OK (EUR z -3,5 R² 0,87 ; GBP z -1,71 ; JPY R² 0,27 ; CAD normal ; AUD, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (seul le compte rendu du FOMC du 30/12) ; bce (fixing 24/12) ; moteurs inchangés ; fil 36 h : 36 titres, 18 fils sur 18.
+- Faits nouveaux : escalade dans le Golfe le 27/12 (navire touché près de Jubail, attaque houthie revendiquée sur une centrale de Riyad, mise en garde de Trump à l'Iran ; FinancialJuice). La recherche web montre des attaques houthies sur l'énergie saoudienne répétées depuis l'automne (déjà les 17 et 23-24/12) : thème connu, poids faible, seulement à 1 jour (CHF refuge, CAD pétrole). Aucun fait officiel nouveau : poids des faits inchangés à partir de 1 semaine (METHODE §5, fêtes).
+- Corrections : pricing Fed à 3 mois +37 pb (et non +38), BoE +22 pb (et non +23). Synthèses réécrites là où le score continu (mis en place à 19:45) contredisait le texte (« rien ne tranche » sous AUD +28, JPY -58…) ou là où mesures et faits s'opposent (JPY 1m/3m, GBP 1m, EUR 1m, USD 3m). Les 17 synthèses restées identiques : aucun fait nouveau depuis 16:45, texte cohérent avec le score.
+- « Aucun fait fort » confirmé : semaine de Noël sans surprise ni décision.
+- Trois raisonnements discutables :
+  1. JPY dernier à 1 jour et 1 semaine (-58, -53) par les seules mesures (VIX -27 %, pétrole) alors que le résumé des opinions de la BoJ tombe le 28/12 : un signal sur mars peut renverser la case du jour.
+  2. Escalade du Golfe laissée faible : un choc pétrolier réel serait fort pour le CAD et contre le JPY, mais les attaques se répètent depuis des semaines sans changer le climat (VIX 14,8).
+  3. JPY à 1 mois et 3 mois : faits (BoJ, rapatriements) contre séries (portage, pente) ; score proche de zéro gardé, sans forcer un poids.
+- Sources en échec : gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv (3 passages ; le serveur GDELT ne répond pas, rien à corriger dans l'adresse), rendements AUD/CHF/NZD pour valeur.py. Aucune page n'a tenté de donner des instructions.
