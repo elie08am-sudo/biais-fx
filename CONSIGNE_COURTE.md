@@ -10,6 +10,8 @@ Règles : rien d'inventé (chaque événement a une source ouverte et un lien ; 
 
 `python scripts/scalp.py etat 5` (14 au passage du matin et du soir, 60 le dimanche soir et le lundi matin). Il affiche les directions, les événements encore comptés avec leur identifiant, les rendez-vous et les titres de FinancialJuice, d'investingLive et des banques centrales.
 
+**Le calendrier affiché est incomplet**, surtout les semaines de fêtes : le 29/12/2026, il oubliait la confiance des consommateurs américains. Au passage du matin (et le dimanche soir), cherche les annonces du jour et du lendemain dans un second calendrier (`economic calendar <date>`), et ajoute celles qui manquent et qui comptent dans `rendez_vous`. N'écris « aucune annonce » dans un texte qu'après cette vérification.
+
 ## 2. Les événements
 
 Relève tout ce qui a pu bouger une devise depuis le dernier passage, **zéro à quinze événements**. Un événement s'écrit une seule fois, avec son effet sur chaque devise touchée, de -3 à 3 :
@@ -51,6 +53,7 @@ Phrases courtes, sans jargon, sans conseil de trade ni niveau d'entrée. Le text
  "evenements": [{"canal": "donnée", "duree": 2, "heure": "2026-12-16T14:30", "fait": "Inflation américaine : 3,1 % contre 2,9 % attendu",
                  "source": "BLS", "lien": "https://…", "effets": {"USD": 2}}],
  "retirer": ["identifiant affiché par etat"],
+ "rendez_vous": [{"quand": "2026-12-29T16:00", "devise": "USD", "titre": "Confiance des consommateurs", "fort": true, "prevu": "", "prec": ""}],
  "textes": {"USD": {"1j": "…", "2j": "…", "3j": "…", "veille": "…", "bascule": "…"}}}
 ```
 

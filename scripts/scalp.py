@@ -109,6 +109,10 @@ def controler(pub, vieux):
             err.append(f"{n} : heure au format 2026-12-28T15:30, ou 2026-12-28 si l'heure n'est pas connue")
         elif q.date() > m.date() or (len(txt(e["heure"])) > 10 and q > m + dt.timedelta(minutes=5)) or age(q, m) >= VIE:
             err.append(f"{n} : {e['heure']} est dans le futur ou date de plus de trois jours de marché")
+    for i, e in enumerate(pub.get("rendez_vous") or [], 1):
+        q = moment(e.get("quand"))
+        if e.get("devise") not in DEVISES or not txt(e.get("titre")) or not q or len(txt(e.get("quand"))) < 16 or not m < q < m + dt.timedelta(days=4):
+            err.append(f"rendez-vous {i} : devise, titre et quand (2026-12-29T16:00, dans les quatre jours) obligatoires")
     for d, t in (pub.get("textes") or {}).items():
         if d not in DEVISES or not isinstance(t, dict):
             err.append(f"textes : « {d} » inconnu")
@@ -123,8 +127,8 @@ def controler(pub, vieux):
     return err
 
 
-def rendez_vous(vieux):
-    """Annonces des quatre prochains jours, importance moyenne ou forte, plus celles retenues dans la grille."""
+def rendez_vous(vieux, pub=None):
+    """Annonces des quatre prochains jours, importance moyenne ou forte, plus celles de la grille et celles ajoutées à la main (le flux en oublie)."""
     m, l = maintenant(), {}
     fin = m + dt.timedelta(days=4)
     for e in lire_json(os.path.join("donnees", "calendrier.json"), []) or []:
@@ -139,6 +143,11 @@ def rendez_vous(vieux):
         q = moment(e.get("quand"))
         if q and m - dt.timedelta(hours=12) <= q <= fin and (q, e.get("devise")) not in pris:
             l[(q, e["devise"], txt(e["evenement"]))] = {"t": q.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "dev": e["devise"], "titre": txt(e["evenement"]), "fort": True, "prevu": txt(e.get("attendu")), "prec": ""}
+    ajouts = [e for e in vieux.get("ev") or [] if e.get("ajout")] + [{"t": txt(e["quand"]), "dev": e["devise"], "titre": txt(e["titre"]), "fort": bool(e.get("fort")), "prevu": txt(e.get("prevu")), "prec": txt(e.get("prec")), "ajout": 1} for e in (pub or {}).get("rendez_vous") or []]
+    for e in ajouts:
+        q = moment(e["t"])
+        if m - dt.timedelta(hours=12) <= q <= fin and not any(d == e["dev"] and abs((x - q).total_seconds()) < 60 and (not v.get("ajout") or t == e["titre"]) for (x, d, t), v in l.items()):
+            l[(q, e["dev"], e["titre"])] = {**e, "t": q.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
     return [l[k] for k in sorted(l, key=lambda k: (k[0], k[1]))]
 
 
@@ -197,10 +206,10 @@ def composer(pub, vieux):
         t = {k: txt(n.get(k)) or (a.get("textes") or {}).get(k, "") if frais or n else "" for k in ("1j", "2j", "3j", "veille", "bascule")}
         res[d] = {"s": s, "textes": t, "le": ecrit if n else a.get("le") if frais else None}
     mesure = vieux.get("mesure") or []
-    if ouvert(m) and not any(e["le"][:10] == ecrit[:10] for e in mesure):
+    if ouvert(m) and m.hour >= 6 and not any(e["le"][:10] == ecrit[:10] for e in mesure):
         mesure = mesure[-259:] + [{"le": ecrit, **{h: [res[d]["s"][h] for d in DEVISES] for h in HZ}}]
     mom = txt(pub.get("moment")) or (vieux.get("moment") if (q := moment(vieux.get("moment_le"))) and age(q, m) < 14 else "") or ""
-    return {"maj": ecrit, "moment": mom, "moment_le": ecrit if txt(pub.get("moment")) else vieux.get("moment_le"), "ordre": DEVISES, "devises": res, "evenements": evs, "ev": rendez_vous(vieux),
+    return {"maj": ecrit, "moment": mom, "moment_le": ecrit if txt(pub.get("moment")) else vieux.get("moment_le"), "ordre": DEVISES, "devises": res, "evenements": evs, "ev": rendez_vous(vieux, pub),
             "suivi": juger(mesure, lire_json(os.path.join("site", "cours.json"), {}) or {}), "mesure": mesure}
 
 
