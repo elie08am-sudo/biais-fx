@@ -27,6 +27,7 @@ Exécute `TZ=Europe/Paris date`, puis `python -m pip install --quiet openpyxl xl
 | Dimanche matin | la collecte (étape 2) et `recalculer`, sauf nouvelle majeure du week-end |
 | Dimanche soir | `1j`, `1s`, `2s`, `1m`, `3m` pour les 8 devises |
 | Premier dimanche du mois, soir | les 56 cases |
+| Passage du dimanche soir manqué | les cases longues non refaites restent dues : `etat` les affiche, fais-les à ce passage-ci |
 
 Si le bloc `routine-fire-payload` contient le mot `SOURCES` : exécute `python scripts/sources.py tester` (10 minutes de délai), fais l'étape 3 (« Réparer une source ») pour les sources en échec, puis l'étape 8 (sans raisonnement à noter), et un compte rendu qui liste les sources lues, réparées et abandonnées avec la raison. Puis arrête-toi : aucune case.
 

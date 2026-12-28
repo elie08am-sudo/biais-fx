@@ -288,11 +288,17 @@ def tester(brut, cours):
     if len(jours) < 300:
         return None
     pan = journal.paniers({d: [cours[j][d] for j in jours] for d in DEVISES if d != "USD"}, len(jours))
-    res = {}
+    res, seules = {}, {}
     for h in HZ:
         per, pas, ecarts = [], NBFIX[h], []
         for i in range(60, len(jours) - pas, pas):
-            m = calculer_une(s, jours[i], h)
+            zs = ecarts_types(s, jours[i], h)
+            for mid, z in zs.items():
+                r = journal.correlation_rang([z.get(d, 0) for d in DEVISES], [pan[d][i + pas] - pan[d][i] for d in DEVISES])
+                if r is not None and any(abs(v) > .05 for v in z.values()):
+                    nets = [(v, pan[d][i + pas] - pan[d][i]) for d, v in z.items() if abs(v) >= .25]
+                    seules.setdefault(mid, {}).setdefault(h, []).append((r, sum(v * m > 0 for v, m in nets), len(nets)))
+            m = calculer_une(s, jours[i], h, zs)
             if not m:
                 continue
             l = []
@@ -311,7 +317,21 @@ def tester(brut, cours):
                   "dev": {d: [sum(x["v"] == "oui" for x in g), len(g)] for d in DEVISES for g in [[x for p in per for x in p["l"] if x["d"] == d and x["n"]]]},
                   "ic": a(b.get("ic"), 3), "ecart": a(sum(ecarts) / len(ecarts), 3), "depuis": per[0]["j"].isoformat(),
                   "ans": [[a_, sum(x["v"] == "oui" for x in g), sum(x["n"] != 0 for x in g)] for a_ in sorted({p["j"].year for p in per}) for g in [[x for p in per if p["j"].year == a_ for x in p["l"]]]]}
-    return {"le": dt.date.today().isoformat(), "mesures": [m[0] for m in MESURES.values() if m[3]], "h": res}
+    return {"le": dt.date.today().isoformat(), "mesures": [m[0] for m in MESURES.values() if m[3]], "h": res,
+            "seules": [{"id": mid, "nom": MESURES[mid][0], "h": {h: solidite(x) for h, x in l.items() if len(x) >= 16}} for mid, l in seules.items()]}
+
+
+def solidite(x):
+    """Une mesure seule, x : [(corrélation de rang avec le mouvement qui suit, devises bien orientées, devises orientées)].
+    pct : part dans le bon sens ; ic, a, b : corrélation moyenne sur tout le passé, puis sur chaque moitié.
+    « tient » vaut 1 ou −1 si l'effet dépasse 2,5 erreurs types et garde son signe dans les deux moitiés, 0 sinon."""
+    moy = lambda v: sum(v) / len(v)  # noqa: E731
+    ok, tot = sum(y[1] for y in x), sum(y[2] for y in x)
+    x = [y[0] for y in x]
+    m, k = moy(x), len(x) // 2
+    e = math.sqrt(sum((v - m) ** 2 for v in x) / (len(x) - 1) / len(x)) or 1e-9
+    a, b = moy(x[:k]), moy(x[k:])
+    return {"pct": round(100 * ok / tot, 1) if tot else None, "ic": round(m, 3), "t": round(m / e, 1), "a": round(a, 3), "b": round(b, 3), "n": len(x), "tient": (1 if m > 0 else -1) if abs(m / e) >= 2.5 and a * b > 0 else 0}
 
 
 def rejouer(brut, cours, n=300):
@@ -327,15 +347,19 @@ def rejouer(brut, cours, n=300):
     return res
 
 
-def calculer_une(s, t, h):
+def ecarts_types(s, t, h):
+    """{mesure: {devise: écart type}} le jour t, pour les mesures dont l'historique existe."""
+    r = {mid: une(mid, h, t, s, None)[0] for mid, m in MESURES.items() if h in m[2] and m[3]}
+    return {mid: z for mid, z in r.items() if len(z) >= 4}
+
+
+def calculer_une(s, t, h, zs=None):
     total, brut, n = 0, {d: 0.0 for d in DEVISES}, 0
-    for mid, (_, _, poids, ancien) in MESURES.items():
-        if h in poids and ancien:
-            z, _, _ = une(mid, h, t, s, None)
-            if len(z) >= 4:
-                total, n = total + poids[h] ** 2, n + 1
-                for d, v in z.items():
-                    brut[d] += v * poids[h]
+    for mid, z in (ecarts_types(s, t, h) if zs is None else zs).items():
+        p = MESURES[mid][2][h]
+        total, n = total + p ** 2, n + 1
+        for d, v in z.items():
+            brut[d] += v * p
     if n < 2:
         return None
     m = sum(brut.values()) / 8

@@ -145,7 +145,7 @@ def construire(notes, preuves, revues, controles, regles, sources, moment):
             "pannes": [{"n": s["nom"], "k": s["echecs_de_suite"]} for s in sources.values() if s.get("echecs_de_suite", 0) >= 3]}, regles
 
 
-def en_texte(g, test=None):
+def en_texte(g, test=None, parts=None):
     noms = {"1j": "1 jour", "1s": "1 semaine", "2s": "2 semaines", "1m": "1 mois", "3m": "3 mois", "6m": "6 mois", "1a": "1 an"}
     t = [f"# GUIDE · {g['maj'][8:10]}/{g['maj'][5:7]}/{g['maj'][:4]} {g['maj'][11:16]}", "",
          "Refait par `scripts/guide.py` à chaque passage. Ne pas modifier à la main : ce serait effacé au passage suivant.", "", "## Règles à appliquer", ""]
@@ -162,9 +162,17 @@ def en_texte(g, test=None):
     if (test or {}).get("h"):
         t += ["", "## Mesures seules, rejouées sur le passé", "", "| échéance | dans le bon sens | intervalle à 95 % | les 2 premières moins les 2 dernières |", "|---|---|---|---|"]
         t += [f"| {noms[h]} | {x['pct']} % | {x['bas']} à {x['haut']} % | {x['ecart']:+.2f} % par période |".replace(".", ",") for h, x in test["h"].items() if x.get("bas") is not None]
+        bons = [f"{m['nom']} à {noms[h]} ({'dans le bon sens' if x['tient'] > 0 else 'à l’envers'}, {x['ic']:+.3f})".replace(".", ",") for m in test.get("seules", []) for h, x in m["h"].items() if x["tient"]]
+        nb = sum(len(m["h"]) for m in test.get("seules", []))
+        if nb:
+            t += ["", f"Mesure par mesure, {nb} cas testés, dont environ {max(1, round(nb * .02))} passeraient par hasard. Ressortent : " + ("; ".join(bons) or "aucune") + ". Ne change pas les poids pour autant : la décision revient au propriétaire."]
         t += ["", "Là où l'intervalle contient 50 %, les mesures ne battent pas le hasard : un petit score n'y dit presque rien, et seul un fait net justifie d'insister."]
     if g["canaux"]:
         t += ["", "Canaux : " + ", ".join(f"{c['c']} {c['ok']}/{c['n']} ({c['etat']})" for c in g["canaux"]) + ". Un canal trompeur ne porte pas de fait fort."]
+    vus = [(h, [parts[p][h] for p in ("score", "mesures", "faits")]) for h in noms if parts and any(parts[p][h]["n"] for p in parts)]
+    if vus:
+        t += ["", "## Ce qui marche en direct : le score, les mesures seules, les faits seuls", "", "| échéance | score | mesures | faits |", "|---|---|---|---|"]
+        t += [f"| {noms[h]} | " + " | ".join(f"{b['ok']}/{b['n']}" for b in l) + " |" for h, l in vus]
     if g["controles"]:
         t += ["", "## Erreurs relevées au contrôle, 7 jours", ""] + [f"- {c} : {n}" for c, n in g["controles"]]
     if g["pannes"]:

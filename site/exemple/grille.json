@@ -215,14 +215,14 @@
      }
     ],
     "perime": false,
-    "score": 16,
-    "mes": 3,
+    "score": 19,
+    "mes": 6,
     "fts": 13,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,02 point sur une semaine",
-      1.8,
+      4.4,
       "2026-12-16"
      ],
      [
@@ -233,8 +233,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      -0.2,
+      "Brent −8 % sur une semaine",
+      -0.3,
       "2026-12-16"
      ]
     ]
@@ -296,7 +296,7 @@
     "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
     "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-17",
+    "depuis": "2026-12-11",
     "historique": [
      {
       "date": "2026-09-14",
@@ -311,15 +311,7 @@
       "niveau": 1
      },
      {
-      "date": "2026-09-28",
-      "niveau": 0
-     },
-     {
-      "date": "2026-09-29",
-      "niveau": 1
-     },
-     {
-      "date": "2026-10-09",
+      "date": "2026-10-08",
       "niveau": 2
      },
      {
@@ -339,7 +331,7 @@
       "niveau": 2
      },
      {
-      "date": "2026-11-10",
+      "date": "2026-11-09",
       "niveau": 3
      },
      {
@@ -351,7 +343,7 @@
       "niveau": 1
      },
      {
-      "date": "2026-12-07",
+      "date": "2026-12-02",
       "niveau": 2
      },
      {
@@ -359,28 +351,19 @@
       "niveau": 1
      },
      {
-      "date": "2026-12-14",
+      "date": "2026-12-11",
       "niveau": 2
-     },
-     {
-      "date": "2026-12-15",
-      "niveau": 1
-     },
-     {
-      "date": "2026-12-17",
-      "niveau": 2,
-      "effet": "2026-12-18"
      }
     ],
     "perime": false,
-    "score": 32,
-    "mes": 10,
+    "score": 34,
+    "mes": 12,
     "fts": 22,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,02 point sur une semaine",
-      1.7,
+      4.1,
       "2026-12-16"
      ],
      [
@@ -397,7 +380,7 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
+      "Brent −8 % sur une semaine",
       -0.2,
       "2026-12-16"
      ]
@@ -460,22 +443,30 @@
     "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
     "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-16",
+    "depuis": "2026-12-17",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 1
      },
      {
-      "date": "2026-10-13",
+      "date": "2026-10-14",
       "niveau": 2
      },
      {
-      "date": "2026-10-26",
+      "date": "2026-10-23",
       "niveau": 1
      },
      {
-      "date": "2026-12-03",
+      "date": "2026-10-30",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-03",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-02",
       "niveau": 0
      },
      {
@@ -483,19 +474,20 @@
       "niveau": 1
      },
      {
-      "date": "2026-12-16",
-      "niveau": 2
+      "date": "2026-12-17",
+      "niveau": 2,
+      "effet": "2026-12-18"
      }
     ],
     "perime": false,
-    "score": 40,
-    "mes": 19,
+    "score": 38,
+    "mes": 17,
     "fts": 21,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,12 point sur un mois",
-      11.1,
+      8.7,
       "2026-12-16"
      ],
      [
@@ -512,8 +504,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
@@ -574,42 +566,42 @@
     "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
     "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-09",
+    "depuis": "2026-12-03",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 2
      },
      {
-      "date": "2026-09-23",
+      "date": "2026-09-25",
       "niveau": 1
      },
      {
-      "date": "2026-11-03",
+      "date": "2026-10-19",
       "niveau": 2
      },
      {
-      "date": "2026-11-10",
+      "date": "2026-10-27",
       "niveau": 1
      },
      {
-      "date": "2026-11-20",
+      "date": "2026-11-02",
       "niveau": 2
      },
      {
-      "date": "2026-12-09",
+      "date": "2026-12-03",
       "niveau": 3
      }
     ],
     "perime": false,
-    "score": 58,
-    "mes": 24,
+    "score": 62,
+    "mes": 28,
     "fts": 34,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,12 point sur un mois",
-      8.6,
+      6.8,
       "2026-12-16"
      ],
      [
@@ -632,14 +624,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      -0.1,
+      "fer et cuivre −2 % sur un mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -650,20 +642,20 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      2.1,
+      "−0,3 point sur trois mois",
+      7.9,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,07 sur trois mois",
-      -0.1,
+      "−0,03 sur trois mois",
+      -0.8,
       "2026-11-30"
      ]
     ]
    },
    "3m": {
-    "niveau": 2,
+    "niveau": 3,
     "poids": [
      5,
      3
@@ -712,26 +704,30 @@
     "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
     "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
     "maj": "2026-12-17",
-    "depuis": "2026-10-16",
+    "depuis": "2026-12-10",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 1
      },
      {
-      "date": "2026-10-16",
+      "date": "2026-10-06",
       "niveau": 2
+     },
+     {
+      "date": "2026-12-10",
+      "niveau": 3
      }
     ],
     "perime": false,
-    "score": 46,
-    "mes": 27,
+    "score": 58,
+    "mes": 39,
     "fts": 19,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,15 point sur trois mois",
-      4.6,
+      3.9,
       "2026-12-16"
      ],
      [
@@ -754,38 +750,38 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      -0.1,
+      "Brent +2 % sur trois mois",
+      0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      -0.1,
+      "fer et cuivre −0 % sur trois mois",
+      0.0,
       "2026-11-30"
      ],
      [
       "Inflation sous-jacente",
-      "3,3 % sur un an",
-      10.3,
+      "3,1 % sur un an",
+      9.0,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      2.0,
+      "−0,3 point sur trois mois",
+      7.7,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,07 sur trois mois",
-      -0.1,
+      "−0,03 sur trois mois",
+      -0.8,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "−0,19 sur trois mois",
-      -5.4,
+      "+0,23 sur trois mois",
+      3.4,
       "2026-11-30"
      ]
     ]
@@ -834,8 +830,8 @@
      }
     ],
     "perime": false,
-    "score": 18,
-    "mes": 34,
+    "score": 25,
+    "mes": 41,
     "fts": -16,
     "detail": [
      [
@@ -858,26 +854,26 @@
      ],
      [
       "Inflation sous-jacente",
-      "3,3 % sur un an",
-      9.8,
+      "3,1 % sur un an",
+      8.5,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      1.9,
+      "−0,3 point sur trois mois",
+      7.3,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,07 sur trois mois",
-      -0.1,
+      "−0,03 sur trois mois",
+      -0.7,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "−0,19 sur trois mois",
-      -5.1,
+      "+0,23 sur trois mois",
+      3.3,
       "2026-11-30"
      ],
      [
@@ -888,14 +884,14 @@
      ],
      [
       "Change réel",
-      "−0,9 % de sa moyenne de dix ans",
-      1.3,
+      "+6,6 % de sa moyenne de dix ans",
+      -3.6,
       "2026-11-30"
      ]
     ]
    },
    "1a": {
-    "niveau": -2,
+    "niveau": -1,
     "poids": [
      1,
      5
@@ -937,21 +933,16 @@
     "pas_plus_haut": "les PMI déçoivent et la hausse de janvier recule de 85 % à 81 %.",
     "pas_plus_bas": "la Fed annonce de nouveaux resserrements et l'indice dollar est au plus haut depuis mars 2025.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-17",
+    "depuis": "2026-09-14",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": -1
-     },
-     {
-      "date": "2026-12-17",
-      "niveau": -2,
-      "effet": "2026-12-18"
      }
     ],
     "perime": false,
-    "score": -32,
-    "mes": 4,
+    "score": -27,
+    "mes": 9,
     "fts": -36,
     "detail": [
      [
@@ -962,14 +953,14 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      2.3,
+      "−0,3 point sur trois mois",
+      8.7,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "−0,19 sur trois mois",
-      -6.1,
+      "+0,23 sur trois mois",
+      3.9,
       "2026-11-30"
      ],
      [
@@ -980,8 +971,8 @@
      ],
      [
       "Change réel",
-      "−0,9 % de sa moyenne de dix ans",
-      3.1,
+      "+6,6 % de sa moyenne de dix ans",
+      -8.6,
       "2026-11-30"
      ],
      [
@@ -1058,11 +1049,19 @@
       "niveau": 2
      },
      {
-      "date": "2026-10-09",
+      "date": "2026-10-08",
       "niveau": 3
      },
      {
-      "date": "2026-10-14",
+      "date": "2026-10-19",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-21",
+      "niveau": 3
+     },
+     {
+      "date": "2026-10-22",
       "niveau": 2
      },
      {
@@ -1074,11 +1073,23 @@
       "niveau": 2
      },
      {
-      "date": "2026-11-04",
+      "date": "2026-11-06",
       "niveau": 1
      },
      {
       "date": "2026-11-10",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-11",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-16",
       "niveau": -1
      },
      {
@@ -1115,14 +1126,14 @@
      }
     ],
     "perime": false,
-    "score": -19,
-    "mes": -24,
+    "score": -15,
+    "mes": -20,
     "fts": 5,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "−0,12 point sur une semaine",
-      -25.1,
+      -22.6,
       "2026-12-16"
      ],
      [
@@ -1133,8 +1144,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      2.5,
+      "Brent −8 % sur une semaine",
+      3.9,
       "2026-12-16"
      ]
     ]
@@ -1196,7 +1207,7 @@
     "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
     "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-08",
+    "depuis": "2026-12-09",
     "historique": [
      {
       "date": "2026-09-14",
@@ -1207,7 +1218,7 @@
       "niveau": 0
      },
      {
-      "date": "2026-09-16",
+      "date": "2026-09-18",
       "niveau": -1
      },
      {
@@ -1219,11 +1230,27 @@
       "niveau": -1
      },
      {
+      "date": "2026-10-01",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-06",
+      "niveau": -1
+     },
+     {
       "date": "2026-10-26",
       "niveau": 0
      },
      {
       "date": "2026-10-28",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-03",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-04",
       "niveau": -1
      },
      {
@@ -1235,19 +1262,19 @@
       "niveau": -1
      },
      {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "niveau": -2
      }
     ],
     "perime": false,
-    "score": -42,
-    "mes": -24,
+    "score": -39,
+    "mes": -21,
     "fts": -18,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "−0,12 point sur une semaine",
-      -23.8,
+      -21.4,
       "2026-12-16"
      ],
      [
@@ -1264,8 +1291,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      2.3,
+      "Brent −8 % sur une semaine",
+      3.7,
       "2026-12-16"
      ]
     ]
@@ -1327,7 +1354,7 @@
     "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
     "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-14",
+    "depuis": "2026-12-11",
     "historique": [
      {
       "date": "2026-09-14",
@@ -1338,15 +1365,23 @@
       "niveau": 0
      },
      {
-      "date": "2026-10-02",
+      "date": "2026-10-19",
       "niveau": 1
      },
      {
-      "date": "2026-10-05",
+      "date": "2026-10-20",
       "niveau": 0
      },
      {
-      "date": "2026-10-15",
+      "date": "2026-10-22",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-13",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-18",
       "niveau": 1
      },
      {
@@ -1354,19 +1389,19 @@
       "niveau": 0
      },
      {
-      "date": "2026-12-14",
+      "date": "2026-12-11",
       "niveau": -1
      }
     ],
     "perime": false,
-    "score": -21,
-    "mes": -2,
+    "score": -25,
+    "mes": -6,
     "fts": -19,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "−0,01 point sur un mois",
-      -0.5,
+      -2.9,
       "2026-12-16"
      ],
      [
@@ -1383,8 +1418,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      1.6,
+      "Brent −0 % sur un mois",
+      0.0,
       "2026-12-16"
      ],
      [
@@ -1449,7 +1484,7 @@
       "niveau": -1
      },
      {
-      "date": "2026-09-30",
+      "date": "2026-09-29",
       "niveau": 0
      },
      {
@@ -1475,14 +1510,14 @@
      }
     ],
     "perime": false,
-    "score": -16,
-    "mes": -2,
+    "score": -14,
+    "mes": 0,
     "fts": -14,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "−0,01 point sur un mois",
-      -0.4,
+      -2.3,
       "2026-12-16"
      ],
      [
@@ -1505,14 +1540,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      1.2,
+      "Brent −0 % sur un mois",
+      0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      -0.1,
+      "fer et cuivre −2 % sur un mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -1523,14 +1558,14 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      1.6,
+      "+0,0 point sur trois mois",
+      0.1,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "−0,13 sur trois mois",
-      -2.7,
+      "+0,32 sur trois mois",
+      3.7,
       "2026-11-30"
      ]
     ]
@@ -1578,30 +1613,30 @@
     "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
     "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-12",
+    "depuis": "2026-11-06",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 0
      },
      {
-      "date": "2026-10-13",
+      "date": "2026-10-14",
       "niveau": 1
      },
      {
-      "date": "2026-11-12",
+      "date": "2026-11-06",
       "niveau": 0
      }
     ],
     "perime": false,
-    "score": 7,
-    "mes": 4,
+    "score": 6,
+    "mes": 3,
     "fts": 3,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "−0,02 point sur trois mois",
-      1.2,
+      0.5,
       "2026-12-16"
      ],
      [
@@ -1624,38 +1659,38 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      1.1,
+      "Brent +2 % sur trois mois",
+      -0.2,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      -0.1,
+      "fer et cuivre −0 % sur trois mois",
+      0.0,
       "2026-11-30"
      ],
      [
       "Inflation sous-jacente",
       "2,4 % sur un an",
-      0.4,
+      0.6,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      1.5,
+      "+0,0 point sur trois mois",
+      0.1,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "−0,13 sur trois mois",
-      -2.6,
+      "+0,32 sur trois mois",
+      3.6,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,22 sur trois mois",
-      1.4,
+      "−0,17 sur trois mois",
+      -3.3,
       "2026-11-30"
      ]
     ]
@@ -1708,8 +1743,8 @@
      }
     ],
     "perime": false,
-    "score": 15,
-    "mes": -1,
+    "score": 14,
+    "mes": -2,
     "fts": 16,
     "detail": [
      [
@@ -1733,25 +1768,25 @@
      [
       "Inflation sous-jacente",
       "2,4 % sur un an",
-      0.4,
+      0.6,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      1.4,
+      "+0,0 point sur trois mois",
+      0.1,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "−0,13 sur trois mois",
-      -2.5,
+      "+0,32 sur trois mois",
+      3.4,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,22 sur trois mois",
-      1.3,
+      "−0,17 sur trois mois",
+      -3.2,
       "2026-11-30"
      ],
      [
@@ -1762,8 +1797,8 @@
      ],
      [
       "Change réel",
-      "−4,2 % de sa moyenne de dix ans",
-      3.9,
+      "−1,7 % de sa moyenne de dix ans",
+      3.0,
       "2026-11-30"
      ]
     ]
@@ -1804,16 +1839,20 @@
     "pas_plus_haut": "la hausse du 17/12 est déjà pricée à 93 % et l'activité ralentit.",
     "pas_plus_bas": "les fonds sont déjà très vendeurs : un message ferme provoquerait des rachats.",
     "maj": "2026-12-17",
-    "depuis": "2026-09-14",
+    "depuis": "2026-11-11",
     "historique": [
      {
       "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-11",
       "niveau": 1
      }
     ],
     "perime": false,
-    "score": 24,
-    "mes": 12,
+    "score": 15,
+    "mes": 3,
     "fts": 12,
     "detail": [
      [
@@ -1824,14 +1863,14 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      1.7,
+      "+0,0 point sur trois mois",
+      0.1,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,22 sur trois mois",
-      1.6,
+      "−0,17 sur trois mois",
+      -3.7,
       "2026-11-30"
      ],
      [
@@ -1842,8 +1881,8 @@
      ],
      [
       "Change réel",
-      "−4,2 % de sa moyenne de dix ans",
-      9.3,
+      "−1,7 % de sa moyenne de dix ans",
+      7.1,
       "2026-11-30"
      ],
      [
@@ -1857,7 +1896,7 @@
   },
   "GBP": {
    "1j": {
-    "niveau": -1,
+    "niveau": 0,
     "poids": [
      3,
      5
@@ -1912,7 +1951,7 @@
     "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
     "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-17",
+    "depuis": "2026-12-16",
     "historique": [
      {
       "date": "2026-09-14",
@@ -1955,7 +1994,7 @@
       "niveau": 3
      },
      {
-      "date": "2026-11-13",
+      "date": "2026-11-16",
       "niveau": 2
      },
      {
@@ -1972,35 +2011,54 @@
      },
      {
       "date": "2026-11-20",
-      "niveau": -1
-     },
-     {
-      "date": "2026-11-23",
       "niveau": 0
      },
      {
-      "date": "2026-11-25",
+      "date": "2026-11-23",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-24",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-27",
       "niveau": -1
      },
      {
       "date": "2026-12-03",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-07",
       "niveau": 0
      },
      {
-      "date": "2026-12-17",
-      "niveau": -1,
-      "effet": "2026-12-18"
+      "date": "2026-12-11",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-15",
+      "niveau": 1
+     },
+     {
+      "date": "2026-12-16",
+      "niveau": 0
      }
     ],
     "perime": false,
-    "score": -16,
-    "mes": 3,
+    "score": -9,
+    "mes": 10,
     "fts": -19,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,05 point sur une semaine",
-      7.0,
+      "+0,08 point sur une semaine",
+      14.5,
       "2026-12-16"
      ],
      [
@@ -2011,8 +2069,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      -0.2,
+      "Brent −8 % sur une semaine",
+      -0.3,
       "2026-12-16"
      ]
     ]
@@ -2090,6 +2148,10 @@
      },
      {
       "date": "2026-09-30",
+      "niveau": 2
+     },
+     {
+      "date": "2026-10-01",
       "niveau": 1
      },
      {
@@ -2110,30 +2172,34 @@
      },
      {
       "date": "2026-10-27",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-28",
       "niveau": 0
      },
      {
-      "date": "2026-10-30",
+      "date": "2026-11-02",
       "niveau": -1
      },
      {
-      "date": "2026-11-04",
+      "date": "2026-11-03",
       "niveau": 0
      },
      {
-      "date": "2026-11-10",
+      "date": "2026-11-06",
       "niveau": 1
      },
      {
-      "date": "2026-11-26",
-      "niveau": 0
+      "date": "2026-11-11",
+      "niveau": 2
      },
      {
-      "date": "2026-11-27",
+      "date": "2026-11-16",
       "niveau": 1
      },
      {
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "niveau": 0
      },
      {
@@ -2142,14 +2208,14 @@
      }
     ],
     "perime": false,
-    "score": 8,
-    "mes": 10,
+    "score": 15,
+    "mes": 17,
     "fts": -2,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,05 point sur une semaine",
-      6.6,
+      "+0,08 point sur une semaine",
+      13.7,
       "2026-12-16"
      ],
      [
@@ -2166,14 +2232,14 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
+      "Brent −8 % sur une semaine",
       -0.2,
       "2026-12-16"
      ]
     ]
    },
    "2s": {
-    "niveau": -1,
+    "niveau": 1,
     "poids": [
      3,
      4
@@ -2229,7 +2295,7 @@
     "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
     "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-17",
+    "depuis": "2026-12-04",
     "historique": [
      {
       "date": "2026-09-14",
@@ -2240,48 +2306,31 @@
       "niveau": -1
      },
      {
-      "date": "2026-10-09",
-      "niveau": -2
-     },
-     {
-      "date": "2026-10-14",
-      "niveau": -1
-     },
-     {
-      "date": "2026-10-21",
-      "niveau": -2
-     },
-     {
-      "date": "2026-10-30",
-      "niveau": -1
-     },
-     {
-      "date": "2026-11-13",
+      "date": "2026-11-04",
       "niveau": 0
      },
      {
-      "date": "2026-11-25",
-      "niveau": -1
+      "date": "2026-11-12",
+      "niveau": 1
      },
      {
-      "date": "2026-11-30",
-      "niveau": 0
+      "date": "2026-12-01",
+      "niveau": 2
      },
      {
-      "date": "2026-12-17",
-      "niveau": -1,
-      "effet": "2026-12-18"
+      "date": "2026-12-04",
+      "niveau": 1
      }
     ],
     "perime": false,
-    "score": -15,
-    "mes": -12,
+    "score": 12,
+    "mes": 15,
     "fts": -3,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,17 point sur un mois",
-      -14.7,
+      "+0,16 point sur un mois",
+      11.6,
       "2026-12-16"
      ],
      [
@@ -2298,8 +2347,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
@@ -2311,7 +2360,7 @@
     ]
    },
    "1m": {
-    "niveau": -1,
+    "niveau": 1,
     "poids": [
      3,
      5
@@ -2360,46 +2409,46 @@
     "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
     "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-09",
+    "depuis": "2026-11-27",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": -1
      },
      {
-      "date": "2026-09-16",
+      "date": "2026-09-21",
       "niveau": -2
      },
      {
-      "date": "2026-10-28",
+      "date": "2026-10-19",
       "niveau": -1
+     },
+     {
+      "date": "2026-10-30",
+      "niveau": 0
      },
      {
       "date": "2026-11-06",
-      "niveau": 0
+      "niveau": 1
      },
      {
       "date": "2026-11-12",
-      "niveau": -1
-     },
-     {
-      "date": "2026-12-01",
       "niveau": 0
      },
      {
-      "date": "2026-12-09",
-      "niveau": -1
+      "date": "2026-11-27",
+      "niveau": 1
      }
     ],
     "perime": false,
-    "score": -12,
-    "mes": 2,
+    "score": 12,
+    "mes": 26,
     "fts": -14,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,17 point sur un mois",
-      -11.5,
+      "+0,16 point sur un mois",
+      9.1,
       "2026-12-16"
      ],
      [
@@ -2422,14 +2471,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      -0.1,
+      "fer et cuivre −2 % sur un mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -2440,14 +2489,14 @@
      ],
      [
       "Chômage, tendance",
-      "+0,0 point sur trois mois",
-      -1.8,
+      "+0,2 point sur trois mois",
+      -3.2,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "−0,10 sur trois mois",
-      -2.2,
+      "+0,22 sur trois mois",
+      2.5,
       "2026-11-30"
      ]
     ]
@@ -2514,14 +2563,14 @@
      }
     ],
     "perime": false,
-    "score": 12,
-    "mes": 25,
+    "score": 14,
+    "mes": 27,
     "fts": -13,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,16 point sur trois mois",
-      -1.8,
+      "−0,07 point sur trois mois",
+      -0.6,
       "2026-12-16"
      ],
      [
@@ -2544,38 +2593,38 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      -0.1,
+      "Brent +2 % sur trois mois",
+      0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      -0.1,
+      "fer et cuivre −0 % sur trois mois",
+      0.0,
       "2026-11-30"
      ],
      [
       "Inflation sous-jacente",
       "3,2 % sur un an",
-      9.6,
+      10.0,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "+0,0 point sur trois mois",
-      -1.8,
+      "+0,2 point sur trois mois",
+      -3.2,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "−0,10 sur trois mois",
-      -2.2,
+      "+0,22 sur trois mois",
+      2.4,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,25 sur trois mois",
-      2.1,
+      "−0,03 sur trois mois",
+      -1.0,
       "2026-11-30"
      ]
     ]
@@ -2616,20 +2665,20 @@
     "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
     "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-02",
+    "depuis": "2026-10-28",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 0
      },
      {
-      "date": "2026-11-02",
+      "date": "2026-10-28",
       "niveau": 1
      }
     ],
     "perime": false,
-    "score": 16,
-    "mes": 16,
+    "score": 20,
+    "mes": 20,
     "fts": 0,
     "detail": [
      [
@@ -2653,25 +2702,25 @@
      [
       "Inflation sous-jacente",
       "3,2 % sur un an",
-      9.2,
+      9.6,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "+0,0 point sur trois mois",
-      -1.7,
+      "+0,2 point sur trois mois",
+      -3.0,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "−0,10 sur trois mois",
-      -2.1,
+      "+0,22 sur trois mois",
+      2.3,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,25 sur trois mois",
-      2.0,
+      "−0,03 sur trois mois",
+      -0.9,
       "2026-11-30"
      ],
      [
@@ -2682,8 +2731,8 @@
      ],
      [
       "Change réel",
-      "+7,0 % de sa moyenne de dix ans",
-      -5.1,
+      "+4,5 % de sa moyenne de dix ans",
+      -2.0,
       "2026-11-30"
      ]
     ]
@@ -2724,21 +2773,21 @@
     "pas_plus_haut": "une pause coûterait plus qu'une hausse ne rapporterait.",
     "pas_plus_bas": "les services restent à 3,7 % et le marché garde une hausse à 77 %.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-16",
+    "depuis": "2026-11-18",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 1
      },
      {
-      "date": "2026-11-16",
+      "date": "2026-11-18",
       "niveau": 0
      }
     ],
     "perime": false,
-    "score": -1,
-    "mes": -13,
-    "fts": 12,
+    "score": 1,
+    "mes": -10,
+    "fts": 11,
     "detail": [
      [
       "Taux directeur",
@@ -2748,14 +2797,14 @@
      ],
      [
       "Chômage, tendance",
-      "+0,0 point sur trois mois",
-      -2.0,
+      "+0,2 point sur trois mois",
+      -3.6,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,25 sur trois mois",
-      2.3,
+      "−0,03 sur trois mois",
+      -1.1,
       "2026-11-30"
      ],
      [
@@ -2766,8 +2815,8 @@
      ],
      [
       "Change réel",
-      "+7,0 % de sa moyenne de dix ans",
-      -12.0,
+      "+4,5 % de sa moyenne de dix ans",
+      -4.7,
       "2026-11-30"
      ],
      [
@@ -2836,7 +2885,7 @@
     "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
     "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-09",
+    "depuis": "2026-12-08",
     "historique": [
      {
       "date": "2026-09-14",
@@ -2867,11 +2916,15 @@
       "niveau": -2
      },
      {
-      "date": "2026-10-21",
+      "date": "2026-10-20",
       "niveau": -1
      },
      {
-      "date": "2026-10-23",
+      "date": "2026-10-26",
+      "niveau": -3
+     },
+     {
+      "date": "2026-10-27",
       "niveau": -2
      },
      {
@@ -2891,7 +2944,7 @@
       "niveau": 3
      },
      {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "niveau": 2
      },
      {
@@ -2899,19 +2952,19 @@
       "niveau": 1
      },
      {
-      "date": "2026-12-09",
+      "date": "2026-12-08",
       "niveau": 2
      }
     ],
     "perime": false,
-    "score": 45,
-    "mes": 8,
+    "score": 50,
+    "mes": 13,
     "fts": 37,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,03 point sur une semaine",
-      4.0,
+      "+0,04 point sur une semaine",
+      6.9,
       "2026-12-16"
      ],
      [
@@ -2922,8 +2975,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      3.8,
+      "Brent −8 % sur une semaine",
+      6.0,
       "2026-12-16"
      ]
     ]
@@ -2985,7 +3038,7 @@
     "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
     "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-10",
+    "depuis": "2026-12-09",
     "historique": [
      {
       "date": "2026-09-14",
@@ -3004,11 +3057,11 @@
       "niveau": 0
      },
      {
-      "date": "2026-10-15",
+      "date": "2026-10-16",
       "niveau": -1
      },
      {
-      "date": "2026-10-23",
+      "date": "2026-10-28",
       "niveau": -2
      },
      {
@@ -3025,10 +3078,6 @@
      },
      {
       "date": "2026-11-05",
-      "niveau": -1
-     },
-     {
-      "date": "2026-11-09",
       "niveau": 0
      },
      {
@@ -3044,19 +3093,19 @@
       "niveau": 1
      },
      {
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "niveau": 2
      }
     ],
     "perime": false,
-    "score": 47,
-    "mes": 1,
+    "score": 52,
+    "mes": 6,
     "fts": 46,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,03 point sur une semaine",
-      3.8,
+      "+0,04 point sur une semaine",
+      6.6,
       "2026-12-16"
      ],
      [
@@ -3073,8 +3122,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      3.6,
+      "Brent −8 % sur une semaine",
+      5.7,
       "2026-12-16"
      ]
     ]
@@ -3136,26 +3185,26 @@
     "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
     "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-11",
+    "depuis": "2026-12-10",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 3
      },
      {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "niveau": 2
      }
     ],
     "perime": false,
-    "score": 35,
-    "mes": -10,
+    "score": 34,
+    "mes": -11,
     "fts": 45,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,07 point sur un mois",
-      -6.5,
+      "−0,02 point sur un mois",
+      -4.3,
       "2026-12-16"
      ],
      [
@@ -3172,8 +3221,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      2.4,
+      "Brent −0 % sur un mois",
+      0.0,
       "2026-12-16"
      ],
      [
@@ -3241,38 +3290,30 @@
     "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
     "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-03",
+    "depuis": "2026-11-13",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 1
      },
      {
-      "date": "2026-09-29",
+      "date": "2026-09-30",
       "niveau": 2
      },
      {
-      "date": "2026-11-20",
-      "niveau": 1
-     },
-     {
-      "date": "2026-11-26",
-      "niveau": 2
-     },
-     {
-      "date": "2026-12-03",
+      "date": "2026-11-13",
       "niveau": 1
      }
     ],
     "perime": false,
-    "score": 18,
-    "mes": -8,
+    "score": 6,
+    "mes": -20,
     "fts": 26,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,07 point sur un mois",
-      -5.0,
+      "−0,02 point sur un mois",
+      -3.4,
       "2026-12-16"
      ],
      [
@@ -3295,14 +3336,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      1.9,
+      "Brent −0 % sur un mois",
+      0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      -0.1,
+      "fer et cuivre −2 % sur un mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -3313,20 +3354,20 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      2.6,
+      "+0,2 point sur trois mois",
+      -3.5,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,27 sur trois mois",
-      2.6,
+      "−0,19 sur trois mois",
+      -2.9,
       "2026-11-30"
      ]
     ]
    },
    "3m": {
-    "niveau": 2,
+    "niveau": 1,
     "poids": [
      7,
      2
@@ -3382,30 +3423,34 @@
     "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
     "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-09",
+    "depuis": "2026-11-06",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 2
      },
      {
-      "date": "2026-09-30",
+      "date": "2026-09-24",
       "niveau": 1
      },
      {
-      "date": "2026-11-09",
-      "niveau": 2
+      "date": "2026-10-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-06",
+      "niveau": 1
      }
     ],
     "perime": false,
-    "score": 50,
-    "mes": 7,
+    "score": 25,
+    "mes": -18,
     "fts": 43,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,01 point sur trois mois",
-      1.3,
+      "−0,32 point sur trois mois",
+      -5.7,
       "2026-12-16"
      ],
      [
@@ -3428,44 +3473,44 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      1.6,
+      "Brent +2 % sur trois mois",
+      -0.3,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      -0.1,
+      "fer et cuivre −0 % sur trois mois",
+      0.0,
       "2026-11-30"
      ],
      [
       "Inflation sous-jacente",
       "2,3 % sur un an",
-      -0.3,
+      -0.1,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      2.5,
+      "+0,2 point sur trois mois",
+      -3.4,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,27 sur trois mois",
-      2.6,
+      "−0,19 sur trois mois",
+      -2.8,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,44 sur trois mois",
-      5.2,
+      "+0,04 sur trois mois",
+      0.2,
       "2026-11-30"
      ]
     ]
    },
    "6m": {
-    "niveau": 1,
+    "niveau": 0,
     "poids": [
      5,
      1
@@ -3507,20 +3552,24 @@
     "pas_plus_haut": "sans signal de hausses plus rapides, une hausse pricée à 85 % rapporte peu.",
     "pas_plus_bas": "USD/JPY approche du niveau où Tokyo est intervenu en juillet.",
     "maj": "2026-12-17",
-    "depuis": "2026-09-24",
+    "depuis": "2026-11-17",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 0
      },
      {
-      "date": "2026-09-24",
+      "date": "2026-10-08",
       "niveau": 1
+     },
+     {
+      "date": "2026-11-17",
+      "niveau": 0
      }
     ],
     "perime": false,
-    "score": 12,
-    "mes": -20,
+    "score": 2,
+    "mes": -30,
     "fts": 32,
     "detail": [
      [
@@ -3544,25 +3593,25 @@
      [
       "Inflation sous-jacente",
       "2,3 % sur un an",
-      -0.3,
+      -0.1,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      2.4,
+      "+0,2 point sur trois mois",
+      -3.2,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,27 sur trois mois",
-      2.4,
+      "−0,19 sur trois mois",
+      -2.7,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,44 sur trois mois",
-      5.0,
+      "+0,04 sur trois mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -3573,8 +3622,8 @@
      ],
      [
       "Change réel",
-      "+4,1 % de sa moyenne de dix ans",
-      -2.7,
+      "−1,0 % de sa moyenne de dix ans",
+      2.4,
       "2026-11-30"
      ]
     ]
@@ -3671,14 +3720,14 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      2.8,
+      "+0,2 point sur trois mois",
+      -3.8,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,44 sur trois mois",
-      5.9,
+      "+0,04 sur trois mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -3689,8 +3738,8 @@
      ],
      [
       "Change réel",
-      "+4,1 % de sa moyenne de dix ans",
-      -6.4,
+      "−1,0 % de sa moyenne de dix ans",
+      5.7,
       "2026-11-30"
      ],
      [
@@ -3704,7 +3753,7 @@
   },
   "CHF": {
    "1j": {
-    "niveau": 0,
+    "niveau": -1,
     "poids": [
      2,
      2
@@ -3738,7 +3787,7 @@
     "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
     "pas_plus_bas": "le franc reste le refuge européen.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-17",
+    "depuis": "2026-12-11",
     "historique": [
      {
       "date": "2026-09-14",
@@ -3746,6 +3795,10 @@
      },
      {
       "date": "2026-09-16",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-17",
       "niveau": 1
      },
      {
@@ -3753,15 +3806,19 @@
       "niveau": 0
      },
      {
-      "date": "2026-09-24",
+      "date": "2026-09-23",
       "niveau": -1
      },
      {
-      "date": "2026-09-29",
+      "date": "2026-09-30",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-08",
       "niveau": 0
      },
      {
-      "date": "2026-09-30",
+      "date": "2026-10-14",
       "niveau": 1
      },
      {
@@ -3770,6 +3827,10 @@
      },
      {
       "date": "2026-10-16",
+      "niveau": 0
+     },
+     {
+      "date": "2026-10-19",
       "niveau": 1
      },
      {
@@ -3781,72 +3842,71 @@
       "niveau": 1
      },
      {
-      "date": "2026-10-29",
+      "date": "2026-10-28",
       "niveau": 0
      },
      {
-      "date": "2026-11-09",
-      "niveau": 1
+      "date": "2026-11-02",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-04",
+      "niveau": 0
      },
      {
       "date": "2026-11-11",
-      "niveau": 2
+      "niveau": 1
      },
      {
-      "date": "2026-11-13",
-      "niveau": 1
+      "date": "2026-11-23",
+      "niveau": 0
      },
      {
       "date": "2026-11-25",
-      "niveau": 2
-     },
-     {
-      "date": "2026-11-30",
       "niveau": 1
      },
      {
-      "date": "2026-12-02",
+      "date": "2026-11-26",
       "niveau": 2
+     },
+     {
+      "date": "2026-11-27",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-30",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-01",
+      "niveau": 1
      },
      {
       "date": "2026-12-11",
       "niveau": -1
-     },
-     {
-      "date": "2026-12-14",
-      "niveau": 0
-     },
-     {
-      "date": "2026-12-16",
-      "niveau": -1
-     },
-     {
-      "date": "2026-12-17",
-      "niveau": 0,
-      "effet": "2026-12-18"
      }
     ],
     "perime": false,
-    "score": 3,
-    "mes": 6,
+    "score": -8,
+    "mes": -5,
     "fts": -3,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,04 point sur une semaine",
-      5.1,
+      "−0,04 point sur une semaine",
+      -6.6,
       "2026-12-16"
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      1.1,
+      "Brent −8 % sur une semaine",
+      1.8,
       "2026-12-16"
      ]
     ]
    },
    "1s": {
-    "niveau": 0,
+    "niveau": -1,
     "poids": [
      2,
      2
@@ -3896,7 +3956,7 @@
       "niveau": 2
      },
      {
-      "date": "2026-10-06",
+      "date": "2026-10-12",
       "niveau": 3
      },
      {
@@ -3912,7 +3972,7 @@
       "niveau": 2
      },
      {
-      "date": "2026-11-06",
+      "date": "2026-11-04",
       "niveau": 1
      },
      {
@@ -3920,24 +3980,28 @@
       "niveau": 0
      },
      {
-      "date": "2026-11-19",
+      "date": "2026-11-25",
       "niveau": 1
      },
      {
+      "date": "2026-12-16",
+      "niveau": 0
+     },
+     {
       "date": "2026-12-17",
-      "niveau": 0,
+      "niveau": -1,
       "effet": "2026-12-18"
      }
     ],
     "perime": false,
-    "score": 0,
-    "mes": -6,
+    "score": -11,
+    "mes": -17,
     "fts": 6,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,04 point sur une semaine",
-      4.9,
+      "−0,04 point sur une semaine",
+      -6.3,
       "2026-12-16"
      ],
      [
@@ -3948,14 +4012,14 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      1.1,
+      "Brent −8 % sur une semaine",
+      1.7,
       "2026-12-16"
      ]
     ]
    },
    "2s": {
-    "niveau": 1,
+    "niveau": 0,
     "poids": [
      2,
      2
@@ -3990,10 +4054,14 @@
     "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
     "pas_plus_bas": "le franc reste le refuge européen.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-17",
+    "depuis": "2026-12-11",
     "historique": [
      {
       "date": "2026-09-14",
+      "niveau": 0
+     },
+     {
+      "date": "2026-09-17",
       "niveau": 1
      },
      {
@@ -4001,27 +4069,11 @@
       "niveau": 0
      },
      {
-      "date": "2026-10-14",
+      "date": "2026-10-13",
       "niveau": -1
      },
      {
-      "date": "2026-10-28",
-      "niveau": 0
-     },
-     {
-      "date": "2026-11-02",
-      "niveau": 1
-     },
-     {
-      "date": "2026-11-04",
-      "niveau": 0
-     },
-     {
-      "date": "2026-11-09",
-      "niveau": 1
-     },
-     {
-      "date": "2026-11-11",
+      "date": "2026-10-30",
       "niveau": 0
      },
      {
@@ -4037,32 +4089,19 @@
       "niveau": -1
      },
      {
-      "date": "2026-12-04",
+      "date": "2026-12-11",
       "niveau": 0
-     },
-     {
-      "date": "2026-12-07",
-      "niveau": -1
-     },
-     {
-      "date": "2026-12-09",
-      "niveau": 0
-     },
-     {
-      "date": "2026-12-17",
-      "niveau": 1,
-      "effet": "2026-12-18"
      }
     ],
     "perime": false,
-    "score": 11,
-    "mes": 6,
+    "score": 8,
+    "mes": 3,
     "fts": 5,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,19 point sur un mois",
-      16.7,
+      14.4,
       "2026-12-16"
      ],
      [
@@ -4073,8 +4112,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      0.7,
+      "Brent −0 % sur un mois",
+      0.0,
       "2026-12-16"
      ],
      [
@@ -4128,18 +4167,18 @@
     "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
     "pas_plus_bas": "le franc reste le refuge européen.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-26",
+    "depuis": "2026-11-12",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 0
      },
      {
-      "date": "2026-09-18",
+      "date": "2026-09-17",
       "niveau": -1
      },
      {
-      "date": "2026-09-23",
+      "date": "2026-10-01",
       "niveau": 0
      },
      {
@@ -4147,35 +4186,19 @@
       "niveau": -1
      },
      {
-      "date": "2026-11-10",
-      "niveau": 0
-     },
-     {
-      "date": "2026-11-16",
-      "niveau": 1
-     },
-     {
-      "date": "2026-11-18",
-      "niveau": 0
-     },
-     {
-      "date": "2026-11-23",
-      "niveau": 1
-     },
-     {
-      "date": "2026-11-26",
+      "date": "2026-11-12",
       "niveau": 0
      }
     ],
     "perime": false,
-    "score": 0,
-    "mes": -2,
+    "score": -5,
+    "mes": -7,
     "fts": 2,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,19 point sur un mois",
-      13.1,
+      11.3,
       "2026-12-16"
      ],
      [
@@ -4192,14 +4215,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      0.6,
+      "Brent −0 % sur un mois",
+      0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      -0.1,
+      "fer et cuivre −2 % sur un mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -4211,13 +4234,13 @@
      [
       "Chômage, tendance",
       "−0,0 point sur trois mois",
-      0.3,
+      1.9,
       "2026-09-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,12 sur trois mois",
-      0.7,
+      "−0,30 sur trois mois",
+      -4.3,
       "2026-11-30"
      ]
     ]
@@ -4291,14 +4314,14 @@
      }
     ],
     "perime": false,
-    "score": -57,
-    "mes": -36,
+    "score": -56,
+    "mes": -35,
     "fts": -21,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,15 point sur trois mois",
-      -1.5,
+      "+0,12 point sur trois mois",
+      3.2,
       "2026-12-16"
      ],
      [
@@ -4315,14 +4338,14 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      0.5,
+      "Brent +2 % sur trois mois",
+      -0.1,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      -0.1,
+      "fer et cuivre −0 % sur trois mois",
+      0.0,
       "2026-11-30"
      ],
      [
@@ -4334,13 +4357,13 @@
      [
       "Chômage, tendance",
       "−0,0 point sur trois mois",
-      0.3,
+      1.9,
       "2026-09-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,12 sur trois mois",
-      0.7,
+      "−0,30 sur trois mois",
+      -4.1,
       "2026-11-30"
      ]
     ]
@@ -4381,24 +4404,24 @@
     "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
     "pas_plus_bas": "le franc reste le refuge européen.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-14",
+    "depuis": "2026-12-09",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 0
      },
      {
-      "date": "2026-09-30",
+      "date": "2026-09-29",
       "niveau": -1
      },
      {
-      "date": "2026-12-14",
+      "date": "2026-12-09",
       "niveau": -2
      }
     ],
     "perime": false,
-    "score": -32,
-    "mes": -32,
+    "score": -37,
+    "mes": -37,
     "fts": 0,
     "detail": [
      [
@@ -4422,13 +4445,13 @@
      [
       "Chômage, tendance",
       "−0,0 point sur trois mois",
-      0.2,
+      1.8,
       "2026-09-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,12 sur trois mois",
-      0.6,
+      "−0,30 sur trois mois",
+      -3.9,
       "2026-11-30"
      ],
      [
@@ -4439,14 +4462,14 @@
      ],
      [
       "Change réel",
-      "−1,7 % de sa moyenne de dix ans",
-      1.9,
+      "+1,5 % de sa moyenne de dix ans",
+      0.4,
       "2026-11-30"
      ]
     ]
    },
    "1a": {
-    "niveau": -1,
+    "niveau": -2,
     "poids": [
      2,
      2
@@ -4481,7 +4504,7 @@
     "pas_plus_haut": "la BNS ne valide pas les paris de hausse.",
     "pas_plus_bas": "le franc reste le refuge européen.",
     "maj": "2026-12-17",
-    "depuis": "2026-10-01",
+    "depuis": "2026-12-16",
     "historique": [
      {
       "date": "2026-09-14",
@@ -4490,11 +4513,15 @@
      {
       "date": "2026-10-01",
       "niveau": -1
+     },
+     {
+      "date": "2026-12-16",
+      "niveau": -2
      }
     ],
     "perime": false,
-    "score": -29,
-    "mes": -25,
+    "score": -31,
+    "mes": -27,
     "fts": -4,
     "detail": [
      [
@@ -4506,7 +4533,7 @@
      [
       "Chômage, tendance",
       "−0,0 point sur trois mois",
-      0.3,
+      2.1,
       "2026-09-30"
      ],
      [
@@ -4517,8 +4544,8 @@
      ],
      [
       "Change réel",
-      "−1,7 % de sa moyenne de dix ans",
-      4.6,
+      "+1,5 % de sa moyenne de dix ans",
+      1.0,
       "2026-11-30"
      ],
      [
@@ -4577,7 +4604,7 @@
     "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
     "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-16",
+    "depuis": "2026-12-15",
     "historique": [
      {
       "date": "2026-09-14",
@@ -4656,11 +4683,11 @@
       "niveau": -3
      },
      {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "niveau": -2
      },
      {
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "niveau": -1
      },
      {
@@ -4668,19 +4695,19 @@
       "niveau": 0
      },
      {
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "niveau": -1
      }
     ],
     "perime": false,
-    "score": -21,
-    "mes": -2,
+    "score": -23,
+    "mes": -4,
     "fts": -19,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,04 point sur une semaine",
-      4.4,
+      6.6,
       "2026-12-16"
      ],
      [
@@ -4691,8 +4718,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      -6.7,
+      "Brent −8 % sur une semaine",
+      -10.6,
       "2026-12-16"
      ]
     ]
@@ -4763,15 +4790,15 @@
       "niveau": -2
      },
      {
+      "date": "2026-10-09",
+      "niveau": -3
+     },
+     {
+      "date": "2026-10-13",
+      "niveau": -2
+     },
+     {
       "date": "2026-10-19",
-      "niveau": -1
-     },
-     {
-      "date": "2026-10-30",
-      "niveau": 0
-     },
-     {
-      "date": "2026-11-03",
       "niveau": -1
      },
      {
@@ -4784,14 +4811,14 @@
      }
     ],
     "perime": false,
-    "score": -28,
-    "mes": -2,
+    "score": -30,
+    "mes": -4,
     "fts": -26,
     "detail": [
      [
       "Taux à 2 ans, variation",
       "+0,04 point sur une semaine",
-      4.2,
+      6.2,
       "2026-12-16"
      ],
      [
@@ -4808,8 +4835,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      -6.4,
+      "Brent −8 % sur une semaine",
+      -10.1,
       "2026-12-16"
      ]
     ]
@@ -4900,7 +4927,7 @@
       "niveau": 2
      },
      {
-      "date": "2026-10-22",
+      "date": "2026-10-21",
       "niveau": 1
      },
      {
@@ -4913,14 +4940,14 @@
      }
     ],
     "perime": false,
-    "score": -18,
-    "mes": -6,
-    "fts": -12,
+    "score": -20,
+    "mes": -9,
+    "fts": -11,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,02 point sur un mois",
-      -1.9,
+      "−0,07 point sur un mois",
+      -8.8,
       "2026-12-16"
      ],
      [
@@ -4937,8 +4964,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -4.3,
+      "Brent −0 % sur un mois",
+      -0.1,
       "2026-12-16"
      ],
      [
@@ -4950,7 +4977,7 @@
     ]
    },
    "1m": {
-    "niveau": -1,
+    "niveau": -2,
     "poids": [
      1,
      3
@@ -4989,7 +5016,7 @@
     "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
     "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
     "maj": "2026-12-09",
-    "depuis": "2026-11-23",
+    "depuis": "2026-12-17",
     "historique": [
      {
       "date": "2026-09-14",
@@ -5000,27 +5027,40 @@
       "niveau": -2
      },
      {
-      "date": "2026-10-26",
+      "date": "2026-10-28",
       "niveau": -1
      },
      {
-      "date": "2026-11-05",
+      "date": "2026-11-03",
       "niveau": -2
      },
      {
       "date": "2026-11-23",
       "niveau": -1
+     },
+     {
+      "date": "2026-12-10",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-16",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-17",
+      "niveau": -2,
+      "effet": "2026-12-18"
      }
     ],
     "perime": true,
-    "score": -26,
-    "mes": -12,
+    "score": -31,
+    "mes": -17,
     "fts": -14,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,02 point sur un mois",
-      -1.5,
+      "−0,07 point sur un mois",
+      -6.9,
       "2026-12-16"
      ],
      [
@@ -5043,14 +5083,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -3.4,
+      "Brent −0 % sur un mois",
+      -0.1,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      0.0,
+      "fer et cuivre −2 % sur un mois",
+      -0.0,
       "2026-11-30"
      ],
      [
@@ -5061,14 +5101,14 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      0.8,
+      "+0,2 point sur trois mois",
+      -3.0,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,17 sur trois mois",
-      1.3,
+      "+0,18 sur trois mois",
+      1.9,
       "2026-11-30"
      ]
     ]
@@ -5127,14 +5167,10 @@
     "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
     "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-16",
+    "depuis": "2026-12-11",
     "historique": [
      {
       "date": "2026-09-14",
-      "niveau": 0
-     },
-     {
-      "date": "2026-09-17",
       "niveau": 1
      },
      {
@@ -5142,23 +5178,23 @@
       "niveau": 0
      },
      {
-      "date": "2026-10-20",
+      "date": "2026-10-27",
       "niveau": -1
      },
      {
-      "date": "2026-11-16",
+      "date": "2026-12-11",
       "niveau": -2
      }
     ],
     "perime": false,
-    "score": -35,
-    "mes": -22,
+    "score": -31,
+    "mes": -18,
     "fts": -13,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,32 point sur trois mois",
-      -5.0,
+      "−0,01 point sur trois mois",
+      0.6,
       "2026-12-16"
      ],
      [
@@ -5181,44 +5217,44 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      -2.9,
+      "Brent +2 % sur trois mois",
+      0.5,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      0.0,
+      "fer et cuivre −0 % sur trois mois",
+      -0.0,
       "2026-11-30"
      ],
      [
       "Inflation sous-jacente",
       "2,1 % sur un an",
-      -3.4,
+      -3.3,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      0.8,
+      "+0,2 point sur trois mois",
+      -2.9,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,17 sur trois mois",
-      1.2,
+      "+0,18 sur trois mois",
+      1.8,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,14 sur trois mois",
-      0.1,
+      "−0,08 sur trois mois",
+      -1.9,
       "2026-11-30"
      ]
     ]
    },
    "6m": {
-    "niveau": -1,
+    "niveau": -2,
     "poids": [
      1,
      3
@@ -5257,17 +5293,29 @@
     "pas_plus_haut": "la BoC ne signale plus de hausse et la Fed monte.",
     "pas_plus_bas": "la médiane est restée à 2,0 % et le pétrole remonte.",
     "maj": "2026-12-17",
-    "depuis": "2026-09-14",
+    "depuis": "2026-12-08",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": -1
+     },
+     {
+      "date": "2026-10-06",
+      "niveau": -2
+     },
+     {
+      "date": "2026-11-18",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-08",
+      "niveau": -2
      }
     ],
     "perime": false,
-    "score": -27,
-    "mes": -11,
-    "fts": -16,
+    "score": -33,
+    "mes": -18,
+    "fts": -15,
     "detail": [
      [
       "Mouvements de taux attendus",
@@ -5290,25 +5338,25 @@
      [
       "Inflation sous-jacente",
       "2,1 % sur un an",
-      -3.3,
+      -3.1,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      0.7,
+      "+0,2 point sur trois mois",
+      -2.8,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,17 sur trois mois",
-      1.2,
+      "+0,18 sur trois mois",
+      1.7,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,14 sur trois mois",
-      0.1,
+      "−0,08 sur trois mois",
+      -1.8,
       "2026-11-30"
      ],
      [
@@ -5319,8 +5367,8 @@
      ],
      [
       "Change réel",
-      "−0,2 % de sa moyenne de dix ans",
-      0.7,
+      "+3,1 % de sa moyenne de dix ans",
+      -0.8,
       "2026-11-30"
      ]
     ]
@@ -5373,8 +5421,8 @@
      }
     ],
     "perime": false,
-    "score": -12,
-    "mes": 8,
+    "score": -22,
+    "mes": -2,
     "fts": -20,
     "detail": [
      [
@@ -5385,14 +5433,14 @@
      ],
      [
       "Chômage, tendance",
-      "−0,1 point sur trois mois",
-      0.9,
+      "+0,2 point sur trois mois",
+      -3.3,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "+0,14 sur trois mois",
-      0.1,
+      "−0,08 sur trois mois",
+      -2.1,
       "2026-11-30"
      ],
      [
@@ -5403,8 +5451,8 @@
      ],
      [
       "Change réel",
-      "−0,2 % de sa moyenne de dix ans",
-      1.7,
+      "+3,1 % de sa moyenne de dix ans",
+      -2.0,
       "2026-11-30"
      ],
      [
@@ -5470,7 +5518,7 @@
     "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
     "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-14",
+    "depuis": "2026-12-15",
     "historique": [
      {
       "date": "2026-09-14",
@@ -5501,7 +5549,7 @@
       "niveau": -1
      },
      {
-      "date": "2026-10-12",
+      "date": "2026-10-13",
       "niveau": 0
      },
      {
@@ -5529,19 +5577,19 @@
       "niveau": -2
      },
      {
-      "date": "2026-11-06",
+      "date": "2026-11-10",
       "niveau": -1
      },
      {
       "date": "2026-11-13",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-17",
       "niveau": 1
      },
      {
       "date": "2026-11-18",
-      "niveau": 0
-     },
-     {
-      "date": "2026-11-20",
       "niveau": -1
      },
      {
@@ -5549,31 +5597,31 @@
       "niveau": 0
      },
      {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "niveau": 1
      },
      {
-      "date": "2026-12-09",
+      "date": "2026-12-08",
       "niveau": 0
      },
      {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "niveau": -1
      },
      {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "niveau": 0
      }
     ],
     "perime": false,
-    "score": 2,
-    "mes": 5,
+    "score": -4,
+    "mes": -1,
     "fts": -3,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,03 point sur une semaine",
-      2.8,
+      "−0,02 point sur une semaine",
+      -3.1,
       "2026-12-16"
      ],
      [
@@ -5584,8 +5632,8 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      -0.2,
+      "Brent −8 % sur une semaine",
+      -0.3,
       "2026-12-16"
      ]
     ]
@@ -5655,14 +5703,6 @@
       "niveau": -2
      },
      {
-      "date": "2026-09-18",
-      "niveau": -1
-     },
-     {
-      "date": "2026-09-21",
-      "niveau": -2
-     },
-     {
       "date": "2026-10-12",
       "niveau": -1
      },
@@ -5671,15 +5711,15 @@
       "niveau": 0
      },
      {
-      "date": "2026-10-19",
+      "date": "2026-10-20",
       "niveau": 1
      },
      {
-      "date": "2026-11-05",
+      "date": "2026-11-03",
       "niveau": 0
      },
      {
-      "date": "2026-11-11",
+      "date": "2026-11-09",
       "niveau": -1
      },
      {
@@ -5687,15 +5727,7 @@
       "niveau": -2
      },
      {
-      "date": "2026-11-18",
-      "niveau": -1
-     },
-     {
-      "date": "2026-11-23",
-      "niveau": -2
-     },
-     {
-      "date": "2026-11-30",
+      "date": "2026-12-08",
       "niveau": -1
      },
      {
@@ -5709,14 +5741,14 @@
      }
     ],
     "perime": false,
-    "score": -12,
-    "mes": 14,
+    "score": -18,
+    "mes": 8,
     "fts": -26,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,03 point sur une semaine",
-      2.6,
+      "−0,02 point sur une semaine",
+      -3.0,
       "2026-12-16"
      ],
      [
@@ -5733,7 +5765,7 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
+      "Brent −8 % sur une semaine",
       -0.2,
       "2026-12-16"
      ]
@@ -5793,7 +5825,7 @@
     "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
     "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-07",
+    "depuis": "2026-12-16",
     "historique": [
      {
       "date": "2026-09-14",
@@ -5804,27 +5836,27 @@
       "niveau": -2
      },
      {
-      "date": "2026-10-19",
+      "date": "2026-10-16",
       "niveau": -3
      },
      {
-      "date": "2026-11-20",
+      "date": "2026-11-25",
       "niveau": -2
      },
      {
-      "date": "2026-12-07",
+      "date": "2026-12-16",
       "niveau": -1
      }
     ],
     "perime": false,
-    "score": -15,
-    "mes": 12,
+    "score": -28,
+    "mes": -1,
     "fts": -27,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,02 point sur un mois",
-      1.9,
+      "−0,10 point sur un mois",
+      -11.3,
       "2026-12-16"
      ],
      [
@@ -5841,8 +5873,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
@@ -5914,26 +5946,18 @@
     "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
     "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-24",
+    "depuis": "2026-12-10",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 1
      },
      {
-      "date": "2026-09-22",
-      "niveau": 2
+      "date": "2026-10-08",
+      "niveau": 0
      },
      {
-      "date": "2026-09-23",
-      "niveau": 1
-     },
-     {
-      "date": "2026-09-25",
-      "niveau": 2
-     },
-     {
-      "date": "2026-09-29",
+      "date": "2026-10-14",
       "niveau": 1
      },
      {
@@ -5941,27 +5965,35 @@
       "niveau": 2
      },
      {
-      "date": "2026-10-27",
+      "date": "2026-10-26",
       "niveau": 1
      },
      {
-      "date": "2026-11-12",
+      "date": "2026-11-05",
       "niveau": 0
      },
      {
-      "date": "2026-11-24",
+      "date": "2026-11-23",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-25",
+      "niveau": -2
+     },
+     {
+      "date": "2026-12-10",
       "niveau": -1
      }
     ],
     "perime": false,
-    "score": -14,
-    "mes": 8,
+    "score": -25,
+    "mes": -3,
     "fts": -22,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,02 point sur un mois",
-      1.5,
+      "−0,10 point sur un mois",
+      -8.8,
       "2026-12-16"
      ],
      [
@@ -5984,14 +6016,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      0.6,
+      "fer et cuivre −2 % sur un mois",
+      -1.0,
       "2026-11-30"
      ],
      [
@@ -6003,13 +6035,13 @@
      [
       "Chômage, tendance",
       "+0,1 point sur trois mois",
-      -2.9,
+      -0.6,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,16 sur trois mois",
-      1.2,
+      "+0,00 sur trois mois",
+      -0.4,
       "2026-11-30"
      ]
     ]
@@ -6075,26 +6107,42 @@
     "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
     "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
     "maj": "2026-12-17",
-    "depuis": "2026-09-18",
+    "depuis": "2026-12-11",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 0
      },
      {
-      "date": "2026-09-18",
+      "date": "2026-10-06",
+      "niveau": -1
+     },
+     {
+      "date": "2026-11-02",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-11",
+      "niveau": -1
+     },
+     {
+      "date": "2026-12-01",
+      "niveau": 0
+     },
+     {
+      "date": "2026-12-11",
       "niveau": -1
      }
     ],
     "perime": false,
-    "score": -17,
-    "mes": 4,
+    "score": -12,
+    "mes": 9,
     "fts": -21,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "+0,05 point sur trois mois",
-      2.5,
+      "+0,04 point sur trois mois",
+      1.6,
       "2026-12-16"
      ],
      [
@@ -6117,44 +6165,44 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      -0.1,
+      "Brent +2 % sur trois mois",
+      0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      0.6,
+      "fer et cuivre −0 % sur trois mois",
+      -0.1,
       "2026-11-30"
      ],
      [
       "Inflation sous-jacente",
       "3,1 % sur un an",
-      8.0,
+      8.4,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
       "+0,1 point sur trois mois",
-      -2.8,
+      -0.6,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,16 sur trois mois",
-      1.2,
+      "+0,00 sur trois mois",
+      -0.4,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "−0,07 sur trois mois",
-      -3.4,
+      "+0,18 sur trois mois",
+      2.5,
       "2026-11-30"
      ]
     ]
    },
    "6m": {
-    "niveau": -1,
+    "niveau": 0,
     "poids": [
      1,
      3
@@ -6193,24 +6241,24 @@
     "pas_plus_haut": "l'activité se contracte et le marché price des baisses.",
     "pas_plus_bas": "le chômage a baissé et les Bourses rebondissent.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-08",
+    "depuis": "2026-11-16",
     "historique": [
      {
       "date": "2026-09-14",
-      "niveau": -1
-     },
-     {
-      "date": "2026-12-02",
       "niveau": 0
      },
      {
-      "date": "2026-12-08",
+      "date": "2026-10-26",
       "niveau": -1
+     },
+     {
+      "date": "2026-11-16",
+      "niveau": 0
      }
     ],
     "perime": false,
-    "score": -11,
-    "mes": 5,
+    "score": -3,
+    "mes": 13,
     "fts": -16,
     "detail": [
      [
@@ -6234,25 +6282,25 @@
      [
       "Inflation sous-jacente",
       "3,1 % sur un an",
-      7.6,
+      8.0,
       "2026-11-30"
      ],
      [
       "Chômage, tendance",
       "+0,1 point sur trois mois",
-      -2.6,
+      -0.6,
       "2026-11-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,16 sur trois mois",
-      1.1,
+      "+0,00 sur trois mois",
+      -0.4,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "−0,07 sur trois mois",
-      -3.2,
+      "+0,18 sur trois mois",
+      2.4,
       "2026-11-30"
      ],
      [
@@ -6263,8 +6311,8 @@
      ],
      [
       "Change réel",
-      "+4,5 % de sa moyenne de dix ans",
-      -3.0,
+      "+4,3 % de sa moyenne de dix ans",
+      -1.8,
       "2026-11-30"
      ]
     ]
@@ -6317,8 +6365,8 @@
      }
     ],
     "perime": false,
-    "score": -8,
-    "mes": -4,
+    "score": 4,
+    "mes": 8,
     "fts": -4,
     "detail": [
      [
@@ -6330,13 +6378,13 @@
      [
       "Chômage, tendance",
       "+0,1 point sur trois mois",
-      -3.1,
+      -0.7,
       "2026-11-30"
      ],
      [
       "Indicateur avancé, tendance",
-      "−0,07 sur trois mois",
-      -3.8,
+      "+0,18 sur trois mois",
+      2.9,
       "2026-11-30"
      ],
      [
@@ -6347,8 +6395,8 @@
      ],
      [
       "Change réel",
-      "+4,5 % de sa moyenne de dix ans",
-      -7.2,
+      "+4,3 % de sa moyenne de dix ans",
+      -4.3,
       "2026-11-30"
      ],
      [
@@ -6482,8 +6530,8 @@
     "detail": [
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
-      -0.2,
+      "Brent −8 % sur une semaine",
+      -0.3,
       "2026-12-16"
      ]
     ]
@@ -6566,6 +6614,14 @@
       "niveau": 0
      },
      {
+      "date": "2026-10-16",
+      "niveau": 1
+     },
+     {
+      "date": "2026-10-19",
+      "niveau": 0
+     },
+     {
       "date": "2026-10-28",
       "niveau": -1
      },
@@ -6619,7 +6675,7 @@
      ],
      [
       "Pétrole",
-      "Brent −5 % sur une semaine",
+      "Brent −8 % sur une semaine",
       -0.2,
       "2026-12-16"
      ]
@@ -6679,11 +6735,19 @@
       "niveau": 0
      },
      {
+      "date": "2026-09-22",
+      "niveau": -1
+     },
+     {
+      "date": "2026-09-24",
+      "niveau": 0
+     },
+     {
       "date": "2026-10-01",
       "niveau": -1
      },
      {
-      "date": "2026-10-12",
+      "date": "2026-10-08",
       "niveau": -2
      },
      {
@@ -6707,7 +6771,7 @@
       "niveau": -1
      },
      {
-      "date": "2026-12-14",
+      "date": "2026-12-11",
       "niveau": -2
      },
      {
@@ -6716,14 +6780,14 @@
      }
     ],
     "perime": false,
-    "score": -18,
-    "mes": -7,
+    "score": -19,
+    "mes": -8,
     "fts": -11,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,07 point sur un mois, interbancaire 3 mois",
-      -6.0,
+      "−0,06 point sur un mois, interbancaire 3 mois",
+      -7.3,
       "2026-11-30"
      ],
      [
@@ -6734,8 +6798,8 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
@@ -6789,7 +6853,7 @@
     "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
     "pas_plus_bas": "le prix n'a pas réagi au PIB.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-27",
+    "depuis": "2026-11-30",
     "historique": [
      {
       "date": "2026-09-14",
@@ -6800,27 +6864,35 @@
       "niveau": 1
      },
      {
-      "date": "2026-10-16",
+      "date": "2026-10-19",
       "niveau": 0
      },
      {
-      "date": "2026-11-16",
+      "date": "2026-10-21",
       "niveau": 1
      },
      {
-      "date": "2026-11-27",
+      "date": "2026-10-29",
+      "niveau": 0
+     },
+     {
+      "date": "2026-11-12",
+      "niveau": 1
+     },
+     {
+      "date": "2026-11-30",
       "niveau": 0
      }
     ],
     "perime": false,
-    "score": -7,
-    "mes": -9,
+    "score": -4,
+    "mes": -6,
     "fts": 2,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,07 point sur un mois, interbancaire 3 mois",
-      -4.7,
+      "−0,06 point sur un mois, interbancaire 3 mois",
+      -5.7,
       "2026-11-30"
      ],
      [
@@ -6831,14 +6903,14 @@
      ],
      [
       "Pétrole",
-      "Brent −7 % sur un mois",
-      -0.1,
+      "Brent −0 % sur un mois",
+      -0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +1 % sur un mois",
-      0.0,
+      "fer et cuivre −2 % sur un mois",
+      -0.0,
       "2026-11-30"
      ],
      [
@@ -6849,14 +6921,14 @@
      ],
      [
       "Chômage, tendance",
-      "+0,1 point sur trois mois",
-      -2.6,
+      "+0,0 point sur trois mois",
+      0.4,
       "2026-09-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,01 sur trois mois",
-      -0.8,
+      "+0,05 sur trois mois",
+      0.3,
       "2026-11-30"
      ]
     ]
@@ -6904,7 +6976,7 @@
     "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
     "pas_plus_bas": "le prix n'a pas réagi au PIB.",
     "maj": "2026-12-17",
-    "depuis": "2026-12-03",
+    "depuis": "2026-12-08",
     "historique": [
      {
       "date": "2026-09-14",
@@ -6923,19 +6995,19 @@
       "niveau": 1
      },
      {
-      "date": "2026-12-03",
+      "date": "2026-12-08",
       "niveau": 0
      }
     ],
     "perime": false,
-    "score": -4,
-    "mes": -8,
-    "fts": 4,
+    "score": -3,
+    "mes": -6,
+    "fts": 3,
     "detail": [
      [
       "Taux à 2 ans, variation",
-      "−0,14 point sur trois mois, interbancaire 3 mois",
-      -1.4,
+      "−0,22 point sur trois mois, interbancaire 3 mois",
+      -3.6,
       "2026-11-30"
      ],
      [
@@ -6946,32 +7018,32 @@
      ],
      [
       "Pétrole",
-      "Brent −11 % sur trois mois",
-      -0.1,
+      "Brent +2 % sur trois mois",
+      0.0,
       "2026-12-16"
      ],
      [
       "Métaux",
-      "fer et cuivre +2 % sur trois mois",
-      0.0,
+      "fer et cuivre −0 % sur trois mois",
+      -0.0,
       "2026-11-30"
      ],
      [
       "Inflation sous-jacente",
       "2,2 % sur un an",
-      -1.4,
+      -1.2,
       "2026-09-30"
      ],
      [
       "Chômage, tendance",
-      "+0,1 point sur trois mois",
-      -2.5,
+      "+0,0 point sur trois mois",
+      0.4,
       "2026-09-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,01 sur trois mois",
-      -0.8,
+      "+0,05 sur trois mois",
+      0.3,
       "2026-11-30"
      ]
     ]
@@ -7020,8 +7092,8 @@
      }
     ],
     "perime": false,
-    "score": 10,
-    "mes": 10,
+    "score": 13,
+    "mes": 13,
     "fts": 0,
     "detail": [
      [
@@ -7033,19 +7105,19 @@
      [
       "Inflation sous-jacente",
       "2,2 % sur un an",
-      -1.3,
+      -1.1,
       "2026-09-30"
      ],
      [
       "Chômage, tendance",
-      "+0,1 point sur trois mois",
-      -2.4,
+      "+0,0 point sur trois mois",
+      0.4,
       "2026-09-30"
      ],
      [
       "Confiance des entreprises, tendance",
-      "+0,01 sur trois mois",
-      -0.8,
+      "+0,05 sur trois mois",
+      0.2,
       "2026-11-30"
      ],
      [
@@ -7056,8 +7128,8 @@
      ],
      [
       "Change réel",
-      "−2,9 % de sa moyenne de dix ans",
-      2.9,
+      "−1,0 % de sa moyenne de dix ans",
+      2.4,
       "2026-11-30"
      ]
     ]
@@ -7098,20 +7170,20 @@
     "pas_plus_haut": "les hausses de la RBNZ restent graduelles.",
     "pas_plus_bas": "le prix n'a pas réagi au PIB.",
     "maj": "2026-12-17",
-    "depuis": "2026-11-04",
+    "depuis": "2026-10-28",
     "historique": [
      {
       "date": "2026-09-14",
       "niveau": 0
      },
      {
-      "date": "2026-11-04",
+      "date": "2026-10-28",
       "niveau": 1
      }
     ],
     "perime": false,
-    "score": 19,
-    "mes": 24,
+    "score": 21,
+    "mes": 26,
     "fts": -5,
     "detail": [
      [
@@ -7122,8 +7194,8 @@
      ],
      [
       "Chômage, tendance",
-      "+0,1 point sur trois mois",
-      -2.8,
+      "+0,0 point sur trois mois",
+      0.4,
       "2026-09-30"
      ],
      [
@@ -7134,8 +7206,8 @@
      ],
      [
       "Change réel",
-      "−2,9 % de sa moyenne de dix ans",
-      6.9,
+      "−1,0 % de sa moyenne de dix ans",
+      5.7,
       "2026-11-30"
      ],
      [

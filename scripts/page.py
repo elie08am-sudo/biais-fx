@@ -95,15 +95,23 @@ def ecrire_csv(nom, cols, lignes):
     os.replace(chemin(nom + ".tmp"), chemin(nom))
 
 
+def dernier_prevu(hid):
+    """Dernier jour où l'échéance devait être refaite : dimanche soir, ou premier dimanche du mois pour 6 mois et 1 an."""
+    d = AUJ if AUJ.weekday() == 6 and MOMENT.hour >= 14 else AUJ - dt.timedelta(days=(AUJ.weekday() + 1) % 7 or 7)
+    while hid in ("6m", "1a") and d.day > 7:
+        d -= dt.timedelta(days=7)
+    return d
+
+
 def dues(cases):
     """{échéance: devises à traiter à ce passage}, d'après le calendrier de CONSIGNE.md et non l'âge seul : le soir, les
-    échéances courtes sont refaites même si le matin les a déjà traitées."""
+    échéances courtes sont refaites même si le matin les a déjà traitées. Un passage long manqué est rattrapé dès le suivant."""
     prevu, j, soir = set(), AUJ.weekday(), MOMENT.hour >= 14
     if j < 5 or (j == 6 and soir):
         prevu = {"1j", "1s", "2s"}
     if j == 6 and soir:
         prevu |= {"1m", "3m"} | ({"6m", "1a"} if AUJ.day <= 7 else set())
-    retard, res = {"1m": 9, "3m": 9, "6m": 38, "1a": 38}, {}
+    res = {}
     for hid, *_ in HORIZONS:
         for d in DEVISES:
             c = (cases.get(d) or {}).get(hid)
@@ -111,7 +119,7 @@ def dues(cases):
                 fraiche = (MOMENT - dt.datetime.fromisoformat(c["revu"])).total_seconds() < 4 * 3600
             else:
                 fraiche = False
-            if not c or (hid in prevu and not fraiche) or (j != 5 and age(c.get("maj")) >= retard.get(hid, 10 ** 5)):
+            if not c or (hid in prevu and not fraiche) or (j != 5 and hid in ("1m", "3m", "6m", "1a") and (jour(c.get("maj")) or dt.date.min) < dernier_prevu(hid)):
                 res.setdefault(hid, []).append(d)
     return res
 
@@ -426,15 +434,17 @@ def amorce_2s(dev):
 
 
 def ecrire_scores(sc, eff):
-    """site/scores.json : les 56 scores de chaque passage, au premier jour dont le fixing suit la décision."""
-    j = lire_json(os.path.join("site", "scores.json"), None) or {"devises": DEVISES, "dates": [], "s": {}}
+    """site/scores.json : les 56 scores de chaque passage, au premier jour dont le fixing suit la décision.
+    s : le score ; m : la part des mesures ; f : la part des faits. Les trois sont jugées séparément."""
+    j = lire_json(os.path.join("site", "scores.json"), None) or {"devises": DEVISES, "dates": []}
     if j["dates"] and j["dates"][-1] == eff:
         j["dates"].pop()
-        for x in j["s"].values():
-            x.pop()
+    k = len(j["dates"])
     j["dates"] = (j["dates"] + [eff])[-800:]
-    for hid, *_ in HORIZONS:
-        j["s"][hid] = (j["s"].get(hid, []) + [[sc[hid][d]["score"] for d in DEVISES]])[-800:]
+    for part, champ in (("s", "score"), ("m", "mes"), ("f", "fts")):
+        for hid, *_ in HORIZONS:
+            l = (j.setdefault(part, {}).get(hid) or [])[:k]
+            j[part][hid] = ([None] * (k - len(l)) + l + [[sc[hid][d][champ] for d in DEVISES]])[-800:]
     with open(chemin("site", "scores.json.tmp"), "w", encoding="utf-8") as f:
         json.dump(j, f, separators=(",", ":"))
     os.replace(chemin("site", "scores.json.tmp"), chemin("site", "scores.json"))
@@ -581,9 +591,24 @@ def ecrire_guide():
                                  lire_json("sources_etat.json", {}) or {}, MOMENT)
     ecrire_csv("regles.csv", guide.COLS_REGLES, regles)
     with open(chemin("GUIDE.md"), "w", encoding="utf-8") as f:
-        f.write(guide.en_texte(g, lire_json(os.path.join("site", "test.json"), {})))
+        f.write(guide.en_texte(g, lire_json(os.path.join("site", "test.json"), {}), parts_jugees()))
     ecrire_json(os.path.join("site", "guide.json"), g)
     return g
+
+
+def parts_jugees():
+    """{"score"|"mesures"|"faits": {échéance: bilan}} : chaque part du score jugée seule, sur les passages en direct."""
+    j, c = lire_json(os.path.join("site", "scores.json"), {}) or {}, lire_json(os.path.join("site", "cours.json"), {}) or {}
+    if not j.get("dates") or not c.get("dates"):
+        return {}
+    jours = [dt.date.fromisoformat(d) for d in c["dates"]]
+    pan, res = journal.paniers(c["usd"], len(jours)), {}
+    for part, nom in (("s", "score"), ("m", "mesures"), ("f", "faits")):
+        for hid, *_ in HORIZONS:
+            l = (j.get(part) or {}).get(hid) or []
+            histos = {d: [{"date": e, "niveau": mesures.niveau(x[i])} for e, x in zip(j["dates"], l) if x] for i, d in enumerate(j["devises"])}
+            res.setdefault(nom, {})[hid] = journal.bilan(journal.noter(hid, histos, jours, pan))
+    return res
 
 
 def cmd_guide():

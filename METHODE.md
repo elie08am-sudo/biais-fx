@@ -239,6 +239,12 @@ Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il éc
 
 **Premier résultat (28/12/2026).** Mesures seules, depuis septembre 2016 : 50,0 % dans le bon sens à 1 jour, 50,0 % à 1 semaine, 48,9 % à 2 semaines, 50,0 % à 1 mois, 52,5 % à 3 mois, 45,3 % à 6 mois. Tous les intervalles contiennent 50 % : **les mesures seules ne battent pas le hasard**. Elles rangent les arguments, elles ne prédisent pas. Les poids ne sont pas retouchés pour autant : les ajuster sur ce test fabriquerait un bon chiffre sans valeur. Ce qui reste à juger, en direct, est la part des faits.
 
+**Mesure par mesure** (`seules` dans `site/test.json`). Chaque mesure est aussi jugée seule : part des devises bien orientées, et corrélation de rang moyenne avec le mouvement qui suit. Elle ne ressort sur la page (« Ce qui marche ») que si l'effet dépasse 2,5 erreurs types **et** garde son signe sur les deux moitiés du passé. Sur des données tirées au hasard, 3 % des cases passent quand même ce filtre : une ou deux cases colorées sur une trentaine ne prouvent rien. Aucun poids ne change d'après ce tableau sans décision du propriétaire.
+
+**Mesures contre faits, en direct** (`m` et `f` dans `site/scores.json`, à côté du score `s`). Les deux moitiés du score sont gardées à chaque passage et jugées séparément, sur les mêmes périodes. C'est la seule façon de savoir si les faits (décisions, discours, surprises) apportent quelque chose que les séries n'ont pas : ils ne peuvent pas être rejoués sur le passé.
+
+**Paliers.** Deux devises à moins de 8 points (un fait faible) ne se départagent pas : la page les réunit en un seul bloc. Convention personnelle.
+
 **Le passé recalculé** (`site/passe.json`, à chaque passage). Les mêmes mesures, pour les 300 derniers fixings, avec les seules données publiées à chaque date. La page s'en sert pour montrer un biais dans le temps avant le 28/12/2026, date du premier score en direct. Ces scores ne contiennent aucun fait.
 
 **Combien de temps avant de savoir ?** À 1 semaine, il faut plusieurs mois. À 3 mois, plus d'un an. À 1 an, des années.
