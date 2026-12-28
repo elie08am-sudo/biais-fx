@@ -1,7 +1,7 @@
 // Le direct de la page scalping : fil d'actualité, cours et calendrier, relayés sans clé et sans Claude.
 // Les adresses sont fixes : rien de ce que demande la page ne choisit une adresse à télécharger.
+// FinancialJuice n'est pas relayé : ses conditions l'interdisent. La page affiche son module officiel.
 const FILS = [
-  ["FinancialJuice", "https://www.financialjuice.com/feed.ashx?xy=rss", 45],
   ["investingLive", "https://investinglive.com/feed/", 60],
   ["Fed", "https://www.federalreserve.gov/feeds/press_all.xml", 300],
   ["BCE", "https://www.ecb.europa.eu/rss/press.html", 300],
@@ -24,7 +24,9 @@ const DEV = {
 };
 const SOURCE = { Fed: "USD", BCE: "EUR", BoE: "GBP", BoJ: "JPY", BNS: "CHF", BoC: "CAD", RBA: "AUD", RBNZ: "NZD" };
 const CHAUD = /\b(intervention|intervene|emergency|unscheduled|attack|strikes?|missiles?|war|ceasefire|sanctions?|tariffs?|rate (decision|hike|cut)|hikes?|cuts? rates|holds? rates|cpi|inflation|payrolls?|gdp|resigns?|surprise|unexpected(ly)?|blockade|explosion)\b/i;
-const PAIRES = { EURUSD: "EUR", GBPUSD: "GBP", AUDUSD: "AUD", USDJPY: "JPY", USDCAD: "CAD", USDCHF: "CHF" };
+// Analyse technique, publicités et articles maison : hors du fil
+const BRUIT = /\b(\d+[- ](hour|day|bar|week) MA|moving averages?|technical(s|ly)?|fibonacci|support|resistance|buyers|sellers|swing (area|level)|demo (trading )?account|licen[cs]e|brokers?|prop firm|kickstart|trade ideas?|elliott|bitcoin|ethereum|crypto|insights from|how to|webinar)\b/i;
+const D7 = ["EUR", "GBP", "JPY", "CHF", "CAD", "AUD", "NZD"];
 
 const memoire = new Map(); // garde la dernière bonne réponse tant que l'instance vit
 async function prendre(url, ttl, type = "text") {
@@ -44,12 +46,13 @@ const balise = (x, n) => { const m = x.match(new RegExp(`<(?:\\w+:)?${n}(?:\\s[^
 export function lireRss(xml, nom) {
   return (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi) || []).slice(0, 80).map(x => {
     const d = new Date(balise(x, "pubDate") || balise(x, "date") || balise(x, "published") || balise(x, "updated"));
-    const titre = balise(x, "title").replace(/^FinancialJuice:\s*/i, ""), lien = balise(x, "link") || (x.match(/<link[^>]*href="([^"]+)"/i) || [])[1] || "";
+    const titre = balise(x, "title"), lien = balise(x, "link") || (x.match(/<link[^>]*href="([^"]+)"/i) || [])[1] || "";
     if (!titre || isNaN(d)) return null;
     const dev = SOURCE[nom] ? [SOURCE[nom]] : Object.keys(DEV).filter(k => DEV[k].test(titre));
-    // « Actual 2.9% (Forecast 3.0%, Previous 3.1%) » : la donnée publiée, sans interprétation
-    const a = titre.match(/^(.*?)\s*Actual:?\s*([-+.\d]+\S*)\s*\((?:Forecast|Exp\.?|Consensus):?\s*([-+.\d]+[^\s,)]*)\s*,\s*Prev(?:ious)?:?\s*([-+.\d]+[^\s,)]*)/i);
-    return { t: d.toISOString(), src: nom, titre: titre.slice(0, 260), lien: /^https?:\/\//.test(lien) ? lien : "", dev, chaud: CHAUD.test(titre), ...(a ? { pub: { nom: a[1].replace(/[:\-–]\s*$/, ""), reel: a[2], prevu: a[3], prec: a[4] } } : {}) };
+    if (nom === "investingLive" && BRUIT.test(titre)) return null;
+    // « trade balance -162.7B vs -147.2B estimate » : la donnée publiée face à l'attendu, sans interprétation
+    const a = titre.match(/^(.*?)\s([-+]?\d[\d.,]*[%KMB]?)\s+(?:vs\.?|versus)\s+([-+]?\d[\d.,]*[%KMB]?)\s+(est|exp|forecast|consensus)/i);
+    return { t: d.toISOString(), src: nom, titre: titre.slice(0, 260), lien: /^https?:\/\//.test(lien) ? lien : "", dev, chaud: CHAUD.test(titre), ...(a ? { pub: { nom: a[1].replace(/\s*[:\-–]\s*$/, ""), reel: a[2], prevu: a[3] } } : {}) };
   }).filter(Boolean);
 }
 async function fil() {
@@ -62,37 +65,31 @@ async function fil() {
   const titres = tout.filter(x => { const d = +new Date(x.t), c = x.titre.toLowerCase().replace(/\W+/g, "").slice(0, 60); return d > lim && d < Date.now() + 36e5 && !vus.has(c) && vus.add(c); }).sort((a, b) => b.t < a.t ? -1 : 1).slice(0, 160);
   return { le: new Date().toISOString(), fils: etat, titres };
 }
-async function cours() {
-  const noms = Object.keys(PAIRES), r = { le: new Date().toISOString(), source: "Kraken", p: {}, err: [] };
-  const alt = k => noms.find(n => k.replace(/^[XZ](?=[A-Z]{3}[XZ])|(?<=^[XZ][A-Z]{3})[XZ]/g, "") === n || k === n);
+async function cours(env) { // valeur de chaque devise en dollars, maintenant et au dernier fixing de la BCE
+  const r = { le: new Date().toISOString(), usd: null, ref: null, jour: null, err: [] };
   try {
-    const j = await prendre("https://api.kraken.com/0/public/Ticker?pair=" + noms.join(","), 10, "json");
-    if (j.error?.length) throw new Error(j.error.join(" "));
-    for (const [k, v] of Object.entries(j.result || {})) { const n = alt(k); if (n) r.p[n] = { c: +v.c[0], b: +v.b[0], a: +v.a[0], o: +v.o, h: +v.h[0], l: +v.l[0] }; }
+    const t = (await prendre("https://api.coinbase.com/v2/exchange-rates?currency=USD", 20, "json")).data?.rates || {}, x = Object.fromEntries(D7.filter(d => +t[d] > 0).map(d => [d, 1 / +t[d]]));
+    if (Object.keys(x).length === 7) r.usd = x; else throw new Error("réponse incomplète");
   } catch (e) { r.err.push("cours : " + String(e.message || e).slice(0, 80)); }
-  await Promise.all(noms.map(async n => { // amplitude moyenne des 20 derniers jours ouvrés
-    try {
-      const j = await prendre(`https://api.kraken.com/0/public/OHLC?pair=${n}&interval=1440`, 21600, "json"), l = Object.entries(j.result || {}).find(([k]) => k !== "last")?.[1] || [];
-      const x = l.slice(0, -1).filter(b => { const d = new Date(b[0] * 1000).getUTCDay(); return d > 0 && d < 6 && +b[2] > +b[3]; }).slice(-20);
-      if (x.length > 9 && r.p[n]) r.p[n].atr = x.reduce((s, b) => s + (+b[2] - +b[3]), 0) / x.length;
-    } catch (e) { r.err.push(n + " : " + String(e.message || e).slice(0, 60)); }
-  }));
-  try { const j = await prendre("https://api.coinbase.com/v2/exchange-rates?currency=USD", 60, "json"); const x = +j.data?.rates?.NZD; if (x) r.nzd = 1 / x; } catch (e) { r.err.push("NZD : " + String(e.message || e).slice(0, 60)); }
+  try {
+    const x = await prendre("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml", 600), v = {}, date = (x.match(/time=['"](\d{4}-\d\d-\d\d)/) || [])[1];
+    for (const m of x.matchAll(/currency=['"](\w{3})['"]\s+rate=['"]([\d.]+)/g)) v[m[1]] = +m[2];
+    if (date && v.USD) r.ref = { date, usd: Object.fromEntries(D7.map(d => [d, d === "EUR" ? v.USD : v.USD / v[d]])) };
+  } catch (e) { r.err.push("fixing : " + String(e.message || e).slice(0, 80)); }
+  if (env?.TWELVE_KEY) try { // clé gratuite facultative : ouverture, plus haut et plus bas du jour. 7 crédits par appel, 800 par jour.
+    const S = { EUR: "EUR/USD", GBP: "GBP/USD", AUD: "AUD/USD", NZD: "NZD/USD", JPY: "USD/JPY", CHF: "USD/CHF", CAD: "USD/CAD" };
+    const j = await prendre(`https://api.twelvedata.com/quote?symbol=${Object.values(S).join(",")}&apikey=${env.TWELVE_KEY}`, 720, "json");
+    const o = Object.fromEntries(Object.entries(S).filter(([, s]) => +j[s]?.open).map(([d, s]) => [d, { s: s.replace("/", ""), o: +j[s].open, h: +j[s].high, l: +j[s].low }]));
+    if (Object.keys(o).length) r.jour = o; else throw new Error(j.message ? "refusé" : "réponse vide");
+  } catch (e) { r.err.push("amplitude : " + String(e.message || e).replace(env.TWELVE_KEY, "…").slice(0, 60)); }
   return r;
 }
-async function calendrier() {
-  const l = [], err = [];
-  for (const s of ["thisweek", "nextweek"]) try {
-    for (const e of await prendre(`https://nfs.faireconomy.media/ff_calendar_${s}.json`, 3600, "json")) if (DEV[e.country] && /High|Medium/.test(e.impact) && !isNaN(new Date(e.date))) l.push({ t: new Date(e.date).toISOString(), dev: e.country, titre: e.title, fort: e.impact === "High", prevu: e.forecast || "", prec: e.previous || "" });
-  } catch (e) { err.push(s + " : " + String(e.message || e).slice(0, 60)); }
-  return { le: new Date().toISOString(), ev: l.sort((a, b) => a.t < b.t ? -1 : 1), err };
-}
-const ROUTES = { "/api/fil": [fil, 20], "/api/cours": [cours, 10], "/api/calendrier": [calendrier, 600] };
+const ROUTES = { "/api/fil": [fil, 20], "/api/cours": [cours, 10] };
 export default {
   async fetch(req, env) {
     const u = new URL(req.url), r = ROUTES[u.pathname];
     if (!r || req.method !== "GET") return env.ASSETS ? env.ASSETS.fetch(req) : new Response("", { status: 404 });
-    try { return Response.json(await r[0](), { headers: { "Cache-Control": `public, max-age=${r[1]}` } }); }
+    try { return Response.json(await r[0](env), { headers: { "Cache-Control": `public, max-age=${r[1]}` } }); }
     catch (e) { return Response.json({ err: [String(e.message || e).slice(0, 120)] }, { status: 502 }); }
   },
 };
