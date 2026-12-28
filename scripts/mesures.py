@@ -23,11 +23,12 @@ import journal  # noqa: E402
 from commun import DEVISES, ecrire_json, lire_json  # noqa: E402
 
 HZ = ["1j", "1s", "2s", "1m", "3m", "6m", "1a"]
+HZ_SCALP = ["1j", "2j", "3j"]                  # page scalping (scalp.py) : mêmes mesures, même échelle
 ECHELLE, PLAFOND, COUVERTURE = 22, 50, .6      # points pour un écart type de la somme ; plafond ; part minimale des mesures attendues
 PAR_POINT, PLAFOND_FAITS = 8, 50              # un point de fait (faible 1, moyen 2, fort 3) ; plafond de la part des faits
 SEUILS = (8, 28, 56)                          # |score| : un fait faible ; plus d'un fait fort ; deux faits forts et davantage. En dessous de 8, neutre
 MARGE = 3                                     # un niveau ne change que si le score passe le seuil de 3 points (anti-bruit)
-NBFIX = {"1j": 1, "1s": 5, "2s": 10, "1m": 21, "3m": 63, "6m": 126, "1a": 252}
+NBFIX = {"1j": 1, "2j": 2, "3j": 3, "1s": 5, "2s": 10, "1m": 21, "3m": 63, "6m": 126, "1a": 252}
 FREQ = {"taux2": "J", "taux10": "J", "directeur": "J", "vix": "J", "brent": "J", "position": "S"}       # le reste est mensuel
 RETARD = {"J": 1, "S": 4, "M": 45}            # jours entre la date d'une donnée et sa publication, pour le test sur le passé
 PERIME = {"J": 14, "S": 24, "M": 125}         # au-delà, la donnée ne compte plus
@@ -36,13 +37,13 @@ PETROLE = {"CAD": 1, "JPY": -.6, "EUR": -.4, "CHF": -.2}
 
 # id : (nom, familles de données déjà comptées ici, {échéance: poids}, utilisable dans le test sur le passé)
 MESURES = {
-    "taux": ("Taux à 2 ans, variation", ("taux2",), {"1j": 1, "1s": 1, "2s": 1, "1m": 1, "3m": .5}, True),
-    "attentes": ("Pricing de la banque centrale, variation", ("reunions", "pricing3m"), {"1j": 1, "1s": 1, "2s": 1}, False),
+    "taux": ("Taux à 2 ans, variation", ("taux2",), {"1j": 1, "2j": 1, "3j": 1, "1s": 1, "2s": 1, "1m": 1, "3m": .5}, True),
+    "attentes": ("Pricing de la banque centrale, variation", ("reunions", "pricing3m"), {"1j": 1, "2j": 1, "3j": 1, "1s": 1, "2s": 1}, False),
     "cycle": ("Mouvements de taux attendus", ("pricing3m", "pricing6m"), {"1m": .5, "3m": 1, "6m": 1}, False),
-    "portage": ("Taux directeur", ("directeur", "taux3m"), {"1s": .5, "2s": .5, "1m": 1, "3m": 1, "6m": 1, "1a": .5}, True),
+    "portage": ("Taux directeur", ("directeur", "taux3m"), {"3j": .5, "1s": .5, "2s": .5, "1m": 1, "3m": 1, "6m": 1, "1a": .5}, True),
     "pente": ("Pente de la courbe", ("taux10", "pente"), {"1m": .5, "3m": .5, "6m": .5}, True),
-    "risque": ("Climat de risque", ("vix", "sp500", "highyield", "nfci", "stress_ofr", "ciss"), {"1j": 1, "1s": 1, "2s": .5, "1m": .5}, True),
-    "petrole": ("Pétrole", ("brent", "wti"), {"1j": .5, "1s": .5, "2s": .5, "1m": .5, "3m": .5}, True),
+    "risque": ("Climat de risque", ("vix", "sp500", "highyield", "nfci", "stress_ofr", "ciss"), {"1j": 1, "2j": 1, "3j": 1, "1s": 1, "2s": .5, "1m": .5}, True),
+    "petrole": ("Pétrole", ("brent", "wti"), {"1j": .5, "2j": .5, "3j": .5, "1s": .5, "2s": .5, "1m": .5, "3m": .5}, True),
     "metaux": ("Métaux", ("fer", "cuivre", "rba_matieres"), {"1m": .5, "3m": .5}, True),
     "valeur_ct": ("Écart à la juste valeur", (), {"1s": .5, "2s": 1, "1m": .5}, False),
     "positions": ("Position extrême des fonds", ("position",), {"2s": .5, "1m": 1}, True),
@@ -143,7 +144,7 @@ def comparer(x, plancher, sens=1):
 
 def une(mid, h, t, s, ext):
     """({devise: écart type}, {devise: texte}, {devise: date}) d'une mesure."""
-    long = {"1j": 7, "1s": 7, "2s": 30, "1m": 30, "3m": 91, "6m": 91, "1a": 365}[h]
+    long = {"1j": 7, "2j": 7, "3j": 7, "1s": 7, "2s": 30, "1m": 30, "3m": 91, "6m": 91, "1a": 365}[h]
     par = lambda f: {d: f(d) for d in DEVISES}  # noqa: E731
     dates = lambda *fams: par(lambda d: next((s.jour(f"{f}_{d}", t) for f in fams if s.jour(f"{f}_{d}", t)), None))  # noqa: E731
     duree = {7: "sur une semaine", 30: "sur un mois", 91: "sur trois mois", 365: "sur un an"}
@@ -231,10 +232,10 @@ def echelle(h, carres, passe=False):
     return ECHELLE / math.sqrt(max(carres, COUVERTURE * prevus))
 
 
-def calculer(s, t, ext=None, passe=False):
+def calculer(s, t, ext=None, passe=False, hz=HZ):
     """{échéance: {devise: {"pts": points, "l": [[id, valeur, points, date]]}}} le jour t. Une mesure absente pour une devise compte zéro."""
     res = {}
-    for h in HZ:
+    for h in hz:
         lignes, total = {d: [] for d in DEVISES}, 0
         for mid, (_, _, poids, ancien) in MESURES.items():
             if h not in poids or (passe and not ancien):
@@ -289,7 +290,7 @@ def tester(brut, cours):
         return None
     pan = journal.paniers({d: [cours[j][d] for j in jours] for d in DEVISES if d != "USD"}, len(jours))
     res, seules = {}, {}
-    for h in HZ:
+    for h in HZ + HZ_SCALP[1:]:
         per, pas, ecarts = [], NBFIX[h], []
         for i in range(60, len(jours) - pas, pas):
             zs = ecarts_types(s, jours[i], h)
@@ -392,7 +393,7 @@ def relever(brut):
     return brut
 
 
-def du_passage():
+def du_passage(hz=HZ):
     """Mesures du jour, avec la juste valeur si valeur.py est passé. Lues par page.py."""
     j = lire_json(os.path.join("donnees", "series.json"), None)
     brut = {c: {dt.date.fromordinal(o): v for o, v in l} for c, l in (j or {}).get("series", {}).items()}
@@ -404,7 +405,7 @@ def du_passage():
         ext["pricing"] = site.get("pricing") or {}
     if not ext["an"]:
         ext["an"] = {c: x["v"] for c, x in (site.get("series") or {}).items() if c.startswith(("pib_", "ppa_"))}
-    return calculer(Series(relever(brut)), dt.date.today(), ext)
+    return calculer(Series(relever(brut)), dt.date.today(), ext, hz=hz)
 
 
 def garder(brut):

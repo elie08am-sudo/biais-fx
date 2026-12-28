@@ -1,0 +1,371 @@
+{
+  "maj": "2026-12-28T23:12+01:00",
+  "complet": "2026-12-28T22:24+01:00",
+  "contexte": "",
+  "ordre": [
+    "USD",
+    "EUR",
+    "GBP",
+    "JPY",
+    "CHF",
+    "CAD",
+    "AUD",
+    "NZD"
+  ],
+  "devises": {
+    "USD": {
+      "1j": {
+        "s": -7,
+        "m": -15,
+        "f": 8
+      },
+      "2j": {
+        "s": -14,
+        "m": -15,
+        "f": 1
+      },
+      "3j": {
+        "s": -7,
+        "m": -8,
+        "f": 1
+      },
+      "pourquoi": "Frappes sur Cuba et loi sur les puces : VIX +16 % à 17,26, le dollar refuge en profite ; déficit commercial et Dallas Fed déçoivent sans peser.",
+      "bascule": "Une riposte cubaine ou chinoise datée, ou un VIX revenu sous 15.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Frappes américaines sur Cuba dans la nuit du 28/12 et loi sur les puces vers la Chine laissée entrer en vigueur : VIX +16 % à 17,26, contrats sur le Nasdaq 100 -0,91 %",
+          "poids": "moyen",
+          "source": "ActionForex",
+          "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+          "sens": "pour",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "Déficit commercial américain des biens de novembre 162,7 Md$ contre 147,2 Md$ attendu",
+          "poids": "faible",
+          "source": "investingLive (Census Bureau)",
+          "lien": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
+          "sens": "contre",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "Indice manufacturier de la Fed de Dallas de décembre -1,9 contre +5 attendu",
+          "poids": "faible",
+          "source": "FinancialJuice (Fed de Dallas)",
+          "lien": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx",
+          "sens": "contre",
+          "t": "2026-12-28"
+        }
+      ]
+    },
+    "EUR": {
+      "1j": {
+        "s": 2,
+        "m": -6,
+        "f": 8
+      },
+      "2j": {
+        "s": 3,
+        "m": -6,
+        "f": 9
+      },
+      "3j": {
+        "s": 2,
+        "m": -7,
+        "f": 9
+      },
+      "pourquoi": "Mardi sans donnée européenne majeure : pétrole repassé sous 80 $ pour l'euro, choc de risque pour le dollar ; rien ne tranche.",
+      "bascule": "Une riposte chinoise contre l'Europe ou un pétrole revenu au-dessus de 90 $.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Pétrole WTI clôturé à 79,89 $ le 28/12 (-1,29 %), contre 86,64 $ le 22/12 : la hausse de la semaine dernière s'efface",
+          "poids": "faible",
+          "source": "FinancialJuice (NYMEX)",
+          "lien": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx",
+          "sens": "pour",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "Frappes américaines sur Cuba dans la nuit du 28/12 et loi sur les puces vers la Chine laissée entrer en vigueur : VIX +16 % à 17,26, contrats sur le Nasdaq 100 -0,91 %",
+          "poids": "faible",
+          "source": "ActionForex",
+          "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+          "sens": "contre",
+          "t": "2026-12-28"
+        }
+      ]
+    },
+    "GBP": {
+      "1j": {
+        "s": 8,
+        "m": 8,
+        "f": 0
+      },
+      "2j": {
+        "s": 9,
+        "m": 8,
+        "f": 1
+      },
+      "3j": {
+        "s": 14,
+        "m": 13,
+        "f": 1
+      },
+      "pourquoi": "Mardi sans donnée britannique : rien ne teste le pari de février (74 %).",
+      "bascule": "Une nouvelle géopolitique majeure lundi.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Taux OIS à 1 an 4,39 %, -0,19 sur une semaine",
+          "poids": "faible",
+          "source": "Banque d'Angleterre, courbe OIS",
+          "lien": "https://www.bankofengland.co.uk/statistics/yield-curves",
+          "sens": "contre",
+          "t": "2026-12-17"
+        }
+      ]
+    },
+    "JPY": {
+      "1j": {
+        "s": -25,
+        "m": -41,
+        "f": 16
+      },
+      "2j": {
+        "s": -24,
+        "m": -41,
+        "f": 17
+      },
+      "3j": {
+        "s": -28,
+        "m": -45,
+        "f": 17
+      },
+      "pourquoi": "USD/JPY à 162,78, plus haut depuis juillet : le choc de risque n'a pas aidé le yen ; le risque d'intervention monte, sans mot de Tokyo.",
+      "bascule": "Un résumé des opinions qui évoque une hausse rapprochée.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Résumé des opinions de la BoJ du 28/12 : un membre juge « considérable » le risque d'attendre vu la baisse du yen, mais aucun calendrier et deux votes pour le statu quo",
+          "poids": "faible",
+          "source": "investingLive (Banque du Japon)",
+          "lien": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+          "sens": "pour",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "USD/JPY à 162,78 le 28/12, plus haut depuis fin juillet ; le ministère des Finances était intervenu fin avril-début mai pour environ 11,7 billions de yens",
+          "poids": "faible",
+          "source": "investingLive",
+          "lien": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
+          "sens": "pour",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "Production industrielle japonaise de novembre +0,2 % sur un mois contre +1,2 % attendu ; ventes au détail +2,2 % sur un an contre +2,4 %",
+          "poids": "faible",
+          "source": "investingLive (gouvernement japonais)",
+          "lien": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+          "sens": "contre",
+          "t": "2026-12-28"
+        }
+      ]
+    },
+    "CHF": {
+      "1j": {
+        "s": -16,
+        "m": -24,
+        "f": 8
+      },
+      "2j": {
+        "s": -7,
+        "m": -24,
+        "f": 17
+      },
+      "3j": {
+        "s": -19,
+        "m": -36,
+        "f": 17
+      },
+      "pourquoi": "Choc de risque (Cuba, puces) sans profit pour le franc le 28/12 ; dépôts à vue à la BNS +5,2 Md : légère pression contre le franc.",
+      "bascule": "Une riposte chinoise ou cubaine datée.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Frappes américaines sur Cuba dans la nuit du 28/12 et loi sur les puces vers la Chine laissée entrer en vigueur : VIX +16 % à 17,26, contrats sur le Nasdaq 100 -0,91 %",
+          "poids": "faible",
+          "source": "ActionForex",
+          "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+          "sens": "pour",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "Dépôts à vue à la BNS 461,3 Md CHF au 25/12, contre 456,1 Md une semaine plus tôt",
+          "poids": "faible",
+          "source": "BNS, dépôts à vue",
+          "lien": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid",
+          "sens": "contre",
+          "t": "2026-12-25"
+        }
+      ]
+    },
+    "CAD": {
+      "1j": {
+        "s": 15,
+        "m": 23,
+        "f": -8
+      },
+      "2j": {
+        "s": 0,
+        "m": 23,
+        "f": -23
+      },
+      "3j": {
+        "s": -1,
+        "m": 22,
+        "f": -23
+      },
+      "pourquoi": "WTI clôturé à 79,89 $, sous le seuil de 80 $ : les incidents du Golfe ne tiennent plus le pétrole, et la BoC reste à l'arrêt.",
+      "bascule": "Une escalade dans le Golfe qui fait bondir le pétrole lundi.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Pétrole WTI clôturé à 79,89 $ le 28/12 (-1,29 %), contre 86,64 $ le 22/12 : la hausse de la semaine dernière s'efface",
+          "poids": "moyen",
+          "source": "FinancialJuice (NYMEX)",
+          "lien": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx",
+          "sens": "contre",
+          "t": "2026-12-28"
+        }
+      ]
+    },
+    "AUD": {
+      "1j": {
+        "s": 13,
+        "m": 29,
+        "f": -16
+      },
+      "2j": {
+        "s": 14,
+        "m": 29,
+        "f": -15
+      },
+      "3j": {
+        "s": 22,
+        "m": 37,
+        "f": -15
+      },
+      "pourquoi": "Frappes sur Cuba et loi sur les puces : VIX +16 %, Pékin promet de riposter. L'AUD, lié à la Bourse et à la Chine, est le plus exposé.",
+      "bascule": "Une baisse de plus de 2 % de la Bourse américaine lundi.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Frappes américaines sur Cuba dans la nuit du 28/12 et loi sur les puces vers la Chine laissée entrer en vigueur : VIX +16 % à 17,26, contrats sur le Nasdaq 100 -0,91 %",
+          "poids": "moyen",
+          "source": "ActionForex",
+          "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+          "sens": "contre",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "Pékin promet des « contre-mesures résolues » à la loi américaine sur les puces (ministère des Affaires étrangères, 28/12)",
+          "poids": "faible",
+          "source": "ActionForex (ministère chinois des Affaires étrangères)",
+          "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+          "sens": "contre",
+          "t": "2026-12-28"
+        }
+      ]
+    },
+    "NZD": {
+      "1j": {
+        "s": 10,
+        "m": 26,
+        "f": -16
+      },
+      "2j": {
+        "s": 19,
+        "m": 26,
+        "f": -7
+      },
+      "3j": {
+        "s": 18,
+        "m": 25,
+        "f": -7
+      },
+      "pourquoi": "Frappes sur Cuba et loi sur les puces : VIX +16 %, Pékin promet de riposter. Le NZD, devise de risque liée à la Chine, en pâtit.",
+      "bascule": "Une baisse de plus de 2 % de la Bourse américaine lundi.",
+      "le": "2026-12-28T22:24+01:00",
+      "faits": [
+        {
+          "fait": "Frappes américaines sur Cuba dans la nuit du 28/12 et loi sur les puces vers la Chine laissée entrer en vigueur : VIX +16 % à 17,26, contrats sur le Nasdaq 100 -0,91 %",
+          "poids": "moyen",
+          "source": "ActionForex",
+          "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+          "sens": "contre",
+          "t": "2026-12-28"
+        },
+        {
+          "fait": "Pékin promet des « contre-mesures résolues » à la loi américaine sur les puces (ministère des Affaires étrangères, 28/12)",
+          "poids": "faible",
+          "source": "ActionForex (ministère chinois des Affaires étrangères)",
+          "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+          "sens": "contre",
+          "t": "2026-12-28"
+        }
+      ]
+    }
+  },
+  "ajouts": [],
+  "ev": [
+    {
+      "t": "2026-12-30T19:00Z",
+      "dev": "USD",
+      "titre": "FOMC Meeting Minutes",
+      "fort": true,
+      "prevu": "",
+      "prec": ""
+    },
+    {
+      "t": "2026-12-31T01:30Z",
+      "dev": "AUD",
+      "titre": "PMI officiels chinois (NBS)",
+      "fort": true,
+      "prevu": "49,4 manufacturier",
+      "prec": ""
+    },
+    {
+      "t": "2026-12-31T13:30Z",
+      "dev": "USD",
+      "titre": "Inscriptions hebdomadaires au chômage",
+      "fort": true,
+      "prevu": "précédent 181 milliers",
+      "prec": ""
+    }
+  ],
+  "fiab": {
+    "1j": {
+      "pct": 50.0,
+      "bas": 48.7,
+      "haut": 51.2,
+      "n": 10014
+    }
+  },
+  "histo": [
+    [
+      "2026-12-28T23:12+01:00",
+      [
+        -7,
+        2,
+        8,
+        -25,
+        -16,
+        15,
+        13,
+        10
+      ]
+    ]
+  ]
+}

@@ -161,9 +161,9 @@ def en_texte(g, test=None, parts=None):
     t += [f"| {noms[e['h']]} | {e['ok']}/{e['n']} | {e['p']} | {'' if e['naif'] is None else str(round(e['naif'])) + ' %'} | {e['etat']} |" for e in g["echeances"]]
     if (test or {}).get("h"):
         t += ["", "## Mesures seules, rejouées sur le passé", "", "| échéance | dans le bon sens | intervalle à 95 % | les 2 premières moins les 2 dernières |", "|---|---|---|---|"]
-        t += [f"| {noms[h]} | {x['pct']} % | {x['bas']} à {x['haut']} % | {x['ecart']:+.2f} % par période |".replace(".", ",") for h, x in test["h"].items() if x.get("bas") is not None]
-        bons = [f"{m['nom']} à {noms[h]} ({'dans le bon sens' if x['tient'] > 0 else 'à l’envers'}, {x['ic']:+.3f})".replace(".", ",") for m in test.get("seules", []) for h, x in m["h"].items() if x["tient"]]
-        nb = sum(len(m["h"]) for m in test.get("seules", []))
+        t += [f"| {noms[h]} | {x['pct']} % | {x['bas']} à {x['haut']} % | {x['ecart']:+.2f} % par période |".replace(".", ",") for h, x in test["h"].items() if h in noms and x.get("bas") is not None]
+        bons = [f"{m['nom']} à {noms[h]} ({'dans le bon sens' if x['tient'] > 0 else 'à l’envers'}, {x['ic']:+.3f})".replace(".", ",") for m in test.get("seules", []) for h, x in m["h"].items() if h in noms and x["tient"]]
+        nb = sum(h in noms for m in test.get("seules", []) for h in m["h"])
         if nb:
             t += ["", f"Mesure par mesure, {nb} cas testés, dont environ {max(1, round(nb * .02))} passeraient par hasard. Ressortent : " + ("; ".join(bons) or "aucune") + ". Ne change pas les poids pour autant : la décision revient au propriétaire."]
         t += ["", "Là où l'intervalle contient 50 %, les mesures ne battent pas le hasard : un petit score n'y dit presque rien, et seul un fait net justifie d'insister."]

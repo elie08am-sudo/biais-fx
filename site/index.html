@@ -32,6 +32,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .vues{display:grid;gap:3px}
 .vues button{display:flex;align-items:center;gap:11px;height:42px;padding:0 11px;border-radius:12px;color:var(--v4);font-weight:500;white-space:nowrap;transition:background-color .2s,color .2s}
 .vues button:hover{color:var(--v5);background:var(--v0)}.vues button[aria-pressed=true]{background:var(--v1);color:var(--v5)}
+.scl{display:flex;align-items:center;gap:11px;height:42px;padding:0 11px;border-radius:12px;font-weight:500;color:var(--v5);text-decoration:none;box-shadow:inset 0 0 0 1px var(--v3);transition:background-color .2s}.scl:hover{background:var(--v1)}.scl .ic{color:var(--ha)}
 .vues .n{margin-left:auto;min-width:22px;padding:0 6px;border-radius:8px;background:var(--v2);font-size:13px;line-height:20px;text-align:center;color:var(--v5)}
 .mb{margin-top:auto;display:grid;gap:12px}
 .places{display:grid;gap:5px;padding:0 11px;color:var(--v35);font-size:13px}
@@ -55,16 +56,17 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .sug button{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:11px;width:100%;min-height:40px;padding:5px 11px;border-radius:11px}
 .sug button.ici{background:var(--v2)}
 .sug .ic{color:var(--v35)}.sug span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sug b{font-weight:500}.sug strong{font-weight:500}.sug em{font-style:normal;color:var(--v35);margin-left:8px}
-@media(max-width:1240px){.app{grid-template-columns:66px minmax(0,1fr)}.men{padding:18px 8px;align-items:center}.mq span,.vues span,.places,.etat span,.demo{display:none}.vues button{width:46px;height:46px;padding:0;justify-content:center;position:relative}.vues .n{position:absolute;right:0;top:2px;min-width:18px;padding:0 4px;line-height:17px;font-size:12px;margin:0}.etat{width:46px;height:46px;padding:0;justify-content:center}}
+@media(max-width:1240px){.app{grid-template-columns:66px minmax(0,1fr)}.men{padding:18px 8px;align-items:center}.mq span,.vues span,.scl span,.places,.etat span,.demo{display:none}.vues button,.scl{width:46px;height:46px;padding:0;justify-content:center;position:relative}.vues .n{position:absolute;right:0;top:2px;min-width:18px;padding:0 4px;line-height:17px;font-size:12px;margin:0}.etat{width:46px;height:46px;padding:0;justify-content:center}}
 @media(max-width:1000px){.cmd{flex-basis:46px}.cmd label{padding:0 14px}.cmd input,.cmd kbd{display:none}.cmd:focus-within{flex-basis:230px}.cmd:focus-within input{display:block}}
 @media(max-width:720px){.app{display:block}.men{position:fixed;z-index:30;inset:auto 0 0 0;height:auto;flex-direction:row;gap:0;padding:6px 10px calc(6px + env(safe-area-inset-bottom));background:rgba(22,22,24,.94);backdrop-filter:blur(14px);box-shadow:0 -1px 0 var(--v2)}
-.mq{display:none}.vues{display:flex;flex:1;justify-content:space-around}.vues button{width:auto;flex:1;height:50px;flex-direction:column;gap:2px;font-size:12px}.vues button span:not(.n){display:inline}.vues button[aria-pressed=true]{background:none}.vues button:not([aria-pressed=true]){color:var(--v35)}.vues .n{right:calc(50% - 26px);top:1px}.mb{margin:0;align-self:center}
+.mq{display:none}.vues{display:flex;flex:1;justify-content:space-around}.vues button,.scl{width:auto;flex:1;height:50px;flex-direction:column;gap:2px;font-size:12px}.scl{flex:0 0 62px;box-shadow:none}.scl span{display:inline}.vues button span:not(.n){display:inline}.vues button[aria-pressed=true]{background:none}.vues button:not([aria-pressed=true]){color:var(--v35)}.vues .n{right:calc(50% - 26px);top:1px}.mb{margin:0;align-self:center}
 .co{padding:0 8px calc(76px + env(safe-area-inset-bottom))}.barre{flex-wrap:wrap;padding:12px 4px 10px}.barre h1{font-size:22px;flex:1}.hz{order:5;flex-basis:100%;margin:0}.hz button{flex:1;padding:0;text-align:center}.hz .l{display:none}.hz .c{display:inline}}
 </style>
 <div class="app">
 <aside class="men">
   <div class="mq"><svg viewBox="0 0 26 26" aria-hidden="true"><g fill="#2EDDA0"><circle cx="4" cy="8" r="2.2"/><circle cx="10" cy="8" r="2.2"/><circle cx="10" cy="2.6" r="2.2" opacity=".55"/><circle cx="4" cy="13.4" r="2.2" opacity=".4"/><circle cx="10" cy="13.4" r="2.2" opacity=".4"/></g><g fill="#FF9450"><circle cx="16" cy="18" r="2.2"/><circle cx="22" cy="18" r="2.2"/><circle cx="22" cy="23.4" r="2.2" opacity=".55"/><circle cx="16" cy="12.6" r="2.2" opacity=".4"/><circle cx="22" cy="12.6" r="2.2" opacity=".4"/></g></svg><span>Biais FX</span></div>
   <nav class="vues" aria-label="Pages"><button data-vue="suivi" aria-pressed="true" aria-label="Suivi"><i data-ic="activity"></i><span>Suivi</span></button><button data-vue="classement" aria-pressed="false" aria-label="Classement"><i data-ic="bar-chart-2"></i><span>Classement</span></button><button data-vue="journal" aria-pressed="false" aria-label="Journal"><i data-ic="book"></i><span>Journal</span></button><button data-vue="donnees" aria-pressed="false" aria-label="Données"><i data-ic="database"></i><span>Données</span></button></nav>
+  <a class="scl" href="scalping.html" aria-label="Scalping"><i data-ic="zap"></i><span>Scalping</span></a>
   <div class="mb"><span class="demo" id="demo" hidden>Données d'exemple</span><div class="places" id="places"></div><button class="etat" id="etat" aria-label="Dernière mise à jour et sources"></button></div>
 </aside>
 <div class="co">
@@ -476,6 +478,7 @@ const I = {
 "check-circle":"<path d='M22 11.08V12a10 10 0 1 1-5.93-9.14'/><polyline points='22 4 12 14.01 9 11.01'/>",
 "database":"<ellipse cx='12' cy='5' rx='9' ry='3'/><path d='M21 12c0 1.66-4 3-9 3s-9-1.34-9-3'/><path d='M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5'/>",
 "book":"<path d='M4 19.5A2.5 2.5 0 0 1 6.5 17H20'/><path d='M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z'/>",
+"zap":"<polygon points='13 2 3 14 12 14 11 22 21 10 12 10 13 2'/>",
 "help-circle":"<circle cx='12' cy='12' r='10'/><path d='M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3'/><line x1='12' y1='17' x2='12.01' y2='17'/>",
 "check":"<polyline points='20 6 9 17 4 12'/>","minus":"<line x1='5' y1='12' x2='19' y2='12'/>",
 "download":"<path d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/><polyline points='7 10 12 15 17 10'/><line x1='12' y1='15' x2='12' y2='3'/>",

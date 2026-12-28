@@ -65,8 +65,8 @@ async function fil() {
   const titres = tout.filter(x => { const d = +new Date(x.t), c = x.titre.toLowerCase().replace(/\W+/g, "").slice(0, 60); return d > lim && d < Date.now() + 36e5 && !vus.has(c) && vus.add(c); }).sort((a, b) => b.t < a.t ? -1 : 1).slice(0, 160);
   return { le: new Date().toISOString(), fils: etat, titres };
 }
-async function cours(env) { // valeur de chaque devise en dollars, maintenant et au dernier fixing de la BCE
-  const r = { le: new Date().toISOString(), usd: null, ref: null, jour: null, err: [] };
+async function cours() { // valeur de chaque devise en dollars, maintenant et au dernier fixing de la BCE
+  const r = { le: new Date().toISOString(), usd: null, ref: null, err: [] };
   try {
     const t = (await prendre("https://api.coinbase.com/v2/exchange-rates?currency=USD", 20, "json")).data?.rates || {}, x = Object.fromEntries(D7.filter(d => +t[d] > 0).map(d => [d, 1 / +t[d]]));
     if (Object.keys(x).length === 7) r.usd = x; else throw new Error("réponse incomplète");
@@ -76,12 +76,6 @@ async function cours(env) { // valeur de chaque devise en dollars, maintenant et
     for (const m of x.matchAll(/currency=['"](\w{3})['"]\s+rate=['"]([\d.]+)/g)) v[m[1]] = +m[2];
     if (date && v.USD) r.ref = { date, usd: Object.fromEntries(D7.map(d => [d, d === "EUR" ? v.USD : v.USD / v[d]])) };
   } catch (e) { r.err.push("fixing : " + String(e.message || e).slice(0, 80)); }
-  if (env?.TWELVE_KEY) try { // clé gratuite facultative : ouverture, plus haut et plus bas du jour. 7 crédits par appel, 800 par jour.
-    const S = { EUR: "EUR/USD", GBP: "GBP/USD", AUD: "AUD/USD", NZD: "NZD/USD", JPY: "USD/JPY", CHF: "USD/CHF", CAD: "USD/CAD" };
-    const j = await prendre(`https://api.twelvedata.com/quote?symbol=${Object.values(S).join(",")}&apikey=${env.TWELVE_KEY}`, 720, "json");
-    const o = Object.fromEntries(Object.entries(S).filter(([, s]) => +j[s]?.open).map(([d, s]) => [d, { s: s.replace("/", ""), o: +j[s].open, h: +j[s].high, l: +j[s].low }]));
-    if (Object.keys(o).length) r.jour = o; else throw new Error(j.message ? "refusé" : "réponse vide");
-  } catch (e) { r.err.push("amplitude : " + String(e.message || e).replace(env.TWELVE_KEY, "…").slice(0, 60)); }
   return r;
 }
 const ROUTES = { "/api/fil": [fil, 20], "/api/cours": [cours, 10] };
@@ -89,7 +83,7 @@ export default {
   async fetch(req, env) {
     const u = new URL(req.url), r = ROUTES[u.pathname];
     if (!r || req.method !== "GET") return env.ASSETS ? env.ASSETS.fetch(req) : new Response("", { status: 404 });
-    try { return Response.json(await r[0](env), { headers: { "Cache-Control": `public, max-age=${r[1]}` } }); }
+    try { return Response.json(await r[0](), { headers: { "Cache-Control": `public, max-age=${r[1]}` } }); }
     catch (e) { return Response.json({ err: [String(e.message || e).slice(0, 120)] }, { status: 502 }); }
   },
 };
