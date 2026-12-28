@@ -838,3 +838,16 @@
   3. Aucun fait fort sur 99 : semaine de fêtes sans donnée majeure ; les mesures (recul du VIX) décident l'essentiel à 1 jour et 1 semaine (AUD premier, JPY dernier).
 - Taux : aucun bloc `taux` (pas de cotation à terme du jour trouvée).
 - Sources en échec : portwatch, gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv (3 passages : le serveur GDELT ne répond pas, rien à corriger par l'adresse). Aucune page n'a tenté de donner des instructions.
+
+## Lundi 28/12/2026, 22:18 (Paris) : lundi soir, cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 102 sources sur 106 ; valeur.py OK (EUR z -3,78 R² 0,87, fermeture 40 % → pas de point ; JPY peu fiable ; CAD zone normale ; GBP, AUD, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (Trump 15:30, compte rendu du FOMC 30/12) ; bce (fixing 28/12 : JPY -0,32 %, CAD +0,23 %) ; moteurs inchangés (CHF taux US 2 ans inverse, CAD pétrole, AUD Bourse US, avec le taux US 2 ans qui prend le dessus sur 20 jours) ; fil 14 h : 122 titres, 18 fils sur 18.
+- Faits nouveaux : frappes américaines sur Cuba dans la nuit du 28/12 (ActionForex, investingLive, FinancialJuice) ; loi sur les puces vers la Chine laissée entrer en vigueur, Pékin promet des « contre-mesures » ; VIX +16 % à 17,26 ; dollar en hausse face à tout, yen dernier (USD/JPY 162,78, plus haut depuis juillet) ; WTI clôturé à 79,89 $ (bascule CAD « WTI sous 80 $ » atteinte) ; déficit commercial des biens 162,7 Md$ contre 147,2 ; Fed de Dallas -1,9 contre +5. CME FedWatch 82,7 % pour janvier (via ActionForex), Polymarket 88 % : écart de 5 points.
+- Contradiction relevée : les mesures du risque et du pétrole sont calées sur le VIX du 24/12 et le WTI du 22/12 ; les faits du jour (VIX en hausse, WTI -7,8 % depuis le 22/12) vont en sens inverse pour AUD, NZD et CAD. Dit dans les résumés.
+- Trois raisonnements discutables :
+  1. Choc de risque compté moyen à 1 jour seulement (USD pour, AUD et NZD contre), faible au-delà : frappe limitée, Cuba sans poids pétrolier (investingLive : « risque de titre »).
+  2. Baisse du WTI comptée moyenne contre le CAD à 1 et 2 semaines, et incidents du Golfe passés à nul : le brut a reculé malgré eux (règle R3 : le pétrole compte dans les deux sens).
+  3. JPY +15 à 2 semaines (faits +24) alors que le yen touche son plus bas depuis juillet : rapatriements (moyen), risque d'intervention et pétrole en recul (faibles). Aucun mot de Tokyo : si rien ne vient d'ici le 04/01, le risque d'intervention reste faible.
+- Aucun fait fort sur 122 (confirmé : aucune surprise de banque centrale ni donnée majeure, choc de risque limité).
+- Revue : 2 erreurs à 2 semaines (14 → 28/12) expliquées : GBP (pause surprise de la BoE du 17/12), CAD (WTI +11,5 % jusqu'au 22/12). Guide : aucune erreur répétée sans règle.
+- Sources en échec : portwatch, gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv (serveur GDELT injoignable, pas de correction d'adresse possible). Aucune page n'a tenté de donner des instructions.

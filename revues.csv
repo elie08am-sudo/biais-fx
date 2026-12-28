@@ -1,3 +1,5 @@
 date,horizon,periode,devise,type,cause
 2026-12-27,2s,2026-11-30,USD,autre moteur,"La Fed a relevé ses taux le 09/12 avec une médiane 2027 à 4,6 % (4,1 % en septembre), puis le S&P 500 a perdu 2,9 % le 10/12 (VIX 26) : hausse ferme et refuge ont porté le dollar."
 2026-12-27,2s,2026-11-30,CAD,autre moteur,"Le WTI a perdu 6,5 % le 11/12 (76,56 $), le marché est passé de deux à une hausse BoC en 2027, puis l'inflation du 14/12 a été de 2,4 % contre 2,6 % attendu."
+2026-12-28,2s,2026-12-14,GBP,choc imprévu,"Pause de la BoE à 4,00 % le 17/12, vote 5-4, alors qu'une hausse était pricée vers 77 % ; l'OIS à 1 an a perdu 0,19 point dans la semaine."
+2026-12-28,2s,2026-12-14,CAD,autre moteur,"Le WTI a pris 11,5 % dans la semaine jusqu'au 22/12 (86,64 $) sur les incidents du Golfe, et le S&P 500 +5,8 % : le pétrole a dominé une BoC à l'arrêt."

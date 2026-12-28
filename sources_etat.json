@@ -354,28 +354,28 @@
     "nom": "FMI PortWatch, détroit d'Ormuz",
     "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 1,
+    "echecs_de_suite": 2,
     "erreur": "réponse reçue mais aucune donnée lisible"
   },
   "gdelt_media_ormuz": {
     "nom": "GDELT, détroit d'Ormuz",
     "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 2,
+    "echecs_de_suite": 3,
     "erreur": "HTTP 429"
   },
   "gdelt_media_douane": {
     "nom": "GDELT, droits de douane",
     "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 2,
+    "echecs_de_suite": 3,
     "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "gdelt_media_interv": {
     "nom": "GDELT, intervention sur le yen",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 3,
+    "echecs_de_suite": 4,
     "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "eurostat_ipch": {

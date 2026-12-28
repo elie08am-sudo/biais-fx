@@ -1,4 +1,4 @@
-# GUIDE · 28/12/2026 07:22
+# GUIDE · 28/12/2026 22:25
 
 Refait par `scripts/guide.py` à chaque passage. Ne pas modifier à la main : ce serait effacé au passage suivant.
 
@@ -21,7 +21,7 @@ Aucune.
 |---|---|---|---|---|
 | 1 jour | 0/0 | 0 |  | aucune période close |
 | 1 semaine | 0/0 | 0 |  | aucune période close |
-| 2 semaines | 2/3 | 1 | 0 % | trop tôt |
+| 2 semaines | 2/7 | 2 | 14 % | trop tôt |
 | 1 mois | 0/0 | 0 |  | aucune période close |
 | 3 mois | 0/0 | 0 |  | aucune période close |
 | 6 mois | 0/0 | 0 |  | aucune période close |
@@ -31,18 +31,20 @@ Aucune.
 
 | échéance | dans le bon sens | intervalle à 95 % | les 2 premières moins les 2 dernières |
 |---|---|---|---|
-| 1 jour | 50,0 % | 48,8 à 51,2 % | -0,00 % par période |
+| 1 jour | 50,0 % | 48,7 à 51,2 % | -0,00 % par période |
 | 1 semaine | 50,0 % | 47,5 à 52,5 % | +0,01 % par période |
 | 2 semaines | 48,9 % | 45,6 à 52,2 % | -0,12 % par période |
 | 1 mois | 50,0 % | 45,1 à 54,9 % | -0,06 % par période |
 | 3 mois | 52,5 % | 45,5 à 59,5 % | +0,02 % par période |
 | 6 mois | 45,3 % | 32,6 à 57,9 % | -0,43 % par période |
 
+Mesure par mesure, 31 cas testés, dont environ 1 passeraient par hasard. Ressortent : aucune. Ne change pas les poids pour autant : la décision revient au propriétaire.
+
 Là où l'intervalle contient 50 %, les mesures ne battent pas le hasard : un petit score n'y dit presque rien, et seul un fait net justifie d'insister.
 
 ## Erreurs relevées au contrôle, 7 jours
 
-- chiffre inexact : 2
-- aucun fait fort : 2
+- chiffre inexact : 6
+- aucun fait fort : 5
 
-Sources en panne depuis trois passages ou plus : GDELT, intervention sur le yen (3).
+Sources en panne depuis trois passages ou plus : GDELT, détroit d'Ormuz (3), GDELT, droits de douane (3), GDELT, intervention sur le yen (4).

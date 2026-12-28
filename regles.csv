@@ -1,7 +1,7 @@
 id,ne_le,motif,devises,canal,regle,statut,avant_ok,avant_n,apres_ok,apres_n,juge_le
 R1,2026-12-12,lecon:1,USD,,"Pendant un choc de risque ou à la veille de la Fed, un argument contre le dollar fondé sur une donnée ou sur « déjà pricé » reste faible.",à l'essai,0,0,0,0,
-R2,2026-12-19,lecon:2,JPY,,"Tant que la BoJ ou le risque d'intervention sont le thème du moment, « la Fed monte » reste un argument faible contre le yen.",à l'essai,1,1,0,0,
-R3,2026-12-19,lecon:3,CAD,,"Une donnée canadienne décevante ne devient « forte » qu'après deux jours de réaction du cours, et le pétrole compte dans les deux sens.",à l'essai,0,1,0,0,
+R2,2026-12-19,lecon:2,JPY,,"Tant que la BoJ ou le risque d'intervention sont le thème du moment, « la Fed monte » reste un argument faible contre le yen.",à l'essai,1,2,0,0,
+R3,2026-12-19,lecon:3,CAD,,"Une donnée canadienne décevante ne devient « forte » qu'après deux jours de réaction du cours, et le pétrole compte dans les deux sens.",à l'essai,0,2,0,0,
 R4,2026-12-26,lecon:4,EUR GBP,positionnement,"Une position extrême des fonds, sans rendez-vous daté qui puisse surprendre la foule, reste un argument faible.",à l'essai,0,0,0,0,
-R5,2026-12-26,lecon:5,JPY,,Une hausse pricée à plus de 80 % n'est pas un argument moyen : seul un signal sur le calendrier suivant compte.,à l'essai,1,1,0,0,
-R6,2026-12-26,lecon:6,AUD,,"Tant que l'AUD suit la Bourse américaine, un argument contre lui fondé sur la RBA, sans donnée nouvelle, reste faible.",à l'essai,1,1,0,0,
+R5,2026-12-26,lecon:5,JPY,,Une hausse pricée à plus de 80 % n'est pas un argument moyen : seul un signal sur le calendrier suivant compte.,à l'essai,1,2,0,0,
+R6,2026-12-26,lecon:6,AUD,,"Tant que l'AUD suit la Bourse américaine, un argument contre lui fondé sur la RBA, sans donnée nouvelle, reste faible.",à l'essai,1,2,0,0,

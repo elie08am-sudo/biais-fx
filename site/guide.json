@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-28T07:22+01:00",
+  "maj": "2026-12-28T22:25+01:00",
   "echeances": [
     {
       "h": "1j",
@@ -20,10 +20,10 @@
     {
       "h": "2s",
       "ok": 2,
-      "n": 3,
-      "p": 1,
+      "n": 7,
+      "p": 2,
       "etat": "trop tôt",
-      "naif": 0.0
+      "naif": 14.285714285714286
     },
     {
       "h": "1m",
@@ -84,7 +84,7 @@
       "regle": "Tant que la BoJ ou le risque d'intervention sont le thème du moment, « la Fed monte » reste un argument faible contre le yen.",
       "statut": "à l'essai",
       "avant_ok": 1,
-      "avant_n": 1,
+      "avant_n": 2,
       "apres_ok": 0,
       "apres_n": 0,
       "juge_le": ""
@@ -98,7 +98,7 @@
       "regle": "Une donnée canadienne décevante ne devient « forte » qu'après deux jours de réaction du cours, et le pétrole compte dans les deux sens.",
       "statut": "à l'essai",
       "avant_ok": 0,
-      "avant_n": 1,
+      "avant_n": 2,
       "apres_ok": 0,
       "apres_n": 0,
       "juge_le": ""
@@ -126,7 +126,7 @@
       "regle": "Une hausse pricée à plus de 80 % n'est pas un argument moyen : seul un signal sur le calendrier suivant compte.",
       "statut": "à l'essai",
       "avant_ok": 1,
-      "avant_n": 1,
+      "avant_n": 2,
       "apres_ok": 0,
       "apres_n": 0,
       "juge_le": ""
@@ -140,7 +140,7 @@
       "regle": "Tant que l'AUD suit la Bourse américaine, un argument contre lui fondé sur la RBA, sans donnée nouvelle, reste faible.",
       "statut": "à l'essai",
       "avant_ok": 1,
-      "avant_n": 1,
+      "avant_n": 2,
       "apres_ok": 0,
       "apres_n": 0,
       "juge_le": ""
@@ -149,17 +149,25 @@
   "controles": [
     [
       "chiffre inexact",
-      2
+      6
     ],
     [
       "aucun fait fort",
-      2
+      5
     ]
   ],
   "pannes": [
     {
-      "n": "GDELT, intervention sur le yen",
+      "n": "GDELT, détroit d'Ormuz",
       "k": 3
+    },
+    {
+      "n": "GDELT, droits de douane",
+      "k": 3
+    },
+    {
+      "n": "GDELT, intervention sur le yen",
+      "k": 4
     }
   ]
 }
