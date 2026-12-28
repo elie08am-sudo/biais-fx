@@ -308,9 +308,23 @@ def tester(brut, cours):
         b = journal.bilan(per)
         a = lambda x, n=1: None if x is None else round(x, n)  # noqa: E731
         res[h] = {"periodes": b["periodes"], "n": b["n"], "pct": a(b.get("pct")), "bas": a(b.get("bas")), "haut": a(b.get("haut")), "naif": a(b.get("naif_pct")),
+                  "dev": {d: [sum(x["v"] == "oui" for x in g), len(g)] for d in DEVISES for g in [[x for p in per for x in p["l"] if x["d"] == d and x["n"]]]},
                   "ic": a(b.get("ic"), 3), "ecart": a(sum(ecarts) / len(ecarts), 3), "depuis": per[0]["j"].isoformat(),
                   "ans": [[a_, sum(x["v"] == "oui" for x in g), sum(x["n"] != 0 for x in g)] for a_ in sorted({p["j"].year for p in per}) for g in [[x for p in per if p["j"].year == a_ for x in p["l"]]]]}
     return {"le": dt.date.today().isoformat(), "mesures": [m[0] for m in MESURES.values() if m[3]], "h": res}
+
+
+def rejouer(brut, cours, n=300):
+    """Les scores des mesures seules, recalculés pour les n derniers fixings avec les données déjà publiées à chaque date.
+    La page s'en sert pour montrer un biais dans le temps avant que le bot ait sa propre mémoire."""
+    s, jours = Series(brut, passe=True), sorted(cours)[-n:]
+    res = {"le": dt.date.today().isoformat(), "devises": DEVISES, "dates": [], "s": {h: [] for h in HZ}}
+    for j in jours:
+        res["dates"].append(j.isoformat())
+        for h in HZ:
+            m = calculer_une(s, j, h)
+            res["s"][h].append([round(m[d]) for d in DEVISES] if m else None)
+    return res
 
 
 def calculer_une(s, t, h):

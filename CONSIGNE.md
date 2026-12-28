@@ -128,7 +128,7 @@ Tu ne modifies jamais `GUIDE.md`, `regles.csv`, `METHODE.md`, `CONSIGNE.md` ni l
 ## 8. Sauvegarder
 
 1. Ajoute à `journal.md` : date, type de passage, les trois raisonnements les plus discutables et pourquoi tu as tranché ainsi, sources en échec. Garde 60 jours, déplace le reste dans `archives/journal-<année>-<mois>.md`.
-2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/` (dont `scores.json` et, une fois par semaine, `test.json`), `grille_historique.csv`, `preuves.csv`, `revues.csv`, `GUIDE.md`, `regles.csv`, `controles.csv`, `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
+2. `git add -A`, `git pull --rebase origin main`, commit, push sur `main`. **C'est ce push qui met la page en ligne**, et ce qui n'est pas poussé est perdu : le passage suivant repart d'une copie neuve. Vérifie que le commit contient `site/` (dont `scores.json`, `passe.json` et, une fois par semaine, `test.json`), `grille_historique.csv`, `preuves.csv`, `revues.csv`, `GUIDE.md`, `regles.csv`, `controles.csv`, `probabilites.csv`, `indicateurs.csv`, `surprises.csv`, `sources_etat.json` et `journal.md`. Ne commite jamais `sortie/` ni `donnees/`.
 3. Si le push échoue, réessaie une fois, puis dis-le en tête du compte rendu.
 
 ## 9. Le samedi : prendre du recul
