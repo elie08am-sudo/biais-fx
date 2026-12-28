@@ -101,7 +101,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .lig{position:relative;flex:1 1 72px;min-height:72px;display:grid;grid-template-columns:var(--c);gap:var(--g);align-items:center;width:100%;padding:0 12px;border-radius:14px;transition:background-color .18s}
 .lig:hover,.lig[aria-pressed=true]{background:var(--v1)}
 .lig .qui{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:7px 8px}
-.lig .qui b{font-size:17px;font-weight:600}.lig .qui strong{font-size:25px;font-weight:500;line-height:1;letter-spacing:-.02em;color:var(--tc)}
+.lig .qui b{font-size:17px;font-weight:600}.op{display:none;width:15px;height:15px;margin-left:7px;vertical-align:-1px;fill:none;stroke:var(--v35);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}.lig.opp .op{display:inline}.lig .qui strong{font-size:25px;font-weight:500;line-height:1;letter-spacing:-.02em;color:var(--tc)}
 .p7{grid-column:1/-1;display:flex;gap:3px}.p7 i{flex:1;height:7px;border-radius:2.5px;background:var(--f);transition:background-color .3s}.p7 i.a{box-shadow:0 0 0 1.5px var(--v0),0 0 0 3px var(--v5)}
 .lig canvas{display:block;width:100%;height:72px}
 .st{text-align:right;line-height:1.25}.st b{display:block;font-weight:600;font-size:16px;white-space:nowrap}.st small{font-size:13px;color:var(--v35);white-space:nowrap}
@@ -482,7 +482,8 @@ const I = {
 const ic = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 document.querySelectorAll("[data-ic]").forEach(e => { e.outerHTML = ic(e.dataset.ic); });
 const $ = id => document.getElementById(id);
-const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const insec = s => String(s ?? "").replace(/ (?=[%:;!?»])/g, "\u00a0"); // pas de « % » seul en début de ligne
+const esc = s => insec(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const NOMS = {"-3":"Fortement baissier","-2":"Baissier","-1":"Faiblement baissier","0":"Neutre","1":"Faiblement haussier","2":"Haussier","3":"Fortement haussier"};
 const FOND = {"-3":"#FFAE78","-2":"#DB7830","-1":"#54301C","0":"#2A2A2F","1":"#174C3A","2":"#2BC28E","3":"#A6F7DA"};
@@ -624,6 +625,7 @@ const paire = (a,b) => ORDRE.indexOf(a) <= ORDRE.indexOf(b) ? [a,b] : [b,a];
 const ecart = (a,b,h,date) => { const x = niveau(a,h,date), y = niveau(b,h,date); return x === null || y === null ? null : x - y; };
 const ecartS = (a,b,h,date) => { const x = score(a,h,date), y = score(b,h,date); return x === null || y === null ? null : x - y; }; // écart de score d'une paire
 const dire = x => degS(x) || Math.abs(x) < 3 ? NOMS[degS(x)] : `Neutre, penche ${x > 0 ? "haussier" : "baissier"}`;
+const oppose = c => !!c && c.mes*c.fts < 0 && Math.min(Math.abs(c.mes), Math.abs(c.fts)) >= 8; // mesures et faits se contredisent, chacun d'au moins un fait faible
 const demi = e => e === 0 ? 0 : Math.sign(e) * borne(Math.ceil(Math.abs(e)/2), 1, 3); // écart de −6 à +6 ramené aux 7 teintes
 
 // ================================================================ scores dans le temps
@@ -695,7 +697,7 @@ const DU = n => n <= 0 ? "ce jour" : n === 1 ? "1 jour" : n < 60 ? `${n} j` : n 
 function batirSuivi() {
   $("hz").innerHTML = G.horizons.map(h => `<button data-col="${esc(h.id)}" aria-pressed="false" aria-label="${esc(h.nom)}"><span class="l">${esc(h.nom)}</span><span class="c">${esc(BREF[h.id] || h.nom)}</span></button>`).join("");
   $("portee").innerHTML = PORTEES.map(([n,t]) => `<button data-n="${n}" aria-pressed="false">${t}</button>`).join("");
-  $("lignes").innerHTML = G.devises.map(v => `<button class="lig" data-d="${esc(v.code)}" aria-pressed="false"><span class="qui"><b>${esc(v.code)}</b><strong></strong><span class="p7" aria-hidden="true">${G.horizons.map(h => `<i data-p7="${esc(h.id)}"></i>`).join("")}</span></span><canvas data-d="${esc(v.code)}" aria-hidden="true"></canvas><span class="st cr"><b></b><small></small></span><span class="st v7"></span><span class="st pr"></span><i class="pou" hidden></i></button>`).join("") + `<div class="fil" id="fil"><i></i></div>`;
+  $("lignes").innerHTML = G.devises.map(v => `<button class="lig" data-d="${esc(v.code)}" aria-pressed="false"><span class="qui"><b>${esc(v.code)}<svg class="op" viewBox="0 0 24 24" role="img" aria-label="mesures et faits opposés"><path d="M3 8h13M12 4l4 4-4 4M21 16H8M12 12l-4 4 4 4"/></svg></b><strong></strong><span class="p7" aria-hidden="true">${G.horizons.map(h => `<i data-p7="${esc(h.id)}"></i>`).join("")}</span></span><canvas data-d="${esc(v.code)}" aria-hidden="true"></canvas><span class="st cr"><b></b><small></small></span><span class="st v7"></span><span class="st pr"></span><i class="pou" hidden></i></button>`).join("") + `<div class="fil" id="fil"><i></i></div>`;
   if (!aCours()) return; const der = Math.max(1, N());
   RJ = [...C.dates, null]; $("temps").max = der; $("temps").value = der; $("demo").hidden = !G.exemple;
 }
@@ -705,6 +707,7 @@ function lignes(i) { // les chiffres d'une date : i = rang du fixing, N() pour m
     b.style.setProperty("--tc", teint(x)); b.querySelector(".qui strong").textContent = x === null ? "—" : signe(x);
     b.querySelectorAll("[data-p7]").forEach(e => { const y = serieS(d,e.dataset.p7)[i]; e.style.cssText = y === null ? "--f:var(--v2)" : teinteS(y); e.classList.toggle("a", e.dataset.p7 === h); });
     const cr = b.querySelector(".cr"); cr.classList.toggle("non", mv === null || mv*x < 0); cr.innerHTML = `<b>${mv === null ? "—" : pct(mv,1)}</b><small>${x === null ? "" : DU(jours(debutCamp(k), live ? jourGrille() : C.dates[f]))}</small>`;
+    b.classList.toggle("opp", live && oppose(c));
     const v = var7(d,h,i), e7 = b.querySelector(".v7"); e7.classList.toggle("non", !v || !v.v); e7.innerHTML = `<b><span class="tl">7 j</span>${v ? signe(v.v) : "—"}</b>${v ? `<small>${v.de === null ? "mesures" : "de " + signe(v.de)}</small>` : ""}`;
     const pr = b.querySelector(".pr"), df = live && c ? dernierFait(c) : null, a = df ? Math.max(0, jours(df, jourGrille())) : null; pr.classList.toggle("vx", a !== null && a > VIEUX[h]); pr.innerHTML = `<b><span class="tl">fait</span>${a === null ? "—" : a + " j"}</b>`;
     b.setAttribute("aria-label", `${d}, ${nomH(h)} : ${x === null ? "aucun score" : `${signe(x)}, ${dire(x)}`}${mv === null ? "" : `, cours ${pct(mv,1)} depuis le début du camp`}`); });
@@ -734,8 +737,8 @@ function fiche() {
   const d = S.sel, h = S.h, i = iVue(), live = !S.date, x = serieS(d,h)[i], c = caseDe(d,h), k = camp(d,h,i), j = jours(debutCamp(k), live ? jourGrille() : S.date), e = $("fiche"); if (!c) return;
   const m = Math.max(40, Math.abs(c.mes||0), Math.abs(c.fts||0)); e.style.setProperty("--tc", teint(x));
   if (e.dataset.d !== d || !e.firstChild) { e.dataset.d = d; e.innerHTML = `<div class="n1"><h2>${esc(d)}<small>${esc(G.devises.find(y => y.code === d)?.nom)}</small></h2><button class="gob" data-ouvrir aria-label="Dossier complet">Dossier${ic("chevron-right")}</button></div><div class="n2"><span class="gros"></span><span class="dit"></span></div><p></p><div class="prf"><canvas aria-hidden="true"></canvas><div>${G.horizons.map(y => `<button data-col="${esc(y.id)}" aria-label="${esc(y.nom)}">${esc(BREF[y.id])}</button>`).join("")}</div></div><div class="cp"></div><div class="bas1"><span>Ferait basculer</span><p></p></div>`; e._av = null; }
-  e.querySelector(".gros").textContent = x === null ? "—" : signe(x); e.querySelector(".dit").innerHTML = `<b>${x === null ? "Aucun score" : dire(x)}</b>${x === null ? "" : j > 0 ? `même camp depuis ${DU(j)}` : serieS(d,h)[N()-1] === null ? "premier score" : "nouveau camp"}`;
-  e.querySelector("p").textContent = live ? c.court : ""; e.querySelector("p").hidden = !live; const ba = e.querySelector(".bas1"); ba.hidden = !live || !c.bascule; ba.querySelector("p").textContent = c.bascule || "";
+  e.querySelector(".gros").textContent = x === null ? "—" : signe(x); e.querySelector(".dit").innerHTML = `<b>${x === null ? "Aucun score" : dire(x)}</b>${x === null ? "" : live && oppose(c) ? "mesures et faits opposés" : j > 0 ? `même camp depuis ${DU(j)}` : serieS(d,h)[N()-1] === null ? "premier score" : "nouveau camp"}`;
+  e.querySelector("p").textContent = live ? insec(c.court) : ""; e.querySelector("p").hidden = !live; const ba = e.querySelector(".bas1"); ba.hidden = !live || !c.bascule; ba.querySelector("p").textContent = insec(c.bascule);
   e.querySelectorAll("[data-col]").forEach(b => b.setAttribute("aria-pressed", b.dataset.col === h));
   e.querySelector(".cp").hidden = !live || c.mes === undefined; if (live && c.mes !== undefined) e.querySelector(".cp").innerHTML = [["Mesures",c.mes],["Faits",c.fts]].map(([a,v]) => `<div><span>${a}</span>${barres(v,0,null,m)}<strong>${signe(v)}</strong></div>`).join("");
   profil(e, G.horizons.map(y => nbPt(serieS(d,y.id)[i])));
@@ -1311,7 +1314,7 @@ $("sug").addEventListener("pointerdown", e => { const b = e.target.closest("[dat
 const VISITE = {
 suivi:[
 ["#hz","Échéance","La durée sur laquelle tu raisonnes. Toute la page change avec ce choix.","Prends la durée de ton trade, pas une autre."],
-["#lignes .lig .qui strong","Score","La force de la devise face aux sept autres, de −100 à +100. Vert : au-dessus de la moyenne. Orange : en dessous. Gris : neutre.","Voir en un coup d'œil qui est fort et qui est faible."],
+["#lignes .lig .qui strong","Score","La force de la devise face aux sept autres, de −100 à +100. Vert : au-dessus de la moyenne. Orange : en dessous. Gris : neutre. Deux flèches à côté du nom : les mesures et les faits se contredisent, le score cache un désaccord.","Voir en un coup d'œil qui est fort et qui est faible."],
 ["#lignes .lig .p7","Les sept cases","Le biais à 1 jour, 1 et 2 semaines, 1, 3 et 6 mois, 1 an, de gauche à droite. La case entourée est l'échéance choisie. Plus la couleur est vive, plus le score est fort.","Vérifier si le court et le long terme vont dans le même sens."],
 ["#lignes .lig canvas","Points et ligne blanche","Les points : le score, jour après jour. Au-dessus du milieu en vert, en dessous en orange. Points pâles : le marché a fait l'inverse. La ligne : le cours face aux sept autres devises, à la même échelle sur les huit lignes. L'anneau : le jour où le biais a changé de camp.","Voir si le cours a suivi le biais, et depuis quand."],
 ["#lignes .lig .cr","Cours depuis","Le mouvement du cours depuis que le biais est de ce côté, et depuis combien de temps. En gris : le cours est allé contre le biais.","Savoir si le mouvement est déjà fait ou pas encore."],

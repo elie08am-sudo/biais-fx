@@ -243,6 +243,8 @@ Le système ne promet pas de battre le hasard ; il doit pouvoir montrer s'il éc
 
 **Mesures contre faits, en direct** (`m` et `f` dans `site/scores.json`, à côté du score `s`). Les deux moitiés du score sont gardées à chaque passage et jugées séparément, sur les mêmes périodes. C'est la seule façon de savoir si les faits (décisions, discours, surprises) apportent quelque chose que les séries n'ont pas : ils ne peuvent pas être rejoués sur le passé.
 
+**Désaccord.** Quand les mesures et les faits sont de signes contraires et pèsent chacun au moins 8 points, la page le signale à côté du nom de la devise : un score proche de zéro peut venir d'arguments absents ou d'arguments forts qui s'annulent, et ce n'est pas la même chose. Convention personnelle.
+
 **Paliers.** Deux devises à moins de 8 points (un fait faible) ne se départagent pas : la page les réunit en un seul bloc. Convention personnelle.
 
 **Le passé recalculé** (`site/passe.json`, à chaque passage). Les mêmes mesures, pour les 300 derniers fixings, avec les seules données publiées à chaque date. La page s'en sert pour montrer un biais dans le temps avant le 28/12/2026, date du premier score en direct. Ces scores ne contiennent aucun fait.
