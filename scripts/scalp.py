@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """La page scalping (site/scalping.html) : biais à 1, 2 et 3 jours, écrits dans site/scalping.json.
 
+    python scripts/scalp.py quel            # quelle consigne suivre à cette heure
     python scripts/scalp.py etat [heures]   # passage court : biais en place, faits du jour, rendez-vous, titres récents
     python scripts/scalp.py verifier        # contrôle sortie/scalp.json
     python scripts/scalp.py publier         # calcule et écrit ; sans sortie/scalp.json, reprend seulement la grille
@@ -183,6 +184,19 @@ def lire_sortie():
         return json.load(f)
 
 
+def quel(m, complet):
+    """Consigne du moment. En journée, un passage court, sauf si la grille n'a pas été refaite aujourd'hui (passage du matin manqué)."""
+    if not 8 <= m.hour < 21:
+        return "CONSIGNE_COMPLETE.md"
+    if m.weekday() >= 5:
+        return "aucune : marché fermé, arrête-toi sans rien écrire"
+    return "CONSIGNE_COURTE.md" if complet.astimezone(m.tzinfo).date() == m.date() else "CONSIGNE_COMPLETE.md"
+
+
+def cmd_quel():
+    print(quel(maintenant(), dernier_complet(cases())))
+
+
 def cmd_etat():
     import donnees, sources
     series_courtes()
@@ -231,7 +245,7 @@ def cmd_publier():
 
 
 if __name__ == "__main__":
-    cmds = {"etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier}
+    cmds = {"quel": cmd_quel, "etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds:
-        sys.exit("usage : python scripts/scalp.py [etat [heures]|verifier|publier]")
+        sys.exit("usage : python scripts/scalp.py [quel|etat [heures]|verifier|publier]")
     cmds[sys.argv[1]]()

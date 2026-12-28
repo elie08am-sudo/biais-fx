@@ -17,7 +17,7 @@ Une page web qui tient à jour les biais fondamentaux de 8 devises sur 7 échéa
 | `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json`, `journal.json`, `guide.json`, `scores.json` (les 56 scores de chaque passage, et la part des mesures et des faits), `passe.json` (un an de scores recalculés, mesures seules), `test.json` (les mesures jugées sur dix ans, par échéance et par devise), `seance.json` (le biais 1 jour face au mouvement de la journée) |
 | `site/scalping.html` | la page scalping, à garder en colonne à gauche de l'écran ; ses biais sont dans `site/scalping.json` |
 | `worker/index.js` | le direct de la page scalping (`/api/fil`, `/api/cours`), sans clé ni compte |
-| `CONSIGNE.md` | l'aiguillage : `CONSIGNE_COMPLETE.md` à 7 h 17 et 22 h 17, `CONSIGNE_COURTE.md` à 11 h 17, 15 h 17 et 18 h 17 |
+| `CONSIGNE.md` | l'aiguillage : `CONSIGNE_COMPLETE.md` le matin et le soir, `CONSIGNE_COURTE.md` en journée |
 | `etudes/` | études ponctuelles, jamais lancées par le bot |
 | `site/exemple/` | données d'exemple, affichées tant que le bot n'a rien écrit |
 | `grille_historique.csv`, `preuves.csv`, `revues.csv` | chaque biais, chaque fait et chaque erreur expliquée |

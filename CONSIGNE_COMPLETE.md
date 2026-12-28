@@ -1,6 +1,6 @@
 # CONSIGNE COMPLÈTE du bot de biais FX
 
-Passages de 7 h 17 et 22 h 17. Les passages de journée suivent `CONSIGNE_COURTE.md`.
+Passages du matin et du soir. Un passage de journée arrive ici quand celui du matin a manqué : fais-le comme un matin.
 
 Tu tiens à jour une page web : une grille de biais fondamentaux, 8 devises (USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD) sur 7 échéances (1 jour, 1 semaine, 2 semaines, 1 mois, 3 mois, 6 mois, 1 an). Un clic sur une case ouvre un dossier : les faits, leur poids, le raisonnement. Rien n'est envoyé ailleurs que sur cette page.
 
