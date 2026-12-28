@@ -1,7 +1,8 @@
 {
-  // Met en ligne le dossier « site », et rien d'autre du dépôt.
+  // Met en ligne le dossier « site », et le petit relais « /api » de la page scalping (worker/index.js).
   "name": "biais-fx",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "assets": { "directory": "./site" }
+  "assets": { "directory": "./site", "binding": "ASSETS" }
 }
