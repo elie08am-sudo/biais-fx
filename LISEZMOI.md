@@ -14,7 +14,8 @@ Une page web qui tient à jour les biais fondamentaux de 8 devises sur 7 échéa
 | `scripts/journal.py` | le biais contre le mouvement réel : périodes, verdicts, statistiques |
 | `scripts/valeur.py`, `scripts/donnees.py` | juste valeur de court terme ; calendrier, moteurs, fixings |
 | `wrangler.jsonc` | ce que Cloudflare met en ligne : le dossier `site`, rien d'autre |
-| `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json`, `journal.json`, `guide.json`, `scores.json` (les 56 scores de chaque passage, et la part des mesures et des faits), `passe.json` (un an de scores recalculés, mesures seules), `test.json` (les mesures jugées sur dix ans, par échéance et par devise) |
+| `site/` | la page, et ses données : `grille.json`, `donnees.json`, `cours.json`, `journal.json`, `guide.json`, `scores.json` (les 56 scores de chaque passage, et la part des mesures et des faits), `passe.json` (un an de scores recalculés, mesures seules), `test.json` (les mesures jugées sur dix ans, par échéance et par devise), `seance.json` (le biais 1 jour face au mouvement de la journée) |
+| `etudes/` | études ponctuelles, jamais lancées par le bot |
 | `site/exemple/` | données d'exemple, affichées tant que le bot n'a rien écrit |
 | `grille_historique.csv`, `preuves.csv`, `revues.csv` | chaque biais, chaque fait et chaque erreur expliquée |
 | `probabilites.csv`, `indicateurs.csv` | probabilités de réunion et valeurs relevées, jour par jour |

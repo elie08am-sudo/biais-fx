@@ -323,6 +323,10 @@ body:has(#lignes:hover) #hx,body:has(#lignes:hover) #vx{opacity:0!important}
 .mm{padding:0 20px 18px}.mm table{border-spacing:0}.mm th{font-weight:500;text-align:left;font-size:14px;color:var(--v4);height:32px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mm thead th{text-align:center;font-size:13px;color:var(--v35);border-radius:9px 9px 0 0}.mm thead th:first-child{width:27%}.mm .c{display:none}.mm .ti th{font-size:13px;color:var(--v35);padding-top:10px;height:36px}
 .mm td{text-align:center;height:34px}.mm td b{font-weight:500;color:var(--v35);display:inline-block;min-width:44px;line-height:26px;border-radius:8px}.mm td b.g{background:#174C3A;color:#C9FDEB}.mm td b.x{background:#54301C;color:#FFD3B5}.mm td i{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--v3);vertical-align:middle}.mm .ici{background:var(--v1);color:var(--v5)}.mm td.ici b:not(.g):not(.x){color:var(--v5)}
 .pg{width:12px;height:12px;border-radius:4px;background:#1F9A71}.pg.x{background:#B5601F}.pg.z{background:var(--v3)}
+.sea{padding:0 20px 18px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px}.sea .r{display:grid;gap:14px;align-content:start}.sea .r div{display:grid;gap:1px}.sea .r b{font-size:30px;font-weight:500;letter-spacing:-.02em;line-height:1.15}.sea .r span{font-size:13px;color:var(--v35)}.sea .r span:first-child{font-size:14px;color:var(--v4)}
+.sel{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) 46px;align-items:center;gap:14px;height:38px;font-size:14px;color:var(--v4)}.sel>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sel b{font-weight:500;text-align:right;color:var(--v5)}
+.sel i{position:relative;font-style:normal;height:100%;display:block;overflow:hidden}.sel i::before{content:"";position:absolute;left:0;right:0;top:50%;height:8px;margin-top:-4px;border-radius:4px;background:var(--v2)}.sel u,.sel s,.sel em{position:absolute}.sel u{right:0;top:50%;height:8px;margin-top:-4px;border-radius:0 4px 4px 0;background:#1F9A71}.sel s{top:0;bottom:0;background:rgba(245,245,247,.13)}.sel em{top:0;bottom:0;width:2px;margin-left:-1px;background:var(--v5)}
+.sel.axe{height:20px;color:var(--v35);font-size:13px}.sel.axe i{overflow:visible}.sel.axe i::before{display:none}.sel.axe small{position:absolute;transform:translateX(-50%);font-size:13px}.sel.axe small:last-child{transform:translateX(-100%)}.sel.axe small:first-child{transform:none}
 .gd{list-style:none;padding:4px 0 8px}.gd li{display:grid;grid-template-columns:34px 84px minmax(0,1fr) 96px;gap:6px 14px;align-items:baseline;padding:11px 16px;border-top:1px solid var(--v2)}.gd li:first-child{border-top:0}
 .gd i{font:500 13px var(--mono);font-style:normal;color:var(--v35)}.gd u{text-decoration:none;font-size:13px;font-weight:500;color:var(--v4)}.gd u.g{color:var(--ha)}.gd u.x{color:var(--br)}.gd p{line-height:1.45}.gd p small{display:block;font-size:13px;color:var(--v35);margin-top:2px}
 .gd strong{font-weight:600;text-align:right;white-space:nowrap}.gd strong small{display:block;font-weight:400;font-size:13px;color:var(--v35)}.gd li.x p{color:var(--v4);text-decoration:line-through;text-decoration-color:var(--v3)}.gd li.x p small{float:left;width:100%}
@@ -333,7 +337,7 @@ body:has(#lignes:hover) #hx,body:has(#lignes:hover) #vx{opacity:0!important}
 @media(max-width:720px){.j2{grid-template-columns:minmax(0,1fr)}.mt{padding:8px 8px 10px}.mt table{border-spacing:2px}.mt th.cd{width:38px}.mt th.tt{width:40px}.mt th,.mt tfoot td{letter-spacing:-.05em}.lg{padding:0 8px 10px}.dp>button{grid-template-columns:38px 32px minmax(0,1fr) 62px 18px;gap:9px;padding:4px 12px}
 .rg2 li>button{grid-template-columns:48px minmax(0,1fr) 70px 62px;gap:4px 10px;padding:8px 12px}.rg2 span{grid-column:1/-1;order:5}.gd:not(.er) li{grid-template-columns:30px minmax(0,1fr) auto;padding:11px 12px}.gd:not(.er) li p{grid-column:1/-1;order:5}}
 .dp,.fb,.pf,.rg2{padding-left:8px;padding-right:8px}.dp>button,.fb button,.rg2 li>button{border-radius:14px;padding-left:12px;padding-right:12px}.pf>div{padding:0 12px}.pf h3{padding-left:12px}.rg2 li>button{border-top:0}.gd li{border-top:0;padding:10px 20px}.cu{padding-left:20px}.mt{padding:0 16px 12px 20px}.lg{padding:0 20px 18px}.lec{background:none;border:0}.lec div{background:none}#j-kpi{border:0;padding:0 0 8px}#j-kpi div{padding-left:20px}
-@media(max-width:720px){.mm{padding:0 10px 14px 14px}.mm .l{display:none}.mm .c{display:inline}.mm td b{min-width:28px}.mm th{font-size:13px}.mm thead th:first-child{width:34%}.mt{padding:0 10px 10px 12px}.lg{padding:0 14px 14px}}
+@media(max-width:720px){.sea{padding:0 14px 14px;grid-template-columns:1fr;gap:16px}.sea .r{grid-template-columns:1fr 1fr}.sel{grid-template-columns:minmax(0,1fr) 46px;height:auto;gap:2px 10px;padding:5px 0}.sel i{grid-column:1/3;grid-row:2;height:22px}.sel.axe span,.sel.axe b{display:none}.mm{padding:0 10px 14px 14px}.mm .l{display:none}.mm .c{display:inline}.mm td b{min-width:28px}.mm th{font-size:13px}.mm thead th:first-child{width:34%}.mt{padding:0 10px 10px 12px}.lg{padding:0 14px 14px}}
 </style>
 <main class="vue" id="vue-journal" hidden>
 <div class="j1">
@@ -354,6 +358,7 @@ body:has(#lignes:hover) #hx,body:has(#lignes:hover) #vx{opacity:0!important}
   <section class="pan" aria-label="Par force et par canal"><div class="t"><h2>Force et canaux</h2></div><div class="pf" id="j-pf"></div></section>
 </div>
 <section class="pan" id="j-mm" aria-label="Ce qui marche"><div class="t"><h2>Ce qui marche</h2><span class="ech">% dans le bon sens</span><div class="d lgd"><span><i class="pg"></i>net</span><span><i class="pg x"></i>net, à l'envers</span><span><i class="pg z"></i>hasard</span></div></div><div class="mm"><table id="mm"></table></div></section>
+<section class="pan" id="j-sea" aria-label="Trader la séance avec le biais 1 jour"><div class="t"><h2>Séance</h2><span class="ech">biais 1 jour, du matin à 18 h</span></div><div class="sea" id="sea"></div></section>
 <div class="j3">
   <section class="pan" aria-label="Registre des changements"><div class="t rt"><h2>Registre</h2><div class="d"><div class="seg" id="j-fd" role="group" aria-label="Devise"></div><button class="b" id="j-csv" aria-label="Exporter en CSV"><i data-ic="download"></i></button></div></div><ul class="rg2" id="j-reg"></ul></section>
   <section class="pan" aria-label="Constats"><div class="t"><h2>Constats</h2></div><ul class="li" id="j-co"></ul></section>
@@ -519,7 +524,7 @@ const PORTEE = {"1j":31,"1s":92,"2s":92,"1m":183,"3m":366,"6m":366,"1a":366};
 const VIEUX = {"1j":2,"1s":7,"2s":10,"1m":21,"3m":45,"6m":60,"1a":90}; // âge maximal du fait le plus récent, en jours (convention)
 const ORDRE = ["EUR","GBP","AUD","NZD","USD","CAD","CHF","JPY"];        // convention de cotation des paires
 
-let G = null, C = null, D = null, SC = null, PA = null, TE = null, LN = {}, RJ = []; // SC : scores de chaque passage ; PA : passé recalculé ; TE : test sur dix ans
+let G = null, C = null, D = null, SC = null, PA = null, TE = null, SN = null, LN = {}, RJ = []; // SC : scores de chaque passage ; PA : passé recalculé ; TE : test sur dix ans ; SN : biais 1 jour contre séance
 const S = {vue:"suivi", h:"1s", date:null, sel:null, portee:0, vise:null, suivi:null, dos:null, ordre:[]};
 const nomH = h => G.horizons.find(x => x.id === h)?.nom || h;
 const caseDe = (d,h) => (G.cases[d] || {})[h];
@@ -1051,7 +1056,7 @@ function journal() {
   if (!JV.vu) { JV.vu = 1; if (!noterP("bot", S.h).length) S.h = G.horizons.find(h => noterP("bot", h.id).length)?.id || S.h; } // à la première ouverture : une échéance qui a des résultats
   document.querySelectorAll("[data-src]").forEach(b => b.setAttribute("aria-pressed", b.dataset.src === JV.src));
   const P = noterP(JV.src, S.h); if (JV.p === null || JV.p >= P.length) JV.p = P.length ? P.length-1 : null;
-  matrice2(P); detail(P); cumul(); fiabilite(); forces(P); marche(); registre(); constats(); guideBot();
+  matrice2(P); detail(P); cumul(); fiabilite(); forces(P); marche(); seance(); registre(); constats(); guideBot();
 }
 function matrice2(P) {
   const W = $("mat").clientWidth, tel = W < 520, N = Math.max(3, Math.floor((W - (tel ? 96 : 130))/(tel ? 47 : 58))), i0 = Math.max(0, Math.min(P.length-N, JV.p)), V = P.slice(i0, i0+N);
@@ -1109,6 +1114,13 @@ function marche() { // le score et ses parts en direct, puis chaque mesure sur d
   if (TE?.h) { L.push(tit("Sur dix ans"), lig("Toutes les mesures", h => { const t = TE.h[h]; return t ? [t.pct, sens(t), `${t.periodes} périodes`] : null; }));
     for (const m of TE.seules || []) if (Object.keys(m.h).length) L.push(lig(m.nom, h => { const x = m.h[h]; return x?.pct != null ? [x.pct, x.tient > 0 ? "g" : x.tient < 0 ? "x" : "", `${x.n} périodes`] : null; })); }
   $("mm").innerHTML = `<thead><tr><th></th>${G.horizons.map(h => `<th class="${h.id === S.h ? "ici" : ""}"><span class="l">${esc(h.nom)}</span><span class="c">${esc(BREF[h.id])}</span></th>`).join("")}</tr></thead><tbody>${L.join("")}</tbody>`;
+}
+function seance() { // la fiabilité du biais 1 jour sur la séance, face à ce que chaque façon de trader demande pour couvrir ses coûts
+  const a = 45, z = 72, X = v => 100*borne((v-a)/(z-a),0,1), p = SN?.passe, d = SN?.direct?.s, r = d?.jours >= 60 ? d : p?.n ? p : null;
+  const ch = (t,x) => `<div><span>${t}</span><b>${x?.n ? num(x.pct,1) + " %" : "—"}</b><span>${x?.n ? `${x.jours} séances` : "aucune séance close"}</span></div>`;
+  const seuils = SN?.seuils || [["Tenir la séance, stop 44 pips",52],["Stop 26 pips, cible 2 fois le risque",52.8],["Attendre un repli, stop 22 pips",55.5],["Stop 13 pips, cible 2 fois le risque",58.7],["Stop 13 pips, cible égale au risque",69.4]];
+  $("sea").innerHTML = `<div class="r">${ch("Mesures, passé recalculé",p)}${ch("Score en direct",d)}</div><div>${seuils.map(([n,s]) => `<div class="sel"><span title="${esc(n)}">${esc(n)}</span><i><u style="width:${(100-X(s)).toFixed(1)}%"></u>${r ? `${r.bas ? `<s style="left:${X(r.bas).toFixed(1)}%;width:${(X(r.haut)-X(r.bas)).toFixed(1)}%"></s>` : ""}<em style="left:${X(r.pct).toFixed(1)}%"></em>` : ""}</i><b>${num(s,0)} %</b></div>`).join("")}
+    <div class="sel axe"><span></span><i><small style="left:0">45</small>${[50,55,60,65].map(v => `<small style="left:${X(v).toFixed(1)}%">${v}</small>`).join("")}<small style="left:100%">72</small></i><b></b></div></div>`;
 }
 function forces(P) {
   const b = bilanP(P), f = Object.entries(b.force || {}), m = Math.max(.05, ...f.map(x => Math.abs(x[1][2]))), c = JV.src === "bot" ? (J?.canaux || []).filter(x => x.n >= 5).slice(0,8) : [];
@@ -1338,6 +1350,7 @@ journal:[
 ["#vue-journal section:has(#j-cu)","Cumul en suivant le biais","Ce qu'aurait donné le fait de suivre tous les biais, sans frais. En pointillé : parier que ça continue comme avant.","Voir si le bot fait mieux qu'une règle toute simple."],
 ["#vue-journal section:has(#j-fb)","Fiabilité","La part des biais allés dans le bon sens depuis le début du direct. Le point est le résultat, la barre la marge d'erreur, le trait vertical le hasard. Si la barre touche le trait, rien n'est prouvé.","Savoir si le bot fait mieux que pile ou face."],
 ["#j-mm","Ce qui marche","La part de réussite de chaque morceau du score. En couleur : l'effet est net et tient sur les deux moitiés du passé. En gris : pas mieux que le hasard. Sur une trentaine de cases, une ou deux se colorent par pur hasard.","Savoir quelles données méritent d'être suivies."],
+["#j-sea","Séance","Le biais 1 jour comparé au mouvement de la journée, du matin à 18 h. Trait blanc : la part de séances dans le bon sens, avec sa marge d'erreur. Zone verte : la fiabilité à partir de laquelle chaque façon de trader couvre ses coûts.","Tant que la bande blanche n'est pas entièrement dans le vert, trader la séance avec ce biais perd de l'argent en moyenne."],
 ["#vue-journal section:has(#j-reg)","Registre","Tous les changements de biais, avec leur raison et le mouvement depuis.","Retrouver ce qui a changé et pourquoi."],
 ["#j-gd","Guide du bot","Les règles que le bot s'est données après ses erreurs, et leur résultat depuis.","Vérifier qu'il corrige ses erreurs."]],
 donnees:[
@@ -1429,10 +1442,10 @@ for (const [o,t] of [[document.documentElement,"pointerleave"],[document,"mousel
 const lireJson = u => fetch(u, {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
 async function charger() {
   let g, c = null, jo = null;
-  let x = null, gd = null, sc = null, te = null, pa = null; const lire2 = b => Promise.all(["cours","donnees","journal","guide","scores","test","passe"].map(n => lireJson(b + n + ".json").catch(() => null)));
-  try { g = await lireJson("grille.json"); [c,x,jo,gd,sc,te,pa] = await lire2(""); }
-  catch { g = await lireJson("exemple/grille.json"); [c,x,jo,gd,sc,te,pa] = await lire2("exemple/"); }
-  G = g; C = c; D = x?.series ? x : null; J = jo; GD = gd; SC = sc; TE = te; PA = pa; NT = {}; SE = {}; VD = {}; preparerCours(); S.date = null; batir(); tout(); radar(); horloge(); comparer(); monde(); if (S.vue === "journal") journal();
+  let x = null, gd = null, sc = null, te = null, pa = null, sn = null; const lire2 = b => Promise.all(["cours","donnees","journal","guide","scores","test","passe","seance"].map(n => lireJson(b + n + ".json").catch(() => null)));
+  try { g = await lireJson("grille.json"); [c,x,jo,gd,sc,te,pa,sn] = await lire2(""); }
+  catch { g = await lireJson("exemple/grille.json"); [c,x,jo,gd,sc,te,pa,sn] = await lire2("exemple/"); }
+  G = g; C = c; D = x?.series ? x : null; J = jo; GD = gd; SC = sc; TE = te; PA = pa; SN = sn; NT = {}; SE = {}; VD = {}; preparerCours(); S.date = null; batir(); tout(); radar(); horloge(); comparer(); monde(); if (S.vue === "journal") journal();
 }
 charger().then(depuisAncre)
   .catch(() => { $("p-suivi").innerHTML = `<p class="rien" style="padding:20px">Aucune donnée. La page se lit depuis son adresse en ligne, après le premier passage du bot.</p>`; });

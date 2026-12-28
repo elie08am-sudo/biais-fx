@@ -41,6 +41,8 @@ Dans cet ordre, avec **10 minutes de délai** pour les deux premières commandes
 4. `python scripts/donnees.py bce` : mouvements de la veille face au panier.
 5. `python scripts/donnees.py moteurs` : quel moteur de marché chaque devise suit en ce moment. Puis `python scripts/mesures.py` : le classement que donnent les séries seules.
 6. `python scripts/sources.py fil 14` (36 le lundi matin et le dimanche soir) : une vingtaine de fils, dont FinancialJuice, investingLive et les banques centrales.
+7. **Relève le dernier VIX et le dernier WTI** lus dans le fil ou une page de marché du jour : `python scripts/page.py releve vix 17.26 "investingLive, 28/12 22:00"`, puis la même chose avec `wti`. Les séries officielles ont un à six jours de retard : sans ce relevé, les biais de 1 jour à 1 mois jugent le risque et le pétrole sur la semaine d'avant. Un chiffre lu, daté du jour et avec sa source, jamais estimé ; si tu n'en trouves pas, passe. Le script refuse un écart invraisemblable.
+8. `python scripts/seance.py` : le biais 1 jour, comparé au mouvement de la séance (du matin à 18 h). Il ne travaille qu'une fois par semaine et ne bloque jamais le passage.
 
 Une source en panne n'arrête rien : sa dernière valeur reste affichée avec sa vraie date.
 

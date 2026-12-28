@@ -376,6 +376,22 @@ def externes():
             "an": {c: x["v"] for c, x in (ind.get("indicateurs") or {}).items() if c.startswith(("pib_", "ppa_"))}}
 
 
+def relever(brut):
+    """Prolonge le VIX et le pétrole avec le dernier cours relevé au passage (page.py releve) : les séries officielles ont un à six
+    jours de retard, trop pour une échéance d'un jour. Le Brent suit la variation du WTI. Une donnée officielle du même jour l'emporte."""
+    for cle, x in (lire_json(os.path.join("donnees", "releves.json"), {}) or {}).items():
+        j, s = dt.date.fromisoformat(x["date"]), brut.get(cle) or {}
+        if not s or max(s) >= j or (dt.date.today() - j).days > 1:
+            continue
+        if cle == "wti" and brut.get("brent"):
+            b = max(brut["brent"])
+            avant = [d for d in s if d <= b]
+            if avant and b < j:
+                brut["brent"][j] = brut["brent"][b] * x["v"] / s[max(avant)]
+        s[j] = x["v"]
+    return brut
+
+
 def du_passage():
     """Mesures du jour, avec la juste valeur si valeur.py est passé. Lues par page.py."""
     j = lire_json(os.path.join("donnees", "series.json"), None)
@@ -388,7 +404,7 @@ def du_passage():
         ext["pricing"] = site.get("pricing") or {}
     if not ext["an"]:
         ext["an"] = {c: x["v"] for c, x in (site.get("series") or {}).items() if c.startswith(("pib_", "ppa_"))}
-    return calculer(Series(brut), dt.date.today(), ext)
+    return calculer(Series(relever(brut)), dt.date.today(), ext)
 
 
 def garder(brut):

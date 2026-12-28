@@ -15,6 +15,7 @@ Fichiers à committer après « publier » : site/, GUIDE.md et tous les .csv.
 import csv
 import datetime as dt
 import json
+import math
 import os
 import re
 import sys
@@ -494,6 +495,23 @@ def cmd_verifier():
     sys.exit(3 if err else 0)
 
 
+def cmd_releve():
+    """page.py releve <vix|wti> <valeur> <source> : dernier cours lu dans le fil, pour que les mesures courtes ne datent pas de plusieurs jours."""
+    if len(sys.argv) < 5 or sys.argv[2] not in ("vix", "wti"):
+        sys.exit("usage : python scripts/page.py releve <vix|wti> <valeur> <source>")
+    cle, v = sys.argv[2], float(sys.argv[3].replace(",", "."))
+    s = ((lire_json(os.path.join("donnees", "series.json"), {}) or {}).get("series") or {}).get(cle)
+    if not s:
+        sys.exit(f"{cle} : aucune série officielle à prolonger. Lance d'abord la collecte.")
+    (j, avant), borne = s[-1], {"vix": .7, "wti": .3}[cle]
+    if v <= 0 or abs(math.log(v / avant)) > borne:
+        sys.exit(f"refusé : {v} contre {avant} le {dt.date.fromordinal(j).isoformat()}, écart invraisemblable. Vérifie l'unité et la source.")
+    r = lire_json(os.path.join("donnees", "releves.json"), {}) or {}
+    r[cle] = {"v": v, "date": AUJ.isoformat(), "source": " ".join(sys.argv[4:])}
+    ecrire_json(os.path.join("donnees", "releves.json"), r)
+    print(f"{cle} : {v} le {AUJ.isoformat()} ({r[cle]['source']}), après {avant} le {dt.date.fromordinal(j).isoformat()}, soit {100 * (v / avant - 1):+.1f} %")
+
+
 def cmd_recalculer():
     cmd_publier({})
 
@@ -744,7 +762,7 @@ def cmd_etat():
 
 
 if __name__ == "__main__":
-    cmds = {"etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier, "recalculer": cmd_recalculer, "bilan": cmd_bilan, "revue": cmd_revue, "noter": cmd_noter, "guide": cmd_guide, "regles": cmd_regles}
-    if len(sys.argv) != 2 or sys.argv[1] not in cmds:
-        sys.exit("usage : python scripts/page.py [etat|verifier|publier|recalculer|bilan|revue|noter|guide|regles]")
+    cmds = {"etat": cmd_etat, "verifier": cmd_verifier, "publier": cmd_publier, "recalculer": cmd_recalculer, "bilan": cmd_bilan, "revue": cmd_revue, "noter": cmd_noter, "guide": cmd_guide, "regles": cmd_regles, "releve": cmd_releve}
+    if len(sys.argv) < 2 or sys.argv[1] not in cmds or (len(sys.argv) != 2 and sys.argv[1] != "releve"):
+        sys.exit("usage : python scripts/page.py [etat|verifier|publier|recalculer|bilan|revue|noter|guide|regles|releve]")
     cmds[sys.argv[1]]()
