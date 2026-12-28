@@ -114,7 +114,11 @@ Un analyste n'est pas une source de fait. S'il avance un chiffre, va le vérifie
 
 ## 7. Publier
 
-`python scripts/page.py publier`, puis `python scripts/scalp.py publier` (page scalping : biais à 1, 2 et 3 jours, repris de tes cases 1 jour et 1 semaine, rien à écrire en plus). Les cases valides sont écrites, les cases refusées gardent leurs faits précédents, les 56 scores sont recalculés. Un passage sans case à écrire (samedi, dimanche matin) fait `python scripts/page.py recalculer` : les scores suivent les données du jour. Il met aussi à jour les cours et l'agenda.
+`python scripts/page.py publier`. Les cases valides sont écrites, les cases refusées gardent leurs faits précédents, les 56 scores sont recalculés. Un passage sans case à écrire (samedi, dimanche matin) fait `python scripts/page.py recalculer` : les scores suivent les données du jour. Il met aussi à jour les cours et l'agenda.
+
+## 7 a. La page scalping
+
+Change d'état d'esprit : lis `CONSIGNE_COURTE.md` et fais ses étapes 1 à 4 (`scalp.py etat 14`, événements, textes des **huit** devises, `verifier`, `publier`). `etat` liste les faits récents de ta grille qui ne sont pas encore au registre : reprends seulement ceux qui jouent à 1, 2 ou 3 jours. Tu as déjà lu le fil et les sources : n'ouvre rien de plus, sauf pour une heure ou un lien manquant. Le samedi et le dimanche matin, `publier` seul suffit.
 
 ## 7 bis. Expliquer les erreurs
 

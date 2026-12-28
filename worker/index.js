@@ -26,6 +26,15 @@ const SOURCE = { Fed: "USD", BCE: "EUR", BoE: "GBP", BoJ: "JPY", BNS: "CHF", BoC
 const CHAUD = /\b(intervention|intervene|emergency|unscheduled|attack|strikes?|missiles?|war|ceasefire|sanctions?|tariffs?|rate (decision|hike|cut)|hikes?|cuts? rates|holds? rates|cpi|inflation|payrolls?|gdp|resigns?|surprise|unexpected(ly)?|blockade|explosion)\b/i;
 // Analyse technique, publicités et articles maison : hors du fil
 const BRUIT = /\b(\d+[- ](hour|day|bar|week) MA|moving averages?|technical(s|ly)?|fibonacci|support|resistance|buyers|sellers|swing (area|level)|demo (trading )?account|licen[cs]e|brokers?|prop firm|kickstart|trade ideas?|elliott|bitcoin|ethereum|crypto|insights from|how to|webinar)\b/i;
+// Sens d'une surprise : au-dessus de l'attendu soutient la devise, sauf chômage et inscriptions. Stocks et cas ambigus : pas de sens.
+const PLUS = /\b(cpi|ppi|pce|inflation|wages?|earnings|gdp|pmi|ism|index|sales|production|orders|confidence|sentiment|payrolls?|employment|jobs|starts|trade balance|current account|climate|spending)\b/i;
+const MOINS = /\b(unemployment|jobless|claims|claimant)\b/i;
+const nb = s => parseFloat(String(s).replace(/,/g, ""));
+const GROS = /\b(cpi|pce|inflation|payrolls?|employment change|unemployment)\b/i; // inflation et emploi : poids moyen, le reste faible
+export function sensPub(nom, reel, prevu) {
+  const k = MOINS.test(nom) ? -1 : /inventor/i.test(nom) ? 0 : PLUS.test(nom) ? 1 : 0, u = s => (String(s).match(/[%KMB]$/i) || [""])[0].toUpperCase();
+  return k && u(reel) === u(prevu) ? k * Math.sign(nb(reel) - nb(prevu)) * (GROS.test(nom) ? 2 : 1) || 0 : 0;
+}
 const D7 = ["EUR", "GBP", "JPY", "CHF", "CAD", "AUD", "NZD"];
 
 const memoire = new Map(); // garde la dernière bonne réponse tant que l'instance vit
@@ -52,7 +61,7 @@ export function lireRss(xml, nom) {
     if (nom === "investingLive" && BRUIT.test(titre)) return null;
     // « trade balance -162.7B vs -147.2B estimate » : la donnée publiée face à l'attendu, sans interprétation
     const a = titre.match(/^(.*?)\s([-+]?\d[\d.,]*[%KMB]?)\s+(?:vs\.?|versus)\s+([-+]?\d[\d.,]*[%KMB]?)\s+(est|exp|forecast|consensus)/i);
-    return { t: d.toISOString(), src: nom, titre: titre.slice(0, 260), lien: /^https?:\/\//.test(lien) ? lien : "", dev, chaud: CHAUD.test(titre), ...(a ? { pub: { nom: a[1].replace(/\s*[:\-–]\s*$/, ""), reel: a[2], prevu: a[3] } } : {}) };
+    return { t: d.toISOString(), src: nom, titre: titre.slice(0, 260), lien: /^https?:\/\//.test(lien) ? lien : "", dev, chaud: CHAUD.test(titre), ...(a ? { pub: { nom: a[1].replace(/\s*[:\-–]\s*$/, ""), reel: a[2], prevu: a[3], sens: dev.length === 1 ? sensPub(a[1], a[2], a[3]) : 0 } } : {}) };
   }).filter(Boolean);
 }
 async function fil() {

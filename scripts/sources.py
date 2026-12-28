@@ -1114,7 +1114,7 @@ def mesurer(brut):
          if c in INDIC and INDIC[c]["freq"] != "A"}
     mesures.garder(s)
     ancien = lire_json(os.path.join("site", "test.json"), {}) or {}
-    a_jour = ancien.get("le") and (AUJ - dt.date.fromisoformat(ancien["le"])).days < 7 and "2j" in ancien["h"]
+    a_jour = ancien.get("le") and (AUJ - dt.date.fromisoformat(ancien["le"])).days < 7
     try:
         import valeur
         cours = valeur.bce_historique(DEBUT + dt.timedelta(days=200))

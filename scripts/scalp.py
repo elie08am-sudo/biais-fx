@@ -1,31 +1,35 @@
 #!/usr/bin/env python3
-"""La page scalping (site/scalping.html) : biais à 1, 2 et 3 jours, écrits dans site/scalping.json.
+"""La page scalping (site/scalping.html) : ce qui pousse chaque devise à 1, 2 et 3 jours, écrit dans site/scalping.json.
 
     python scripts/scalp.py quel            # quelle consigne suivre à cette heure
-    python scripts/scalp.py etat [heures]   # passage court : biais en place, faits du jour, rendez-vous, titres récents
+    python scripts/scalp.py etat [heures]   # directions en place, événements comptés, rendez-vous, titres récents
     python scripts/scalp.py verifier        # contrôle sortie/scalp.json
-    python scripts/scalp.py publier         # calcule et écrit ; sans sortie/scalp.json, reprend seulement la grille
+    python scripts/scalp.py publier         # calcule et écrit
 
-Le socle vient de la grille : faits de la case 1 jour pour 1 j, faits de la case 1 semaine pour 2 j et 3 j. Un passage court n'ajoute
-que ce qui est arrivé depuis. Ces ajouts tombent dès qu'un passage complet refait la grille : il les a repris ou écartés."""
-import contextlib, datetime as dt, hashlib, io, json, os, sys
+Aucune mesure de fond ici (ni taux sur une semaine, ni VIX sur une semaine) : seulement des événements datés des trois derniers jours de
+marché, avec leur effet sur chaque devise. Un événement perd la moitié de son poids toutes les 12 heures à 1 jour, 24 à 2 jours, 36 à 3 jours,
+et la moitié encore par jour au-delà de sa durée.
+La page refait le même calcul en continu : le biais s'use entre deux passages."""
+import contextlib, datetime as dt, hashlib, io, json, math, os, sys
 
-import mesures
 import page
 from commun import DEVISES, ecrire_json, lire_json
-from mesures import HZ_SCALP as HZ
 
+HZ = ["1j", "2j", "3j"]
 SITE, SORTIE = os.path.join("site", "scalping.json"), os.path.join("sortie", "scalp.json")
-SOCLE = {"1j": "1j", "2j": "1s", "3j": "1s"}
-LONGUEURS = {"contexte": 170, "pourquoi": 130, "bascule": 110, "fait": 160}
-COURTES = ["cboe_vix", "fred_DCOILBRENTEU", "fred_DCOILWTICO", "fred_DGS2", "boe_courbes", "bis_directeurs"] + [f"rendements_{d}" for d in ("EUR", "JPY", "CAD", "AUD", "CHF")]
+CANAUX = ["donnée", "banque centrale", "risque", "pétrole", "Chine", "intervention", "politique", "flux"]
+LONGUEURS = {"moment": 190, "fait": 150, "1j": 210, "2j": 170, "3j": 170, "veille": 190, "bascule": 130}
+VIE, PLAFOND = 72, 3          # heures de marché ; poids au plus par canal et par sens
+PALIERS = (.1, 1, 2)          # partagé, léger, net, fort
 PARIS = page.MOMENT.tzinfo or dt.timezone(dt.timedelta(hours=1))
 txt = page.txt
 
 
 def moment(q):
+    """Date seule : midi, faute de mieux. L'heure manquante reste manquante à l'affichage."""
+    q = txt(q)
     try:
-        d = dt.datetime.fromisoformat(txt(q).replace("Z", "+00:00"))
+        d = dt.datetime.fromisoformat((q + "T12:00" if len(q) == 10 else q).replace("Z", "+00:00"))
         return d if d.tzinfo else d.replace(tzinfo=PARIS)
     except ValueError:
         return None
@@ -33,6 +37,39 @@ def moment(q):
 
 def maintenant():
     return page.MOMENT if page.MOMENT.tzinfo else page.MOMENT.replace(tzinfo=PARIS)
+
+
+def age(q, m):
+    """Heures de marché entre q et m : le week-end (vendredi 22 h UTC, dimanche 22 h UTC) ne compte pas."""
+    q, m = q.astimezone(dt.timezone.utc), m.astimezone(dt.timezone.utc)
+    h = (m - q).total_seconds() / 3600
+    v = (q - dt.timedelta(days=(q.weekday() - 4) % 7)).replace(hour=22, minute=0, second=0, microsecond=0)
+    while v < m:
+        a, b = max(q, v), min(m, v + dt.timedelta(hours=48))
+        h -= max(0, (b - a).total_seconds() / 3600)
+        v += dt.timedelta(days=7)
+    return max(0, h)
+
+
+def soldes(evs, d, m):
+    """Solde de chaque échéance pour une devise."""
+    r = {}
+    for k, h in enumerate(HZ, 1):
+        c = {}
+        for e in evs:
+            p, q = e["effets"].get(d), moment(e["t"])
+            if len(e["t"]) == 10:
+                q = min(q, m)
+            if p and q <= m + dt.timedelta(minutes=5):
+                cle = (e["canal"], p > 0)
+                c[cle] = c.get(cle, 0) + p * .5 ** (age(q, m) / (12 * k) + max(0, k - e["duree"]))
+        r[h] = round(sum(max(-PLAFOND, min(PLAFOND, x)) for x in c.values()), 2)
+    return r
+
+
+def mots(s):
+    n = sum(abs(s) >= p for p in PALIERS)
+    return "partagé" if not n else ("haussier" if s > 0 else "baissier") + ("", " léger", " net", " fort")[n]
 
 
 def cases():
@@ -45,61 +82,45 @@ def dernier_complet(vc):
     return max(l) if l else dt.datetime.min.replace(tzinfo=dt.timezone.utc)
 
 
-def en_place(vieux, vc):
-    """Faits des passages courts encore valables : plus récents que la dernière grille."""
-    lim = dernier_complet(vc)
-    return [f for f in (vieux or {}).get("ajouts") or [] if (m := moment(f.get("ecrit"))) and m > lim]
+def vivants(evs, m):
+    return [e for e in evs or [] if e.get("effets") and moment(e["t"]) and age(moment(e["t"]), m) < VIE]
 
 
-def controler(pub):
-    err, sens = [], {"pour", "contre"}
-    lim = maintenant() - dt.timedelta(hours=30)
-    for i, f in enumerate(pub.get("faits") or [], 1):
-        n = f"fait {i}"
-        if f.get("devise") not in DEVISES:
-            err.append(f"{n} : devise inconnue « {f.get('devise')} »")
-        if f.get("sens") not in sens:
-            err.append(f"{n} : sens « pour » ou « contre »")
-        if f.get("poids") not in ("faible", "moyen", "fort"):
-            err.append(f"{n} : poids faible, moyen ou fort")
-        if f.get("duree") not in (1, 2, 3):
-            err.append(f"{n} : duree 1, 2 ou 3 (jours pendant lesquels le fait compte)")
-        for k in ("fait", "canal", "source"):
-            if not txt(f.get(k)):
+def controler(pub, vieux):
+    err, m = [], maintenant()
+    for i, e in enumerate(pub.get("evenements") or [], 1):
+        n = f"événement {i}"
+        for k in ("fait", "source"):
+            if not txt(e.get(k)):
                 err.append(f"{n} : « {k} » vide")
-        if len(txt(f.get("fait"))) > LONGUEURS["fait"]:
-            err.append(f"{n} : fait trop long ({len(txt(f['fait']))} caractères, {LONGUEURS['fait']} au plus)")
-        if not txt(f.get("lien")).startswith("https://"):
+        if len(txt(e.get("fait"))) > LONGUEURS["fait"]:
+            err.append(f"{n} : fait trop long ({len(txt(e['fait']))} caractères, {LONGUEURS['fait']} au plus)")
+        if e.get("canal") not in CANAUX:
+            err.append(f"{n} : canal parmi {', '.join(CANAUX)}")
+        if e.get("duree") not in (1, 2, 3):
+            err.append(f"{n} : duree 1, 2 ou 3 (jours pendant lesquels l'événement compte)")
+        f = e.get("effets")
+        if not isinstance(f, dict) or not f or any(d not in DEVISES or p not in (-3, -2, -1, 1, 2, 3) for d, p in f.items()):
+            err.append(f"{n} : effets par devise, de -3 à 3 sans zéro, par exemple {{\"USD\": 2, \"AUD\": -1}}")
+        if not txt(e.get("lien")).startswith("https://"):
             err.append(f"{n} : lien https obligatoire")
-        m = moment(f.get("heure"))
-        if not m:
-            err.append(f"{n} : heure au format 2026-12-28T15:30")
-        elif not lim <= m <= maintenant() + dt.timedelta(minutes=5):
-            err.append(f"{n} : heure {f['heure']} hors des 30 dernières heures")
-    for k in ("pourquoi", "bascule"):
-        for d, t in (pub.get(k) or {}).items():
-            if d not in DEVISES or not txt(t) or len(txt(t)) > LONGUEURS[k]:
-                err.append(f"{k} {d} : devise inconnue, texte vide ou plus de {LONGUEURS[k]} caractères")
-    if len(txt(pub.get("contexte"))) > LONGUEURS["contexte"]:
-        err.append(f"contexte : {LONGUEURS['contexte']} caractères au plus")
-    connus = {f["id"] for f in (lire_json(SITE, {}) or {}).get("ajouts") or []}
+        q = moment(e.get("heure"))
+        if not q:
+            err.append(f"{n} : heure au format 2026-12-28T15:30, ou 2026-12-28 si l'heure n'est pas connue")
+        elif q.date() > m.date() or (len(txt(e["heure"])) > 10 and q > m + dt.timedelta(minutes=5)) or age(q, m) >= VIE:
+            err.append(f"{n} : {e['heure']} est dans le futur ou date de plus de trois jours de marché")
+    for d, t in (pub.get("textes") or {}).items():
+        if d not in DEVISES or not isinstance(t, dict):
+            err.append(f"textes : « {d} » inconnu")
+            continue
+        for k, x in t.items():
+            if k not in LONGUEURS or k in ("moment", "fait") or not txt(x) or len(txt(x)) > LONGUEURS.get(k, 0):
+                err.append(f"textes {d} {k} : champ inconnu, vide ou plus de {LONGUEURS.get(k, 0)} caractères ({len(txt(x))})")
+    if len(txt(pub.get("moment"))) > LONGUEURS["moment"]:
+        err.append(f"moment : {LONGUEURS['moment']} caractères au plus")
+    connus = {e["id"] for e in vieux.get("evenements") or []}
     err += [f"retirer : « {x} » inconnu" for x in pub.get("retirer") or [] if x not in connus]
     return err
-
-
-def series_courtes():
-    """Passage court : une dizaine de sources au lieu de cent, seulement si la collecte complète n'a pas tourné."""
-    if lire_json(os.path.join("donnees", "series.json"), None):
-        return
-    import sources
-    brut = {}
-    with contextlib.redirect_stderr(io.StringIO()):
-        for _, s, _ in sources.tout_executer(COURTES):
-            for c, x in s.items():
-                if c not in brut or max(x) > max(brut[c]):
-                    brut[c] = x
-    mesures.garder(brut)
-    print(f"séries courtes : {len(brut)} relues", file=sys.stderr)
 
 
 def rendez_vous(vieux):
@@ -112,7 +133,7 @@ def rendez_vous(vieux):
             l[(q, e["devise"], txt(e["titre"]))] = {"t": q.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "dev": e["devise"], "titre": txt(e["titre"]), "fort": e.get("importance") == "forte",
                                                     "prevu": txt(e.get("consensus")), "prec": txt(e.get("precedent"))}
     if not l:
-        l = {(moment(e["t"]), e["dev"], e["titre"]): e for e in (vieux or {}).get("ev") or [] if moment(e["t"]) and moment(e["t"]) >= m - dt.timedelta(hours=12)}
+        l = {(moment(e["t"]), e["dev"], e["titre"]): e for e in vieux.get("ev") or [] if moment(e["t"]) and moment(e["t"]) >= m - dt.timedelta(hours=12)}
     pris = {(q, d) for q, d, _ in l}
     for e in (lire_json(page.GRILLE, {}) or {}).get("agenda") or []:
         q = moment(e.get("quand"))
@@ -121,59 +142,76 @@ def rendez_vous(vieux):
     return [l[k] for k in sorted(l, key=lambda k: (k[0], k[1]))]
 
 
-def fiabilite():
-    t, s = lire_json(os.path.join("site", "test.json"), {}) or {}, lire_json(os.path.join("site", "seance.json"), {}) or {}
-    r = {h: {k: x.get(k) for k in ("pct", "bas", "haut", "n")} for h in HZ for x in [(t.get("h") or {}).get(h)] if x}
-    p = (s.get("direct") or {}).get("s") or {}
-    if p.get("jours", 0) < 60:
-        p = s.get("passe") or {}
-    if p.get("n"):
-        r["seance"] = {k: p.get(k) for k in ("pct", "bas", "haut", "n", "jours")}
+def candidats(vc, evs, m):
+    """Faits récents de la grille (hors mesures) qui ne sont pas encore dans le registre."""
+    pris, l = {e["lien"] for e in evs}, []
+    for d in DEVISES:
+        c = (vc.get(d) or {}).get("1j") or {}
+        for s, signe in (("pour", 1), ("contre", -1)):
+            for f in c.get(s) or []:
+                p, q = {"fort": 3, "moyen": 2, "faible": 1}.get(txt(f.get("poids")).lower()), moment(f.get("date"))
+                if p and q and not f.get("mesure") and f.get("lien") not in pris and age(q, m) < VIE:
+                    l.append((d, signe * p, f))
+    return l
+
+
+def juger(mesure, cours):
+    """Sens annoncé au premier passage du jour contre la devise face au panier, du premier fixing qui suit au 1er, 2e ou 3e d'après."""
+    dates, usd, r = cours.get("dates") or [], cours.get("usd") or {}, {}
+    val = lambda d, i: 1 if d == "USD" else (usd.get(d) or [None] * len(dates))[i]
+    for k, h in enumerate(HZ, 1):
+        n = bons = 0
+        for e in mesure:
+            q = moment(e["le"])
+            i = next((i for i, x in enumerate(dates) if moment(x + "T14:15") > q), None)
+            if i is None or i + k >= len(dates) or not all(val(d, j) for d in DEVISES for j in (i, i + k)):
+                continue
+            v = {d: math.log(val(d, i + k) / val(d, i)) for d in DEVISES}
+            moy = sum(v.values()) / len(v)
+            for d, s in zip(DEVISES, e[h]):
+                if abs(s) >= PALIERS[0]:
+                    n, bons = n + 1, bons + (s * (v[d] - moy) > 0)
+        r[h] = {"n": n, "bons": bons}
     return r
 
 
 def composer(pub, vieux):
-    vc, ecrit = cases(), maintenant().isoformat(timespec="minutes")
-    retirer = set(pub.get("retirer") or [])
-    ajouts = [f for f in en_place(vieux, vc) if f["id"] not in retirer]
-    for f in pub.get("faits") or []:
-        x = {k: txt(f.get(k)) for k in ("devise", "sens", "poids", "fait", "canal", "source", "lien", "heure", "donnee")}
-        x["id"] = hashlib.sha1((x["devise"] + x["fait"].lower()).encode()).hexdigest()[:6]
-        ajouts = [a for a in ajouts if a["id"] != x["id"]] + [{**x, "duree": f["duree"], "ecrit": ecrit}]
-    mes = mesures.du_passage(HZ)
-    res = {d: {} for d in DEVISES}
-    for k, h in enumerate(HZ, 1):
-        net = {}
-        for d in DEVISES:
-            c = (vc.get(d) or {}).get(SOCLE[h]) or {}
-            pc = [(c.get(s) or []) + [a for a in ajouts if a["devise"] == d and a["sens"] == s and a["duree"] >= k] for s in ("pour", "contre")]
-            net[d] = page.total(pc[0], h) - page.total(pc[1], h)
-        pts = {d: mes.get(h, {}).get(d, {}).get("pts", 0) for d in DEVISES}
-        for d, s in mesures.assembler(pts, net).items():
-            res[d][h] = {"s": s, "m": round(pts[d]), "f": s - round(pts[d])}
-    lim = dernier_complet(vc)
+    vc, m = cases(), maintenant()
+    ecrit, retirer = m.isoformat(timespec="minutes"), set(pub.get("retirer") or [])
+    evs = [e for e in vivants(vieux.get("evenements"), m) if e["id"] not in retirer and not e.get("grille")]
+    for e in pub.get("evenements") or []:
+        x = {"id": hashlib.sha1(txt(e["fait"]).lower().encode()).hexdigest()[:6], "t": txt(e["heure"]), "canal": e["canal"], "duree": e["duree"], "effets": e["effets"],
+             **{k: txt(e.get(k)) for k in ("fait", "source", "lien")}, "ecrit": ecrit}
+        evs = [a for a in evs if a["id"] != x["id"]] + [x]
+    # devise sans aucun événement au registre : les faits récents de la grille servent de secours
+    vides = {d for d in DEVISES if not any(d in e["effets"] for e in evs)}
+    for d, p, f in candidats(vc, evs, m):
+        if d in vides:
+            evs.append({"id": hashlib.sha1((d + f["fait"]).encode()).hexdigest()[:6], "t": f["date"], "canal": "donnée", "duree": 1, "effets": {d: p}, "fait": txt(f["fait"]), "source": txt(f["source"]), "lien": f["lien"], "ecrit": ecrit, "grille": 1})
+    evs.sort(key=lambda e: moment(e["t"]), reverse=True)
+    res = {}
     for d in DEVISES:
-        c, a = (vc.get(d) or {}).get("1j") or {}, ((vieux or {}).get("devises") or {}).get(d) or {}
-        neuf = (m := moment(a.get("le"))) and m > lim
-        for k, champ in (("pourquoi", "court"), ("bascule", "bascule")):
-            n = txt((pub.get(k) or {}).get(d))
-            res[d][k] = n or (a.get(k) if neuf else None) or txt(c.get(champ))
-        res[d]["le"] = ecrit if (pub.get("pourquoi") or {}).get(d) else a.get("le") if neuf else c.get("revu") or ecrit
-        poids = {"fort": 3, "moyen": 2, "faible": 1}
-        l = [{**{k: a_[k] for k in ("fait", "poids", "source", "lien", "sens", "id")}, "t": a_["heure"], "neuf": 1} for a_ in ajouts if a_["devise"] == d]
-        l += sorted(({"fait": f["fait"], "poids": f["poids"], "source": f["source"], "lien": f["lien"], "sens": s, "t": f.get("date", "")} for s in ("pour", "contre") for f in c.get(s) or []
-                     if txt(f["poids"]).lower() in poids and not f.get("mesure")), key=lambda f: -poids[txt(f["poids"]).lower()])
-        res[d]["faits"] = l[:6]
-    histo = ((vieux or {}).get("histo") or [])[-119:] + [[ecrit, [res[d]["1j"]["s"] for d in DEVISES]]]
-    ctx = txt(pub.get("contexte")) or ((vieux or {}).get("contexte") if en_place(vieux, vc) else "") or ""
-    return {"maj": ecrit, "complet": lim.isoformat(timespec="minutes") if lim.year > 1 else None, "contexte": ctx, "ordre": DEVISES, "devises": res, "ajouts": ajouts,
-            "ev": rendez_vous(vieux), "fiab": fiabilite(), "histo": histo}
+        a, n = (vieux.get("devises") or {}).get(d) or {}, (pub.get("textes") or {}).get(d) or {}
+        s = soldes(evs, d, m)
+        frais = (q := moment(a.get("le"))) and age(q, m) < 30
+        t = {k: txt(n.get(k)) or (a.get("textes") or {}).get(k, "") if frais or n else "" for k in ("1j", "2j", "3j", "veille", "bascule")}
+        res[d] = {"s": s, "textes": t, "le": ecrit if n else a.get("le") if frais else None}
+    mesure = vieux.get("mesure") or []
+    if ouvert(m) and not any(e["le"][:10] == ecrit[:10] for e in mesure):
+        mesure = mesure[-259:] + [{"le": ecrit, **{h: [res[d]["s"][h] for d in DEVISES] for h in HZ}}]
+    mom = txt(pub.get("moment")) or (vieux.get("moment") if (q := moment(vieux.get("moment_le"))) and age(q, m) < 14 else "") or ""
+    return {"maj": ecrit, "moment": mom, "moment_le": ecrit if txt(pub.get("moment")) else vieux.get("moment_le"), "ordre": DEVISES, "devises": res, "evenements": evs, "ev": rendez_vous(vieux),
+            "suivi": juger(mesure, lire_json(os.path.join("site", "cours.json"), {}) or {}), "mesure": mesure}
+
+
+def ouvert(m):
+    return age(m - dt.timedelta(minutes=1), m) > 0
 
 
 def montrer(r):
-    print("| devise | " + " | ".join(f"{h} (mesures, faits)" for h in HZ) + " |\n" + "|---" * 4 + "|")
-    for d in sorted(DEVISES, key=lambda d: -r["devises"][d]["1j"]["s"]):
-        print(f"| {d} | " + " | ".join("{s:+d} ({m:+d}, {f:+d})".format(**r["devises"][d][h]) for h in HZ) + " |")
+    print("| devise | " + " | ".join(HZ) + " |\n" + "|---" * 4 + "|")
+    for d in sorted(DEVISES, key=lambda d: -r["devises"][d]["s"]["1j"]):
+        print(f"| {d} | " + " | ".join(f"{mots(r['devises'][d]['s'][h])} ({r['devises'][d]['s'][h]:+.1f})" for h in HZ) + " |")
 
 
 def lire_sortie():
@@ -199,23 +237,26 @@ def cmd_quel():
 
 def cmd_etat():
     import donnees, sources
-    series_courtes()
     try:
         with contextlib.redirect_stdout(io.StringIO()):
             donnees.cmd_calendrier()
     except SystemExit:
         print("calendrier indisponible : les rendez-vous déjà connus restent affichés")
-    vieux = lire_json(SITE, {}) or {}
+    vieux, m = lire_json(SITE, {}) or {}, maintenant()
     r = composer({}, vieux)
-    m = maintenant()
-    print(f"{m:%d/%m/%Y %H:%M}, dernière grille : {(r['complet'] or 'jamais')[:16]}\n")
+    print(f"{m:%d/%m/%Y %H:%M}, dernier passage scalping : {txt(vieux.get('maj'))[:16] or 'jamais'}\n")
     montrer(r)
-    print("\nAjouts des passages courts encore comptés :" + ("" if r["ajouts"] else " aucun"))
-    for a in r["ajouts"]:
-        print(f"- {a['id']} {a['devise']} {a['sens']} {a['poids']}, {a['duree']} j : {a['fait']}")
-    print("\nRendez-vous des 36 prochaines heures (UTC) :")
+    print("\nÉvénements comptés :" + ("" if r["evenements"] else " aucun"))
+    for e in r["evenements"]:
+        print(f"- {e['id']} {e['t'][:16]} {e['canal']}, {e['duree']} j, " + " ".join(f"{d}{p:+d}" for d, p in e["effets"].items()) + f" : {e['fait']}" + (" [secours, à reprendre]" if e.get("grille") else ""))
+    c = candidats(cases(), [e for e in r["evenements"] if not e.get("grille")], m)
+    if c:
+        print("\nFaits de la grille absents du registre, à reprendre s'ils jouent encore à 1, 2 ou 3 jours :")
+        for d, p, f in c:
+            print(f"- {d}{p:+d} {f['date']} {f['fait']} ({f['source']}, {f['lien']})")
+    print("\nRendez-vous des 72 prochaines heures (UTC) :")
     for e in r["ev"]:
-        if m <= moment(e["t"]) <= m + dt.timedelta(hours=36):
+        if m <= moment(e["t"]) <= m + dt.timedelta(hours=72):
             print(f"- {e['t']} {e['dev']} {'FORT ' if e['fort'] else ''}{e['titre']} (attendu {e['prevu'] or '—'}, précédent {e['prec'] or '—'})")
     h = int(sys.argv[2]) if len(sys.argv) > 2 else 5
     print(f"\nTitres des {h} dernières heures :")
@@ -223,25 +264,30 @@ def cmd_etat():
 
 
 def cmd_verifier():
-    pub = lire_sortie()
-    err = controler(pub)
-    print("\n".join(err) if err else f"{len(pub.get('faits') or [])} fait(s) valides")
+    pub, vieux = lire_sortie(), lire_json(SITE, {}) or {}
+    err = controler(pub, vieux)
+    print("\n".join(err) if err else f"{len(pub.get('evenements') or [])} événement(s) valides")
     if not err:
-        montrer(composer(pub, lire_json(SITE, {}) or {}))
+        r = composer(pub, vieux)
+        montrer(r)
+        for d in DEVISES:
+            manque = [k for k in ("1j", "2j", "3j", "veille", "bascule") if not r["devises"][d]["textes"][k]]
+            if manque:
+                print(f"à revoir, {d} : texte manquant pour {', '.join(manque)}")
     sys.exit(1 if err else 0)
 
 
 def cmd_publier():
-    pub = lire_sortie()
-    err = controler(pub)
+    pub, vieux = lire_sortie(), lire_json(SITE, {}) or {}
+    err = controler(pub, vieux)
     if err:
         sys.exit("refusé :\n" + "\n".join(err))
-    r = composer(pub, lire_json(SITE, {}) or {})
+    r = composer(pub, vieux)
     ecrire_json(SITE, r)
     if pub:
         os.replace(page.chemin(SORTIE), page.chemin(SORTIE + ".fait"))
     montrer(r)
-    print(f"scalping : {len(r['ajouts'])} ajout(s), {len(r['ev'])} rendez-vous")
+    print(f"scalping : {len(r['evenements'])} événement(s), {len(r['ev'])} rendez-vous, suivi " + ", ".join(f"{h} {x['bons']}/{x['n']}" for h, x in r["suivi"].items()))
 
 
 if __name__ == "__main__":
