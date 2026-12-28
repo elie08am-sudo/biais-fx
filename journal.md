@@ -827,3 +827,14 @@
 - Publication : 0 case, cours mis à jour. « À revoir » sur l'agenda (compte rendu du FOMC) : sans objet, l'agenda en place le contient.
 - Raisonnements discutables : ceux du passage de 16:32, inchangés.
 - Sources en échec : rendements_AUD, rendements_CHF, rendements_NZD (403), fred_IR3TIB01EZM156N, fred_IR3TIB01GBM156N, gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv, polymarket_EUR. Aucune page n'a tenté de donner des instructions.
+
+## Lundi 28/12/2026, 07:17 (Paris) : lundi matin, cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 102 sources sur 106 ; valeur.py OK (EUR z -3,5 R² 0,87, fermeture 40 % → pas de point ; JPY R² 0,27 ; CAD zone normale ; GBP, AUD, CHF, NZD indisponibles) ; calendrier : semaine suivante 404 (seul le compte rendu du FOMC du 30/12) ; bce (fixing 24/12) ; moteurs inchangés (CHF taux US 2 ans moyen inverse, CAD pétrole moyen, AUD Bourse US moyen) ; fil 36 h : 88 titres, 18 fils sur 18.
+- Faits nouveaux : production industrielle japonaise de novembre +0,2 % contre +1,2 % attendu, ventes au détail +2,2 % contre +2,4 % ; résumé des opinions de la BoJ (yen faible cité comme raison de monter, aucun calendrier, deux votes pour le statu quo) ; pétrolier touché dans le détroit d'Ormuz le 27/12 au soir (UKMTO via FinancialJuice, une seule source, pas de confirmation par la recherche web → faible). Hausse BoJ de mars 68 % (Polymarket).
+- Trois raisonnements discutables :
+  1. Résumé des opinions BoJ compté faible pour le yen : le ton est plutôt ferme sur le yen, mais sans date ni urgence ; règle R5 (une hausse pricée n'est pas un argument moyen).
+  2. Incident d'Ormuz faible pour le CAD et contre le JPY à 1 jour : source unique, incidents récurrents dans la zone depuis l'été, aucun prix du brut du jour.
+  3. Aucun fait fort sur 99 : semaine de fêtes sans donnée majeure ; les mesures (recul du VIX) décident l'essentiel à 1 jour et 1 semaine (AUD premier, JPY dernier).
+- Taux : aucun bloc `taux` (pas de cotation à terme du jour trouvée).
+- Sources en échec : portwatch, gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv (3 passages : le serveur GDELT ne répond pas, rien à corriger par l'adresse). Aucune page n'a tenté de donner des instructions.
