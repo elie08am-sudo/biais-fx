@@ -1,7 +1,7 @@
 {
-  "maj": "2026-12-29T11:18+01:00",
-  "moment": "Le choc de Cuba s'efface en Asie ; le pétrole remonte sur deux pétroliers touchés à Ormuz. Peu de données : le compte rendu de la Fed mercredi à 20 h est le vrai rendez-vous.",
-  "moment_le": "2026-12-29T07:25+01:00",
+  "maj": "2026-12-29T15:19+01:00",
+  "moment": "Les taux américains remontent (10 ans à 5,08 %) et le yen reste le plus faible de la semaine. La hausse du brut sur Ormuz s'est effacée. Rendez-vous : compte rendu de la Fed mercredi à 20 h.",
+  "moment_le": "2026-12-29T15:19+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,39 +15,39 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": -0.59,
-        "2j": 0.23,
-        "3j": 0.21
+        "1j": -0.5,
+        "2j": 0.2,
+        "3j": 0.19
       },
       "textes": {
-        "1j": "Le refuge de lundi perd son appui : l'Asie a ignoré Cuba et le VIX a fini à 15,43. Seul le prix des logements à 15 h ce mardi, sans poids. Léger recul possible.",
-        "2j": "Compte rendu de la Fed mercredi à 20 h : il dira si la hausse de janvier, cotée vers 83 à 88 %, est la dernière. D'ici là, le dollar suit les titres.",
+        "1j": "Le refuge de lundi s'efface et les prix des logements FHFA ratent (-0,6 %). Seuls les taux en hausse (10 ans 5,08 %) le retiennent. Léger recul possible.",
+        "2j": "Compte rendu de la Fed mercredi à 20 h : il dira si la hausse de janvier, cotée vers 85 %, est la dernière. D'ici là, le dollar suit les taux et les titres.",
         "3j": "Après le compte rendu, chômage hebdomadaire jeudi à 14 h 30. Un ton ferme prolonge le dollar, un ton prudent l'efface.",
         "veille": "Lundi, le dollar a pris sur les sept autres avec les frappes sur Cuba, malgré un déficit commercial et un indice de Dallas ratés.",
-        "bascule": "Une nouvelle frappe ou une riposte de Cuba qui relance la peur, ou un compte rendu de la Fed nettement ferme."
+        "bascule": "Un 10 ans qui retombe sous 5 %, ou un compte rendu de la Fed nettement prudent."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T15:19+01:00"
     },
     "EUR": {
       "s": {
-        "1j": -0.71,
-        "2j": -0.84,
-        "3j": -0.45
+        "1j": -0.83,
+        "2j": -0.45,
+        "3j": -0.23
       },
       "textes": {
-        "1j": "Le brut remonte sur deux pétroliers touchés à Ormuz : petite gêne pour la zone euro, importatrice d'énergie. Aucune donnée européenne ce mardi.",
+        "1j": "Aucune donnée européenne ce mardi. L'euro reste un peu lourd, vers 1,0667, sous les taux américains en hausse ; le brut retombé vers 80 $ lui ôte seulement une gêne.",
         "2j": "Inflation espagnole de décembre mercredi, premier chiffre de la zone euro. Sinon l'euro suit le dollar et le compte rendu de la Fed à 20 h.",
         "3j": "Jeudi, marchés allemand et suisse fermés : liquidité très faible, l'euro suit le pétrole et le dollar.",
         "veille": "Lundi, l'euro a reculé avec le reste face au dollar refuge ; le brut sous 80 $ l'a aidé à la marge.",
-        "bascule": "Un brut qui rechute sous 80 $, ou une inflation espagnole loin de l'attendu."
+        "bascule": "Une inflation espagnole loin de l'attendu, ou un brut qui flambe sur Ormuz."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T15:19+01:00"
     },
     "GBP": {
       "s": {
-        "1j": -0.54,
-        "2j": -0.75,
-        "3j": -0.47
+        "1j": -0.43,
+        "2j": -0.67,
+        "3j": -0.44
       },
       "textes": {
         "1j": "Pas de nouvelle britannique ce mardi. La livre reste un peu freinée par le choc de lundi, qui s'efface pourtant en Asie. Elle suit le dollar et le risque.",
@@ -60,23 +60,23 @@
     },
     "JPY": {
       "s": {
-        "1j": 0.27,
-        "2j": 0.28,
-        "3j": 0.81
+        "1j": -0.18,
+        "2j": 0.51,
+        "3j": 0.91
       },
       "textes": {
-        "1j": "Taux japonais à 10 ans +5 pb (2,77 %) et USD/JPY vers 162,70 : le risque d'intervention reste en vue. Le brut qui remonte freine le yen.",
+        "1j": "Taux américains en hausse (10 ans 5,08 %) : le yen reste le plus faible de la semaine, USD/JPY vers 162,75. La hausse des taux japonais (2,80 %) ne l'aide pas.",
         "2j": "Compte rendu de la Fed mercredi à 20 h : un ton ferme pousse USD/JPY vers ses plus hauts, là où Tokyo a déjà agi. Marché japonais fermé jeudi.",
         "3j": "Liquidité très faible jeudi et vendredi : une intervention aurait plus d'effet. Aucun mot de Tokyo pour l'instant.",
-        "veille": "Lundi, le yen a été le plus faible des huit malgré le choc de risque : 162,90 au plus haut.",
-        "bascule": "Un mot du ministère des Finances sur le yen, ou un brut qui flambe."
+        "veille": "Lundi, le yen a été le plus faible des huit malgré le choc de risque : 162,91 au plus haut depuis fin juillet.",
+        "bascule": "Un mot du ministère des Finances sur le yen, ou des taux américains qui rechutent."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T15:19+01:00"
     },
     "CHF": {
       "s": {
-        "1j": -0.02,
-        "2j": -0.02,
+        "1j": -0.01,
+        "2j": -0.01,
         "3j": -0.01
       },
       "textes": {
@@ -90,24 +90,24 @@
     },
     "CAD": {
       "s": {
-        "1j": -0.23,
-        "2j": -0.48,
-        "3j": -0.75
+        "1j": -0.75,
+        "2j": -1.17,
+        "3j": -1.11
       },
       "textes": {
-        "1j": "WTI repassé vers 81 $ sur deux pétroliers touchés à Ormuz : appui pour le CAD. En face, l'échéance des droits de douane automobiles du 01/01, sans décret.",
+        "1j": "Le WTI est retombé vers 80 $ : la hausse d'Ormuz s'est effacée, plus d'appui pétrolier. Le CAD est le plus faible face au dollar ce mardi, à l'approche des droits de douane du 01/01.",
         "2j": "Le marché parie sur un report des droits de 50 % du 01/01 : un report soulagerait peu, une entrée en vigueur pèserait lourd. Pétrole à suivre.",
         "3j": "Vendredi 01/01 : échéance des droits de douane. Sans annonce de report d'ici là, le risque reste d'un seul côté pour le CAD.",
         "veille": "Lundi, le CAD a le mieux résisté au dollar, malgré un WTI clôturé sous 80 $.",
-        "bascule": "Un report officiel des droits de douane du 01/01, ou un WTI qui rechute sous 80 $."
+        "bascule": "Un report officiel des droits de douane du 01/01, ou un WTI qui repasse nettement au-dessus de 82 $."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T15:19+01:00"
     },
     "AUD": {
       "s": {
-        "1j": -0.43,
-        "2j": -1.65,
-        "3j": -1.68
+        "1j": -0.34,
+        "2j": -1.47,
+        "3j": -1.56
       },
       "textes": {
         "1j": "La menace chinoise sur les puces pèse encore sur l'AUD. L'Asie ignore les frappes sur Cuba (ASX 200 +0,6 %), ce qui limite le recul sans l'inverser.",
@@ -120,9 +120,9 @@
     },
     "NZD": {
       "s": {
-        "1j": -0.43,
-        "2j": -1.65,
-        "3j": -1.68
+        "1j": -0.34,
+        "2j": -1.47,
+        "3j": -1.56
       },
       "textes": {
         "1j": "La menace chinoise sur les puces pèse encore sur le NZD, premier exposé à la Chine après l'AUD. Le choc de Cuba s'efface en Asie, ce qui limite le recul.",
@@ -136,6 +136,47 @@
   },
   "evenements": [
     {
+      "id": "c34129",
+      "t": "2026-12-29T15:00",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "USD": -1
+      },
+      "fait": "Prix des logements américains (FHFA) : -0,6 % sur un mois contre +0,1 % attendu ; Case-Shiller 20 villes conforme (2,45 %)",
+      "source": "FinancialJuice",
+      "lien": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx?xy=rss",
+      "ecrit": "2026-12-29T15:19+01:00"
+    },
+    {
+      "id": "f57641",
+      "t": "2026-12-29T14:32",
+      "canal": "flux",
+      "duree": 1,
+      "effets": {
+        "USD": 1,
+        "JPY": -1
+      },
+      "fait": "Taux américains en hausse sur toute la courbe : 10 ans 5,08 % (+4,9 pb), 2 ans 4,89 % ; hausse de la Fed en janvier cotée vers 85 %",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
+      "ecrit": "2026-12-29T15:19+01:00"
+    },
+    {
+      "id": "c1de65",
+      "t": "2026-12-29",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "EUR": -1
+      },
+      "fait": "Deux pétroliers touchés près d'Oman dans le détroit d'Ormuz le 28/12 (UKMTO) ; Brent de mars +1,2 % vers 89 $ dans la nuit",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
+      "ecrit": "2026-12-29T15:19+01:00",
+      "grille": 1
+    },
+    {
       "id": "355133",
       "t": "2026-12-29T05:46",
       "canal": "politique",
@@ -146,21 +187,6 @@
       "fait": "Droits de douane de 50 % sur les voitures canadiennes prévus le 01/01 : toujours aucun décret, le marché parie sur un report",
       "source": "ActionForex",
       "lien": "https://www.actionforex.com/action-insight/market-overview/665285-will-trumps-auto-tariffs-hit-canada-on-january-1-and-can-the-canadian-dollar-weather-the-shock/",
-      "ecrit": "2026-12-29T07:25+01:00"
-    },
-    {
-      "id": "bb41ff",
-      "t": "2026-12-29T05:20",
-      "canal": "pétrole",
-      "duree": 2,
-      "effets": {
-        "CAD": 1,
-        "JPY": -1,
-        "EUR": -1
-      },
-      "fait": "Deux pétroliers touchés près d'Oman dans le détroit d'Ormuz (UKMTO) ; Brent de mars +1,2 % vers 89 $, WTI +1,3 % vers 81 $ en Asie",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
       "ecrit": "2026-12-29T07:25+01:00"
     },
     {
