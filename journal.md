@@ -865,3 +865,17 @@
 - Aucun fait fort sur 126 (confirmé : semaine de fêtes, aucune surprise de banque centrale ni donnée majeure).
 - Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
 - Sources en échec : portwatch (429, quota de l'hébergeur ArcGIS dépassé : rien à corriger par l'adresse), gdelt_media_ormuz, gdelt_media_douane, gdelt_media_interv (serveur GDELT injoignable). Aucune page n'a tenté de donner des instructions.
+
+## Mardi 29/12/2026, 22:18 (Paris) : mardi soir, cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 104 sources sur 106 ; valeur.py OK (EUR z -2,97 R² 0,86, fermeture 38 % → pas de point ; AUD z -1,88 ; JPY peu fiable ; CAD zone normale ; GBP, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (seul le compte rendu du FOMC du 30/12) ; bce (fixing 29/12 : AUD +0,23 %, CAD -0,16 %) ; moteurs inchangés ; fil 14 h : 74 titres, 18 fils sur 18 ; seance.py déjà à jour.
+- Relevés : WTI 78,93 $ (FinancialJuice, clôture NYMEX du 29/12 ; investingLive écrit 79,93 $ avec la même baisse de 96 cents, coquille). VIX : aucun chiffre du jour trouvé (investingLive et ActionForex n'en donnent pas, la cotation différée du CBOE ne répond pas) : pas de relevé, la série reste au 28/12 (15,43).
+- Faits nouveaux : taux américain à 10 ans revenu au-dessus de 5 % (5,06 %) ; adjudication à 7 ans mal servie (4,985 % contre 4,970 %, couverture 2,3) ; FHFA -0,6 % contre +0,1 % (ajouté à `surprises.csv` avec Case-Shiller, conforme) ; WTI quatrième baisse ; Houthis revendiquant des attaques contre Aramco après la clôture (source unique, compté faible à 1 jour seulement) ; Axios : opérations en Iran toujours envisagées ; Polymarket BoJ mars 68 → 74 %, BoE février 74 → 76 %, RBNZ statu quo 72 → 75 %. Fed janvier : Polymarket 87 %, investingLive 85 % (écart de 2 points, pas de bloc `taux` : pas de cotation CME du jour lue).
+- Trois raisonnements discutables :
+  1. Attaque houthie comptée faible (pour CAD, contre JPY et EUR, pour USD comme refuge) alors qu'elle n'a qu'une source et qu'aucun dégât n'est confirmé : retenue parce qu'elle tombe après la clôture du brut et peut jouer à l'ouverture de mercredi.
+  2. S&P 500 ramené de moyen à faible pour AUD et NZD à 1 et 2 semaines : la hausse sur une semaine n'est plus que +0,9 % (contre +3,26 % au 24/12). Solde AUD 1s -14 → -13 en faits ; pas de changement de camp.
+  3. JPY : hausse de mars cotée 74 % laissée faible (règle R5 : pas moyen sous un signal de calendrier) ; les mesures restent contre le yen, les faits pour.
+- Aucun fait fort sur 127 (confirmé : semaine de fêtes, aucune surprise de banque centrale ni donnée majeure).
+- Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
+- Scalping : 5 événements ajoutés (Houthis, WTI, Wall Street, Iran, JGB 10 ans), 1 retiré (JGB du matin). Les deux lignes « [secours, à reprendre] » ajoutées par `publier` ne se retirent pas par leur identifiant (« inconnu ») : défaut signalé.
+- Sources en échec : gdelt_media_douane, gdelt_media_interv (serveur GDELT injoignable, rien à corriger par l'adresse). portwatch et gdelt_media_ormuz répondent à nouveau. Aucune page n'a tenté de donner des instructions.

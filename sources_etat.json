@@ -352,30 +352,28 @@
   },
   "portwatch": {
     "nom": "FMI PortWatch, détroit d'Ormuz",
-    "ok": false,
-    "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 4,
-    "erreur": "réponse reçue mais aucune donnée lisible"
+    "ok": true,
+    "derniere_reussite": "2026-12-29",
+    "echecs_de_suite": 0
   },
   "gdelt_media_ormuz": {
     "nom": "GDELT, détroit d'Ormuz",
-    "ok": false,
-    "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 4,
-    "erreur": "connexion impossible ([Errno 104] Connection reset by peer)"
+    "ok": true,
+    "derniere_reussite": "2026-12-29",
+    "echecs_de_suite": 0
   },
   "gdelt_media_douane": {
     "nom": "GDELT, droits de douane",
     "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 4,
-    "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
+    "echecs_de_suite": 5,
+    "erreur": "connexion impossible ([Errno 104] Connection reset by peer)"
   },
   "gdelt_media_interv": {
     "nom": "GDELT, intervention sur le yen",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 5,
+    "echecs_de_suite": 6,
     "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "eurostat_ipch": {

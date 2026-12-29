@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-29T07:26+01:00",
+  "maj": "2026-12-29T22:25+01:00",
   "echeances": [
     {
       "h": "1j",
-      "ok": 0,
-      "n": 0,
-      "p": 0,
-      "etat": "aucune période close",
-      "naif": null
+      "ok": 3,
+      "n": 5,
+      "p": 1,
+      "etat": "trop tôt",
+      "naif": 40.0
     },
     {
       "h": "1s",
@@ -85,8 +85,8 @@
       "statut": "à l'essai",
       "avant_ok": 1,
       "avant_n": 2,
-      "apres_ok": 0,
-      "apres_n": 0,
+      "apres_ok": 1,
+      "apres_n": 1,
       "juge_le": ""
     },
     {
@@ -100,7 +100,7 @@
       "avant_ok": 0,
       "avant_n": 2,
       "apres_ok": 0,
-      "apres_n": 0,
+      "apres_n": 1,
       "juge_le": ""
     },
     {
@@ -127,8 +127,8 @@
       "statut": "à l'essai",
       "avant_ok": 1,
       "avant_n": 2,
-      "apres_ok": 0,
-      "apres_n": 0,
+      "apres_ok": 1,
+      "apres_n": 1,
       "juge_le": ""
     },
     {
@@ -141,19 +141,19 @@
       "statut": "à l'essai",
       "avant_ok": 1,
       "avant_n": 2,
-      "apres_ok": 0,
-      "apres_n": 0,
+      "apres_ok": 1,
+      "apres_n": 1,
       "juge_le": ""
     }
   ],
   "controles": [
     [
       "chiffre inexact",
-      13
+      14
     ],
     [
       "aucun fait fort",
-      7
+      9
     ],
     [
       "avis présenté comme un fait",
@@ -166,20 +166,12 @@
   ],
   "pannes": [
     {
-      "n": "FMI PortWatch, détroit d'Ormuz",
-      "k": 3
-    },
-    {
-      "n": "GDELT, détroit d'Ormuz",
-      "k": 4
-    },
-    {
       "n": "GDELT, droits de douane",
-      "k": 4
+      "k": 5
     },
     {
       "n": "GDELT, intervention sur le yen",
-      "k": 5
+      "k": 6
     }
   ]
 }

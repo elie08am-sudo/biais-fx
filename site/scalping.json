@@ -1,7 +1,7 @@
 {
-  "maj": "2026-12-29T15:19+01:00",
-  "moment": "Les taux américains remontent (10 ans à 5,08 %) et le yen reste le plus faible de la semaine. La hausse du brut sur Ormuz s'est effacée. Rendez-vous : compte rendu de la Fed mercredi à 20 h.",
-  "moment_le": "2026-12-29T15:19+01:00",
+  "maj": "2026-12-29T22:25+01:00",
+  "moment": "Fin d'année sans liquidité : taux américains en hausse, Wall Street en léger repli. Mercredi, tout attend le compte rendu du FOMC à 20 h ; le brut hésite.",
+  "moment_le": "2026-12-29T22:25+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,126 +15,184 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": -0.5,
-        "2j": 0.2,
-        "3j": 0.19
+        "1j": 0.4,
+        "2j": 0.59,
+        "3j": 0.39
       },
       "textes": {
-        "1j": "Le refuge de lundi s'efface et les prix des logements FHFA ratent (-0,6 %). Seuls les taux en hausse (10 ans 5,08 %) le retiennent. Léger recul possible.",
-        "2j": "Compte rendu de la Fed mercredi à 20 h : il dira si la hausse de janvier, cotée vers 85 %, est la dernière. D'ici là, le dollar suit les taux et les titres.",
-        "3j": "Après le compte rendu, chômage hebdomadaire jeudi à 14 h 30. Un ton ferme prolonge le dollar, un ton prudent l'efface.",
-        "veille": "Lundi, le dollar a pris sur les sept autres avec les frappes sur Cuba, malgré un déficit commercial et un indice de Dallas ratés.",
-        "bascule": "Un 10 ans qui retombe sous 5 %, ou un compte rendu de la Fed nettement prudent."
+        "1j": "Taux américains en hausse mardi (10 ans au-dessus de 5 %), mais prix des logements FHFA à -0,6 % contre +0,1 %. Mercredi, le compte rendu du FOMC à 20 h décide.",
+        "2j": "Inscriptions au chômage jeudi 14 h 30 : un chiffre bas conforte la hausse de janvier cotée 87 %.",
+        "3j": "Marché fermé le 01/01 ; échéance douanière canadienne le même jour.",
+        "veille": "Mardi : taux en hausse, adjudication à 7 ans mal servie, FHFA décevant. Le dollar a monté face au panier au fixing.",
+        "bascule": "Un compte rendu qui doute de la hausse de janvier."
       },
-      "le": "2026-12-29T15:19+01:00"
+      "le": "2026-12-29T22:25+01:00"
     },
     "EUR": {
       "s": {
-        "1j": -0.83,
-        "2j": -0.45,
-        "3j": -0.23
-      },
-      "textes": {
-        "1j": "Aucune donnée européenne ce mardi. L'euro reste un peu lourd, vers 1,0667, sous les taux américains en hausse ; le brut retombé vers 80 $ lui ôte seulement une gêne.",
-        "2j": "Inflation espagnole de décembre mercredi, premier chiffre de la zone euro. Sinon l'euro suit le dollar et le compte rendu de la Fed à 20 h.",
-        "3j": "Jeudi, marchés allemand et suisse fermés : liquidité très faible, l'euro suit le pétrole et le dollar.",
-        "veille": "Lundi, l'euro a reculé avec le reste face au dollar refuge ; le brut sous 80 $ l'a aidé à la marge.",
-        "bascule": "Une inflation espagnole loin de l'attendu, ou un brut qui flambe sur Ormuz."
-      },
-      "le": "2026-12-29T15:19+01:00"
-    },
-    "GBP": {
-      "s": {
-        "1j": -0.43,
-        "2j": -0.67,
-        "3j": -0.44
-      },
-      "textes": {
-        "1j": "Pas de nouvelle britannique ce mardi. La livre reste un peu freinée par le choc de lundi, qui s'efface pourtant en Asie. Elle suit le dollar et le risque.",
-        "2j": "Aucune donnée britannique majeure d'ici jeudi, fermeture anticipée à Londres le 31/12. La livre suit le dollar et le compte rendu de la Fed.",
-        "3j": "Rien de propre à la livre avant janvier ; elle reste à la remorque du dollar et du risque.",
-        "veille": "Lundi, Londres était fermé ; la livre a cédé un peu face au dollar refuge.",
-        "bascule": "Un nouveau choc de risque, ou un mot de la BoE sur février."
-      },
-      "le": "2026-12-29T07:25+01:00"
-    },
-    "JPY": {
-      "s": {
-        "1j": -0.18,
-        "2j": 0.51,
-        "3j": 0.91
-      },
-      "textes": {
-        "1j": "Taux américains en hausse (10 ans 5,08 %) : le yen reste le plus faible de la semaine, USD/JPY vers 162,75. La hausse des taux japonais (2,80 %) ne l'aide pas.",
-        "2j": "Compte rendu de la Fed mercredi à 20 h : un ton ferme pousse USD/JPY vers ses plus hauts, là où Tokyo a déjà agi. Marché japonais fermé jeudi.",
-        "3j": "Liquidité très faible jeudi et vendredi : une intervention aurait plus d'effet. Aucun mot de Tokyo pour l'instant.",
-        "veille": "Lundi, le yen a été le plus faible des huit malgré le choc de risque : 162,91 au plus haut depuis fin juillet.",
-        "bascule": "Un mot du ministère des Finances sur le yen, ou des taux américains qui rechutent."
-      },
-      "le": "2026-12-29T15:19+01:00"
-    },
-    "CHF": {
-      "s": {
-        "1j": -0.01,
-        "2j": -0.01,
+        "1j": -0.06,
+        "2j": -0.02,
         "3j": -0.01
       },
       "textes": {
-        "1j": "Pas de nouvelle suisse ce mardi. Le franc suit le risque : le choc de Cuba s'efface, ce qui lui retire un appui. Dépôts à vue de la BNS en hausse.",
-        "2j": "Marché suisse fermé jeudi. Le franc suit le compte rendu de la Fed mercredi à 20 h et les titres sur Cuba et Ormuz.",
-        "3j": "Rien de propre au franc avant janvier ; les dépôts à vue de lundi prochain diront si la BNS achète des devises.",
-        "veille": "Lundi, le franc n'a pas profité du choc de risque et a reculé face au dollar.",
-        "bascule": "Une escalade à Ormuz ou à Cuba qui relance la demande de refuge."
+        "1j": "WTI en baisse pour la quatrième séance, ce qui aide l'euro, mais l'attaque revendiquée contre Aramco peut le faire remonter. Inflation flash espagnole mercredi à 9 h.",
+        "2j": "L'euro suit le compte rendu du FOMC de mercredi soir, côté dollar.",
+        "3j": "Rien de propre avant l'inflation flash de la zone euro début janvier.",
+        "veille": "Mardi sans donnée européenne : Bourses européennes en légère hausse, euro stable face au panier.",
+        "bascule": "Un brut qui repart nettement à la hausse après les attaques dans le Golfe."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T22:25+01:00"
+    },
+    "GBP": {
+      "s": {
+        "1j": -0.28,
+        "2j": -0.54,
+        "3j": -0.38
+      },
+      "textes": {
+        "1j": "Aucune donnée britannique mercredi : la livre suit le dollar et le climat de risque. Gilts à 10 ans en hausse mardi.",
+        "2j": "Toujours rien de britannique ; le pari d'une hausse en février reste sans test.",
+        "3j": "Marché fermé le 01/01.",
+        "veille": "Mardi : rattrapage des gilts après le jour férié, livre en hausse au fixing face au panier.",
+        "bascule": "Un recul net du pari de février sous 60 %."
+      },
+      "le": "2026-12-29T22:25+01:00"
+    },
+    "JPY": {
+      "s": {
+        "1j": 0.05,
+        "2j": 0.48,
+        "3j": 0.82
+      },
+      "textes": {
+        "1j": "Taux japonais à 10 ans vers 2,80 % et risque d'intervention près de 162,70, contre l'attaque revendiquée contre Aramco qui menace le brut importé.",
+        "2j": "Le yen reste suspendu à un mot de Tokyo ; compte rendu du FOMC mercredi à 20 h côté dollar.",
+        "3j": "Marchés japonais fermés pour le Nouvel An : liquidité très faible.",
+        "veille": "Mardi : yen le plus faible de la semaine selon ActionForex, mais en léger repli seulement au fixing.",
+        "bascule": "Une intervention ou un avertissement verbal du ministère des Finances."
+      },
+      "le": "2026-12-29T22:25+01:00"
+    },
+    "CHF": {
+      "s": {
+        "1j": 0.72,
+        "2j": 0.41,
+        "3j": 0.22
+      },
+      "textes": {
+        "1j": "Tension sur l'Iran (Axios) et attaques revendiquées par les Houthis : petit soutien de refuge, contre des dépôts à vue à la BNS en hausse.",
+        "2j": "Rien de suisse avant janvier ; le franc suit le risque géopolitique.",
+        "3j": "Marché fermé le 01/01.",
+        "veille": "Mardi : le franc a reculé au fixing malgré la tension au Moyen-Orient.",
+        "bascule": "Une détente datée sur l'Iran."
+      },
+      "le": "2026-12-29T22:25+01:00"
     },
     "CAD": {
       "s": {
-        "1j": -0.75,
-        "2j": -1.17,
-        "3j": -1.11
+        "1j": -0.43,
+        "2j": -0.94,
+        "3j": -0.96
       },
       "textes": {
-        "1j": "Le WTI est retombé vers 80 $ : la hausse d'Ormuz s'est effacée, plus d'appui pétrolier. Le CAD est le plus faible face au dollar ce mardi, à l'approche des droits de douane du 01/01.",
-        "2j": "Le marché parie sur un report des droits de 50 % du 01/01 : un report soulagerait peu, une entrée en vigueur pèserait lourd. Pétrole à suivre.",
-        "3j": "Vendredi 01/01 : échéance des droits de douane. Sans annonce de report d'ici là, le risque reste d'un seul côté pour le CAD.",
-        "veille": "Lundi, le CAD a le mieux résisté au dollar, malgré un WTI clôturé sous 80 $.",
-        "bascule": "Un report officiel des droits de douane du 01/01, ou un WTI qui repasse nettement au-dessus de 82 $."
+        "1j": "WTI à 78,93 $ après quatre baisses, contre l'attaque revendiquée contre Aramco après la clôture. L'échéance des droits automobiles du 01/01 pèse toujours.",
+        "2j": "Droits de 50 % sur les voitures canadiennes au 01/01, toujours sans décret.",
+        "3j": "Entrée en vigueur ou report des droits : le vrai test du CAD.",
+        "veille": "Mardi : brut en baisse, CAD le plus faible au fixing face au panier.",
+        "bascule": "Un report officiel des droits de douane."
       },
-      "le": "2026-12-29T15:19+01:00"
+      "le": "2026-12-29T22:25+01:00"
     },
     "AUD": {
       "s": {
-        "1j": -0.34,
-        "2j": -1.47,
-        "3j": -1.56
+        "1j": -1.01,
+        "2j": -1.64,
+        "3j": -1.59
       },
       "textes": {
-        "1j": "La menace chinoise sur les puces pèse encore sur l'AUD. L'Asie ignore les frappes sur Cuba (ASX 200 +0,6 %), ce qui limite le recul sans l'inverser.",
-        "2j": "PMI officiels chinois jeudi à 2 h 30 (attendu 49,4 pour l'industrie) : premier test de la demande chinoise. Compte rendu de la Fed mercredi à 20 h avant.",
-        "3j": "La loi sur les puces entre en vigueur vers le 01/01 : une riposte chinoise précise pèserait sur l'AUD d'abord.",
-        "veille": "Lundi, l'AUD a reculé avec le choc de risque et la promesse chinoise de « contre-mesures ».",
-        "bascule": "Une riposte chinoise chiffrée, ou des PMI chinois nettement sous 49,4."
+        "1j": "Wall Street a fini en repli mardi (-0,31 %) avec des taux longs à 5,06 % ; menace chinoise sur les puces en fond. Aucune donnée australienne mercredi.",
+        "2j": "PMI officiels chinois jeudi à 2 h 30 : le rendez-vous de la semaine pour l'AUD.",
+        "3j": "Marchés fermés le 01/01 ; la Chine reste le thème.",
+        "veille": "Mardi : Bourses d'Asie en hausse, AUD le plus fort au fixing face au panier.",
+        "bascule": "Une riposte chinoise datée sur les puces."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T22:25+01:00"
     },
     "NZD": {
       "s": {
-        "1j": -0.34,
-        "2j": -1.47,
-        "3j": -1.56
+        "1j": -1.01,
+        "2j": -1.64,
+        "3j": -1.59
       },
       "textes": {
-        "1j": "La menace chinoise sur les puces pèse encore sur le NZD, premier exposé à la Chine après l'AUD. Le choc de Cuba s'efface en Asie, ce qui limite le recul.",
-        "2j": "PMI officiels chinois jeudi à 2 h 30 : la Chine est le premier client de la Nouvelle-Zélande. Compte rendu de la Fed mercredi à 20 h.",
-        "3j": "La riposte chinoise à la loi sur les puces reste la menace des prochains jours.",
-        "veille": "Lundi, le NZD a été parmi les plus faibles face au dollar avec le choc de risque.",
-        "bascule": "Une riposte chinoise chiffrée, ou un nouveau choc de risque."
+        "1j": "Wall Street en repli mardi et menace chinoise sur les puces : le NZD n'a pas de donnée propre et suit l'AUD.",
+        "2j": "PMI chinois jeudi à 2 h 30, le seul rendez-vous qui le touche.",
+        "3j": "Marchés fermés le 01/01.",
+        "veille": "Mardi : NZD en baisse au fixing face au panier, malgré le rebond asiatique.",
+        "bascule": "Des PMI chinois nettement au-dessus de 50."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T22:25+01:00"
     }
   },
   "evenements": [
+    {
+      "id": "8a673b",
+      "t": "2026-12-29T21:42",
+      "canal": "pétrole",
+      "duree": 1,
+      "effets": {
+        "CAD": 1,
+        "JPY": -1,
+        "EUR": -1
+      },
+      "fait": "Les Houthis revendiquent des attaques contre une station de pompage d'Aramco près de Yanbu et des dépôts d'énergie saoudiens, après la clôture du brut",
+      "source": "FinancialJuice",
+      "lien": "https://www.financialjuice.com/News/9910864/Yemens-Houthis-Attacked-Aramco-pumping-station-east-of-Yanbu.aspx",
+      "ecrit": "2026-12-29T22:25+01:00"
+    },
+    {
+      "id": "66c577",
+      "t": "2026-12-29T20:30",
+      "canal": "pétrole",
+      "duree": 1,
+      "effets": {
+        "CAD": -1,
+        "JPY": 1,
+        "EUR": 1
+      },
+      "fait": "WTI clôturé à 78,93 $ (-1,20 %), quatrième baisse de suite malgré les incidents d'Ormuz ; Brent 89,37 $ (-0,87 %)",
+      "source": "FinancialJuice (NYMEX)",
+      "lien": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx",
+      "ecrit": "2026-12-29T22:25+01:00"
+    },
+    {
+      "id": "b001d2",
+      "t": "2026-12-29T18:08",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "AUD": -1,
+        "NZD": -1
+      },
+      "fait": "Wall Street en repli : S&P 500 -0,31 %, Nasdaq -0,30 % à la clôture européenne, taux à 10 ans à 5,06 %",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/stocks/european-stocks-close-mostly-higher-as-us-equities-drift-lower-and-yields-rise/",
+      "ecrit": "2026-12-29T22:25+01:00"
+    },
+    {
+      "id": "617f7e",
+      "t": "2026-12-29T16:54",
+      "canal": "politique",
+      "duree": 1,
+      "effets": {
+        "CHF": 1,
+        "USD": 1
+      },
+      "fait": "Axios : Trump envisage toujours des opérations de combat en Iran dans les prochaines semaines",
+      "source": "FinancialJuice (Axios)",
+      "lien": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx",
+      "ecrit": "2026-12-29T22:25+01:00"
+    },
     {
       "id": "c34129",
       "t": "2026-12-29T15:00",
@@ -163,18 +221,17 @@
       "ecrit": "2026-12-29T15:19+01:00"
     },
     {
-      "id": "c1de65",
-      "t": "2026-12-29",
-      "canal": "donnée",
+      "id": "38aafb",
+      "t": "2026-12-29T13:43",
+      "canal": "banque centrale",
       "duree": 1,
       "effets": {
-        "EUR": -1
+        "JPY": 1
       },
-      "fait": "Deux pétroliers touchés près d'Oman dans le détroit d'Ormuz le 28/12 (UKMTO) ; Brent de mars +1,2 % vers 89 $ dans la nuit",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-      "ecrit": "2026-12-29T15:19+01:00",
-      "grille": 1
+      "fait": "Taux japonais à 10 ans vers 2,80 %, contre 2,506 % plus tôt dans le mois ; le yen reste la devise la plus faible de la semaine",
+      "source": "ActionForex",
+      "lien": "https://www.actionforex.com/action-insight/market-overview/665337-global-bond-yields-climb-ahead-of-2027-borrowing-test-yen-weakness-stands-out/",
+      "ecrit": "2026-12-29T22:25+01:00"
     },
     {
       "id": "355133",
@@ -200,19 +257,6 @@
         "USD": -1
       },
       "fait": "Les Bourses d'Asie ignorent les frappes sur Cuba : Nikkei +0,8 %, KOSPI +1,1 %, ASX 200 +0,6 %, contrats sur le S&P 500 stables",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
-      "ecrit": "2026-12-29T07:25+01:00"
-    },
-    {
-      "id": "e66bb9",
-      "t": "2026-12-29T05:20",
-      "canal": "banque centrale",
-      "duree": 1,
-      "effets": {
-        "JPY": 1
-      },
-      "fait": "Taux japonais à 10 ans +5 pb vers 2,77 %, porté par l'inflation de Tokyo et l'attente de nouvelles hausses de la BoJ",
       "source": "investingLive",
       "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
       "ecrit": "2026-12-29T07:25+01:00"
@@ -367,6 +411,22 @@
       "prevu": "",
       "prec": "0,10 %",
       "ajout": 1
+    },
+    {
+      "t": "2026-12-30T08:00Z",
+      "dev": "EUR",
+      "titre": "Inflation flash espagnole de décembre",
+      "fort": true,
+      "prevu": "précédent non relevé",
+      "prec": ""
+    },
+    {
+      "t": "2026-12-30T14:45Z",
+      "dev": "USD",
+      "titre": "Indice des directeurs d'achat de Chicago",
+      "fort": true,
+      "prevu": "",
+      "prec": ""
     },
     {
       "t": "2026-12-30T19:00Z",
