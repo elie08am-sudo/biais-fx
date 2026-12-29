@@ -1,7 +1,7 @@
 {
-  "maj": "2026-12-29T15:19+01:00",
-  "moment": "Les taux américains remontent (10 ans à 5,08 %) et le yen reste le plus faible de la semaine. La hausse du brut sur Ormuz s'est effacée. Rendez-vous : compte rendu de la Fed mercredi à 20 h.",
-  "moment_le": "2026-12-29T15:19+01:00",
+  "maj": "2026-12-29T18:18+01:00",
+  "moment": "Les taux américains remontent (10 ans à 5,08 %) et le yen reste le plus faible. Axios : Trump envisage toujours des opérations en Iran, sans décision. Compte rendu de la Fed mercredi à 20 h.",
+  "moment_le": "2026-12-29T18:18+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,24 +15,24 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": -0.5,
-        "2j": 0.2,
-        "3j": 0.19
+        "1j": 0.5,
+        "2j": 0.66,
+        "3j": 0.42
       },
       "textes": {
-        "1j": "Le refuge de lundi s'efface et les prix des logements FHFA ratent (-0,6 %). Seuls les taux en hausse (10 ans 5,08 %) le retiennent. Léger recul possible.",
+        "1j": "Axios : Trump envisage encore des opérations en Iran, sans décision. Avec des taux en hausse (10 ans 5,08 %), cela prend le pas sur les prix FHFA ratés (-0,6 %). Léger soutien.",
         "2j": "Compte rendu de la Fed mercredi à 20 h : il dira si la hausse de janvier, cotée vers 85 %, est la dernière. D'ici là, le dollar suit les taux et les titres.",
         "3j": "Après le compte rendu, chômage hebdomadaire jeudi à 14 h 30. Un ton ferme prolonge le dollar, un ton prudent l'efface.",
         "veille": "Lundi, le dollar a pris sur les sept autres avec les frappes sur Cuba, malgré un déficit commercial et un indice de Dallas ratés.",
         "bascule": "Un 10 ans qui retombe sous 5 %, ou un compte rendu de la Fed nettement prudent."
       },
-      "le": "2026-12-29T15:19+01:00"
+      "le": "2026-12-29T18:18+01:00"
     },
     "EUR": {
       "s": {
-        "1j": -0.83,
-        "2j": -0.45,
-        "3j": -0.23
+        "1j": -0.69,
+        "2j": -0.42,
+        "3j": -0.22
       },
       "textes": {
         "1j": "Aucune donnée européenne ce mardi. L'euro reste un peu lourd, vers 1,0667, sous les taux américains en hausse ; le brut retombé vers 80 $ lui ôte seulement une gêne.",
@@ -45,9 +45,9 @@
     },
     "GBP": {
       "s": {
-        "1j": -0.43,
-        "2j": -0.67,
-        "3j": -0.44
+        "1j": -0.36,
+        "2j": -0.61,
+        "3j": -0.41
       },
       "textes": {
         "1j": "Pas de nouvelle britannique ce mardi. La livre reste un peu freinée par le choc de lundi, qui s'efface pourtant en Asie. Elle suit le dollar et le risque.",
@@ -60,9 +60,9 @@
     },
     "JPY": {
       "s": {
-        "1j": -0.18,
-        "2j": 0.51,
-        "3j": 0.91
+        "1j": -0.15,
+        "2j": 0.47,
+        "3j": 0.86
       },
       "textes": {
         "1j": "Taux américains en hausse (10 ans 5,08 %) : le yen reste le plus faible de la semaine, USD/JPY vers 162,75. La hausse des taux japonais (2,80 %) ne l'aide pas.",
@@ -75,24 +75,24 @@
     },
     "CHF": {
       "s": {
-        "1j": -0.01,
-        "2j": -0.01,
-        "3j": -0.01
+        "1j": 0.91,
+        "2j": 0.47,
+        "3j": 0.24
       },
       "textes": {
-        "1j": "Pas de nouvelle suisse ce mardi. Le franc suit le risque : le choc de Cuba s'efface, ce qui lui retire un appui. Dépôts à vue de la BNS en hausse.",
-        "2j": "Marché suisse fermé jeudi. Le franc suit le compte rendu de la Fed mercredi à 20 h et les titres sur Cuba et Ormuz.",
+        "1j": "Pas de nouvelle suisse. Le franc suit le risque : la menace sur l'Iran (Axios) lui redonne un léger appui, mais les Bourses restent calmes et les dépôts à vue de la BNS montent.",
+        "2j": "Marché suisse fermé jeudi. Le franc suit le compte rendu de la Fed mercredi à 20 h et les titres sur l'Iran, Cuba et Ormuz.",
         "3j": "Rien de propre au franc avant janvier ; les dépôts à vue de lundi prochain diront si la BNS achète des devises.",
         "veille": "Lundi, le franc n'a pas profité du choc de risque et a reculé face au dollar.",
-        "bascule": "Une escalade à Ormuz ou à Cuba qui relance la demande de refuge."
+        "bascule": "Une frappe confirmée en Iran relancerait le refuge ; un apaisement le lui retire."
       },
-      "le": "2026-12-29T07:25+01:00"
+      "le": "2026-12-29T18:18+01:00"
     },
     "CAD": {
       "s": {
-        "1j": -0.75,
-        "2j": -1.17,
-        "3j": -1.11
+        "1j": -0.63,
+        "2j": -1.08,
+        "3j": -1.05
       },
       "textes": {
         "1j": "Le WTI est retombé vers 80 $ : la hausse d'Ormuz s'est effacée, plus d'appui pétrolier. Le CAD est le plus faible face au dollar ce mardi, à l'approche des droits de douane du 01/01.",
@@ -105,9 +105,9 @@
     },
     "AUD": {
       "s": {
-        "1j": -0.34,
-        "2j": -1.47,
-        "3j": -1.56
+        "1j": -0.29,
+        "2j": -1.35,
+        "3j": -1.47
       },
       "textes": {
         "1j": "La menace chinoise sur les puces pèse encore sur l'AUD. L'Asie ignore les frappes sur Cuba (ASX 200 +0,6 %), ce qui limite le recul sans l'inverser.",
@@ -120,9 +120,9 @@
     },
     "NZD": {
       "s": {
-        "1j": -0.34,
-        "2j": -1.47,
-        "3j": -1.56
+        "1j": -0.29,
+        "2j": -1.35,
+        "3j": -1.47
       },
       "textes": {
         "1j": "La menace chinoise sur les puces pèse encore sur le NZD, premier exposé à la Chine après l'AUD. Le choc de Cuba s'efface en Asie, ce qui limite le recul.",
@@ -135,6 +135,20 @@
     }
   },
   "evenements": [
+    {
+      "id": "98f08a",
+      "t": "2026-12-29T16:54",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "USD": 1,
+        "CHF": 1
+      },
+      "fait": "Axios : Trump envisage toujours des opérations militaires en Iran dans les prochaines semaines ; Vance reçoit le conseiller israélien à la sécurité",
+      "source": "FinancialJuice (Axios)",
+      "lien": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx",
+      "ecrit": "2026-12-29T18:18+01:00"
+    },
     {
       "id": "c34129",
       "t": "2026-12-29T15:00",
@@ -173,7 +187,7 @@
       "fait": "Deux pétroliers touchés près d'Oman dans le détroit d'Ormuz le 28/12 (UKMTO) ; Brent de mars +1,2 % vers 89 $ dans la nuit",
       "source": "investingLive",
       "lien": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-      "ecrit": "2026-12-29T15:19+01:00",
+      "ecrit": "2026-12-29T18:18+01:00",
       "grille": 1
     },
     {
