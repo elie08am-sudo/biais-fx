@@ -10,7 +10,7 @@ Règles : rien d'inventé (chaque événement a une source ouverte et un lien ; 
 
 `python scripts/scalp.py etat 5` (14 au passage du matin et du soir, 60 le dimanche soir et le lundi matin). Il affiche les directions, les événements encore comptés avec leur identifiant, les rendez-vous et les titres de FinancialJuice, d'investingLive et des banques centrales.
 
-**Le calendrier affiché est incomplet**, surtout les semaines de fêtes : le 29/12/2026, il oubliait la confiance des consommateurs américains. Au passage du matin (et le dimanche soir), cherche les annonces du jour et du lendemain dans un second calendrier (`economic calendar <date>`), et ajoute celles qui manquent et qui comptent dans `rendez_vous`. N'écris « aucune annonce » dans un texte qu'après cette vérification.
+**Le calendrier affiché est incomplet**, surtout les semaines de fêtes. Au passage du matin (et le dimanche soir), cherche les annonces du jour et du lendemain dans un second calendrier (`economic calendar <date>`), et ajoute celles qui manquent et qui comptent dans `rendez_vous`. Avant d'en ajouter une : elle doit figurer dans deux calendriers à jour, et ne pas être déjà sortie (`surprises.csv`, ou la page de l'organisme). Le 29/12/2026, la confiance des consommateurs a été ajoutée à tort sur la foi de calendriers publiés d'avance : elle était sortie le 22. Un rendez-vous ajouté à la main qui se révèle faux se retire avec `retirer`, sous la forme affichée par `etat`. N'écris « aucune annonce » dans un texte qu'après cette vérification.
 
 ## 2. Les événements
 

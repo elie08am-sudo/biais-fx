@@ -122,7 +122,7 @@ def controler(pub, vieux):
                 err.append(f"textes {d} {k} : champ inconnu, vide ou plus de {LONGUEURS.get(k, 0)} caractères ({len(txt(x))})")
     if len(txt(pub.get("moment"))) > LONGUEURS["moment"]:
         err.append(f"moment : {LONGUEURS['moment']} caractères au plus")
-    connus = {e["id"] for e in vieux.get("evenements") or []}
+    connus = {e["id"] for e in vieux.get("evenements") or []} | {f"{e['dev']} {e['t']}" for e in vieux.get("ev") or [] if e.get("ajout")}
     err += [f"retirer : « {x} » inconnu" for x in pub.get("retirer") or [] if x not in connus]
     return err
 
@@ -143,7 +143,7 @@ def rendez_vous(vieux, pub=None):
         q = moment(e.get("quand"))
         if q and m - dt.timedelta(hours=12) <= q <= fin and (q, e.get("devise")) not in pris:
             l[(q, e["devise"], txt(e["evenement"]))] = {"t": q.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "dev": e["devise"], "titre": txt(e["evenement"]), "fort": True, "prevu": txt(e.get("attendu")), "prec": ""}
-    ajouts = [e for e in vieux.get("ev") or [] if e.get("ajout")] + [{"t": txt(e["quand"]), "dev": e["devise"], "titre": txt(e["titre"]), "fort": bool(e.get("fort")), "prevu": txt(e.get("prevu")), "prec": txt(e.get("prec")), "ajout": 1} for e in (pub or {}).get("rendez_vous") or []]
+    ajouts = [e for e in vieux.get("ev") or [] if e.get("ajout") and f"{e['dev']} {e['t']}" not in ((pub or {}).get("retirer") or [])] + [{"t": txt(e["quand"]), "dev": e["devise"], "titre": txt(e["titre"]), "fort": bool(e.get("fort")), "prevu": txt(e.get("prevu")), "prec": txt(e.get("prec")), "ajout": 1} for e in (pub or {}).get("rendez_vous") or []]
     for e in ajouts:
         q = moment(e["t"])
         if m - dt.timedelta(hours=12) <= q <= fin and not any(d == e["dev"] and abs((x - q).total_seconds()) < 60 and (not v.get("ajout") or t == e["titre"]) for (x, d, t), v in l.items()):
@@ -266,7 +266,7 @@ def cmd_etat():
     print("\nRendez-vous des 72 prochaines heures (UTC) :")
     for e in r["ev"]:
         if m <= moment(e["t"]) <= m + dt.timedelta(hours=72):
-            print(f"- {e['t']} {e['dev']} {'FORT ' if e['fort'] else ''}{e['titre']} (attendu {e['prevu'] or '—'}, précédent {e['prec'] or '—'})")
+            print(f"- {e['t']} {e['dev']} {'FORT ' if e['fort'] else ''}{e['titre']} (attendu {e['prevu'] or '—'}, précédent {e['prec'] or '—'})" + (f" [ajouté à la main, à retirer avec « {e['dev']} {e['t']} » s'il est faux]" if e.get("ajout") else ""))
     h = int(sys.argv[2]) if len(sys.argv) > 2 else 5
     print(f"\nTitres des {h} dernières heures :")
     sources.cmd_fil(h)
