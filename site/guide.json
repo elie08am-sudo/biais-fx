@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-28T22:25+01:00",
+  "maj": "2026-12-29T07:26+01:00",
   "echeances": [
     {
       "h": "1j",
@@ -149,25 +149,37 @@
   "controles": [
     [
       "chiffre inexact",
-      6
+      13
     ],
     [
       "aucun fait fort",
-      5
+      7
+    ],
+    [
+      "avis présenté comme un fait",
+      3
+    ],
+    [
+      "fait trop ancien",
+      1
     ]
   ],
   "pannes": [
     {
-      "n": "GDELT, détroit d'Ormuz",
+      "n": "FMI PortWatch, détroit d'Ormuz",
       "k": 3
+    },
+    {
+      "n": "GDELT, détroit d'Ormuz",
+      "k": 4
     },
     {
       "n": "GDELT, droits de douane",
-      "k": 3
+      "k": 4
     },
     {
       "n": "GDELT, intervention sur le yen",
-      "k": 4
+      "k": 5
     }
   ]
 }

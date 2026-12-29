@@ -1,4 +1,4 @@
-# GUIDE · 28/12/2026 22:25
+# GUIDE · 29/12/2026 07:26
 
 Refait par `scripts/guide.py` à chaque passage. Ne pas modifier à la main : ce serait effacé au passage suivant.
 
@@ -44,7 +44,9 @@ Là où l'intervalle contient 50 %, les mesures ne battent pas le hasard : un pe
 
 ## Erreurs relevées au contrôle, 7 jours
 
-- chiffre inexact : 6
-- aucun fait fort : 5
+- chiffre inexact : 13
+- aucun fait fort : 7
+- avis présenté comme un fait : 3
+- fait trop ancien : 1
 
-Sources en panne depuis trois passages ou plus : GDELT, détroit d'Ormuz (3), GDELT, droits de douane (3), GDELT, intervention sur le yen (4).
+Sources en panne depuis trois passages ou plus : FMI PortWatch, détroit d'Ormuz (3), GDELT, détroit d'Ormuz (4), GDELT, droits de douane (4), GDELT, intervention sur le yen (5).

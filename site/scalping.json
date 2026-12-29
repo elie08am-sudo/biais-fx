@@ -1,1 +1,469 @@
-{"maj":"2026-12-29T00:09+01:00","moment":"Séance de repli face au risque : frappes sur Cuba et bras de fer sur les puces avec Pékin. Échanges de fin d'année très minces : les mouvements partent vite et tiennent mal.","moment_le":"2026-12-28T23:48+01:00","ordre":["USD","EUR","GBP","JPY","CHF","CAD","AUD","NZD"],"devises":{"USD":{"s":{"1j":0.22,"2j":0.9,"3j":0.53},"textes":{"1j":"Refuge du moment : frappes sur Cuba, VIX +16 %, et il a pris sur les sept autres lundi. Deux données ratées limitent l'élan. Test mardi à 16 h : la confiance des consommateurs.","2j":"Confiance des consommateurs mardi à 16 h, puis compte rendu de la Fed mercredi à 20 h. Entre les deux, le dollar vit des titres sur Cuba et la Chine.","3j":"Le compte rendu de mercredi décide : un ton ferme sur janvier prolonge la hausse, un ton prudent l'efface. Chômage hebdomadaire jeudi à 14 h 30.","veille":"Lundi, le choc est venu dans la nuit et a tenu toute la séance, malgré les deux mauvais chiffres.","bascule":"Un apaisement sur Cuba, ou un compte rendu de la Fed prudent sur janvier."},"le":"2026-12-29T00:09+01:00"},"EUR":{"s":{"1j":0.81,"2j":0.9,"3j":0.47},"textes":{"1j":"Rien de propre à l'euro. Seul appui : le pétrole sous 80 $, qui allège la facture d'énergie. C'est mince.","2j":"Aucune annonce européenne forte connue d'ici mercredi : l'euro suit le dollar.","3j":"L'appui du pétrole s'épuise. La direction viendra de la Fed, pas de la BCE.","veille":"Lundi, l'euro a cédé environ 0,3 % face au dollar, sans nouvelle européenne : c'est le dollar qui a bougé.","bascule":"Un pétrole qui repasse nettement au-dessus de 80 $."},"le":"2026-12-28T23:48+01:00"},"GBP":{"s":{"1j":-1.02,"2j":-1.03,"3j":-0.58},"textes":{"1j":"Aucune nouvelle britannique. La livre souffre seulement du recul du risque, comme les devises liées à la Bourse.","2j":"Aucune annonce britannique forte connue : si le risque se calme, il n'y a plus de raison de vendre.","3j":"Aucun événement propre d'ici jeudi.","veille":"Lundi, environ 0,25 % de perdu face au dollar, dans le mouvement général.","bascule":"Un rebond net de la Bourse américaine."},"le":"2026-12-28T23:48+01:00"},"JPY":{"s":{"1j":1.32,"2j":1.87,"3j":1.74},"textes":{"1j":"Au plus bas depuis cinq mois : la zone où Tokyo peut réagir, et la BoJ laisse entendre qu'attendre coûte cher. Le pétrole plus bas l'aide un peu. Le choc de risque ne l'a pas aidé, donc il n'est pas compté.","2j":"Le risque d'intervention reste entier tant que USD/JPY tient au-dessus de 162, surtout dans un marché vide.","3j":"Le compte rendu de la Fed peut tout inverser : un ton ferme pousse encore USD/JPY vers le haut.","veille":"Lundi, production et ventes sous l'attendu dans la nuit. Le yen finit comme la devise la plus faible face au dollar, qui gagne environ 0,5 %.","bascule":"Une séance de plus sans un mot de Tokyo au-dessus de 163."},"le":"2026-12-28T23:48+01:00"},"CHF":{"s":{"1j":-0.03,"2j":-0.02,"3j":-0.01},"textes":{"1j":"Deux forces égales : le franc devrait servir de refuge, mais les dépôts à la BNS montent, signe possible qu'elle freine sa hausse.","2j":"Aucun rendez-vous suisse connu. Le franc ne repart que si la peur augmente.","3j":"Rien de propre au franc d'ici jeudi.","veille":"Lundi, il n'a pas profité du choc : environ 0,25 % de perdu face au dollar.","bascule":"Une nouvelle frappe ou une riposte chinoise : le refuge l'emporterait."},"le":"2026-12-28T23:48+01:00"},"CAD":{"s":{"1j":-1.8,"2j":-2.2,"3j":-1.15},"textes":{"1j":"Le pétrole a clôturé sous 80 $ lundi soir, et c'est l'information la plus fraîche. Le recul du risque pèse dans le même sens.","2j":"Le pétrole reste le moteur : les incidents dans le Golfe ne suffisent plus à le tenir.","3j":"Aucune annonce canadienne forte connue. Le compte rendu de la Fed compte plus que le Canada.","veille":"Dimanche, un pétrolier touché à Ormuz pouvait soutenir le pétrole. Lundi, le WTI a baissé quand même.","bascule":"Un nouvel incident dans le Golfe qui ramène le WTI au-dessus de 81 $."},"le":"2026-12-28T23:48+01:00"},"AUD":{"s":{"1j":-2.16,"2j":-2.86,"3j":-2.36},"textes":{"1j":"La devise la plus exposée : liée à la Bourse et à la Chine, elle prend les deux chocs, Cuba et la loi sur les puces.","2j":"Pékin a promis une riposte sans la détailler : le titre peut tomber à tout moment.","3j":"Les PMI chinois de jeudi, à 2 h 30, sont le vrai test : 49,4 attendu dans l'industrie.","veille":"Dimanche, Trump a laissé passer la loi sur les puces ; lundi, Pékin a répondu. L'histoire dure depuis deux jours.","bascule":"Un signe d'apaisement entre Washington et Pékin."},"le":"2026-12-28T23:48+01:00"},"NZD":{"s":{"1j":-2.16,"2j":-2.86,"3j":-2.36},"textes":{"1j":"Même histoire que le dollar australien : recul du risque et tension avec la Chine, sans nouvelle néo-zélandaise.","2j":"Rien au calendrier local : il suit l'Australie et les titres chinois.","3j":"PMI chinois jeudi à 2 h 30 : un mauvais chiffre prolonge la baisse.","veille":"Lundi, il a perdu environ 0,4 % face au dollar, plus que l'australien.","bascule":"Un signe d'apaisement entre Washington et Pékin."},"le":"2026-12-28T23:48+01:00"}},"evenements":[{"id":"7a76d6","t":"2026-12-28T20:30","canal":"pétrole","duree":2,"effets":{"CAD":-2,"EUR":1,"JPY":1},"fait":"WTI clôturé à 79,89 $, -1,29 % sur la séance, sous le seuil de 80 $","source":"FinancialJuice (NYMEX)","lien":"https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx","ecrit":"2026-12-28T23:48+01:00"},{"id":"4f425c","t":"2026-12-28T16:30","canal":"donnée","duree":1,"effets":{"USD":-1},"fait":"Indice manufacturier de la Fed de Dallas : -1,9 contre +5 attendu","source":"FinancialJuice (Fed de Dallas)","lien":"https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx","ecrit":"2026-12-28T23:48+01:00"},{"id":"be816e","t":"2026-12-28T15:35","canal":"risque","duree":1,"effets":{"USD":1,"AUD":-1,"NZD":-1,"GBP":-1},"fait":"Trump : il « pourrait y avoir » d'autres frappes contre Cuba","source":"investingLive","lien":"https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/","ecrit":"2026-12-28T23:48+01:00"},{"id":"db3afd","t":"2026-12-28T14:30","canal":"donnée","duree":1,"effets":{"USD":-1},"fait":"Déficit commercial américain des biens : 162,7 Md$ contre 147,2 Md$ attendu","source":"investingLive (Census Bureau)","lien":"https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/","ecrit":"2026-12-28T23:48+01:00"},{"id":"ff605f","t":"2026-12-28T12:29","canal":"intervention","duree":3,"effets":{"JPY":1},"fait":"USD/JPY vers 162,70, au plus haut depuis cinq mois : Tokyo est intervenu trois fois au printemps, silence pour l'instant","source":"investingLive","lien":"https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/","ecrit":"2026-12-28T23:48+01:00"},{"id":"7618dc","t":"2026-12-28","canal":"Chine","duree":3,"effets":{"AUD":-1,"NZD":-1},"fait":"Pékin promet des « contre-mesures résolues » à la loi américaine sur les puces, sans mesure annoncée","source":"investingLive","lien":"https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/","ecrit":"2026-12-28T23:48+01:00"},{"id":"4fca47","t":"2026-12-28T10:00","canal":"flux","duree":2,"effets":{"CHF":-1},"fait":"Dépôts à vue à la BNS : 461,3 Md CHF contre 456,1 Md une semaine plus tôt, signe possible d'achats de devises","source":"BNS","lien":"https://data.snb.ch/en/topics/snb/cube/snbgwdzid","ecrit":"2026-12-28T23:48+01:00"},{"id":"55803c","t":"2026-12-28T08:50","canal":"risque","duree":2,"effets":{"USD":2,"CHF":1,"AUD":-2,"NZD":-2,"CAD":-1,"GBP":-1},"fait":"Frappes américaines sur Cuba dans la nuit : VIX +16 % à 17,26, contrats sur le Nasdaq 100 -0,91 %","source":"ActionForex","lien":"https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/","ecrit":"2026-12-28T23:48+01:00"},{"id":"0ec777","t":"2026-12-28T00:50","canal":"banque centrale","duree":3,"effets":{"JPY":1},"fait":"Résumé des opinions de la BoJ : un membre juge « considérable » le risque d'attendre, sans calendrier","source":"investingLive (Banque du Japon)","lien":"https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/","ecrit":"2026-12-28T23:48+01:00"},{"id":"0b58a4","t":"2026-12-28T00:50","canal":"donnée","duree":1,"effets":{"JPY":-1},"fait":"Japon : production industrielle +0,2 % contre +1,2 % attendu, ventes au détail +2,2 % contre +2,4 %","source":"investingLive (gouvernement japonais)","lien":"https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/","ecrit":"2026-12-28T23:48+01:00"},{"id":"15f4d7","t":"2026-12-27","canal":"Chine","duree":3,"effets":{"AUD":-1,"NZD":-1},"fait":"Trump laisse entrer en vigueur la loi qui limite les ventes de puces d'IA à la Chine","source":"ActionForex","lien":"https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/","ecrit":"2026-12-28T23:48+01:00"},{"id":"c2efb1","t":"2026-12-27","canal":"pétrole","duree":1,"effets":{"CAD":1},"fait":"Pétrolier touché par un projectile dans le détroit d'Ormuz (UKMTO)","source":"FinancialJuice (UKMTO)","lien":"https://www.financialjuice.com/News/9908626/Ukmto-tanker-hit-by-unidentified-projectile-while-passing-through-Strait-of-Hormuz-inbound.aspx?xy=rss","ecrit":"2026-12-28T23:48+01:00"}],"ev":[{"t":"2026-12-29T15:00Z","dev":"USD","titre":"Confiance des consommateurs (Conference Board)","fort":true,"prevu":"","prec":"","ajout":1},{"t":"2026-12-30T19:00Z","dev":"USD","titre":"FOMC Meeting Minutes","fort":true,"prevu":"","prec":""},{"t":"2026-12-31T01:30Z","dev":"AUD","titre":"PMI officiels chinois (NBS)","fort":true,"prevu":"49,4 manufacturier","prec":""},{"t":"2026-12-31T13:30Z","dev":"USD","titre":"Inscriptions hebdomadaires au chômage","fort":true,"prevu":"précédent 181 milliers","prec":""}],"suivi":{"1j":{"n":0,"bons":0},"2j":{"n":0,"bons":0},"3j":{"n":0,"bons":0}},"mesure":[{"le":"2026-12-28T23:48+01:00","1j":[0.22,0.83,-1.04,1.35,-0.03,-1.84,-2.21,-2.21],"2j":[0.91,0.91,-1.04,1.89,-0.02,-2.22,-2.89,-2.89],"3j":[0.54,0.47,-0.59,1.76,-0.01,-1.16,-2.38,-2.38]}]}
+{
+  "maj": "2026-12-29T07:25+01:00",
+  "moment": "Le choc de Cuba s'efface en Asie ; le pétrole remonte sur deux pétroliers touchés à Ormuz. Peu de données : le compte rendu de la Fed mercredi à 20 h est le vrai rendez-vous.",
+  "moment_le": "2026-12-29T07:25+01:00",
+  "ordre": [
+    "USD",
+    "EUR",
+    "GBP",
+    "JPY",
+    "CHF",
+    "CAD",
+    "AUD",
+    "NZD"
+  ],
+  "devises": {
+    "USD": {
+      "s": {
+        "1j": -0.74,
+        "2j": 0.26,
+        "3j": 0.22
+      },
+      "textes": {
+        "1j": "Le refuge de lundi perd son appui : l'Asie a ignoré Cuba et le VIX a fini à 15,43. Seul le prix des logements à 15 h ce mardi, sans poids. Léger recul possible.",
+        "2j": "Compte rendu de la Fed mercredi à 20 h : il dira si la hausse de janvier, cotée vers 83 à 88 %, est la dernière. D'ici là, le dollar suit les titres.",
+        "3j": "Après le compte rendu, chômage hebdomadaire jeudi à 14 h 30. Un ton ferme prolonge le dollar, un ton prudent l'efface.",
+        "veille": "Lundi, le dollar a pris sur les sept autres avec les frappes sur Cuba, malgré un déficit commercial et un indice de Dallas ratés.",
+        "bascule": "Une nouvelle frappe ou une riposte de Cuba qui relance la peur, ou un compte rendu de la Fed nettement ferme."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    },
+    "EUR": {
+      "s": {
+        "1j": -0.89,
+        "2j": -0.94,
+        "3j": -0.48
+      },
+      "textes": {
+        "1j": "Le brut remonte sur deux pétroliers touchés à Ormuz : petite gêne pour la zone euro, importatrice d'énergie. Aucune donnée européenne ce mardi.",
+        "2j": "Inflation espagnole de décembre mercredi, premier chiffre de la zone euro. Sinon l'euro suit le dollar et le compte rendu de la Fed à 20 h.",
+        "3j": "Jeudi, marchés allemand et suisse fermés : liquidité très faible, l'euro suit le pétrole et le dollar.",
+        "veille": "Lundi, l'euro a reculé avec le reste face au dollar refuge ; le brut sous 80 $ l'a aidé à la marge.",
+        "bascule": "Un brut qui rechute sous 80 $, ou une inflation espagnole loin de l'attendu."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    },
+    "GBP": {
+      "s": {
+        "1j": -0.67,
+        "2j": -0.84,
+        "3j": -0.51
+      },
+      "textes": {
+        "1j": "Pas de nouvelle britannique ce mardi. La livre reste un peu freinée par le choc de lundi, qui s'efface pourtant en Asie. Elle suit le dollar et le risque.",
+        "2j": "Aucune donnée britannique majeure d'ici jeudi, fermeture anticipée à Londres le 31/12. La livre suit le dollar et le compte rendu de la Fed.",
+        "3j": "Rien de propre à la livre avant janvier ; elle reste à la remorque du dollar et du risque.",
+        "veille": "Lundi, Londres était fermé ; la livre a cédé un peu face au dollar refuge.",
+        "bascule": "Un nouveau choc de risque, ou un mot de la BoE sur février."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    },
+    "JPY": {
+      "s": {
+        "1j": 0.33,
+        "2j": 0.31,
+        "3j": 0.87
+      },
+      "textes": {
+        "1j": "Taux japonais à 10 ans +5 pb (2,77 %) et USD/JPY vers 162,70 : le risque d'intervention reste en vue. Le brut qui remonte freine le yen.",
+        "2j": "Compte rendu de la Fed mercredi à 20 h : un ton ferme pousse USD/JPY vers ses plus hauts, là où Tokyo a déjà agi. Marché japonais fermé jeudi.",
+        "3j": "Liquidité très faible jeudi et vendredi : une intervention aurait plus d'effet. Aucun mot de Tokyo pour l'instant.",
+        "veille": "Lundi, le yen a été le plus faible des huit malgré le choc de risque : 162,90 au plus haut.",
+        "bascule": "Un mot du ministère des Finances sur le yen, ou un brut qui flambe."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    },
+    "CHF": {
+      "s": {
+        "1j": -0.02,
+        "2j": -0.02,
+        "3j": -0.01
+      },
+      "textes": {
+        "1j": "Pas de nouvelle suisse ce mardi. Le franc suit le risque : le choc de Cuba s'efface, ce qui lui retire un appui. Dépôts à vue de la BNS en hausse.",
+        "2j": "Marché suisse fermé jeudi. Le franc suit le compte rendu de la Fed mercredi à 20 h et les titres sur Cuba et Ormuz.",
+        "3j": "Rien de propre au franc avant janvier ; les dépôts à vue de lundi prochain diront si la BNS achète des devises.",
+        "veille": "Lundi, le franc n'a pas profité du choc de risque et a reculé face au dollar.",
+        "bascule": "Une escalade à Ormuz ou à Cuba qui relance la demande de refuge."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    },
+    "CAD": {
+      "s": {
+        "1j": -0.29,
+        "2j": -0.53,
+        "3j": -0.81
+      },
+      "textes": {
+        "1j": "WTI repassé vers 81 $ sur deux pétroliers touchés à Ormuz : appui pour le CAD. En face, l'échéance des droits de douane automobiles du 01/01, sans décret.",
+        "2j": "Le marché parie sur un report des droits de 50 % du 01/01 : un report soulagerait peu, une entrée en vigueur pèserait lourd. Pétrole à suivre.",
+        "3j": "Vendredi 01/01 : échéance des droits de douane. Sans annonce de report d'ici là, le risque reste d'un seul côté pour le CAD.",
+        "veille": "Lundi, le CAD a le mieux résisté au dollar, malgré un WTI clôturé sous 80 $.",
+        "bascule": "Un report officiel des droits de douane du 01/01, ou un WTI qui rechute sous 80 $."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    },
+    "AUD": {
+      "s": {
+        "1j": -0.54,
+        "2j": -1.85,
+        "3j": -1.81
+      },
+      "textes": {
+        "1j": "La menace chinoise sur les puces pèse encore sur l'AUD. L'Asie ignore les frappes sur Cuba (ASX 200 +0,6 %), ce qui limite le recul sans l'inverser.",
+        "2j": "PMI officiels chinois jeudi à 2 h 30 (attendu 49,4 pour l'industrie) : premier test de la demande chinoise. Compte rendu de la Fed mercredi à 20 h avant.",
+        "3j": "La loi sur les puces entre en vigueur vers le 01/01 : une riposte chinoise précise pèserait sur l'AUD d'abord.",
+        "veille": "Lundi, l'AUD a reculé avec le choc de risque et la promesse chinoise de « contre-mesures ».",
+        "bascule": "Une riposte chinoise chiffrée, ou des PMI chinois nettement sous 49,4."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    },
+    "NZD": {
+      "s": {
+        "1j": -0.54,
+        "2j": -1.85,
+        "3j": -1.81
+      },
+      "textes": {
+        "1j": "La menace chinoise sur les puces pèse encore sur le NZD, premier exposé à la Chine après l'AUD. Le choc de Cuba s'efface en Asie, ce qui limite le recul.",
+        "2j": "PMI officiels chinois jeudi à 2 h 30 : la Chine est le premier client de la Nouvelle-Zélande. Compte rendu de la Fed mercredi à 20 h.",
+        "3j": "La riposte chinoise à la loi sur les puces reste la menace des prochains jours.",
+        "veille": "Lundi, le NZD a été parmi les plus faibles face au dollar avec le choc de risque.",
+        "bascule": "Une riposte chinoise chiffrée, ou un nouveau choc de risque."
+      },
+      "le": "2026-12-29T07:25+01:00"
+    }
+  },
+  "evenements": [
+    {
+      "id": "355133",
+      "t": "2026-12-29T05:46",
+      "canal": "politique",
+      "duree": 3,
+      "effets": {
+        "CAD": -1
+      },
+      "fait": "Droits de douane de 50 % sur les voitures canadiennes prévus le 01/01 : toujours aucun décret, le marché parie sur un report",
+      "source": "ActionForex",
+      "lien": "https://www.actionforex.com/action-insight/market-overview/665285-will-trumps-auto-tariffs-hit-canada-on-january-1-and-can-the-canadian-dollar-weather-the-shock/",
+      "ecrit": "2026-12-29T07:25+01:00"
+    },
+    {
+      "id": "bb41ff",
+      "t": "2026-12-29T05:20",
+      "canal": "pétrole",
+      "duree": 2,
+      "effets": {
+        "CAD": 1,
+        "JPY": -1,
+        "EUR": -1
+      },
+      "fait": "Deux pétroliers touchés près d'Oman dans le détroit d'Ormuz (UKMTO) ; Brent de mars +1,2 % vers 89 $, WTI +1,3 % vers 81 $ en Asie",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+      "ecrit": "2026-12-29T07:25+01:00"
+    },
+    {
+      "id": "65cb58",
+      "t": "2026-12-29T05:20",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "AUD": 1,
+        "NZD": 1,
+        "USD": -1
+      },
+      "fait": "Les Bourses d'Asie ignorent les frappes sur Cuba : Nikkei +0,8 %, KOSPI +1,1 %, ASX 200 +0,6 %, contrats sur le S&P 500 stables",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+      "ecrit": "2026-12-29T07:25+01:00"
+    },
+    {
+      "id": "e66bb9",
+      "t": "2026-12-29T05:20",
+      "canal": "banque centrale",
+      "duree": 1,
+      "effets": {
+        "JPY": 1
+      },
+      "fait": "Taux japonais à 10 ans +5 pb vers 2,77 %, porté par l'inflation de Tokyo et l'attente de nouvelles hausses de la BoJ",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
+      "ecrit": "2026-12-29T07:25+01:00"
+    },
+    {
+      "id": "4f425c",
+      "t": "2026-12-28T16:30",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "USD": -1
+      },
+      "fait": "Indice manufacturier de la Fed de Dallas : -1,9 contre +5 attendu",
+      "source": "FinancialJuice (Fed de Dallas)",
+      "lien": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "be816e",
+      "t": "2026-12-28T15:35",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "USD": 1,
+        "AUD": -1,
+        "NZD": -1,
+        "GBP": -1
+      },
+      "fait": "Trump : il « pourrait y avoir » d'autres frappes contre Cuba",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "db3afd",
+      "t": "2026-12-28T14:30",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "USD": -1
+      },
+      "fait": "Déficit commercial américain des biens : 162,7 Md$ contre 147,2 Md$ attendu",
+      "source": "investingLive (Census Bureau)",
+      "lien": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "ff605f",
+      "t": "2026-12-28T12:29",
+      "canal": "intervention",
+      "duree": 3,
+      "effets": {
+        "JPY": 1
+      },
+      "fait": "USD/JPY vers 162,70, au plus haut depuis cinq mois : Tokyo est intervenu trois fois au printemps, silence pour l'instant",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "7618dc",
+      "t": "2026-12-28",
+      "canal": "Chine",
+      "duree": 3,
+      "effets": {
+        "AUD": -1,
+        "NZD": -1
+      },
+      "fait": "Pékin promet des « contre-mesures résolues » à la loi américaine sur les puces, sans mesure annoncée",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "4fca47",
+      "t": "2026-12-28T10:00",
+      "canal": "flux",
+      "duree": 2,
+      "effets": {
+        "CHF": -1
+      },
+      "fait": "Dépôts à vue à la BNS : 461,3 Md CHF contre 456,1 Md une semaine plus tôt, signe possible d'achats de devises",
+      "source": "BNS",
+      "lien": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "55803c",
+      "t": "2026-12-28T08:50",
+      "canal": "risque",
+      "duree": 2,
+      "effets": {
+        "USD": 2,
+        "CHF": 1,
+        "AUD": -2,
+        "NZD": -2,
+        "CAD": -1,
+        "GBP": -1
+      },
+      "fait": "Frappes américaines sur Cuba dans la nuit : VIX +16 % à 17,26, contrats sur le Nasdaq 100 -0,91 %",
+      "source": "ActionForex",
+      "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "0ec777",
+      "t": "2026-12-28T00:50",
+      "canal": "banque centrale",
+      "duree": 3,
+      "effets": {
+        "JPY": 1
+      },
+      "fait": "Résumé des opinions de la BoJ : un membre juge « considérable » le risque d'attendre, sans calendrier",
+      "source": "investingLive (Banque du Japon)",
+      "lien": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "0b58a4",
+      "t": "2026-12-28T00:50",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "JPY": -1
+      },
+      "fait": "Japon : production industrielle +0,2 % contre +1,2 % attendu, ventes au détail +2,2 % contre +2,4 %",
+      "source": "investingLive (gouvernement japonais)",
+      "lien": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    },
+    {
+      "id": "15f4d7",
+      "t": "2026-12-27",
+      "canal": "Chine",
+      "duree": 3,
+      "effets": {
+        "AUD": -1,
+        "NZD": -1
+      },
+      "fait": "Trump laisse entrer en vigueur la loi qui limite les ventes de puces d'IA à la Chine",
+      "source": "ActionForex",
+      "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
+      "ecrit": "2026-12-28T23:48+01:00"
+    }
+  ],
+  "ev": [
+    {
+      "t": "2026-12-29T14:00Z",
+      "dev": "USD",
+      "titre": "Prix des logements (FHFA), octobre",
+      "fort": false,
+      "prevu": "",
+      "prec": "0,10 %",
+      "ajout": 1
+    },
+    {
+      "t": "2026-12-29T15:00Z",
+      "dev": "USD",
+      "titre": "Confiance des consommateurs (Conference Board)",
+      "fort": true,
+      "prevu": "",
+      "prec": "",
+      "ajout": 1
+    },
+    {
+      "t": "2026-12-30T19:00Z",
+      "dev": "USD",
+      "titre": "FOMC Meeting Minutes",
+      "fort": true,
+      "prevu": "",
+      "prec": ""
+    },
+    {
+      "t": "2026-12-31T01:30Z",
+      "dev": "AUD",
+      "titre": "PMI officiels chinois (NBS)",
+      "fort": true,
+      "prevu": "49,4 manufacturier",
+      "prec": ""
+    },
+    {
+      "t": "2026-12-31T13:30Z",
+      "dev": "USD",
+      "titre": "Inscriptions hebdomadaires au chômage",
+      "fort": true,
+      "prevu": "précédent 181 milliers",
+      "prec": ""
+    },
+    {
+      "t": "2026-12-31T23:00Z",
+      "dev": "CAD",
+      "titre": "Échéance des droits de douane américains de 50 % sur les voitures canadiennes",
+      "fort": true,
+      "prevu": "report attendu, aucun décret au 29/12",
+      "prec": ""
+    }
+  ],
+  "suivi": {
+    "1j": {
+      "n": 0,
+      "bons": 0
+    },
+    "2j": {
+      "n": 0,
+      "bons": 0
+    },
+    "3j": {
+      "n": 0,
+      "bons": 0
+    }
+  },
+  "mesure": [
+    {
+      "le": "2026-12-28T23:48+01:00",
+      "1j": [
+        0.22,
+        0.83,
+        -1.04,
+        1.35,
+        -0.03,
+        -1.84,
+        -2.21,
+        -2.21
+      ],
+      "2j": [
+        0.91,
+        0.91,
+        -1.04,
+        1.89,
+        -0.02,
+        -2.22,
+        -2.89,
+        -2.89
+      ],
+      "3j": [
+        0.54,
+        0.47,
+        -0.59,
+        1.76,
+        -0.01,
+        -1.16,
+        -2.38,
+        -2.38
+      ]
+    },
+    {
+      "le": "2026-12-29T07:25+01:00",
+      "1j": [
+        -0.74,
+        -0.89,
+        -0.67,
+        0.33,
+        -0.02,
+        -0.29,
+        -0.54,
+        -0.54
+      ],
+      "2j": [
+        0.26,
+        -0.94,
+        -0.84,
+        0.31,
+        -0.02,
+        -0.53,
+        -1.85,
+        -1.85
+      ],
+      "3j": [
+        0.22,
+        -0.48,
+        -0.51,
+        0.87,
+        -0.01,
+        -0.81,
+        -1.81,
+        -1.81
+      ]
+    }
+  ]
+}

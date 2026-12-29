@@ -1,0 +1,52 @@
+{
+  "le": "2026-12-29",
+  "depuis": "2025-01-10",
+  "jusque": "2026-12-24",
+  "passe": {
+    "n": 1875,
+    "ok": 964,
+    "jours": 458,
+    "pct": 51.4,
+    "gain": 0.011,
+    "depuis": "2025-01-10",
+    "jusque": "2026-12-24",
+    "bas": 48.7,
+    "haut": 54.1
+  },
+  "direct": {
+    "s": {
+      "n": 0,
+      "jours": 0
+    },
+    "m": {
+      "n": 0,
+      "jours": 0
+    },
+    "f": {
+      "n": 0,
+      "jours": 0
+    }
+  },
+  "seuils": [
+    [
+      "Tenir la séance, stop 44 pips",
+      52.0
+    ],
+    [
+      "Stop 26 pips, cible 2 fois le risque",
+      52.8
+    ],
+    [
+      "Attendre un repli, stop 22 pips",
+      55.5
+    ],
+    [
+      "Stop 13 pips, cible 2 fois le risque",
+      58.7
+    ],
+    [
+      "Stop 13 pips, cible égale au risque",
+      69.4
+    ]
+  ]
+}

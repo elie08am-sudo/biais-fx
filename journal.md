@@ -851,3 +851,17 @@
 - Aucun fait fort sur 122 (confirmé : aucune surprise de banque centrale ni donnée majeure, choc de risque limité).
 - Revue : 2 erreurs à 2 semaines (14 → 28/12) expliquées : GBP (pause surprise de la BoE du 17/12), CAD (WTI +11,5 % jusqu'au 22/12). Guide : aucune erreur répétée sans règle.
 - Sources en échec : portwatch, gdelt_media_ormuz (429), gdelt_media_douane, gdelt_media_interv (serveur GDELT injoignable, pas de correction d'adresse possible). Aucune page n'a tenté de donner des instructions.
+
+## Mardi 29/12/2026, 07:18 (Paris) : mardi matin, cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 102 sources sur 106 ; valeur.py OK (EUR z -3,57 R² 0,86, fermeture 40 % ; AUD z -1,88 ; JPY peu fiable ; CAD zone normale ; GBP, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (seul le compte rendu du FOMC du 30/12) ; bce (fixing 28/12) ; moteurs inchangés ; fil 14 h : 102 titres, 18 fils sur 18 ; seance.py : 51,4 % [48,7 ; 54,1] sur 1 875, aucun direct.
+- Relevés : WTI 81 $ (investingLive, 29/12 04:20 GMT, « près de 81 $ »). VIX 17,26 (ActionForex, 28/12 14:49 GMT) relevé puis **retiré** : la série CBOE donne une clôture du 28/12 à 15,43, plus récente que ce chiffre de séance. Le « VIX +16 % à 17,26 » des passages d'hier était un chiffre de séance ; les faits de risque le disent désormais (« monté jusqu'à 17,26 en séance, clôturé à 15,43 »). Défaut signalé : `page.py releve` date le relevé du jour du passage, pas du jour de la cotation.
+- Calendrier vérifié (Newsquawk, Trading Economics) : mardi, prix des logements FHFA et Fed de Dallas services seulement ; mercredi, inflation flash espagnole et compte rendu du FOMC ; jeudi, PMI chinois et inscriptions au chômage. La « confiance des consommateurs (Conference Board) » du 29/12 ajoutée à la main sur la page scalping n'apparaît dans aucun des deux calendriers (la grille compte une publication de décembre le 22/12) : laissée en place faute de moyen de la retirer, non citée dans les textes.
+- Faits nouveaux : deux pétroliers touchés près d'Oman (UKMTO, via investingLive), Brent +1,2 % vers 89 $ et WTI +1,3 % vers 81 $ en Asie ; Bourses d'Asie en hausse malgré Cuba (Nikkei +0,8 %, ASX +0,6 %) ; JGB 10 ans +5 pb à 2,77 % ; droits de douane de 50 % sur les voitures canadiennes au 01/01 sans décret (ActionForex). Goldman (une hausse en janvier puis baisse en novembre) : avis, non compté.
+- Trois raisonnements discutables :
+  1. Échéance douanière du 01/01 comptée moyenne contre le CAD à 1 et 2 semaines : aucun décret et le marché attend un report, mais le risque est d'un seul côté et la date tombe dans la fenêtre. Solde CAD 1s de -23 à -30, nommé dans `changement`.
+  2. Choc de risque de lundi ramené de moyen à faible à 1 jour (USD pour, AUD et NZD contre) : clôture du VIX à 15,43 et rebond asiatique ; il garde faible à 1 et 2 semaines.
+  3. EUR 1j : le pétrole sous 80 $ (pour) remplacé par le rebond lié à Ormuz (contre) ; le WTI reste -6,5 % sur la semaine et les mesures le comptent déjà, ce qui laisse 1s et 2s inchangées.
+- Aucun fait fort sur 126 (confirmé : semaine de fêtes, aucune surprise de banque centrale ni donnée majeure).
+- Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
+- Sources en échec : portwatch (429, quota de l'hébergeur ArcGIS dépassé : rien à corriger par l'adresse), gdelt_media_ormuz, gdelt_media_douane, gdelt_media_interv (serveur GDELT injoignable). Aucune page n'a tenté de donner des instructions.
