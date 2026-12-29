@@ -137,7 +137,7 @@ def rendez_vous(vieux, pub=None):
             l[(q, e["devise"], txt(e["titre"]))] = {"t": q.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "dev": e["devise"], "titre": txt(e["titre"]), "fort": e.get("importance") == "forte",
                                                     "prevu": txt(e.get("consensus")), "prec": txt(e.get("precedent"))}
     if not l:
-        l = {(moment(e["t"]), e["dev"], e["titre"]): e for e in vieux.get("ev") or [] if moment(e["t"]) and moment(e["t"]) >= m - dt.timedelta(hours=12)}
+        l = {(moment(e["t"]), e["dev"], e["titre"]): e for e in vieux.get("ev") or [] if not e.get("ajout") and moment(e["t"]) and moment(e["t"]) >= m - dt.timedelta(hours=12)}
     pris = {(q, d) for q, d, _ in l}
     for e in (lire_json(page.GRILLE, {}) or {}).get("agenda") or []:
         q = moment(e.get("quand"))
