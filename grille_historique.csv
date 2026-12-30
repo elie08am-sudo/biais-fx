@@ -107,3 +107,27 @@ date,effet,devise,horizon,niveau,score,mesures,pour,contre,court,changement
 2026-12-30,2026-12-30,NZD,1j,0,2,9,1,2,"Wall Street recule (-0,34 %) avec un taux à 10 ans à 5,07 %, Asie partagée ; le NZD n'a pas de donnée propre mercredi.","Séance américaine en baisse le 29/12, taux à 10 ans à 5,06 %."
 2026-12-30,2026-12-30,NZD,1s,0,1,8,1,2,"Fonds vendeurs (-15,5 %) contre choc de risque et menace chinoise sur les puces : petit désavantage au NZD.","Frappes sur Cuba, loi sur les puces et menace chinoise de riposte, 28/12."
 2026-12-30,2026-12-30,NZD,2s,0,-4,-3,1,2,"Fonds vendeurs et yuan ferme, contre choc de risque et menace chinoise : équilibre.","Frappes sur Cuba, loi sur les puces et menace chinoise de riposte, 28/12."
+2026-12-30,2026-12-31,USD,1j,-1,-9,-12,2,2,"Compte rendu du FOMC ferme mais déjà pricé (85 %), réunion sur l'Iran ce soir ; PMI de Chicago à 53,9 contre 56 ; inscriptions au chômage jeudi 14 h 30.",
+2026-12-30,2026-12-31,USD,1s,-1,-11,-11,3,4,"Compte rendu du FOMC ferme (d'autres hausses jugées appropriées) et taux à 2 ans à 4,85 %, contre une série de données sous l'attendu ; aucune donnée majeure avant le 06/01.",Compte rendu du FOMC du 30/12 à la place de la cotation CME du 28/12 ; PMI de Chicago à la place du Conference Board.
+2026-12-30,2026-12-31,USD,2s,0,8,-4,4,4,"Compte rendu du FOMC ferme avant l'emploi de décembre, contre des données qui déçoivent ; hausse de janvier à 85 %.","Compte rendu du FOMC du 30/12, compté moyen parce que l'emploi de décembre le testera dans la fenêtre."
+2026-12-30,2026-12-31,EUR,1j,0,4,1,2,2,"Inflation espagnole à 3,4 % contre 3,8 % attendu et M3 sous l'attendu, contre un WTI à 76,36 $ ; aucune donnée de la zone euro jeudi.",
+2026-12-30,2026-12-31,EUR,1s,1,14,6,2,2,"Fonds vendeurs extrêmes et WTI à 76,36 $, contre une inflation espagnole sous l'attendu (3,4 %) et une pause de février pricée : petit avantage à l'euro.",
+2026-12-30,2026-12-31,EUR,2s,1,23,19,1,2,"Euro très sous sa juste valeur et fonds vendeurs extrêmes, contre une inflation espagnole sous l'attendu ; inflation flash de la zone euro le 07/01.",Faits du passage (−3 points).
+2026-12-30,2026-12-31,GBP,1j,0,-10,3,0,2,"Prix des logements Nationwide à -0,4 % contre -0,2 % attendu et Wall Street en baisse (-0,85 %) ; aucune donnée britannique jeudi.",
+2026-12-30,2026-12-31,GBP,1s,1,14,6,1,1,"Semaine de fêtes : le pari de février (76 %) reste exposé, et les prix des logements Nationwide ont reculé plus qu'attendu.",
+2026-12-30,2026-12-31,GBP,2s,0,-3,9,0,3,"Pause surprise de la BoE (17/12) et prix des logements en recul, contre des fonds déjà vendeurs : la livre reste au milieu du panier.",
+2026-12-30,2026-12-31,JPY,1j,1,20,-7,4,1,"Yen en tête du fixing (+0,56 %) sur la crainte d'une intervention, brut à 76,36 $ et Wall Street en repli ; marchés japonais fermés jeudi.",
+2026-12-30,2026-12-31,JPY,1s,0,-3,-19,4,3,"Crainte d'intervention vers 162,8 et brut en recul pour le yen, contre une Fed qui veut encore monter ; BoJ sans date.",Rumeurs d'intervention du 30/12 à la place du plus haut du 28/12 ; compte rendu du FOMC ajouté contre.
+2026-12-30,2026-12-31,JPY,2s,1,5,-15,5,4,"Rapatriements japonais et menace d'intervention, contre un écart de taux large et une Fed qui veut encore monter.",Rumeurs d'intervention du 30/12 et compte rendu du FOMC.
+2026-12-30,2026-12-31,CHF,1j,0,-3,-6,2,2,"Incident près de Fujairah et réunion sur l'Iran pour le franc, contre un KOF à 103,9 (105,5 attendu) et des dépôts à vue en hausse.",
+2026-12-30,2026-12-31,CHF,1s,0,-4,-20,3,2,"Risque géopolitique (Cuba, Golfe) contre des dépôts à vue en hausse, un KOF en baisse et un taux zéro : rien ne tranche.",
+2026-12-30,2026-12-31,CHF,2s,-1,-15,-27,2,2,"Taux zéro, dépôts à vue en hausse et KOF en baisse, contre un risque géopolitique élevé ; minutes de la BNS la semaine du 04/01.",
+2026-12-30,2026-12-31,CAD,1j,-1,-27,-14,1,3,"WTI clôturé à 76,36 $ (-3,26 %) après des stocks EIA bien au-dessus de l'attendu ; droits de douane automobiles à minuit le 31/12, toujours sans décret.",
+2026-12-30,2026-12-31,CAD,1s,-2,-31,-7,1,5,"Droits de douane automobiles à 50 % au 01/01 sans décret et WTI à 76,36 $, cinquième baisse de suite : le CAD reste le plus mal placé.","Clôture du WTI du 30/12 ; la réunion sur l'Iran remplace la revendication houthie, restée sans effet sur le brut."
+2026-12-30,2026-12-31,CAD,2s,-1,-20,0,1,5,"Douane automobile du 01/01 et WTI à 76,36 $, contre une BoC à l'arrêt ; emploi canadien le 08/01.",Clôture du WTI du 30/12 ; la réunion sur l'Iran remplace la revendication houthie.
+2026-12-30,2026-12-31,AUD,1j,1,21,26,1,2,"Wall Street en repli (-0,85 %) après le compte rendu du FOMC, contre un yuan au plus fort depuis 2022 ; PMI chinois à 2 h 30 (49,5 attendu).",
+2026-12-30,2026-12-31,AUD,1s,1,23,39,1,4,"Wall Street en repli et menace chinoise sur les puces, contre un yuan au plus fort depuis 2022 ; PMI chinois le 31/12.",
+2026-12-30,2026-12-31,AUD,2s,1,11,23,1,4,"Wall Street en repli, menace chinoise et RBA sans engagement, contre un yuan ferme ; IPC australien de novembre la semaine du 04/01.",
+2026-12-30,2026-12-31,NZD,1j,0,4,9,1,2,"Wall Street en repli (-0,85 %) après le compte rendu du FOMC, contre l'annonce de discussions sur l'Ukraine ; pas de donnée néo-zélandaise jeudi.",
+2026-12-30,2026-12-31,NZD,1s,0,-1,7,1,3,Fonds vendeurs contre Wall Street en repli et menace chinoise sur les puces : petit désavantage au NZD.,
+2026-12-30,2026-12-31,NZD,2s,0,-8,-4,1,3,"Fonds vendeurs et yuan ferme, contre Wall Street en repli et menace chinoise : léger désavantage.",

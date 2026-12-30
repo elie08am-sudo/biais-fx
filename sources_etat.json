@@ -52,14 +52,14 @@
     "nom": "Banque d'Angleterre, courbe des gilts",
     "ok": false,
     "derniere_reussite": "2026-12-29",
-    "echecs_de_suite": 2,
+    "echecs_de_suite": 4,
     "erreur": "dernière donnée trop ancienne (2026-12-17)"
   },
   "boe_ois": {
     "nom": "Banque d'Angleterre, courbe OIS",
     "ok": false,
     "derniere_reussite": "2026-12-29",
-    "echecs_de_suite": 2,
+    "echecs_de_suite": 4,
     "erreur": "dernière donnée trop ancienne (2026-12-17)"
   },
   "fred_IR3TIB01USM156N": {
@@ -362,21 +362,21 @@
     "nom": "GDELT, détroit d'Ormuz",
     "ok": false,
     "derniere_reussite": "2026-12-29",
-    "echecs_de_suite": 2,
-    "erreur": "connexion impossible ([Errno 104] Connection reset by peer)"
+    "echecs_de_suite": 3,
+    "erreur": "HTTP 429"
   },
   "gdelt_media_douane": {
     "nom": "GDELT, droits de douane",
     "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 7,
+    "echecs_de_suite": 8,
     "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "gdelt_media_interv": {
     "nom": "GDELT, intervention sur le yen",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 8,
+    "echecs_de_suite": 9,
     "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "eurostat_ipch": {
@@ -645,9 +645,10 @@
   },
   "kalshi_USD": {
     "nom": "Kalshi, décisions de la Fed",
-    "ok": true,
+    "ok": false,
     "derniere_reussite": "2026-12-30",
-    "echecs_de_suite": 0
+    "echecs_de_suite": 1,
+    "erreur": "HTTP 429"
   },
   "bce_euribor": {
     "nom": "BCE, Euribor 3 mois",

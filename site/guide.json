@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-30T07:26+01:00",
+  "maj": "2026-12-30T22:26+01:00",
   "echeances": [
     {
       "h": "1j",
-      "ok": 3,
-      "n": 5,
-      "p": 1,
+      "ok": 5,
+      "n": 8,
+      "p": 2,
       "etat": "trop tôt",
-      "naif": 40.0
+      "naif": 37.5
     },
     {
       "h": "1s",
@@ -99,8 +99,8 @@
       "statut": "à l'essai",
       "avant_ok": 0,
       "avant_n": 2,
-      "apres_ok": 0,
-      "apres_n": 1,
+      "apres_ok": 1,
+      "apres_n": 2,
       "juge_le": ""
     },
     {
@@ -142,18 +142,18 @@
       "avant_ok": 1,
       "avant_n": 2,
       "apres_ok": 1,
-      "apres_n": 1,
+      "apres_n": 2,
       "juge_le": ""
     }
   ],
   "controles": [
     [
       "chiffre inexact",
-      18
+      31
     ],
     [
       "aucun fait fort",
-      11
+      14
     ],
     [
       "donnée absente de la collecte",
@@ -166,16 +166,32 @@
     [
       "fait trop ancien",
       1
+    ],
+    [
+      "rendez-vous oublié",
+      1
     ]
   ],
   "pannes": [
     {
+      "n": "Banque d'Angleterre, courbe des gilts",
+      "k": 3
+    },
+    {
+      "n": "Banque d'Angleterre, courbe OIS",
+      "k": 3
+    },
+    {
+      "n": "GDELT, détroit d'Ormuz",
+      "k": 3
+    },
+    {
       "n": "GDELT, droits de douane",
-      "k": 7
+      "k": 8
     },
     {
       "n": "GDELT, intervention sur le yen",
-      "k": 8
+      "k": 9
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-30T07:25+01:00",
+  "maj": "2026-12-30T22:26+01:00",
   "horizons": [
     {
       "id": "1j",
@@ -74,12 +74,11 @@
   "cases": {
     "USD": {
       "1j": {
-        "court": "Compte rendu du FOMC à 20 h face à une hausse de janvier cotée 83 à 87 % ; Chicago PMI à 15 h 45 (56,1 attendu) ; logements et adjudication à 7 ans décevants mardi.",
-        "resume": "Le rendez-vous du jour est le compte rendu du FOMC à 20 h, qui peut confirmer ou entamer la hausse de janvier cotée 87 %. Le pétrolier touché près d'Ormuz entretient un petit soutien de refuge. En face, les prix des logements FHFA ont reculé plus qu'attendu et l'adjudication à 7 ans a été mal servie. Les faits penchent légèrement contre le dollar et les mesures (VIX en baisse, taux à 2 ans stable) aussi.",
-        "pas_plus_haut": "La hausse de janvier est déjà pricée à 87 % : le compte rendu ne peut ajouter que peu.",
-        "pas_plus_bas": "Aucune donnée majeure avant le compte rendu ne peut retirer la hausse de janvier.",
-        "bascule": "Une riposte cubaine ou chinoise datée, ou un VIX revenu sous 15.",
-        "changement": "Frappes sur Cuba effacées ; prix FHFA et adjudication à 7 ans du 29/12.",
+        "court": "Compte rendu du FOMC ferme mais déjà pricé (85 %), réunion sur l'Iran ce soir ; PMI de Chicago à 53,9 contre 56 ; inscriptions au chômage jeudi 14 h 30.",
+        "resume": "Le compte rendu du FOMC confirme la hausse de janvier et ouvre la porte à d'autres, mais taux et dollar ont à peine reculé : le message était dans les prix. La réunion du cabinet de Trump sur l'Iran entretient une petite demande de refuge. En face, le PMI de Chicago est sorti nettement sous l'attendu. Faits équilibrés ; les mesures (VIX en baisse sur la semaine, taux à 2 ans stable) laissent le dollar dans la moitié basse.",
+        "pas_plus_haut": "La hausse de janvier est déjà pricée à 85 % et le marché n'a pas réagi au compte rendu.",
+        "pas_plus_bas": "Une décision contre l'Iran ou une Bourse en repli prolongé ramènerait la demande de dollar refuge.",
+        "bascule": "Inscriptions au chômage du 31/12 nettement au-dessus de 200 milliers, ou frappe contre l'Iran.",
         "moteurs": [
           {
             "nom": "Écart de taux à 2 ans",
@@ -88,60 +87,58 @@
         ],
         "pour": [
           {
-            "fait": "Hausse de 25 pb le 28/01 cotée 87 % sur Polymarket",
-            "mecanisme": "Le marché attend une Fed qui monte seule parmi les grandes banques centrales ; le compte rendu du 30/12 peut le confirmer ou l'entamer.",
+            "fait": "Compte rendu du FOMC des 8-9/12 publié le 30/12 : presque tous les participants jugent d'autres hausses appropriées, deux n'excluent pas plus de 25 pb, la plupart voient le recul de l'inflation « à l'arrêt »",
+            "mecanisme": "Il conforte les hausses pricées pour 2027 et réduit le risque d'une pause en janvier.",
             "poids": "faible",
             "canal": "anticipations Fed",
-            "source": "Polymarket, décisions de la Fed",
-            "lien": "https://polymarket.com/",
-            "date": "2026-12-30",
-            "donnee": "reunions_USD",
-            "mesure": 1
+            "source": "Réserve fédérale",
+            "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "date": "2026-12-30"
           },
           {
-            "fait": "Pétrolier touché par un projectile non identifié dans le détroit d'Ormuz le 29/12 au soir (équipage sauf, UKMTO), puis incident signalé à la raffinerie saoudienne de Jazan le 30/12",
-            "mecanisme": "Un nouvel incident dans le Golfe entretient la demande de dollar refuge.",
+            "fait": "Réunion du cabinet de Trump consacrée à l'Iran le 30/12 au soir (Axios et CBS)",
+            "mecanisme": "Une décision militaire contre l'Iran raviverait la demande de refuges et le prix du brut.",
             "poids": "faible",
             "canal": "risque",
-            "source": "FinancialJuice (UKMTO)",
-            "lien": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx",
-            "date": "2026-12-29"
+            "source": "FinancialJuice (Axios, CBS)",
+            "lien": "https://www.financialjuice.com/News/9912106/US-official-confirms-Trump-cabinet-level-meeting-on-Iran-today---Axios.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
           {
-            "fait": "Prix des logements FHFA d'octobre -0,6 % sur un mois contre +0,1 % attendu",
-            "mecanisme": "Un immobilier qui recule peut faire douter des hausses de 2027.",
+            "fait": "PMI de Chicago de décembre 53,9 contre 56 attendu (57,4 en novembre)",
+            "mecanisme": "Une activité qui ralentit fait douter du rythme des hausses de 2027.",
             "poids": "faible",
             "canal": "activité",
-            "source": "FinancialJuice (FHFA)",
-            "lien": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx",
-            "date": "2026-12-29"
+            "source": "FinancialJuice (MNI Chicago)",
+            "lien": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx",
+            "date": "2026-12-30"
           },
           {
-            "fait": "Adjudication à 7 ans servie à 4,985 % contre 4,970 % avant l'opération, couverture 2,3 contre 2,43",
-            "mecanisme": "Une demande faible pour la dette américaine fait monter les taux longs sans soutenir les anticipations de la Fed.",
+            "fait": "Après le compte rendu, taux américains et dollar en léger recul ; le taux à 2 ans était à 4,845 % (-1,9 pb) avant la publication",
+            "mecanisme": "Un message ferme qui ne fait pas monter les taux montre qu'il était déjà dans les prix.",
             "poids": "faible",
-            "canal": "budget",
-            "source": "FinancialJuice (Trésor américain)",
-            "lien": "https://www.financialjuice.com/News/9910737/US-7-Year-High-Yield-Actual-4985-Forecast---Previous-4708.aspx",
-            "date": "2026-12-29"
+            "canal": "écart de taux",
+            "source": "investingLive",
+            "lien": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
+            "date": "2026-12-30"
           }
         ],
-        "score": -22,
-        "mes": -15,
-        "fts": -7,
+        "score": -9,
+        "mes": -12,
+        "fts": 3,
         "niveau": -1,
         "poids": [
-          1,
+          2,
           2
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,01 point sur une semaine",
-            -8.6,
-            "2026-12-28"
+            "+0,00 point sur une semaine",
+            -5.7,
+            "2026-12-29"
           ],
           [
             "Climat de risque",
@@ -151,13 +148,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-30",
         "historique": [
           {
@@ -172,12 +169,12 @@
         "perime": false
       },
       "1s": {
-        "court": "Choc de risque (Cuba, puces) et taux à 2 ans à 4,85 % pour le dollar, contre des données qui déçoivent ; compte rendu du FOMC le 30/12.",
-        "resume": "Le choc de risque de lundi n'a pas tenu : le VIX a clôturé à 15,43 et les Bourses d'Asie ont rebondi. Le taux américain à 2 ans à 4,85 % reste l'appui principal du dollar. En face, une série de données sous les attentes (commerce, Dallas, Conference Board). Le compte rendu du FOMC du 30/12 est le seul rendez-vous capable de déplacer la hausse de janvier, cotée vers 83 à 88 %. Mardi, les prix des logements FHFA ont reculé de 0,6 % contre +0,1 % attendu.",
+        "court": "Compte rendu du FOMC ferme (d'autres hausses jugées appropriées) et taux à 2 ans à 4,85 %, contre une série de données sous l'attendu ; aucune donnée majeure avant le 06/01.",
+        "resume": "Le compte rendu du FOMC du 30/12 confirme que presque tous les membres veulent encore monter, mais le marché l'avait déjà intégré (hausse de janvier à 85 %). Le taux à 2 ans reste le plus haut du panier. En face, les données de fin d'année déçoivent les unes après les autres (Dallas, FHFA, Chicago). Les faits s'équilibrent ; les mesures, portées par le recul du VIX sur la semaine, le placent dans la moitié basse.",
         "pas_plus_haut": "La frappe sur Cuba reste un risque de titre plus qu'un risque économique, et la hausse de janvier est pricée à plus de 80 %.",
         "pas_plus_bas": "Aucune donnée de la semaine ne peut retirer la hausse de janvier, et la Fed reste seule à monter.",
-        "bascule": "Un compte rendu du FOMC du 30/12 qui ouvre la porte à une pause, ou une hausse de janvier repassée sous 70 % chez CME.",
-        "changement": "Frappes sur Cuba et loi sur les puces le 28/12 ; déficit commercial et Dallas Fed sous les attentes.",
+        "bascule": "ISM manufacturier du 04/01 sous 48, ou hausse de janvier repassée sous 70 % sur CME FedWatch.",
+        "changement": "Compte rendu du FOMC du 30/12 à la place de la cotation CME du 28/12 ; PMI de Chicago à la place du Conference Board.",
         "moteurs": [
           {
             "nom": "Écart de taux à 2 ans",
@@ -201,7 +198,7 @@
             "canal": "écart de taux",
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
-            "date": "2026-12-28",
+            "date": "2026-12-29",
             "donnee": "taux2_USD",
             "mesure": 1
           },
@@ -216,13 +213,13 @@
             "donnee": "icsa"
           },
           {
-            "fait": "Hausse de janvier cotée 82,7 % par CME FedWatch le 28/12, contre environ 85 % le 24/12",
-            "mecanisme": "Une hausse de la Fed élargit l'écart de taux en faveur du dollar ; pricée à plus de 80 %, elle rapporte peu en plus.",
+            "fait": "Compte rendu du FOMC des 8-9/12 publié le 30/12 : presque tous les participants jugent d'autres hausses appropriées, deux n'excluent pas plus de 25 pb, la plupart voient le recul de l'inflation « à l'arrêt »",
+            "mecanisme": "Il conforte les hausses pricées pour 2027 et réduit le risque d'une pause en janvier.",
             "poids": "faible",
             "canal": "anticipations Fed",
-            "source": "ActionForex (CME FedWatch)",
-            "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
-            "date": "2026-12-28"
+            "source": "Réserve fédérale",
+            "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
@@ -245,15 +242,6 @@
             "date": "2026-12-28"
           },
           {
-            "fait": "Confiance du Conference Board de décembre 92,2 contre 102,0 attendu",
-            "mecanisme": "Une demande qui faiblit peut faire douter des hausses de 2027.",
-            "poids": "faible",
-            "canal": "activité",
-            "source": "investingLive (Conference Board)",
-            "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
-            "date": "2026-12-22"
-          },
-          {
             "fait": "Prix des logements FHFA d'octobre -0,6 % sur un mois contre +0,1 % attendu",
             "mecanisme": "Un immobilier qui recule peut faire douter des hausses de 2027.",
             "poids": "faible",
@@ -261,11 +249,20 @@
             "source": "FinancialJuice (FHFA)",
             "lien": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx",
             "date": "2026-12-29"
+          },
+          {
+            "fait": "PMI de Chicago de décembre 53,9 contre 56 attendu (57,4 en novembre)",
+            "mecanisme": "Une activité qui ralentit fait douter du rythme des hausses de 2027.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "FinancialJuice (MNI Chicago)",
+            "lien": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx",
+            "date": "2026-12-30"
           }
         ],
-        "score": -18,
-        "mes": -12,
-        "fts": -6,
+        "score": -11,
+        "mes": -11,
+        "fts": 0,
         "niveau": -1,
         "poids": [
           3,
@@ -274,9 +271,9 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,01 point sur une semaine",
-            -7.8,
-            "2026-12-28"
+            "+0,00 point sur une semaine",
+            -5.2,
+            "2026-12-29"
           ],
           [
             "Taux directeur",
@@ -292,19 +289,19 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
             "face aux autres",
-            -3.6,
+            -4.7,
             null
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-30",
         "historique": [
           {
@@ -323,12 +320,12 @@
         "perime": false
       },
       "2s": {
-        "court": "Taux à 2 ans à 4,85 % et choc de risque pour le dollar, contre une série de données sous les attentes ; emploi de décembre la semaine du 04/01.",
-        "resume": "Le taux à 2 ans à 4,85 % et une hausse de janvier presque pricée soutiennent le dollar, mais il reste peu à gagner de ce côté. Les données de décembre déçoivent l'une après l'autre. Le choc de risque de lundi s'est dissipé à la clôture. Le compte rendu du FOMC puis l'emploi de décembre décideront si la hausse de janvier reste la dernière. Le taux à 10 ans est revenu au-dessus de 5 % mardi sans profit net pour le dollar.",
+        "court": "Compte rendu du FOMC ferme avant l'emploi de décembre, contre des données qui déçoivent ; hausse de janvier à 85 %.",
+        "resume": "Le compte rendu du FOMC du 30/12 montre une Fed presque unanime pour d'autres hausses, et deux membres prêts à aller plus vite : l'emploi de décembre, attendu la semaine du 04/01, peut le confirmer et pousser la hausse de mars. Le taux à 2 ans reste le plus haut du panier. En face, les données de fin d'année manquent toutes l'attendu. Les faits placent le dollar dans la moitié haute ; les mesures sont presque neutres.",
         "pas_plus_haut": "Les données d'activité déçoivent et la hausse de janvier est déjà dans les prix.",
         "pas_plus_bas": "Le taux à 2 ans reste le plus haut du panier et le climat de risque s'est tendu.",
-        "bascule": "Un rapport sur l'emploi de décembre nettement sous le consensus, ou une hausse de janvier sous 70 % chez CME.",
-        "changement": "Frappes sur Cuba et loi sur les puces le 28/12 ; déficit commercial et Dallas Fed sous les attentes.",
+        "bascule": "Emploi de décembre sous 0 avec des salaires sous 3 %, ou hausse de mars repassée sous 50 %.",
+        "changement": "Compte rendu du FOMC du 30/12, compté moyen parce que l'emploi de décembre le testera dans la fenêtre.",
         "moteurs": [
           {
             "nom": "Écart de taux à 2 ans",
@@ -352,7 +349,7 @@
             "canal": "écart de taux",
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
-            "date": "2026-12-28",
+            "date": "2026-12-29",
             "donnee": "taux2_USD",
             "mesure": 1
           },
@@ -367,13 +364,13 @@
             "donnee": "icsa"
           },
           {
-            "fait": "Hausse de janvier cotée 82,7 % par CME FedWatch le 28/12, contre environ 85 % le 24/12",
-            "mecanisme": "Une hausse de la Fed élargit l'écart de taux en faveur du dollar ; pricée à plus de 80 %, elle rapporte peu en plus.",
-            "poids": "faible",
+            "fait": "Compte rendu du FOMC des 8-9/12 publié le 30/12 : presque tous les participants jugent d'autres hausses appropriées, deux n'excluent pas plus de 25 pb, la plupart voient le recul de l'inflation « à l'arrêt »",
+            "mecanisme": "Il conforte les hausses pricées pour 2027 et réduit le risque d'une pause en janvier.",
+            "poids": "moyen",
             "canal": "anticipations Fed",
-            "source": "ActionForex (CME FedWatch)",
-            "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
-            "date": "2026-12-28"
+            "source": "Réserve fédérale",
+            "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
@@ -396,13 +393,13 @@
             "date": "2026-12-28"
           },
           {
-            "fait": "Confiance du Conference Board de décembre 92,2 contre 102,0 attendu",
-            "mecanisme": "Une demande qui faiblit peut faire douter des hausses de 2027.",
+            "fait": "PMI de Chicago de décembre 53,9 contre 56 attendu (57,4 en novembre)",
+            "mecanisme": "Une activité qui ralentit fait douter du rythme des hausses de 2027.",
             "poids": "faible",
             "canal": "activité",
-            "source": "investingLive (Conference Board)",
-            "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
-            "date": "2026-12-22"
+            "source": "FinancialJuice (MNI Chicago)",
+            "lien": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx",
+            "date": "2026-12-30"
           },
           {
             "fait": "Biens d'équipement -1,5 % contre +0,7 % attendu ; logements neufs 562 000 contre 650 000",
@@ -414,20 +411,20 @@
             "date": "2026-12-23"
           }
         ],
-        "score": -2,
-        "mes": -1,
-        "fts": -1,
+        "score": 8,
+        "mes": -4,
+        "fts": 12,
         "niveau": 0,
         "poids": [
-          3,
+          4,
           4
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "+0,16 point sur un mois",
-            11.2,
-            "2026-12-28"
+            11.0,
+            "2026-12-29"
           ],
           [
             "Taux directeur",
@@ -443,25 +440,25 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
             "face aux autres",
-            -6.9,
+            -9.0,
             null
           ],
           [
             "Position extrême des fonds",
-            "centile 82 sur trois ans",
+            "centile 80 sur trois ans",
             -2.4,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-30",
         "historique": [
           {
@@ -562,8 +559,8 @@
             "mesure": 1
           }
         ],
-        "score": 12,
-        "mes": 10,
+        "score": 10,
+        "mes": 8,
         "fts": 2,
         "niveau": 1,
         "poids": [
@@ -574,13 +571,13 @@
           [
             "Taux à 2 ans, variation",
             "+0,16 point sur un mois",
-            8.7,
-            "2026-12-28"
+            8.5,
+            "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
-            "+36 pb attendus",
-            6.5,
+            "+37 pb attendus",
+            6.6,
             null
           ],
           [
@@ -591,9 +588,9 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,92 point du taux directeur",
-            -1.3,
-            "2026-12-28"
+            "10 ans à +0,95 point du taux directeur",
+            -1.4,
+            "2026-12-29"
           ],
           [
             "Climat de risque",
@@ -603,7 +600,7 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
@@ -616,14 +613,14 @@
           [
             "Écart à la juste valeur",
             "face aux autres",
-            -2.7,
+            -3.5,
             null
           ],
           [
             "Position extrême des fonds",
-            "centile 82 sur trois ans",
+            "centile 80 sur trois ans",
             -3.7,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Chômage, tendance",
@@ -738,14 +735,14 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,07 point sur trois mois",
-            -0.4,
-            "2026-12-28"
+            "−0,04 point sur trois mois",
+            -0.1,
+            "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
-            "+36 pb attendus",
-            13.4,
+            "+37 pb attendus",
+            13.5,
             null
           ],
           [
@@ -756,13 +753,13 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,92 point du taux directeur",
-            -1.3,
-            "2026-12-28"
+            "10 ans à +0,95 point du taux directeur",
+            -1.4,
+            "2026-12-29"
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
+            "Brent −28 % sur trois mois",
             -0.2,
             "2026-12-30"
           ],
@@ -887,8 +884,8 @@
             "donnee": "courant_USD"
           }
         ],
-        "score": 11,
-        "mes": 36,
+        "score": 12,
+        "mes": 37,
         "fts": -25,
         "niveau": 1,
         "poids": [
@@ -899,7 +896,7 @@
           [
             "Mouvements de taux attendus",
             "+50 pb attendus",
-            18.4,
+            19.0,
             null
           ],
           [
@@ -910,9 +907,9 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,92 point du taux directeur",
-            -1.3,
-            "2026-12-28"
+            "10 ans à +0,95 point du taux directeur",
+            -1.4,
+            "2026-12-29"
           ],
           [
             "Inflation sous-jacente",
@@ -1083,7 +1080,7 @@
           [
             "Parité de pouvoir d'achat",
             "+25 % de la parité",
-            -12.2,
+            -12.4,
             null
           ]
         ],
@@ -1100,12 +1097,11 @@
     },
     "EUR": {
       "1j": {
-        "court": "Inflation flash espagnole ce matin ; le WTI recule vers 78,35 $ après un gros stock API, et l'incident d'Ormuz n'a pas fait monter le brut.",
-        "resume": "Le seul rendez-vous propre à l'euro est l'inflation flash espagnole de décembre. Le WTI recule vers 78,35 $ en Asie après un stock de brut API de +8,5 M de barils contre une baisse attendue, ce qui allège la facture énergétique. Le pétrolier touché près d'Ormuz n'a pas fait remonter le brut : il est affiché sans compter. Petit avantage à l'euro, sans fait fort.",
-        "pas_plus_haut": "La BCE ne bouge pas avant février et aucune donnée majeure ne tombe mercredi.",
-        "pas_plus_bas": "Le pétrole reste plus bas qu'il y a une semaine et le portage tient.",
+        "court": "Inflation espagnole à 3,4 % contre 3,8 % attendu et M3 sous l'attendu, contre un WTI à 76,36 $ ; aucune donnée de la zone euro jeudi.",
+        "resume": "L'inflation espagnole a reculé plus qu'attendu et le crédit (M3) ralentit, ce qui éloigne la hausse suivante de la BCE. Le recul du brut à 76,36 $ allège la facture énergétique et Kocher écarte des mesures d'urgence sur la dette française. Faits et mesures se compensent : l'euro reste au milieu du panier, après une baisse de 0,33 % au fixing du 30/12.",
+        "pas_plus_haut": "Les données de la zone euro de mercredi ont toutes déçu.",
+        "pas_plus_bas": "Le pétrole en recul et des fonds très vendeurs limitent la baisse.",
         "bascule": "Une riposte chinoise contre l'Europe ou un pétrole revenu au-dessus de 90 $.",
-        "changement": "WTI à 78,93 $ le 29/12, attaques revendiquées contre Aramco.",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -1114,51 +1110,58 @@
         ],
         "pour": [
           {
-            "fait": "Taux à 2 ans de la zone euro 3,00 %, +0,02 sur une semaine",
-            "mecanisme": "Le portage de l'euro se maintient pendant que le taux américain à 2 ans stagne.",
-            "poids": "faible",
-            "canal": "écart de taux",
-            "source": "BCE, courbe des taux AAA",
-            "lien": "https://data.ecb.europa.eu/",
-            "date": "2026-12-28",
-            "donnee": "taux2_EUR",
-            "mesure": 1
-          },
-          {
-            "fait": "WTI vers 78,35 $ en Asie le 30/12 (-0,7 %), après un stock de brut API de +8,5 M de barils contre -2,1 M attendu",
-            "mecanisme": "La zone euro importe son énergie : un brut plus bas allège sa facture.",
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %) et Brent à 87,03 $, après des stocks de brut EIA de +4,96 M de barils contre +0,5 M attendu",
+            "mecanisme": "Un pétrole moins cher allège la facture énergétique de la zone euro.",
             "poids": "faible",
             "canal": "matières premières",
-            "source": "investingLive ; FinancialJuice (API)",
-            "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
+            "source": "FinancialJuice (NYMEX, EIA)",
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
+          },
+          {
+            "fait": "Membre de la BCE Kocher le 30/12 : aucune raison d'envisager des mesures d'urgence, les marchés sont plus calmes sur la dette française",
+            "mecanisme": "Une tension moindre sur la dette française réduit la prime de risque de l'euro.",
+            "poids": "faible",
+            "canal": "risque",
+            "source": "FinancialJuice (ORF)",
+            "lien": "https://www.financialjuice.com/News/9911613/ECBs-Kocher-No-reason-to-consider-emergency-measures-Euro-zone-governments-that-are-in-too-much-debt-need-to-do-their-homework.aspx",
             "date": "2026-12-30"
           }
         ],
         "contre": [
           {
-            "fait": "Pétrolier touché par un projectile non identifié dans le détroit d'Ormuz le 29/12 au soir (équipage sauf, UKMTO), puis incident signalé à la raffinerie saoudienne de Jazan le 30/12",
-            "mecanisme": "Une menace sur l'offre du Golfe renchérirait l'énergie importée ; le brut a pourtant reculé dans la nuit.",
-            "poids": "nul",
-            "canal": "matières premières",
-            "source": "FinancialJuice (UKMTO)",
-            "lien": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx",
-            "date": "2026-12-29"
+            "fait": "Inflation espagnole de décembre (IPCH) 3,4 % contre 3,8 % attendu et 4,1 % en novembre ; sous-jacente stable à 2,6 %",
+            "mecanisme": "Une inflation qui recule plus vite qu'attendu éloigne la hausse suivante de la BCE.",
+            "poids": "faible",
+            "canal": "anticipations BCE",
+            "source": "investingLive (INE)",
+            "lien": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
+            "date": "2026-12-30"
+          },
+          {
+            "fait": "Confiance des consommateurs italiens 89,8 contre 91,8 attendu ; M3 de la zone euro 2,9 % contre 3,5 % attendu",
+            "mecanisme": "Une demande et un crédit plus faibles qu'attendu freinent la BCE.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "FinancialJuice (Istat, BCE)",
+            "lien": "https://www.financialjuice.com/News/9911489/Italian-Consumer-Confidence-Actual-898-Forecast-918-Previous-913.aspx",
+            "date": "2026-12-30"
           }
         ],
-        "score": 10,
+        "score": 4,
         "mes": 1,
-        "fts": 9,
+        "fts": 3,
         "niveau": 0,
         "poids": [
-          1,
-          0
+          2,
+          2
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "+0,02 point sur une semaine",
-            -2.3,
-            "2026-12-28"
+            "+0,03 point sur une semaine",
+            -1.0,
+            "2026-12-29"
           ],
           [
             "Climat de risque",
@@ -1168,13 +1171,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            4.6,
+            "Brent −8 % sur une semaine",
+            3.7,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-28",
         "historique": [
           {
@@ -1185,12 +1188,11 @@
         "perime": false
       },
       "1s": {
-        "court": "Pause de février (88 à 94 %) déjà pricée, fonds vendeurs extrêmes et pétrole sous 80 $ : petit avantage à l'euro, sans rendez-vous.",
-        "resume": "La pause de la BCE en février est pricée, et les fonds sont vendeurs d'euro au centile 0 : peu de mauvaises nouvelles restent à intégrer. Le pétrole reste sous son niveau du 22/12 malgré les incidents d'Ormuz. Aucune donnée européenne n'est prévue avant l'inflation flash de début janvier. Les mesures, portées par l'écart à la juste valeur, placent l'euro en tête de la semaine. Le WTI a encore reculé mardi, à 78,93 $.",
+        "court": "Fonds vendeurs extrêmes et WTI à 76,36 $, contre une inflation espagnole sous l'attendu (3,4 %) et une pause de février pricée : petit avantage à l'euro.",
+        "resume": "La pause de la BCE en février est dans les prix, et l'inflation espagnole de décembre, sortie à 3,4 % contre 3,8 %, rend la hausse de printemps moins probable. Le pétrole, en cinquième baisse de suite, allège la facture énergétique et les fonds restent très vendeurs. Les faits penchent légèrement pour l'euro ; l'écart à la juste valeur, très large, donne l'avantage à l'euro dans les mesures.",
         "pas_plus_haut": "Aucun rendez-vous ne peut faire bouger la BCE, et le dollar capte la demande de refuge.",
         "pas_plus_bas": "Les fonds sont déjà très vendeurs et le pétrole recule.",
-        "bascule": "Une inflation espagnole du 30/12 nettement hors consensus, ou un Brent revenu au-dessus de 90 $.",
-        "changement": "Pétrole WTI clôturé à 79,89 $ le 28/12, contre 86,64 $ le 22/12.",
+        "bascule": "Inflation flash de la zone euro du 07/01 au-dessus de 3,8 %, ou WTI revenu au-dessus de 85 $.",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -1199,13 +1201,13 @@
         ],
         "pour": [
           {
-            "fait": "Fonds vendeurs nets d'euro à -9,4 % de l'intérêt ouvert, centile 0",
+            "fait": "Fonds vendeurs nets d'euro à -9,8 % de l'intérêt ouvert, centile 0",
             "mecanisme": "Une position vendeuse extrême expose à des rachats sur une surprise favorable.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_EUR"
           },
           {
@@ -1220,13 +1222,13 @@
             "mesure": 1
           },
           {
-            "fait": "Pétrole WTI clôturé à 78,93 $ le 29/12 (-1,20 %), quatrième baisse de suite, contre 86,64 $ le 22/12",
-            "mecanisme": "La zone euro importe son énergie : un brut plus bas améliore ses termes de l'échange.",
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %), cinquième baisse de suite, contre 86,64 $ le 22/12",
+            "mecanisme": "Un pétrole moins cher allège la facture énergétique de la zone euro et l'inflation importée.",
             "poids": "faible",
             "canal": "matières premières",
             "source": "FinancialJuice (NYMEX)",
-            "lien": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx",
-            "date": "2026-12-29"
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
@@ -1238,22 +1240,31 @@
             "source": "investingLive",
             "lien": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/",
             "date": "2026-12-24"
+          },
+          {
+            "fait": "Inflation espagnole de décembre (IPCH) 3,4 % contre 3,8 % attendu et 4,1 % en novembre ; sous-jacente stable à 2,6 %",
+            "mecanisme": "Une inflation qui recule plus vite qu'attendu éloigne la hausse suivante de la BCE.",
+            "poids": "faible",
+            "canal": "anticipations BCE",
+            "source": "investingLive (INE)",
+            "lien": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
+            "date": "2026-12-30"
           }
         ],
-        "score": 18,
-        "mes": 8,
-        "fts": 10,
+        "score": 14,
+        "mes": 6,
+        "fts": 8,
         "niveau": 1,
         "poids": [
           2,
-          1
+          2
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "+0,02 point sur une semaine",
-            -2.1,
-            "2026-12-28"
+            "+0,03 point sur une semaine",
+            -0.9,
+            "2026-12-29"
           ],
           [
             "Taux directeur",
@@ -1269,19 +1280,19 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            4.2,
+            "Brent −8 % sur une semaine",
+            3.4,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
-            "−3,0 % face au dollar, z −3,0",
-            9.7,
+            "−3,6 % face au dollar, z −3,5",
+            8.5,
             null
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -1296,12 +1307,12 @@
         "perime": false
       },
       "2s": {
-        "court": "Pause de la BCE pricée et taux à 2 ans à 3,02 %, contre fonds vendeurs extrêmes et pétrole en recul ; inflation flash de décembre la semaine du 04/01.",
-        "resume": "Les fonds vendeurs au centile 0 et un stress systémique bas laissent de la place à des rachats d'euro. La pause de février est pricée et la hausse suivante reste à pile ou face. L'inflation flash de décembre, la semaine du 04/01, est le seul rendez-vous qui puisse la déplacer. L'écart à la juste valeur porte l'essentiel des mesures. Le WTI à 78,93 $ mardi allège la facture énergétique.",
+        "court": "Euro très sous sa juste valeur et fonds vendeurs extrêmes, contre une inflation espagnole sous l'attendu ; inflation flash de la zone euro le 07/01.",
+        "resume": "L'euro est l'un des mieux placés à deux semaines par les mesures : cours très sous sa juste valeur et fonds au plus vendeur de trois ans. L'inflation espagnole de décembre, sous l'attendu, fait de l'inflation flash de la zone euro le principal risque à la baisse. Le pétrole en recul aide la zone euro. Les faits penchent à peine d'un côté ou de l'autre.",
         "pas_plus_haut": "La BCE ne bougera pas en février et le dollar garde l'écart de taux.",
         "pas_plus_bas": "Les fonds sont déjà très vendeurs et la facture énergétique baisse.",
-        "bascule": "Une inflation flash de décembre au-dessus du consensus, ou une hausse de mars cotée au-dessus de 60 %.",
-        "changement": "Pétrole WTI clôturé à 79,89 $ le 28/12, contre 86,64 $ le 22/12.",
+        "bascule": "Inflation flash de la zone euro du 07/01 sous 3,3 %, ou position des fonds revenue au-dessus du centile 20.",
+        "changement": "Faits du passage (−3 points).",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -1310,13 +1321,13 @@
         ],
         "pour": [
           {
-            "fait": "Fonds vendeurs nets d'euro à -9,4 % de l'intérêt ouvert, centile 0",
+            "fait": "Fonds vendeurs nets d'euro à -9,8 % de l'intérêt ouvert, centile 0",
             "mecanisme": "Une position vendeuse extrême expose à des rachats sur une surprise favorable.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_EUR",
             "mesure": 1
           },
@@ -1332,13 +1343,13 @@
             "mesure": 1
           },
           {
-            "fait": "Pétrole WTI clôturé à 78,93 $ le 29/12 (-1,20 %), quatrième baisse de suite, contre 86,64 $ le 22/12",
-            "mecanisme": "La zone euro importe son énergie : un brut plus bas améliore ses termes de l'échange.",
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %), cinquième baisse de suite, contre 86,64 $ le 22/12",
+            "mecanisme": "Un pétrole moins cher allège la facture énergétique de la zone euro et l'inflation importée.",
             "poids": "faible",
             "canal": "matières premières",
             "source": "FinancialJuice (NYMEX)",
-            "lien": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx",
-            "date": "2026-12-29"
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
@@ -1352,31 +1363,40 @@
             "date": "2026-12-24"
           },
           {
-            "fait": "Taux à 2 ans de la zone euro 3,00 %, écart de -0,23 aux autres",
+            "fait": "Taux à 2 ans de la zone euro 3,03 %, +0,03 sur une semaine",
             "mecanisme": "Un rendement court plus bas que le panier rend l'euro moins attractif.",
             "poids": "faible",
             "canal": "écart de taux",
             "source": "BCE, courbe des taux AAA",
             "lien": "https://data.ecb.europa.eu/",
-            "date": "2026-12-28",
+            "date": "2026-12-29",
             "donnee": "taux2_EUR",
             "mesure": 1
+          },
+          {
+            "fait": "Inflation espagnole de décembre (IPCH) 3,4 % contre 3,8 % attendu et 4,1 % en novembre ; sous-jacente stable à 2,6 %",
+            "mecanisme": "Une inflation qui recule plus vite qu'attendu éloigne la hausse suivante de la BCE.",
+            "poids": "faible",
+            "canal": "anticipations BCE",
+            "source": "investingLive (INE)",
+            "lien": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
+            "date": "2026-12-30"
           }
         ],
-        "score": 27,
-        "mes": 20,
-        "fts": 7,
-        "niveau": 2,
+        "score": 23,
+        "mes": 19,
+        "fts": 4,
+        "niveau": 1,
         "poids": [
           1,
-          1
+          2
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,01 point sur un mois",
-            -3.2,
-            "2026-12-28"
+            "+0,01 point sur un mois",
+            -1.7,
+            "2026-12-29"
           ],
           [
             "Taux directeur",
@@ -1392,26 +1412,26 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            3.3,
+            "Brent −16 % sur un mois",
+            3.5,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
-            "−3,0 % face au dollar, z −3,0",
-            18.5,
+            "−3,6 % face au dollar, z −3,5",
+            16.4,
             null
           ],
           [
             "Position extrême des fonds",
             "centile 1 sur trois ans",
             7.1,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
-        "depuis": "2026-12-29",
+        "revu": "2026-12-30T22:26+01:00",
+        "depuis": "2026-12-30",
         "historique": [
           {
             "date": "2026-12-28",
@@ -1420,6 +1440,11 @@
           {
             "date": "2026-12-29",
             "niveau": 2
+          },
+          {
+            "date": "2026-12-30",
+            "niveau": 1,
+            "effet": "2026-12-31"
           }
         ],
         "perime": false
@@ -1513,14 +1538,14 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,01 point sur un mois",
-            -2.5,
-            "2026-12-28"
+            "+0,01 point sur un mois",
+            -1.3,
+            "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
             "+12 pb attendus",
-            -1.4,
+            -1.5,
             null
           ],
           [
@@ -1531,9 +1556,9 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,81 point du taux directeur",
-            -0.3,
-            "2026-12-28"
+            "10 ans à +0,84 point du taux directeur",
+            -0.4,
+            "2026-12-29"
           ],
           [
             "Climat de risque",
@@ -1543,8 +1568,8 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            2.5,
+            "Brent −16 % sur un mois",
+            2.7,
             "2026-12-30"
           ],
           [
@@ -1555,15 +1580,15 @@
           ],
           [
             "Écart à la juste valeur",
-            "−3,0 % face au dollar, z −3,0",
-            7.2,
+            "−3,6 % face au dollar, z −3,5",
+            6.3,
             null
           ],
           [
             "Position extrême des fonds",
             "centile 1 sur trois ans",
             11.1,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Confiance des entreprises, tendance",
@@ -1674,14 +1699,14 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,23 point sur trois mois",
-            -3.6,
-            "2026-12-28"
+            "−0,18 point sur trois mois",
+            -3.0,
+            "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
             "+12 pb attendus",
-            -2.8,
+            -3.0,
             null
           ],
           [
@@ -1692,14 +1717,14 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,81 point du taux directeur",
-            -0.3,
-            "2026-12-28"
+            "10 ans à +0,84 point du taux directeur",
+            -0.4,
+            "2026-12-29"
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
-            3.0,
+            "Brent −28 % sur trois mois",
+            3.1,
             "2026-12-30"
           ],
           [
@@ -1828,7 +1853,7 @@
           [
             "Mouvements de taux attendus",
             "+12 pb attendus",
-            -5.2,
+            -5.4,
             null
           ],
           [
@@ -1839,9 +1864,9 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,81 point du taux directeur",
+            "10 ans à +0,84 point du taux directeur",
             -0.3,
-            "2026-12-28"
+            "2026-12-29"
           ],
           [
             "Inflation sous-jacente",
@@ -1964,8 +1989,8 @@
           }
         ],
         "score": 16,
-        "mes": 3,
-        "fts": 13,
+        "mes": 4,
+        "fts": 12,
         "niveau": 1,
         "poids": [
           2,
@@ -1999,7 +2024,7 @@
           [
             "Parité de pouvoir d'achat",
             "−20 % de la parité",
-            11.9,
+            12.1,
             null
           ]
         ],
@@ -2016,10 +2041,10 @@
     },
     "GBP": {
       "1j": {
-        "court": "Aucune donnée britannique mercredi ; la livre suit le recul de Wall Street (-0,34 %) et un taux américain à 10 ans à 5,07 %.",
-        "resume": "La livre n'a pas de rendez-vous propre mercredi, veille d'une séance écourtée à Londres. Elle suit le climat : Wall Street a reculé de 0,34 % et le taux américain à 10 ans dépasse 5 %. La position vendeuse des fonds est affichée sans compter, faute de rendez-vous qui puisse la surprendre. Petit désavantage, les mesures étant presque neutres.",
-        "pas_plus_haut": "Aucune donnée ni discours de la BoE avant janvier ne peut relancer le pari de février.",
-        "pas_plus_bas": "Le recul de Wall Street est faible et le VIX reste bas.",
+        "court": "Prix des logements Nationwide à -0,4 % contre -0,2 % attendu et Wall Street en baisse (-0,85 %) ; aucune donnée britannique jeudi.",
+        "resume": "Le recul des prix des logements Nationwide, plus marqué qu'attendu, fragilise un peu le pari d'une hausse de la BoE en février. Wall Street a prolongé sa baisse après le compte rendu du FOMC, ce qui pèse sur la livre plus que sur les refuges. La livre a perdu 0,37 % au fixing du 30/12. Les faits la placent sous la moyenne ; les mesures (VIX en baisse sur la semaine) compensent à peine.",
+        "pas_plus_haut": "Aucune donnée britannique ne peut la soutenir jeudi.",
+        "pas_plus_bas": "Les fonds sont déjà vendeurs et le recul de Wall Street reste limité.",
         "bascule": "Une nouvelle géopolitique majeure lundi.",
         "moteurs": [
           {
@@ -2029,34 +2054,43 @@
         ],
         "pour": [
           {
-            "fait": "Fonds vendeurs nets de livres à -0,7 % de l'intérêt ouvert, centile 4",
+            "fait": "Fonds vendeurs nets de livres à -1,7 % de l'intérêt ouvert, centile 2 sur cinq ans",
             "mecanisme": "Une foule déjà vendeuse limite la baisse, mais aucun rendez-vous britannique mercredi ne peut la surprendre.",
             "poids": "nul",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_GBP"
           }
         ],
         "contre": [
           {
-            "fait": "S&P 500 clôturé à 7393 le 29/12 (-0,34 %), Nasdaq -0,61 %, taux américain à 10 ans à 5,068 %",
-            "mecanisme": "Une Bourse américaine en baisse et des taux longs au-dessus de 5 % pèsent un peu sur la livre, sensible au risque.",
+            "fait": "Prix des logements Nationwide de décembre -0,4 % sur un mois contre -0,2 % attendu, -0,1 % sur un an",
+            "mecanisme": "Un immobilier qui recule affaiblit la consommation et le pari d'une hausse de la BoE en février.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "investingLive (Nationwide)",
+            "lien": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
+            "date": "2026-12-30"
+          },
+          {
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine qui recule pèse sur les devises liées à l'appétit pour le risque.",
             "poids": "faible",
             "canal": "risque",
             "source": "investingLive",
-            "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
-            "date": "2026-12-29"
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+            "date": "2026-12-30"
           }
         ],
-        "score": -4,
-        "mes": 2,
-        "fts": -6,
+        "score": -10,
+        "mes": 3,
+        "fts": -13,
         "niveau": 0,
         "poids": [
           0,
-          1
+          2
         ],
         "detail": [
           [
@@ -2067,13 +2101,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-28",
         "historique": [
           {
@@ -2084,11 +2118,11 @@
         "perime": false
       },
       "1s": {
-        "court": "Semaine de fêtes sans donnée britannique : le pari de février (76 %) reste exposé mais rien ne le teste.",
-        "resume": "Aucune donnée britannique cette semaine de fêtes. Le pari d'une hausse en février (76 %) reste exposé après la pause du 17/12, mais rien ne le teste avant janvier. Les fonds sont déjà vendeurs de livres, ce qui limite la baisse. Le choc de risque de lundi s'est dissipé sans toucher la livre.",
+        "court": "Semaine de fêtes : le pari de février (76 %) reste exposé, et les prix des logements Nationwide ont reculé plus qu'attendu.",
+        "resume": "Aucune donnée britannique majeure avant le 06/01. Le pari d'une hausse en février reste à 76 % après la pause du 17/12, et les prix des logements Nationwide, en baisse de 0,4 % sur un mois, ne l'aident pas. Les fonds sont légèrement vendeurs, ce qui limite la baisse, et le taux directeur à 4,00 % reste parmi les plus hauts. Les faits penchent légèrement pour la livre.",
         "pas_plus_haut": "Le marché retire des hausses et le pari de février reste fragile.",
         "pas_plus_bas": "Les fonds sont déjà vendeurs et la livre reste bien rémunérée.",
-        "bascule": "Un pricing de février qui passe sous 50 % ou au-dessus de 90 %.",
+        "bascule": "PMI des services du 06/01 sous 50, ou hausse de février repassée sous 60 %.",
         "moteurs": [
           {
             "nom": "Anticipations BoE",
@@ -2097,13 +2131,13 @@
         ],
         "pour": [
           {
-            "fait": "Fonds vendeurs nets de livres à -0,7 % de l'intérêt ouvert, centile 4",
+            "fait": "Fonds vendeurs nets de livres à -1,7 % de l'intérêt ouvert, centile 2 sur cinq ans",
             "mecanisme": "Des fonds déjà vendeurs ont moins de livres à vendre.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_GBP"
           },
           {
@@ -2129,15 +2163,24 @@
             "date": "2026-12-30",
             "donnee": "reunions_GBP",
             "mesure": 1
+          },
+          {
+            "fait": "Prix des logements Nationwide de décembre -0,4 % sur un mois contre -0,2 % attendu, -0,1 % sur un an",
+            "mecanisme": "Un immobilier qui recule affaiblit la consommation et le pari d'une hausse de la BoE en février.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "investingLive (Nationwide)",
+            "lien": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
+            "date": "2026-12-30"
           }
         ],
-        "score": 16,
+        "score": 14,
         "mes": 6,
-        "fts": 10,
+        "fts": 8,
         "niveau": 1,
         "poids": [
           1,
-          0
+          1
         ],
         "detail": [
           [
@@ -2154,13 +2197,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-28",
         "historique": [
           {
@@ -2171,12 +2214,11 @@
         "perime": false
       },
       "2s": {
-        "court": "Pause surprise de la BoE (17/12) digérée ; pari de février à 76 % et fonds déjà vendeurs : solde d'un point.",
-        "resume": "La pause surprise de la BoE du 17/12 continue de peser : le taux à 1 an a reculé et le taux à 2 ans a perdu 0,30 point sur un mois. Le pari de février à 76 % reste exposé. Les fonds vendeurs au centile 4 limitent la baisse. Aucun rendez-vous britannique majeur avant mi-janvier.",
+        "court": "Pause surprise de la BoE (17/12) et prix des logements en recul, contre des fonds déjà vendeurs : la livre reste au milieu du panier.",
+        "resume": "La pause de la BoE du 17/12, alors qu'une hausse était pricée, pèse encore sur le pari de février, coté 76 %. Les prix des logements Nationwide de décembre reculent plus qu'attendu. En face, les fonds sont déjà vendeurs et le taux directeur reste parmi les plus hauts. Les mesures compensent en partie les faits.",
         "pas_plus_haut": "La pause du 17/12 pèse sur tout pari de hausse.",
         "pas_plus_bas": "La pause a déjà été digérée et les fonds sont vendeurs.",
-        "bascule": "Un discours de la BoE qui valide ou exclut février avant le 10/01.",
-        "changement": "Taux à 2 ans, variation : +0,00 point sur un mois, taux directeur (+22 points).",
+        "bascule": "Hausse de février repassée sous 60 %, ou PMI des services du 06/01 au-dessus de 54.",
         "moteurs": [
           {
             "nom": "Anticipations BoE",
@@ -2185,13 +2227,13 @@
         ],
         "pour": [
           {
-            "fait": "Fonds vendeurs nets de livres à -0,7 % de l'intérêt ouvert, centile 4",
+            "fait": "Fonds vendeurs nets de livres à -1,7 % de l'intérêt ouvert, centile 2 sur cinq ans",
             "mecanisme": "Des fonds déjà vendeurs ont moins de livres à vendre.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_GBP",
             "mesure": 1
           },
@@ -2227,21 +2269,30 @@
             "date": "2026-12-30",
             "donnee": "reunions_GBP",
             "mesure": 1
+          },
+          {
+            "fait": "Prix des logements Nationwide de décembre -0,4 % sur un mois contre -0,2 % attendu, -0,1 % sur un an",
+            "mecanisme": "Un immobilier qui recule affaiblit la consommation et le pari d'une hausse de la BoE en février.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "investingLive (Nationwide)",
+            "lien": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
+            "date": "2026-12-30"
           }
         ],
-        "score": 1,
-        "mes": 10,
-        "fts": -9,
+        "score": -3,
+        "mes": 9,
+        "fts": -12,
         "niveau": 0,
         "poids": [
           0,
-          2
+          3
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "+0,00 point sur un mois, taux directeur",
-            -2.3,
+            -2.6,
             "2026-12-18"
           ],
           [
@@ -2258,19 +2309,19 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
           [
             "Position extrême des fonds",
-            "centile 4 sur trois ans",
+            "centile 3 sur trois ans",
             7.1,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-30",
         "historique": [
           {
@@ -2389,13 +2440,13 @@
           [
             "Taux à 2 ans, variation",
             "+0,00 point sur un mois, taux directeur",
-            -1.8,
+            -2.0,
             "2026-12-18"
           ],
           [
             "Mouvements de taux attendus",
-            "+26 pb attendus",
-            2.9,
+            "+25 pb attendus",
+            2.6,
             null
           ],
           [
@@ -2412,7 +2463,7 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
@@ -2424,9 +2475,9 @@
           ],
           [
             "Position extrême des fonds",
-            "centile 4 sur trois ans",
+            "centile 3 sur trois ans",
             11.1,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Chômage, tendance",
@@ -2543,8 +2594,8 @@
             "donnee": "men_GBP"
           }
         ],
-        "score": 27,
-        "mes": 35,
+        "score": 26,
+        "mes": 34,
         "fts": -8,
         "niveau": 1,
         "poids": [
@@ -2555,13 +2606,13 @@
           [
             "Taux à 2 ans, variation",
             "+0,25 point sur trois mois, taux directeur",
-            6.1,
+            5.8,
             "2026-12-18"
           ],
           [
             "Mouvements de taux attendus",
-            "+26 pb attendus",
-            6.0,
+            "+25 pb attendus",
+            5.4,
             null
           ],
           [
@@ -2572,7 +2623,7 @@
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
+            "Brent −28 % sur trois mois",
             -0.2,
             "2026-12-30"
           ],
@@ -2717,8 +2768,8 @@
         "detail": [
           [
             "Mouvements de taux attendus",
-            "+26 pb attendus",
-            3.1,
+            "+25 pb attendus",
+            2.6,
             null
           ],
           [
@@ -2905,8 +2956,8 @@
           ],
           [
             "Parité de pouvoir d'achat",
-            "+3 % de la parité",
-            -0.3,
+            "+2 % de la parité",
+            -0.0,
             null
           ]
         ],
@@ -2923,12 +2974,11 @@
     },
     "JPY": {
       "1j": {
-        "court": "Hausse de mars cotée 74 %, risque d'intervention vers 162,8 et brut en recul (78,35 $) pour le yen ; les mesures, VIX en baisse, restent contre.",
-        "resume": "Le yen n'a pas de donnée propre mercredi, avant la fermeture de Tokyo jusqu'au 04/01. Les faits vont dans son sens : un membre de la BoJ juge considérable le risque d'attendre, le dollar est au plus haut depuis juillet près de 162,8 où le ministère était intervenu, et le brut recule vers 78,35 $. Le pétrolier touché près d'Ormuz n'a pas fait monter le brut. Les mesures, VIX en baisse, pèsent dans l'autre sens.",
-        "pas_plus_haut": "La BoJ ne donne aucune date et la production déçoit.",
-        "pas_plus_bas": "À 162,78, une intervention peut tomber à tout moment en marché mince.",
+        "court": "Yen en tête du fixing (+0,56 %) sur la crainte d'une intervention, brut à 76,36 $ et Wall Street en repli ; marchés japonais fermés jeudi.",
+        "resume": "Le yen a mené la séance du 30/12 : la crainte d'une intervention a fait tomber USD/JPY de 162,79 à 162,04 dans une liquidité très faible. Le brut en forte baisse et le recul de Wall Street l'aident aussi. En face, le compte rendu du FOMC entretient l'écart de taux (faible, règle R2), et Tokyo n'est pas intervenu au 28/12. Les faits l'emportent sur les mesures, encore calées sur le VIX en baisse.",
+        "pas_plus_haut": "Aucune intervention n'est confirmée et les marchés japonais sont fermés jeudi et vendredi.",
+        "pas_plus_bas": "La menace d'intervention près des plus hauts de juillet limite la baisse.",
         "bascule": "Un résumé des opinions qui évoque une hausse rapprochée.",
-        "changement": "Taux à 10 ans vers 2,80 % et attaques revendiquées contre Aramco le 29/12.",
         "moteurs": [
           {
             "nom": "Anticipations de la BoJ",
@@ -2946,56 +2996,56 @@
             "date": "2026-12-28"
           },
           {
-            "fait": "USD/JPY à 162,78 le 28/12, plus haut depuis fin juillet ; le ministère des Finances était intervenu fin avril-début mai pour environ 11,7 billions de yens",
-            "mecanisme": "Plus le yen recule, plus une intervention de Tokyo devient probable, surtout en marché mince.",
+            "fait": "USD/JPY tombé de 162,79 à 162,04 le 30/12 sur la crainte d'une intervention, puis revenu vers 162,50 ; marchés japonais fermés les 31/12 et 01/01",
+            "mecanisme": "Près des plus hauts de juillet, la menace d'une intervention de Tokyo limite la baisse du yen dans une liquidité très faible.",
             "poids": "faible",
             "canal": "interventions",
-            "source": "investingLive",
-            "lien": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
-            "date": "2026-12-28"
-          },
-          {
-            "fait": "Taux japonais à 10 ans vers 2,78 % le 30/12, contre 2,506 % plus tôt dans le mois",
-            "mecanisme": "Des taux japonais plus hauts réduisent l'écart avec l'étranger et le gain des positions financées en yens.",
-            "poids": "faible",
-            "canal": "anticipations BoJ",
-            "source": "investingLive",
-            "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
+            "source": "ActionForex",
+            "lien": "https://www.actionforex.com/action-insight/market-overview/665456-yen-jumps-on-intervention-nerves-oil-slides-and-dollar-holds-firm-ahead-of-fed-minutes/",
             "date": "2026-12-30"
           },
           {
-            "fait": "WTI vers 78,35 $ en Asie le 30/12 (-0,7 %), après un stock de brut API de +8,5 M de barils contre -2,1 M attendu",
-            "mecanisme": "Un brut plus bas allège la facture énergétique du Japon.",
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %) et Brent à 87,03 $, après des stocks de brut EIA de +4,96 M de barils contre +0,5 M attendu",
+            "mecanisme": "Le Japon importe presque toute son énergie : un brut moins cher allège sa facture.",
             "poids": "faible",
             "canal": "matières premières",
-            "source": "investingLive ; FinancialJuice (API)",
-            "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
+            "source": "FinancialJuice (NYMEX, EIA)",
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
+          },
+          {
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine en repli ramène des capitaux vers le yen.",
+            "poids": "faible",
+            "canal": "risque",
+            "source": "investingLive",
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
             "date": "2026-12-30"
           }
         ],
         "contre": [
           {
-            "fait": "Production industrielle japonaise de novembre +0,2 % sur un mois contre +1,2 % attendu ; ventes au détail +2,2 % sur un an contre +2,4 %",
-            "mecanisme": "Une activité plus molle donne à la BoJ une raison de ne pas presser la hausse suivante.",
+            "fait": "Compte rendu du FOMC des 8-9/12 publié le 30/12 : presque tous les participants jugent d'autres hausses appropriées, deux n'excluent pas plus de 25 pb, la plupart voient le recul de l'inflation « à l'arrêt »",
+            "mecanisme": "Des hausses de la Fed en 2027 entretiennent l'écart de taux qui pèse sur le yen.",
             "poids": "faible",
-            "canal": "activité",
-            "source": "investingLive (gouvernement japonais)",
-            "lien": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
-            "date": "2026-12-28"
+            "canal": "anticipations Fed",
+            "source": "Réserve fédérale",
+            "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "date": "2026-12-30"
           },
           {
-            "fait": "Pétrolier touché par un projectile non identifié dans le détroit d'Ormuz le 29/12 au soir (équipage sauf, UKMTO), puis incident signalé à la raffinerie saoudienne de Jazan le 30/12",
-            "mecanisme": "Le Japon importe presque toute son énergie ; le brut a pourtant reculé dans la nuit.",
+            "fait": "Ministère des Finances : aucune intervention sur le yen du 27/11 au 28/12",
+            "mecanisme": "Tokyo n'a pas encore agi : la menace reste verbale.",
             "poids": "nul",
-            "canal": "matières premières",
-            "source": "FinancialJuice (UKMTO)",
-            "lien": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx",
-            "date": "2026-12-29"
+            "canal": "interventions",
+            "source": "FinancialJuice (ministère des Finances du Japon)",
+            "lien": "https://www.financialjuice.com/News/9911534/Japans-currency-intervention-amounted-to-0-Yen-from-November-27th-to-December-28th---MoF.aspx",
+            "date": "2026-12-30"
           }
         ],
-        "score": 18,
+        "score": 20,
         "mes": -7,
-        "fts": 25,
+        "fts": 27,
         "niveau": 1,
         "poids": [
           4,
@@ -3005,7 +3055,7 @@
           [
             "Taux à 2 ans, variation",
             "+0,02 point sur une semaine",
-            -2.7,
+            -1.7,
             "2026-12-25"
           ],
           [
@@ -3016,13 +3066,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            7.1,
+            "Brent −8 % sur une semaine",
+            5.7,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-30",
         "historique": [
           {
@@ -3041,12 +3091,12 @@
         "perime": false
       },
       "1s": {
-        "court": "Yen au plus bas depuis juillet (162,78) malgré le choc de risque ; BoJ sans date, mais risque d'intervention et pétrole en recul.",
-        "resume": "Le yen reste au plus bas depuis juillet, vers 162,70, malgré la séance agitée de lundi. La BoJ ne donne pas de calendrier, et la hausse de mars reste cotée 74 %. Le risque d'intervention monte avec le niveau, sans mot de Tokyo. Les mesures placent le yen en bas ; les faits penchent pour lui sans rien de fort.",
+        "court": "Crainte d'intervention vers 162,8 et brut en recul pour le yen, contre une Fed qui veut encore monter ; BoJ sans date.",
+        "resume": "La crainte d'une intervention a fait reculer USD/JPY de 162,79 à 162,04 le 30/12, sans que Tokyo n'agisse (aucune intervention au 28/12). Le brut, en cinquième baisse, allège la facture du Japon, et la hausse de mars reste cotée vers 76 %. En face, le compte rendu du FOMC entretient l'écart de taux. Les faits soutiennent le yen ; les mesures, portage et VIX en baisse, le retiennent : au total, le yen est au milieu du panier.",
         "pas_plus_haut": "Aucun calendrier de la BoJ et un écart de taux toujours très large.",
         "pas_plus_bas": "Une intervention peut retourner le cours en marché mince, et le pétrole recule.",
-        "bascule": "Une intervention verbale du ministère des Finances, ou une hausse de janvier cotée au-dessus de 30 %.",
-        "changement": "USD/JPY à 162,78 le 28/12 (risque d'intervention) et WTI sous 80 $.",
+        "bascule": "USD/JPY au-dessus de 163,5 sans réaction de Tokyo, ou WTI revenu au-dessus de 85 $.",
+        "changement": "Rumeurs d'intervention du 30/12 à la place du plus haut du 28/12 ; compte rendu du FOMC ajouté contre.",
         "moteurs": [
           {
             "nom": "Anticipations de la BoJ",
@@ -3064,7 +3114,7 @@
             "date": "2026-12-28"
           },
           {
-            "fait": "Hausse de 25 pb de la BoJ le 18/03 cotée 74 %",
+            "fait": "Hausse de 25 pb de la BoJ le 18/03 cotée 76 %",
             "mecanisme": "Le marché rapproche la hausse de mars (68 % ce matin) : l'écart de taux avec les autres se resserre.",
             "poids": "faible",
             "canal": "anticipations BoJ",
@@ -3075,32 +3125,32 @@
             "mesure": 1
           },
           {
-            "fait": "Fonds vendeurs nets de yens à -4,9 % de l'intérêt ouvert",
+            "fait": "Fonds vendeurs nets de yens à -10,9 % de l'intérêt ouvert, -6,0 sur une semaine",
             "mecanisme": "Une position vendeuse laisse de la place à des rachats sur une surprise de la BoJ.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_JPY"
           },
           {
-            "fait": "USD/JPY à 162,78 le 28/12, plus haut depuis fin juillet ; le ministère des Finances était intervenu fin avril-début mai pour environ 11,7 billions de yens",
-            "mecanisme": "Plus le yen recule, plus une intervention de Tokyo devient probable, surtout en marché mince.",
+            "fait": "USD/JPY tombé de 162,79 à 162,04 le 30/12 sur la crainte d'une intervention, puis revenu vers 162,50 ; marchés japonais fermés les 31/12 et 01/01",
+            "mecanisme": "Près des plus hauts de juillet, la menace d'une intervention de Tokyo limite la baisse du yen dans une liquidité très faible.",
             "poids": "faible",
             "canal": "interventions",
-            "source": "investingLive",
-            "lien": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
-            "date": "2026-12-28"
+            "source": "ActionForex",
+            "lien": "https://www.actionforex.com/action-insight/market-overview/665456-yen-jumps-on-intervention-nerves-oil-slides-and-dollar-holds-firm-ahead-of-fed-minutes/",
+            "date": "2026-12-30"
           },
           {
-            "fait": "Pétrole WTI clôturé à 78,93 $ le 29/12 (-1,20 %), quatrième baisse de suite, contre 86,64 $ le 22/12",
-            "mecanisme": "Le Japon importe presque toute son énergie : un brut plus bas allège sa facture.",
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %), cinquième baisse de suite, contre 86,64 $ le 22/12",
+            "mecanisme": "Le Japon importe presque toute son énergie : un brut moins cher allège sa facture.",
             "poids": "faible",
             "canal": "matières premières",
             "source": "FinancialJuice (NYMEX)",
-            "lien": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx",
-            "date": "2026-12-29"
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
@@ -3121,21 +3171,30 @@
             "source": "investingLive",
             "lien": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
             "date": "2026-12-24"
+          },
+          {
+            "fait": "Compte rendu du FOMC des 8-9/12 publié le 30/12 : presque tous les participants jugent d'autres hausses appropriées, deux n'excluent pas plus de 25 pb, la plupart voient le recul de l'inflation « à l'arrêt »",
+            "mecanisme": "Des hausses de la Fed en 2027 entretiennent l'écart de taux qui pèse sur le yen.",
+            "poids": "faible",
+            "canal": "anticipations Fed",
+            "source": "Réserve fédérale",
+            "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "date": "2026-12-30"
           }
         ],
-        "score": 1,
-        "mes": -17,
-        "fts": 18,
+        "score": -3,
+        "mes": -19,
+        "fts": 16,
         "niveau": 0,
         "poids": [
           4,
-          2
+          3
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "+0,02 point sur une semaine",
-            -2.5,
+            -1.5,
             "2026-12-25"
           ],
           [
@@ -3152,19 +3211,19 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            6.4,
+            "Brent −8 % sur une semaine",
+            5.2,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
             "−2,7 % face au dollar, z −2,1",
-            -3.6,
+            -4.7,
             null
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -3179,12 +3238,12 @@
         "perime": false
       },
       "2s": {
-        "court": "Rapatriements japonais (-1567 Md¥ en 4 semaines) et risque d'intervention à 162,78, contre un écart de taux large et une BoJ sans date.",
-        "resume": "Les ventes nettes d'obligations étrangères par les Japonais (-1567 Md¥ en quatre semaines) soutiennent le yen. Le niveau de 162,70 tient le risque d'intervention en vue. En face, un écart de taux de deux points avec les autres et une BoJ sans date. Les faits penchent pour le yen, les mesures contre. La hausse de mars de la BoJ passe de 68 à 74 % sur Polymarket.",
+        "court": "Rapatriements japonais et menace d'intervention, contre un écart de taux large et une Fed qui veut encore monter.",
+        "resume": "Les résidents japonais ont vendu 1567 Md¥ d'obligations étrangères en quatre semaines et la crainte d'une intervention a déjà fait reculer USD/JPY le 30/12. Le brut en recul aide le Japon. En face, le compte rendu du FOMC entretient l'écart de taux et la BoJ ne donne aucune date. Les faits poussent le yen, les mesures le retiennent en bas du panier.",
         "pas_plus_haut": "L'écart de taux reste le plus large du panier.",
         "pas_plus_bas": "Les flux de rapatriement soutiennent le yen.",
-        "bascule": "Des ventes d'obligations étrangères qui s'inversent en achats, ou un signal de la BoJ pour janvier.",
-        "changement": "USD/JPY à 162,78 le 28/12 (risque d'intervention) et WTI sous 80 $.",
+        "bascule": "Décision de la BoJ du 22/01 sans signal pour mars, ou USD/JPY au-dessus de 164 sans intervention.",
+        "changement": "Rumeurs d'intervention du 30/12 et compte rendu du FOMC.",
         "moteurs": [
           {
             "nom": "Anticipations de la BoJ",
@@ -3212,7 +3271,7 @@
             "donnee": "flux_dette_JPY"
           },
           {
-            "fait": "Hausse de 25 pb de la BoJ le 18/03 cotée 74 %",
+            "fait": "Hausse de 25 pb de la BoJ le 18/03 cotée 76 %",
             "mecanisme": "Le marché rapproche la hausse de mars (68 % ce matin) : l'écart de taux avec les autres se resserre.",
             "poids": "faible",
             "canal": "anticipations BoJ",
@@ -3223,22 +3282,22 @@
             "mesure": 1
           },
           {
-            "fait": "USD/JPY à 162,78 le 28/12, plus haut depuis fin juillet ; le ministère des Finances était intervenu fin avril-début mai pour environ 11,7 billions de yens",
-            "mecanisme": "Plus le yen recule, plus une intervention de Tokyo devient probable, surtout en marché mince.",
+            "fait": "USD/JPY tombé de 162,79 à 162,04 le 30/12 sur la crainte d'une intervention, puis revenu vers 162,50 ; marchés japonais fermés les 31/12 et 01/01",
+            "mecanisme": "Près des plus hauts de juillet, la menace d'une intervention de Tokyo limite la baisse du yen dans une liquidité très faible.",
             "poids": "faible",
             "canal": "interventions",
-            "source": "investingLive",
-            "lien": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
-            "date": "2026-12-28"
+            "source": "ActionForex",
+            "lien": "https://www.actionforex.com/action-insight/market-overview/665456-yen-jumps-on-intervention-nerves-oil-slides-and-dollar-holds-firm-ahead-of-fed-minutes/",
+            "date": "2026-12-30"
           },
           {
-            "fait": "Pétrole WTI clôturé à 78,93 $ le 29/12 (-1,20 %), quatrième baisse de suite, contre 86,64 $ le 22/12",
-            "mecanisme": "Le Japon importe presque toute son énergie : un brut plus bas allège sa facture.",
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %), cinquième baisse de suite, contre 86,64 $ le 22/12",
+            "mecanisme": "Le Japon importe presque toute son énergie : un brut moins cher allège sa facture.",
             "poids": "faible",
             "canal": "matières premières",
             "source": "FinancialJuice (NYMEX)",
-            "lien": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx",
-            "date": "2026-12-29"
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
@@ -3279,21 +3338,30 @@
             "date": "2026-12-25",
             "donnee": "taux2_JPY",
             "mesure": 1
+          },
+          {
+            "fait": "Compte rendu du FOMC des 8-9/12 publié le 30/12 : presque tous les participants jugent d'autres hausses appropriées, deux n'excluent pas plus de 25 pb, la plupart voient le recul de l'inflation « à l'arrêt »",
+            "mecanisme": "Des hausses de la Fed en 2027 entretiennent l'écart de taux qui pèse sur le yen.",
+            "poids": "faible",
+            "canal": "anticipations Fed",
+            "source": "Réserve fédérale",
+            "lien": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+            "date": "2026-12-30"
           }
         ],
-        "score": 10,
-        "mes": -13,
-        "fts": 23,
+        "score": 5,
+        "mes": -15,
+        "fts": 20,
         "niveau": 1,
         "poids": [
           5,
-          3
+          4
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "+0,16 point sur un mois",
-            11.3,
+            11.1,
             "2026-12-25"
           ],
           [
@@ -3310,25 +3378,25 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            5.0,
+            "Brent −16 % sur un mois",
+            5.4,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
             "−2,7 % face au dollar, z −2,1",
-            -6.9,
+            -9.0,
             null
           ],
           [
             "Position extrême des fonds",
-            "centile 75 sur trois ans",
+            "centile 59 sur trois ans",
             -2.4,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -3438,8 +3506,8 @@
           }
         ],
         "score": 7,
-        "mes": -19,
-        "fts": 26,
+        "mes": -20,
+        "fts": 27,
         "niveau": 1,
         "poids": [
           3,
@@ -3449,13 +3517,13 @@
           [
             "Taux à 2 ans, variation",
             "+0,16 point sur un mois",
-            8.8,
+            8.6,
             "2026-12-25"
           ],
           [
             "Mouvements de taux attendus",
-            "+20 pb attendus",
-            1.2,
+            "+21 pb attendus",
+            1.3,
             null
           ],
           [
@@ -3467,7 +3535,7 @@
           [
             "Pente de la courbe",
             "10 ans à +1,27 point du taux directeur",
-            -4.7,
+            -4.6,
             "2026-12-25"
           ],
           [
@@ -3478,8 +3546,8 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            3.9,
+            "Brent −16 % sur un mois",
+            4.1,
             "2026-12-30"
           ],
           [
@@ -3491,14 +3559,14 @@
           [
             "Écart à la juste valeur",
             "−2,7 % face au dollar, z −2,1",
-            -2.7,
+            -3.5,
             null
           ],
           [
             "Position extrême des fonds",
-            "centile 75 sur trois ans",
+            "centile 59 sur trois ans",
             -3.7,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Chômage, tendance",
@@ -3603,8 +3671,8 @@
             "mesure": 1
           }
         ],
-        "score": 11,
-        "mes": -13,
+        "score": 12,
+        "mes": -12,
         "fts": 24,
         "niveau": 1,
         "poids": [
@@ -3615,13 +3683,13 @@
           [
             "Taux à 2 ans, variation",
             "−0,06 point sur trois mois",
-            -0.1,
+            -0.4,
             "2026-12-25"
           ],
           [
             "Mouvements de taux attendus",
-            "+20 pb attendus",
-            2.4,
+            "+21 pb attendus",
+            2.7,
             null
           ],
           [
@@ -3633,13 +3701,13 @@
           [
             "Pente de la courbe",
             "10 ans à +1,27 point du taux directeur",
-            -4.9,
+            -4.7,
             "2026-12-25"
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
-            4.6,
+            "Brent −28 % sur trois mois",
+            4.8,
             "2026-12-30"
           ],
           [
@@ -3758,8 +3826,8 @@
             "mesure": 1
           }
         ],
-        "score": -1,
-        "mes": -24,
+        "score": 0,
+        "mes": -23,
         "fts": 23,
         "niveau": 0,
         "poids": [
@@ -3769,8 +3837,8 @@
         "detail": [
           [
             "Mouvements de taux attendus",
-            "+20 pb attendus",
-            -0.3,
+            "+21 pb attendus",
+            0.1,
             null
           ],
           [
@@ -3782,7 +3850,7 @@
           [
             "Pente de la courbe",
             "10 ans à +1,27 point du taux directeur",
-            -4.6,
+            -4.4,
             "2026-12-25"
           ],
           [
@@ -3906,9 +3974,9 @@
             "mesure": 1
           }
         ],
-        "score": 14,
+        "score": 13,
         "mes": 16,
-        "fts": -2,
+        "fts": -3,
         "niveau": 1,
         "poids": [
           1,
@@ -3948,7 +4016,7 @@
           [
             "Parité de pouvoir d'achat",
             "−33 % de la parité",
-            19.5,
+            19.2,
             null
           ]
         ],
@@ -3965,12 +4033,11 @@
     },
     "CHF": {
       "1j": {
-        "court": "Pétrolier touché près d'Ormuz pour le franc, contre un VIX à 15,6 et des dépôts à vue à la BNS en hausse ; KOF à 9 h (105,6 attendu).",
-        "resume": "Le franc a un rendez-vous propre, l'indicateur avancé du KOF à 9 h, attendu à 105,6 contre 106,1. Le pétrolier touché près d'Ormuz entretient la demande de refuge. En face, le VIX reste bas à 15,6 et les dépôts à vue à la BNS ont monté de 5,2 Md, indice d'achats de devises. Les faits s'annulent ; les mesures penchent un peu contre le franc.",
-        "pas_plus_haut": "La BNS semble freiner le franc et le refuge du moment est le dollar.",
-        "pas_plus_bas": "Une escalade autour de Cuba ou de la Chine ramènerait la demande de franc.",
+        "court": "Incident près de Fujairah et réunion sur l'Iran pour le franc, contre un KOF à 103,9 (105,5 attendu) et des dépôts à vue en hausse.",
+        "resume": "Le risque géopolitique (incident près de Fujairah, réunion du cabinet de Trump sur l'Iran) entretient la demande de franc. En face, le baromètre KOF baisse pour le troisième mois et les dépôts à vue à la BNS suggèrent des achats de devises. Faits équilibrés ; les mesures (VIX en baisse sur la semaine) laissent le franc légèrement en dessous de la moyenne.",
+        "pas_plus_haut": "La BNS semble freiner la hausse du franc et l'activité suisse ralentit.",
+        "pas_plus_bas": "Un nouveau choc dans le Golfe ou contre l'Iran ferait monter les refuges.",
         "bascule": "Une riposte chinoise ou cubaine datée.",
-        "changement": "Choc de Cuba effacé, remplacé par la tension sur l'Iran du 29/12.",
         "moteurs": [
           {
             "nom": "Taux américain à 2 ans (sens inverse)",
@@ -3979,16 +4046,34 @@
         ],
         "pour": [
           {
-            "fait": "Pétrolier touché par un projectile non identifié dans le détroit d'Ormuz le 29/12 au soir (équipage sauf, UKMTO), puis incident signalé à la raffinerie saoudienne de Jazan le 30/12",
-            "mecanisme": "Un nouvel incident dans le Golfe entretient la demande de valeurs refuges, dont le franc.",
+            "fait": "UKMTO signale un incident à 5 milles nautiques à l'est de Fujairah le 30/12, après le pétrolier touché près d'Ormuz le 29/12",
+            "mecanisme": "Les incidents répétés dans le Golfe entretiennent une demande de refuges.",
             "poids": "faible",
             "canal": "risque",
             "source": "FinancialJuice (UKMTO)",
-            "lien": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx",
-            "date": "2026-12-29"
+            "lien": "https://www.financialjuice.com/News/9911466/UKMTO-has-received-a-report-of-an-incident-5NM-east-of-Fujairah.aspx",
+            "date": "2026-12-30"
+          },
+          {
+            "fait": "Réunion du cabinet de Trump consacrée à l'Iran le 30/12 au soir (Axios et CBS)",
+            "mecanisme": "Une décision militaire contre l'Iran raviverait la demande de refuges et le prix du brut.",
+            "poids": "faible",
+            "canal": "risque",
+            "source": "FinancialJuice (Axios, CBS)",
+            "lien": "https://www.financialjuice.com/News/9912106/US-official-confirms-Trump-cabinet-level-meeting-on-Iran-today---Axios.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
+          {
+            "fait": "Baromètre KOF de décembre 103,9 contre 105,5 attendu (106,1 en novembre), troisième baisse de suite",
+            "mecanisme": "Une activité suisse qui ralentit éloigne la sortie du taux zéro de la BNS.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "FinancialJuice (KOF)",
+            "lien": "https://www.financialjuice.com/News/9911434/Swiss-KOF-Indicator-Actual-1039-Forecast-1055-Previous-1061.aspx",
+            "date": "2026-12-30"
+          },
           {
             "fait": "Dépôts à vue à la BNS 461,3 Md CHF au 25/12, contre 456,1 Md une semaine plus tôt",
             "mecanisme": "Une hausse des dépôts peut signaler des achats de devises par la BNS pour freiner le franc.",
@@ -3998,26 +4083,15 @@
             "lien": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid",
             "date": "2026-12-25",
             "donnee": "depots_CHF"
-          },
-          {
-            "fait": "VIX à 15,6 le 29/12, -1,8 sur une semaine",
-            "mecanisme": "Une volatilité basse réduit la demande de valeurs refuges.",
-            "poids": "faible",
-            "canal": "risque",
-            "source": "CBOE, VIX",
-            "lien": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
-            "date": "2026-12-29",
-            "donnee": "vix",
-            "mesure": 1
           }
         ],
-        "score": -5,
+        "score": -3,
         "mes": -6,
-        "fts": 1,
+        "fts": 3,
         "niveau": 0,
         "poids": [
-          1,
-          1
+          2,
+          2
         ],
         "detail": [
           [
@@ -4028,13 +4102,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            2.2,
+            "Brent −8 % sur une semaine",
+            1.7,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -4049,12 +4123,11 @@
         "perime": false
       },
       "1s": {
-        "court": "Risque géopolitique (Cuba, Golfe) contre des dépôts à vue à la BNS en hausse et un taux américain à 2 ans haut : rien ne tranche.",
-        "resume": "Le franc n'a pas profité de la séance agitée de lundi, et le VIX a clôturé à 15,43. Le risque géopolitique (Cuba, Ormuz) reste élevé, ce qui soutient les refuges. En face, les dépôts à vue à la BNS montent, signe possible d'achats de devises. Le taux zéro de la BNS pèse sur les mesures. Mardi, Axios rapporte que des opérations en Iran restent envisagées.",
+        "court": "Risque géopolitique (Cuba, Golfe) contre des dépôts à vue en hausse, un KOF en baisse et un taux zéro : rien ne tranche.",
+        "resume": "Le risque géopolitique reste élevé (Cuba, incidents dans le Golfe) et soutient le franc. En face, les dépôts à vue à la BNS suggèrent des achats de devises, le KOF baisse pour le troisième mois et le taux américain à 2 ans reste haut. Les faits penchent un peu pour le franc ; les mesures, taux zéro en tête, le tirent vers le bas : au total, le franc est proche de zéro.",
         "pas_plus_haut": "La hausse du taux américain pèse sur le franc.",
         "pas_plus_bas": "Le refuge reste demandé au Moyen-Orient.",
-        "bascule": "Une escalade militaire qui fait monter le VIX au-dessus de 22, ou des dépôts à vue en baisse au relevé du 04/01.",
-        "changement": "Frappes sur Cuba le 28/12 et dépôts à vue à la BNS du 25/12 (+5,2 Md).",
+        "bascule": "Dépôts à vue en baisse au relevé du 04/01, ou VIX au-dessus de 20.",
         "moteurs": [
           {
             "nom": "Taux américain à 2 ans (sens inverse)",
@@ -4082,13 +4155,13 @@
             "donnee": "gpr"
           },
           {
-            "fait": "Fonds vendeurs nets de francs à -13,0 % de l'intérêt ouvert",
+            "fait": "Fonds vendeurs nets de francs à -15,4 % de l'intérêt ouvert",
             "mecanisme": "Une position vendeuse laisse de la place à des rachats en cas de choc.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_CHF"
           }
         ],
@@ -4111,7 +4184,7 @@
             "canal": "écart de taux",
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
-            "date": "2026-12-28",
+            "date": "2026-12-29",
             "donnee": "taux2_USD",
             "mesure": 1
           },
@@ -4124,15 +4197,24 @@
             "lien": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid",
             "date": "2026-12-25",
             "donnee": "depots_CHF"
+          },
+          {
+            "fait": "Baromètre KOF de décembre 103,9 contre 105,5 attendu (106,1 en novembre), troisième baisse de suite",
+            "mecanisme": "Une activité suisse qui ralentit éloigne la sortie du taux zéro de la BNS.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "FinancialJuice (KOF)",
+            "lien": "https://www.financialjuice.com/News/9911434/Swiss-KOF-Indicator-Actual-1039-Forecast-1055-Previous-1061.aspx",
+            "date": "2026-12-30"
           }
         ],
-        "score": -2,
+        "score": -4,
         "mes": -20,
-        "fts": 18,
+        "fts": 16,
         "niveau": 0,
         "poids": [
           3,
-          1
+          2
         ],
         "detail": [
           [
@@ -4149,13 +4231,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            1.9,
+            "Brent −8 % sur une semaine",
+            1.6,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -4170,12 +4252,11 @@
         "perime": false
       },
       "2s": {
-        "court": "Taux américain à 2 ans haut et dépôts à vue en hausse, contre un risque géopolitique élevé et une hausse de mars cotée 47 % ; minutes de la BNS la semaine du 04/01.",
-        "resume": "Le risque géopolitique reste élevé (Cuba, Ormuz) et la hausse de mars de la BNS est cotée 47 %. En face, les dépôts à vue montent et le taux américain à 2 ans reste haut. Les minutes de la BNS, début janvier, peuvent préciser la sortie du taux zéro. Le portage nul pèse sur les mesures.",
+        "court": "Taux zéro, dépôts à vue en hausse et KOF en baisse, contre un risque géopolitique élevé ; minutes de la BNS la semaine du 04/01.",
+        "resume": "Le franc a le taux directeur le plus bas du panier, la BNS semble acheter des devises et le KOF recule pour le troisième mois. Le risque géopolitique et une hausse de mars cotée vers 47 % le soutiennent. Les faits penchent un peu pour le franc ; les mesures le placent en bas du panier.",
         "pas_plus_haut": "Le taux américain à 2 ans monte.",
         "pas_plus_bas": "Les fonds sont vendeurs et le refuge reste demandé.",
-        "bascule": "Des minutes de la BNS qui parlent d'une hausse en mars, ou une hausse cotée au-dessus de 60 %.",
-        "changement": "Frappes sur Cuba le 28/12 et dépôts à vue à la BNS du 25/12 (+5,2 Md).",
+        "bascule": "Hausse de la BNS en mars repassée au-dessus de 60 %, ou dépôts à vue en baisse deux semaines de suite.",
         "moteurs": [
           {
             "nom": "Taux américain à 2 ans (sens inverse)",
@@ -4203,13 +4284,13 @@
             "donnee": "gpr"
           },
           {
-            "fait": "Fonds vendeurs nets de francs à -13,0 % de l'intérêt ouvert",
+            "fait": "Fonds vendeurs nets de francs à -15,4 % de l'intérêt ouvert",
             "mecanisme": "Une position vendeuse laisse de la place à des rachats en cas de choc.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_CHF",
             "mesure": 1
           },
@@ -4244,7 +4325,7 @@
             "canal": "écart de taux",
             "source": "FRED DGS2",
             "lien": "https://fred.stlouisfed.org/series/DGS2",
-            "date": "2026-12-28",
+            "date": "2026-12-29",
             "donnee": "taux2_USD",
             "mesure": 1
           },
@@ -4257,21 +4338,30 @@
             "lien": "https://data.snb.ch/en/topics/snb/cube/snbgwdzid",
             "date": "2026-12-25",
             "donnee": "depots_CHF"
+          },
+          {
+            "fait": "Baromètre KOF de décembre 103,9 contre 105,5 attendu (106,1 en novembre), troisième baisse de suite",
+            "mecanisme": "Une activité suisse qui ralentit éloigne la sortie du taux zéro de la BNS.",
+            "poids": "faible",
+            "canal": "activité",
+            "source": "FinancialJuice (KOF)",
+            "lien": "https://www.financialjuice.com/News/9911434/Swiss-KOF-Indicator-Actual-1039-Forecast-1055-Previous-1061.aspx",
+            "date": "2026-12-30"
           }
         ],
-        "score": -11,
-        "mes": -26,
-        "fts": 15,
+        "score": -15,
+        "mes": -27,
+        "fts": 12,
         "niveau": -1,
         "poids": [
           2,
-          1
+          2
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "−0,00 point sur un mois, interbancaire 3 mois",
-            -2.7,
+            -2.9,
             "2026-11-30"
           ],
           [
@@ -4288,19 +4378,19 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            1.5,
+            "Brent −16 % sur un mois",
+            1.6,
             "2026-12-30"
           ],
           [
             "Position extrême des fonds",
-            "centile 17 sur trois ans",
+            "centile 11 sur trois ans",
             -2.4,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-10",
         "historique": [
           {
@@ -4415,13 +4505,13 @@
           [
             "Taux à 2 ans, variation",
             "−0,00 point sur un mois, interbancaire 3 mois",
-            -2.1,
+            -2.2,
             "2026-11-30"
           ],
           [
             "Mouvements de taux attendus",
             "+12 pb attendus",
-            -1.6,
+            -1.5,
             null
           ],
           [
@@ -4438,8 +4528,8 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            1.2,
+            "Brent −16 % sur un mois",
+            1.3,
             "2026-12-30"
           ],
           [
@@ -4450,9 +4540,9 @@
           ],
           [
             "Position extrême des fonds",
-            "centile 17 sur trois ans",
+            "centile 11 sur trois ans",
             -3.7,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Confiance des entreprises, tendance",
@@ -4560,13 +4650,13 @@
           [
             "Taux à 2 ans, variation",
             "−0,00 point sur trois mois, interbancaire 3 mois",
-            1.0,
+            0.7,
             "2026-11-30"
           ],
           [
             "Mouvements de taux attendus",
             "+12 pb attendus",
-            -3.3,
+            -3.2,
             null
           ],
           [
@@ -4577,8 +4667,8 @@
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
-            1.4,
+            "Brent −28 % sur trois mois",
+            1.5,
             "2026-12-30"
           ],
           [
@@ -4684,8 +4774,8 @@
             "donnee": "inflfmi_CHF"
           }
         ],
-        "score": -7,
-        "mes": -22,
+        "score": -8,
+        "mes": -23,
         "fts": 15,
         "niveau": -1,
         "poids": [
@@ -4695,8 +4785,8 @@
         "detail": [
           [
             "Mouvements de taux attendus",
-            "+31 pb attendus",
-            6.8,
+            "+30 pb attendus",
+            5.6,
             null
           ],
           [
@@ -4842,7 +4932,7 @@
           ],
           [
             "Parité de pouvoir d'achat",
-            "+34 % de la parité",
+            "+35 % de la parité",
             -17.6,
             null
           ]
@@ -4860,12 +4950,11 @@
     },
     "CAD": {
       "1j": {
-        "court": "WTI vers 78,35 $ après un gros stock API, incident d'Ormuz ignoré par le brut, droits de douane automobiles du 01/01 sans décret ; stocks officiels à 16 h 30.",
-        "resume": "Le brut recule encore vers 78,35 $ en Asie après un stock API de +8,5 M de barils contre une baisse attendue ; les stocks officiels sortent à 16 h 30. Le pétrolier touché près d'Ormuz n'a pas fait remonter le brut : il est affiché sans compter. L'échéance des droits de douane automobiles du 01/01 reste sans décret, et la BoC est vue à l'arrêt. Tout penche contre le CAD, sans fait fort.",
-        "pas_plus_haut": "Le brut ne réagit plus aux incidents du Golfe et les droits de douane restent une menace d'un seul côté.",
-        "pas_plus_bas": "Le Golfe reste tendu et une hausse du brut peut revenir vite.",
+        "court": "WTI clôturé à 76,36 $ (-3,26 %) après des stocks EIA bien au-dessus de l'attendu ; droits de douane automobiles à minuit le 31/12, toujours sans décret.",
+        "resume": "Le brut a perdu 3,26 % après des stocks EIA de +4,96 M de barils contre +0,5 M attendu, ce qui touche d'abord le dollar canadien. L'échéance des droits de douane automobiles tombe à minuit jeudi, sans décret, et la BoC reste à l'arrêt. Seule la réunion sur l'Iran pourrait faire remonter le brut. Faits et mesures sont contre le CAD.",
+        "pas_plus_haut": "Le brut recule malgré les incidents du Golfe et la douane du 01/01 reste un risque.",
+        "pas_plus_bas": "Le marché attend un report des droits de douane et le CAD est déjà sous sa juste valeur.",
         "bascule": "Une escalade dans le Golfe qui fait bondir le pétrole lundi.",
-        "changement": "WTI à 78,93 $ et attaques revendiquées contre Aramco le 29/12.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -4874,23 +4963,23 @@
         ],
         "pour": [
           {
-            "fait": "Pétrolier touché par un projectile non identifié dans le détroit d'Ormuz le 29/12 au soir (équipage sauf, UKMTO), puis incident signalé à la raffinerie saoudienne de Jazan le 30/12",
-            "mecanisme": "Une menace sur l'offre du Golfe ferait monter le brut ; il a pourtant reculé dans la nuit.",
-            "poids": "nul",
+            "fait": "Réunion du cabinet de Trump consacrée à l'Iran le 30/12 au soir (Axios et CBS)",
+            "mecanisme": "Une action contre l'Iran ferait remonter le brut, première exportation du Canada.",
+            "poids": "faible",
             "canal": "matières premières",
-            "source": "FinancialJuice (UKMTO)",
-            "lien": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx",
-            "date": "2026-12-29"
+            "source": "FinancialJuice (Axios, CBS)",
+            "lien": "https://www.financialjuice.com/News/9912106/US-official-confirms-Trump-cabinet-level-meeting-on-Iran-today---Axios.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
           {
-            "fait": "WTI vers 78,35 $ en Asie le 30/12 (-0,7 %), après un stock de brut API de +8,5 M de barils contre -2,1 M attendu",
-            "mecanisme": "Le pétrole est la première exportation du Canada : un brut plus bas réduit ses recettes.",
-            "poids": "faible",
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %) et Brent à 87,03 $, après des stocks de brut EIA de +4,96 M de barils contre +0,5 M attendu",
+            "mecanisme": "Le pétrole est le premier moteur du dollar canadien en ce moment (corrélation de 0,40 sur 60 jours).",
+            "poids": "moyen",
             "canal": "matières premières",
-            "source": "investingLive ; FinancialJuice (API)",
-            "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
+            "source": "FinancialJuice (NYMEX, EIA)",
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
             "date": "2026-12-30"
           },
           {
@@ -4914,20 +5003,20 @@
             "date": "2026-12-29"
           }
         ],
-        "score": -25,
-        "mes": -10,
-        "fts": -15,
+        "score": -27,
+        "mes": -14,
+        "fts": -13,
         "niveau": -1,
         "poids": [
-          0,
-          2
+          1,
+          3
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "+0,03 point sur une semaine",
-            -1.2,
-            "2026-12-24"
+            "−0,01 point sur une semaine",
+            -7.5,
+            "2026-12-29"
           ],
           [
             "Climat de risque",
@@ -4937,13 +5026,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -12.6,
+            "Brent −8 % sur une semaine",
+            -10.2,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -4958,12 +5047,12 @@
         "perime": false
       },
       "1s": {
-        "court": "Droits de douane automobiles à 50 % prévus le 01/01, sans décret : le marché parie sur un report. Le pétrole reste sous son niveau du 22/12.",
-        "resume": "Le rendez-vous de la semaine pour le CAD est l'échéance du 01/01 : le doublement des droits sur les voitures canadiennes n'a aucun décret, et le marché attend un report. Un report n'apporterait qu'un petit soulagement, une entrée en vigueur ferait reculer les hausses pricées de la BoC. Le pétrole, premier moteur, a reculé pour la quatrième séance, à 78,93 $, malgré les attaques revendiquées par les Houthis. La BoC reste à l'arrêt.",
+        "court": "Droits de douane automobiles à 50 % au 01/01 sans décret et WTI à 76,36 $, cinquième baisse de suite : le CAD reste le plus mal placé.",
+        "resume": "L'échéance des droits de douane automobiles tombe le 01/01 sans décret : le marché parie sur un report, mais le risque est d'un seul côté. Le brut a encore perdu 3,26 % le 30/12 après des stocks EIA bien au-dessus de l'attendu. La BoC reste à l'arrêt. Seule une action contre l'Iran pourrait faire remonter le pétrole.",
         "pas_plus_haut": "Le pétrole recule et la BoC reste à l'arrêt face à la Fed.",
         "pas_plus_bas": "Le Golfe reste tendu et une nouvelle attaque peut relancer le brut.",
-        "bascule": "Un report officiel des droits de douane du 01/01, ou un WTI revenu au-dessus de 86 $.",
-        "changement": "Échéance des droits de douane du 01/01 sans décret (ActionForex, 29/12), comptée moyenne contre le CAD.",
+        "bascule": "Report officiel des droits de douane, ou WTI revenu au-dessus de 82 $.",
+        "changement": "Clôture du WTI du 30/12 ; la réunion sur l'Iran remplace la revendication houthie, restée sans effet sur le brut.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -4976,25 +5065,16 @@
         ],
         "pour": [
           {
-            "fait": "Les Houthis revendiquent le 29/12 au soir des attaques contre une station de pompage d'Aramco à l'est de Yanbu et des dépôts d'énergie à Najran et Jazan, après la clôture du brut",
-            "mecanisme": "Une menace sur l'offre du Golfe peut faire remonter le brut, dont le Canada est exportateur.",
+            "fait": "Réunion du cabinet de Trump consacrée à l'Iran le 30/12 au soir (Axios et CBS)",
+            "mecanisme": "Une action contre l'Iran ferait remonter le brut, première exportation du Canada.",
             "poids": "faible",
             "canal": "matières premières",
-            "source": "FinancialJuice",
-            "lien": "https://www.financialjuice.com/News/9910864/Yemens-Houthis-Attacked-Aramco-pumping-station-east-of-Yanbu.aspx",
-            "date": "2026-12-29"
+            "source": "FinancialJuice (Axios, CBS)",
+            "lien": "https://www.financialjuice.com/News/9912106/US-official-confirms-Trump-cabinet-level-meeting-on-Iran-today---Axios.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
-          {
-            "fait": "Pétrole WTI clôturé à 78,93 $ le 29/12 (-1,20 %), quatrième baisse de suite, contre 86,64 $ le 22/12",
-            "mecanisme": "Un brut plus bas réduit les recettes d'exportation du Canada et les hausses de la BoC pricées pour 2027.",
-            "poids": "moyen",
-            "canal": "matières premières",
-            "source": "FinancialJuice (NYMEX)",
-            "lien": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx",
-            "date": "2026-12-29"
-          },
           {
             "fait": "Délibérations de la BoC publiées le 23/12 : consensus clair pour 2,75 %, attente des données",
             "mecanisme": "Aucune hausse n'est préparée à court terme.",
@@ -5022,7 +5102,7 @@
             "canal": "écart de taux",
             "source": "Banque du Canada, rendements",
             "lien": "https://www.bankofcanada.ca/valet/docs",
-            "date": "2026-12-24",
+            "date": "2026-12-29",
             "donnee": "taux2_CAD",
             "mesure": 1
           },
@@ -5034,11 +5114,20 @@
             "source": "ActionForex",
             "lien": "https://www.actionforex.com/action-insight/market-overview/665285-will-trumps-auto-tariffs-hit-canada-on-january-1-and-can-the-canadian-dollar-weather-the-shock/",
             "date": "2026-12-29"
+          },
+          {
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %), cinquième baisse de suite, contre 86,64 $ le 22/12",
+            "mecanisme": "Le pétrole est le premier moteur du dollar canadien en ce moment (corrélation de 0,40 sur 60 jours).",
+            "poids": "moyen",
+            "canal": "matières premières",
+            "source": "FinancialJuice (NYMEX)",
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
           }
         ],
-        "score": -41,
-        "mes": -11,
-        "fts": -30,
+        "score": -31,
+        "mes": -7,
+        "fts": -24,
         "niveau": -2,
         "poids": [
           1,
@@ -5047,9 +5136,9 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "+0,03 point sur une semaine",
-            -1.1,
-            "2026-12-24"
+            "−0,01 point sur une semaine",
+            -6.8,
+            "2026-12-29"
           ],
           [
             "Taux directeur",
@@ -5065,19 +5154,19 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -11.4,
+            "Brent −8 % sur une semaine",
+            -9.3,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
-            "−0,2 % face au dollar, z −0,5",
-            -0.5,
+            "−0,7 % face au dollar, z −1,8",
+            7.3,
             null
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -5092,12 +5181,12 @@
         "perime": false
       },
       "2s": {
-        "court": "Échéance des droits de douane automobiles le 01/01 et pétrole sous son niveau du 22/12, contre la BoC à l'arrêt ; emploi canadien la semaine du 04/01.",
-        "resume": "Deux rendez-vous peuvent déplacer ce que le marché attend de la BoC : les droits de douane du 01/01, encore sans décret, et l'emploi de décembre. Le marché parie sur un report, ce qui laisse le risque d'un seul côté. Le pétrole a reculé pour la quatrième séance, à 78,93 $, et seule une attaque revendiquée par les Houthis le menace. La BoC a dit attendre les données.",
+        "court": "Douane automobile du 01/01 et WTI à 76,36 $, contre une BoC à l'arrêt ; emploi canadien le 08/01.",
+        "resume": "Le CAD cumule l'échéance des droits de douane automobiles du 01/01, sans décret, et un brut en cinquième baisse à 76,36 $. La BoC reste à l'arrêt et le taux à 2 ans canadien est sous la moyenne. L'emploi canadien du 08/01 et un éventuel report de la douane sont les seuls soutiens possibles dans la fenêtre.",
         "pas_plus_haut": "Le moteur pétrole et la BoC penchent du même côté, contre le CAD.",
         "pas_plus_bas": "Le Golfe reste tendu et le CAD a mieux résisté que le panier au choc du 28/12.",
-        "bascule": "Un report officiel des droits de douane du 01/01, ou un emploi de décembre nettement au-dessus du consensus.",
-        "changement": "Échéance des droits de douane du 01/01 sans décret (ActionForex, 29/12), comptée moyenne contre le CAD.",
+        "bascule": "Report officiel des droits de douane, ou emploi canadien du 08/01 au-dessus de +40 000.",
+        "changement": "Clôture du WTI du 30/12 ; la réunion sur l'Iran remplace la revendication houthie.",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -5110,25 +5199,16 @@
         ],
         "pour": [
           {
-            "fait": "Les Houthis revendiquent le 29/12 au soir des attaques contre une station de pompage d'Aramco à l'est de Yanbu et des dépôts d'énergie à Najran et Jazan, après la clôture du brut",
-            "mecanisme": "Une menace sur l'offre du Golfe peut faire remonter le brut, dont le Canada est exportateur.",
+            "fait": "Réunion du cabinet de Trump consacrée à l'Iran le 30/12 au soir (Axios et CBS)",
+            "mecanisme": "Une action contre l'Iran ferait remonter le brut, première exportation du Canada.",
             "poids": "faible",
             "canal": "matières premières",
-            "source": "FinancialJuice",
-            "lien": "https://www.financialjuice.com/News/9910864/Yemens-Houthis-Attacked-Aramco-pumping-station-east-of-Yanbu.aspx",
-            "date": "2026-12-29"
+            "source": "FinancialJuice (Axios, CBS)",
+            "lien": "https://www.financialjuice.com/News/9912106/US-official-confirms-Trump-cabinet-level-meeting-on-Iran-today---Axios.aspx",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
-          {
-            "fait": "Pétrole WTI clôturé à 78,93 $ le 29/12 (-1,20 %), quatrième baisse de suite, contre 86,64 $ le 22/12",
-            "mecanisme": "Un brut plus bas réduit les recettes d'exportation du Canada et les hausses de la BoC pricées pour 2027.",
-            "poids": "moyen",
-            "canal": "matières premières",
-            "source": "FinancialJuice (NYMEX)",
-            "lien": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx",
-            "date": "2026-12-29"
-          },
           {
             "fait": "Délibérations de la BoC publiées le 23/12 : consensus clair pour 2,75 %, attente des données",
             "mecanisme": "Aucune hausse n'est préparée à court terme.",
@@ -5145,7 +5225,7 @@
             "canal": "écart de taux",
             "source": "Banque du Canada, rendements",
             "lien": "https://www.bankofcanada.ca/valet/docs",
-            "date": "2026-12-24",
+            "date": "2026-12-29",
             "donnee": "taux2_CAD",
             "mesure": 1
           },
@@ -5157,12 +5237,21 @@
             "source": "ActionForex",
             "lien": "https://www.actionforex.com/action-insight/market-overview/665285-will-trumps-auto-tariffs-hit-canada-on-january-1-and-can-the-canadian-dollar-weather-the-shock/",
             "date": "2026-12-29"
+          },
+          {
+            "fait": "WTI clôturé à 76,36 $ le 30/12 (-3,26 %), cinquième baisse de suite, contre 86,64 $ le 22/12",
+            "mecanisme": "Le pétrole est le premier moteur du dollar canadien en ce moment (corrélation de 0,40 sur 60 jours).",
+            "poids": "moyen",
+            "canal": "matières premières",
+            "source": "FinancialJuice (NYMEX)",
+            "lien": "https://www.financialjuice.com/News/9912041/NYMEX-WTI-crude-futures-settle-at-7636-a-barrel-down-257-326.aspx",
+            "date": "2026-12-30"
           }
         ],
-        "score": -39,
-        "mes": -14,
-        "fts": -25,
-        "niveau": -2,
+        "score": -20,
+        "mes": 0,
+        "fts": -20,
+        "niveau": -1,
         "poids": [
           1,
           5
@@ -5171,8 +5260,8 @@
           [
             "Taux à 2 ans, variation",
             "+0,00 point sur un mois",
-            -2.3,
-            "2026-12-24"
+            -2.6,
+            "2026-12-29"
           ],
           [
             "Taux directeur",
@@ -5188,26 +5277,26 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            -8.9,
+            "Brent −16 % sur un mois",
+            -9.5,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
-            "−0,2 % face au dollar, z −0,5",
-            -1.0,
+            "−0,7 % face au dollar, z −1,8",
+            14.1,
             null
           ],
           [
             "Position extrême des fonds",
-            "centile 75 sur trois ans",
+            "centile 67 sur trois ans",
             -2.4,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
-        "depuis": "2026-12-29",
+        "revu": "2026-12-30T22:26+01:00",
+        "depuis": "2026-12-30",
         "historique": [
           {
             "date": "2026-12-05",
@@ -5236,6 +5325,11 @@
           {
             "date": "2026-12-29",
             "niveau": -2
+          },
+          {
+            "date": "2026-12-30",
+            "niveau": -1,
+            "effet": "2026-12-31"
           }
         ],
         "perime": false
@@ -5322,8 +5416,8 @@
             "mesure": 1
           }
         ],
-        "score": -15,
-        "mes": -17,
+        "score": -10,
+        "mes": -12,
         "fts": 2,
         "niveau": -1,
         "poids": [
@@ -5334,13 +5428,13 @@
           [
             "Taux à 2 ans, variation",
             "+0,00 point sur un mois",
-            -1.8,
-            "2026-12-24"
+            -2.0,
+            "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
-            "+7 pb attendus",
-            -3.2,
+            "+8 pb attendus",
+            -3.0,
             null
           ],
           [
@@ -5351,9 +5445,9 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,95 point du taux directeur",
-            -1.6,
-            "2026-12-24"
+            "10 ans à +0,99 point du taux directeur",
+            -1.8,
+            "2026-12-29"
           ],
           [
             "Climat de risque",
@@ -5363,8 +5457,8 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
-            -6.9,
+            "Brent −16 % sur un mois",
+            -7.4,
             "2026-12-30"
           ],
           [
@@ -5375,15 +5469,15 @@
           ],
           [
             "Écart à la juste valeur",
-            "−0,2 % face au dollar, z −0,5",
-            -0.4,
+            "−0,7 % face au dollar, z −1,8",
+            5.4,
             null
           ],
           [
             "Position extrême des fonds",
-            "centile 75 sur trois ans",
+            "centile 67 sur trois ans",
             -3.7,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Chômage, tendance",
@@ -5502,14 +5596,14 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,15 point sur trois mois",
-            -2.0,
-            "2026-12-24"
+            "−0,10 point sur trois mois",
+            -1.3,
+            "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
-            "+7 pb attendus",
-            -6.5,
+            "+8 pb attendus",
+            -6.1,
             null
           ],
           [
@@ -5520,14 +5614,14 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,95 point du taux directeur",
-            -1.7,
-            "2026-12-24"
+            "10 ans à +0,99 point du taux directeur",
+            -1.9,
+            "2026-12-29"
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
-            -8.3,
+            "Brent −28 % sur trois mois",
+            -8.6,
             "2026-12-30"
           ],
           [
@@ -5648,8 +5742,8 @@
             "date": "2026-12-09"
           }
         ],
-        "score": -17,
-        "mes": -16,
+        "score": -16,
+        "mes": -15,
         "fts": -1,
         "niveau": -1,
         "poids": [
@@ -5659,8 +5753,8 @@
         "detail": [
           [
             "Mouvements de taux attendus",
-            "+7 pb attendus",
-            -8.8,
+            "+8 pb attendus",
+            -8.2,
             null
           ],
           [
@@ -5671,9 +5765,9 @@
           ],
           [
             "Pente de la courbe",
-            "10 ans à +0,95 point du taux directeur",
-            -1.6,
-            "2026-12-24"
+            "10 ans à +0,99 point du taux directeur",
+            -1.8,
+            "2026-12-29"
           ],
           [
             "Inflation sous-jacente",
@@ -5836,7 +5930,7 @@
           ],
           [
             "Parité de pouvoir d'achat",
-            "−0 % de la parité",
+            "−1 % de la parité",
             1.5,
             null
           ]
@@ -5854,12 +5948,11 @@
     },
     "AUD": {
       "1j": {
-        "court": "Hang Seng +0,9 % et yuan au plus fort depuis 2022, contre Wall Street (-0,34 %) et Séoul (-1,7 %) ; PMI chinois jeudi à 2 h 30.",
-        "resume": "La nuit est partagée pour l'AUD. Le Hang Seng gagne 0,9 % et le yuan est fixé au plus fort depuis juillet 2022, ce qui soutient les devises liées à la Chine. En face, Wall Street a reculé de 0,34 % avec un taux à 10 ans au-dessus de 5 %, Séoul perd 1,7 % sur les puces, et Pékin promet des contre-mesures à la loi américaine. Les faits s'annulent ; les mesures (VIX en baisse) donnent l'avantage.",
-        "pas_plus_haut": "Le climat de risque s'est tendu et la Chine menace de riposter.",
-        "pas_plus_bas": "La frappe reste limitée et l'AUD garde le taux directeur le plus haut du panier.",
+        "court": "Wall Street en repli (-0,85 %) après le compte rendu du FOMC, contre un yuan au plus fort depuis 2022 ; PMI chinois à 2 h 30 (49,5 attendu).",
+        "resume": "Le recul de Wall Street, prolongé après le compte rendu du FOMC, pèse sur l'AUD, qui a perdu 0,22 % au fixing. Le yuan au plus fort depuis 2022 le soutient. Le PMI chinois de 2 h 30 est le rendez-vous de la nuit. Les faits penchent contre l'AUD, mais les mesures (taux à 2 ans en hausse, VIX en baisse sur la semaine) le gardent en tête.",
+        "pas_plus_haut": "Wall Street recule et la Chine menace de riposter sur les puces.",
+        "pas_plus_bas": "Le yuan ferme et un taux à 2 ans en hausse soutiennent l'AUD.",
         "bascule": "Une baisse de plus de 2 % de la Bourse américaine lundi.",
-        "changement": "Séance américaine en baisse le 29/12, taux à 10 ans à 5,06 %.",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -5868,15 +5961,6 @@
         ],
         "pour": [
           {
-            "fait": "Hang Seng +0,9 % et Nikkei +0,4 % le 30/12, Bourse de Séoul -1,7 % sur les valeurs de puces",
-            "mecanisme": "Des Bourses chinoises et japonaises en hausse soutiennent la demande de devises liées à la croissance.",
-            "poids": "faible",
-            "canal": "risque",
-            "source": "investingLive",
-            "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
-            "date": "2026-12-30"
-          },
-          {
             "fait": "Fixing du yuan à 6,6998 le 30/12, le plus fort depuis juillet 2022, mais au-dessus de l'estimation de 6,6802 ; panier CFETS au plus haut depuis mars 2022",
             "mecanisme": "Un yuan ferme signale une demande chinoise soutenue, premier débouché de l'Australie.",
             "poids": "faible",
@@ -5884,17 +5968,26 @@
             "source": "investingLive ; FinancialJuice",
             "lien": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6998-vs-estimate-at-6-6802/",
             "date": "2026-12-30"
+          },
+          {
+            "fait": "PMI manufacturier officiel chinois de décembre publié le 31/12 à 2 h 30, attendu à 49,5 (49,4 en novembre)",
+            "mecanisme": "Un PMI au-dessus de 50 soutiendrait la demande de matières premières australiennes ; rien ne l'annonce.",
+            "poids": "nul",
+            "canal": "Chine",
+            "source": "investingLive",
+            "lien": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/",
+            "date": "2026-12-30"
           }
         ],
         "contre": [
           {
-            "fait": "S&P 500 clôturé à 7393 le 29/12 (-0,34 %), Nasdaq -0,61 %, taux américain à 10 ans à 5,068 %",
-            "mecanisme": "L'AUD suit la Bourse américaine ; des taux longs au-dessus de 5 % freinent l'appétit pour le risque.",
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine qui recule pèse sur les devises liées à l'appétit pour le risque.",
             "poids": "faible",
             "canal": "risque",
             "source": "investingLive",
-            "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
-            "date": "2026-12-29"
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+            "date": "2026-12-30"
           },
           {
             "fait": "Pékin promet des « contre-mesures résolues » à la loi américaine sur les puces (ministère des Affaires étrangères, 28/12)",
@@ -5917,19 +6010,19 @@
             "mesure": 1
           }
         ],
-        "score": 26,
-        "mes": 25,
-        "fts": 1,
+        "score": 21,
+        "mes": 26,
+        "fts": -5,
         "niveau": 1,
         "poids": [
-          2,
+          1,
           2
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "+0,12 point sur une semaine",
-            14.9,
+            15.9,
             "2026-12-23"
           ],
           [
@@ -5940,13 +6033,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -5961,12 +6054,11 @@
         "perime": false
       },
       "1s": {
-        "court": "Choc de risque et menace chinoise de riposte sur les puces, contre un yuan au plus fort depuis 2022 ; PMI chinois le 31/12.",
-        "resume": "Le choc de lundi s'est dissipé : VIX clôturé à 15,43, Bourses d'Asie en hausse. L'AUD, qui suit la Bourse américaine, en profite le premier. Pékin promet toujours de riposter à la loi sur les puces, et la RBA ne s'engage pas. Les PMI chinois du 31/12 sont le rendez-vous de la semaine. Les mesures (taux à 2 ans, portage) placent l'AUD en tête. La séance américaine de mardi a fini en baisse de 0,31 %.",
+        "court": "Wall Street en repli et menace chinoise sur les puces, contre un yuan au plus fort depuis 2022 ; PMI chinois le 31/12.",
+        "resume": "Le recul de Wall Street le 30/12 et la menace chinoise de riposte sur les puces pèsent sur l'AUD, qui suit le VIX en ce moment. Le yuan au plus fort depuis 2022 le soutient. La RBA reste à l'arrêt (statu quo coté 90 %). Les faits sont contre l'AUD ; les mesures, taux à 2 ans en hausse et portage, le gardent en tête du panier.",
         "pas_plus_haut": "Les fonds sont déjà acheteurs et les tensions sino-américaines reviennent.",
         "pas_plus_bas": "La Bourse reste le moteur et elle monte.",
-        "bascule": "Des PMI chinois du 31/12 au-dessus de 50, ou une riposte chinoise datée contre les États-Unis.",
-        "changement": "Frappes sur Cuba, loi sur les puces et menace chinoise de riposte, 28/12.",
+        "bascule": "PMI chinois du 31/12 sous 49, ou VIX au-dessus de 18.",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -6026,29 +6118,38 @@
             "mesure": 1
           },
           {
-            "fait": "Fonds acheteurs nets d'AUD à 7,1 % de l'intérêt ouvert",
+            "fait": "Fonds acheteurs nets d'AUD à 7,6 % de l'intérêt ouvert",
             "mecanisme": "Une position acheteuse limite les achats supplémentaires.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_AUD"
+          },
+          {
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine qui recule pèse sur les devises liées à l'appétit pour le risque.",
+            "poids": "faible",
+            "canal": "risque",
+            "source": "investingLive",
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+            "date": "2026-12-30"
           }
         ],
-        "score": 25,
+        "score": 23,
         "mes": 39,
-        "fts": -14,
+        "fts": -16,
         "niveau": 1,
         "poids": [
           1,
-          3
+          4
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "+0,12 point sur une semaine",
-            13.5,
+            14.4,
             "2026-12-23"
           ],
           [
@@ -6065,19 +6166,19 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
             "−2,0 % face au dollar, z −1,9",
-            8.9,
+            7.7,
             null
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-28",
         "historique": [
           {
@@ -6088,12 +6189,11 @@
         "perime": false
       },
       "2s": {
-        "court": "Choc de risque, menace chinoise et RBA sans engagement, contre un yuan ferme ; IPC australien de novembre la semaine du 04/01.",
-        "resume": "Le portage le plus élevé du G8 et un cours sous sa juste valeur soutiennent l'AUD dans les mesures. Les faits penchent contre : menace chinoise sur les puces, RBA sans engagement, fonds déjà acheteurs. L'IPC australien de novembre, la semaine du 04/01, est le rendez-vous qui compte. La hausse du S&P 500 s'est tassée à +0,9 % sur une semaine.",
+        "court": "Wall Street en repli, menace chinoise et RBA sans engagement, contre un yuan ferme ; IPC australien de novembre la semaine du 04/01.",
+        "resume": "Wall Street recule, Pékin menace de riposter sur les puces et la RBA ne s'engage pas. Le yuan ferme et l'écart à la juste valeur soutiennent l'AUD. L'IPC de novembre, attendu la semaine du 04/01, est le rendez-vous de la fenêtre. Les faits penchent contre l'AUD, les mesures le gardent en tête.",
         "pas_plus_haut": "Les tensions sur les puces et des fonds déjà acheteurs.",
         "pas_plus_bas": "La Bourse américaine reste le moteur.",
-        "bascule": "Un IPC de novembre au-dessus du consensus, ou des PMI chinois au-dessus de 50 le 31/12.",
-        "changement": "Frappes sur Cuba, loi sur les puces et menace chinoise de riposte, 28/12.",
+        "bascule": "IPC australien de novembre au-dessus de 4 %, ou PMI chinois du 31/12 au-dessus de 50.",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -6162,30 +6262,39 @@
             "date": "2026-12-22"
           },
           {
-            "fait": "Fonds acheteurs nets d'AUD à 7,1 % de l'intérêt ouvert",
+            "fait": "Fonds acheteurs nets d'AUD à 7,6 % de l'intérêt ouvert",
             "mecanisme": "Une position acheteuse limite les achats supplémentaires.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_AUD",
             "mesure": 1
+          },
+          {
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine qui recule pèse sur les devises liées à l'appétit pour le risque.",
+            "poids": "faible",
+            "canal": "risque",
+            "source": "investingLive",
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+            "date": "2026-12-30"
           }
         ],
-        "score": 17,
-        "mes": 26,
-        "fts": -9,
+        "score": 11,
+        "mes": 23,
+        "fts": -12,
         "niveau": 1,
         "poids": [
           1,
-          3
+          4
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "−0,03 point sur un mois",
-            -4.5,
+            -4.8,
             "2026-12-23"
           ],
           [
@@ -6202,25 +6311,25 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
           [
             "Écart à la juste valeur",
             "−2,0 % face au dollar, z −1,9",
-            17.0,
+            14.8,
             null
           ],
           [
             "Position extrême des fonds",
             "centile 66 sur trois ans",
             -2.4,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -6336,8 +6445,8 @@
             "donnee": "men_AUD"
           }
         ],
-        "score": 6,
-        "mes": 12,
+        "score": 5,
+        "mes": 11,
         "fts": -6,
         "niveau": 1,
         "poids": [
@@ -6348,13 +6457,13 @@
           [
             "Taux à 2 ans, variation",
             "−0,03 point sur un mois",
-            -3.5,
+            -3.7,
             "2026-12-23"
           ],
           [
             "Mouvements de taux attendus",
             "−1 pb attendus",
-            -5.8,
+            -5.9,
             null
           ],
           [
@@ -6366,7 +6475,7 @@
           [
             "Pente de la courbe",
             "10 ans à −0,03 point du taux directeur",
-            8.0,
+            8.2,
             "2026-12-23"
           ],
           [
@@ -6377,7 +6486,7 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
@@ -6390,14 +6499,14 @@
           [
             "Écart à la juste valeur",
             "−2,0 % face au dollar, z −1,9",
-            6.6,
+            5.7,
             null
           ],
           [
             "Position extrême des fonds",
             "centile 66 sur trois ans",
             -3.7,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Chômage, tendance",
@@ -6540,7 +6649,7 @@
           [
             "Taux à 2 ans, variation",
             "−0,36 point sur trois mois",
-            -6.3,
+            -6.6,
             "2026-12-23"
           ],
           [
@@ -6558,12 +6667,12 @@
           [
             "Pente de la courbe",
             "10 ans à −0,03 point du taux directeur",
-            8.2,
+            8.4,
             "2026-12-23"
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
+            "Brent −28 % sur trois mois",
             -0.2,
             "2026-12-30"
           ],
@@ -6699,7 +6808,7 @@
           [
             "Mouvements de taux attendus",
             "−1 pb attendus",
-            -14.0,
+            -13.9,
             null
           ],
           [
@@ -6711,7 +6820,7 @@
           [
             "Pente de la courbe",
             "10 ans à −0,03 point du taux directeur",
-            7.8,
+            8.0,
             "2026-12-23"
           ],
           [
@@ -6883,7 +6992,7 @@
           [
             "Parité de pouvoir d'achat",
             "+14 % de la parité",
-            -6.3,
+            -6.2,
             null
           ]
         ],
@@ -6900,12 +7009,11 @@
     },
     "NZD": {
       "1j": {
-        "court": "Wall Street recule (-0,34 %) avec un taux à 10 ans à 5,07 %, Asie partagée ; le NZD n'a pas de donnée propre mercredi.",
-        "resume": "Le NZD n'a pas de rendez-vous propre mercredi et suit le climat de risque. L'Asie est partagée : Hang Seng et Nikkei en hausse, Séoul en baisse. Wall Street a reculé et Pékin promet des contre-mesures à la loi américaine sur les puces. Les faits penchent un peu contre, les mesures (VIX en baisse) un peu pour.",
-        "pas_plus_haut": "Le climat de risque s'est tendu et la Chine menace de riposter.",
-        "pas_plus_bas": "Les fonds sont déjà vendeurs et la frappe reste limitée.",
+        "court": "Wall Street en repli (-0,85 %) après le compte rendu du FOMC, contre l'annonce de discussions sur l'Ukraine ; pas de donnée néo-zélandaise jeudi.",
+        "resume": "Sans donnée propre, le NZD suit l'appétit pour le risque. Wall Street a prolongé sa baisse après le compte rendu du FOMC ; l'annonce de nouvelles discussions sur l'Ukraine compense un peu. Le PMI chinois de la nuit le touchera après l'AUD. Faits légèrement contre, mesures légèrement pour : le NZD reste au milieu du panier.",
+        "pas_plus_haut": "Wall Street recule et la Chine menace de riposter sur les puces.",
+        "pas_plus_bas": "Le NZD est stable au fixing du 30/12 (+0,01 %) et les fonds sont vendeurs.",
         "bascule": "Une baisse de plus de 2 % de la Bourse américaine lundi.",
-        "changement": "Séance américaine en baisse le 29/12, taux à 10 ans à 5,06 %.",
         "moteurs": [
           {
             "nom": "Anticipations de la RBNZ",
@@ -6914,24 +7022,24 @@
         ],
         "pour": [
           {
-            "fait": "Hang Seng +0,9 % et Nikkei +0,4 % le 30/12, Bourse de Séoul -1,7 % sur les valeurs de puces",
-            "mecanisme": "Des Bourses asiatiques en hausse soutiennent la demande de devises liées au risque.",
+            "fait": "Trump dit avoir parlé à Poutine le 30/12 et le juge prêt à finir la guerre ; le Kremlin annonce de nouvelles discussions à Abou Dhabi dès janvier",
+            "mecanisme": "Un apaisement en Ukraine soutient l'appétit pour le risque et les devises qui en dépendent.",
             "poids": "faible",
             "canal": "risque",
-            "source": "investingLive",
-            "lien": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
+            "source": "FinancialJuice (Truth Social, Kremlin)",
+            "lien": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx",
             "date": "2026-12-30"
           }
         ],
         "contre": [
           {
-            "fait": "S&P 500 clôturé à 7393 le 29/12 (-0,34 %), Nasdaq -0,61 %, taux américain à 10 ans à 5,068 %",
-            "mecanisme": "Une Bourse américaine en baisse et des taux longs au-dessus de 5 % freinent l'appétit pour le risque.",
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine qui recule pèse sur les devises liées à l'appétit pour le risque.",
             "poids": "faible",
             "canal": "risque",
             "source": "investingLive",
-            "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
-            "date": "2026-12-29"
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+            "date": "2026-12-30"
           },
           {
             "fait": "Pékin promet des « contre-mesures résolues » à la loi américaine sur les puces (ministère des Affaires étrangères, 28/12)",
@@ -6954,9 +7062,9 @@
             "mesure": 1
           }
         ],
-        "score": 2,
+        "score": 4,
         "mes": 9,
-        "fts": -7,
+        "fts": -5,
         "niveau": 0,
         "poids": [
           1,
@@ -6971,13 +7079,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-30",
         "historique": [
           {
@@ -6992,12 +7100,11 @@
         "perime": false
       },
       "1s": {
-        "court": "Fonds vendeurs (-15,5 %) contre choc de risque et menace chinoise sur les puces : petit désavantage au NZD.",
-        "resume": "Les fonds sont vendeurs de NZD à -15,5 % de l'intérêt ouvert, ce qui limite la baisse. En face, la menace chinoise sur les puces vise le premier client de la Nouvelle-Zélande. Le choc de risque de lundi s'est dissipé à la clôture. Aucune donnée néo-zélandaise cette semaine. La hausse du S&P 500 s'est tassée à +0,9 % sur une semaine.",
+        "court": "Fonds vendeurs contre Wall Street en repli et menace chinoise sur les puces : petit désavantage au NZD.",
+        "resume": "Le NZD n'a pas de rendez-vous propre avant le 06/01. Le recul de Wall Street du 30/12 et la menace chinoise sur les puces pèsent sur lui ; les fonds, déjà vendeurs, limitent la baisse. La RBNZ est attendue à l'arrêt en février (75 %). Faits contre, mesures légèrement pour.",
         "pas_plus_haut": "La RBNZ n'agira pas en février.",
         "pas_plus_bas": "Les fonds sont vendeurs et le risque reste porteur.",
-        "bascule": "Des PMI chinois du 31/12 au-dessus de 50, ou une riposte chinoise datée.",
-        "changement": "Frappes sur Cuba, loi sur les puces et menace chinoise de riposte, 28/12.",
+        "bascule": "PMI chinois du 31/12 au-dessus de 50, ou statu quo de février repassé sous 60 %.",
         "moteurs": [
           {
             "nom": "Anticipations de la RBNZ",
@@ -7017,13 +7124,13 @@
             "mesure": 1
           },
           {
-            "fait": "Fonds vendeurs nets de NZD à -15,5 % de l'intérêt ouvert",
+            "fait": "Fonds vendeurs nets de NZD à -12,5 % de l'intérêt ouvert",
             "mecanisme": "Une position vendeuse laisse de la place à des rachats.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_NZD"
           }
         ],
@@ -7056,15 +7163,24 @@
             "date": "2026-12-30",
             "donnee": "reunions_NZD",
             "mesure": 1
+          },
+          {
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine qui recule pèse sur les devises liées à l'appétit pour le risque.",
+            "poids": "faible",
+            "canal": "risque",
+            "source": "investingLive",
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+            "date": "2026-12-30"
           }
         ],
-        "score": 1,
-        "mes": 8,
-        "fts": -7,
+        "score": -1,
+        "mes": 7,
+        "fts": -8,
         "niveau": 0,
         "poids": [
           1,
-          2
+          3
         ],
         "detail": [
           [
@@ -7081,13 +7197,13 @@
           ],
           [
             "Pétrole",
-            "Brent −10 % sur une semaine",
-            -0.3,
+            "Brent −8 % sur une semaine",
+            -0.2,
             "2026-12-30"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -7102,12 +7218,11 @@
         "perime": false
       },
       "2s": {
-        "court": "Fonds vendeurs et yuan ferme, contre choc de risque et menace chinoise : équilibre.",
-        "resume": "Fonds vendeurs et yuan ferme d'un côté, menace chinoise et RBNZ sans hausse prochaine de l'autre (statu quo de février coté 75 %). Le choc de risque de lundi s'est dissipé. Rien ne distingue nettement le NZD sur deux semaines.",
+        "court": "Fonds vendeurs et yuan ferme, contre Wall Street en repli et menace chinoise : léger désavantage.",
+        "resume": "Le NZD reste sans thème propre : il suit le risque et la Chine. Les fonds vendeurs et le yuan ferme le soutiennent, le recul de Wall Street et la menace chinoise sur les puces le freinent. La RBNZ ne se réunit que le 10/02. Faits et mesures penchent légèrement contre.",
         "pas_plus_haut": "La RBNZ n'agira pas en février.",
         "pas_plus_bas": "Le risque et la Chine soutiennent.",
-        "bascule": "Des PMI chinois du 31/12 au-dessus de 50, ou une hausse de la RBNZ en février cotée au-dessus de 40 %.",
-        "changement": "Frappes sur Cuba, loi sur les puces et menace chinoise de riposte, 28/12.",
+        "bascule": "PMI chinois du 31/12 au-dessus de 50, ou VIX revenu sous 14.",
         "moteurs": [
           {
             "nom": "Anticipations de la RBNZ",
@@ -7127,13 +7242,13 @@
             "mesure": 1
           },
           {
-            "fait": "Fonds vendeurs nets de NZD à -15,5 % de l'intérêt ouvert",
+            "fait": "Fonds vendeurs nets de NZD à -12,5 % de l'intérêt ouvert",
             "mecanisme": "Une position vendeuse laisse de la place à des rachats.",
             "poids": "faible",
             "canal": "positionnement",
             "source": "CFTC, Traders in Financial Futures",
             "lien": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
-            "date": "2026-12-21",
+            "date": "2026-12-28",
             "donnee": "position_NZD",
             "mesure": 1
           },
@@ -7176,21 +7291,30 @@
             "date": "2026-12-30",
             "donnee": "reunions_NZD",
             "mesure": 1
+          },
+          {
+            "fait": "S&P 500 à 7330,85 (-0,85 %) et Dow Jones sous 50 000 le 30/12, baisse prolongée après le compte rendu du FOMC",
+            "mecanisme": "Une Bourse américaine qui recule pèse sur les devises liées à l'appétit pour le risque.",
+            "poids": "faible",
+            "canal": "risque",
+            "source": "investingLive",
+            "lien": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+            "date": "2026-12-30"
           }
         ],
-        "score": -4,
-        "mes": -3,
-        "fts": -1,
+        "score": -8,
+        "mes": -4,
+        "fts": -4,
         "niveau": 0,
         "poids": [
           1,
-          2
+          3
         ],
         "detail": [
           [
             "Taux à 2 ans, variation",
             "−0,06 point sur un mois, interbancaire 3 mois",
-            -7.4,
+            -7.6,
             "2026-11-30"
           ],
           [
@@ -7207,19 +7331,19 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
           [
             "Position extrême des fonds",
-            "centile 27 sur trois ans",
+            "centile 41 sur trois ans",
             -2.4,
-            "2026-12-21"
+            "2026-12-28"
           ]
         ],
         "maj": "2026-12-30",
-        "revu": "2026-12-30T07:25+01:00",
+        "revu": "2026-12-30T22:26+01:00",
         "depuis": "2026-12-29",
         "historique": [
           {
@@ -7311,8 +7435,8 @@
             "donnee": "core_NZD"
           }
         ],
-        "score": 0,
-        "mes": 6,
+        "score": -1,
+        "mes": 5,
         "fts": -6,
         "niveau": 0,
         "poids": [
@@ -7323,13 +7447,13 @@
           [
             "Taux à 2 ans, variation",
             "−0,06 point sur un mois, interbancaire 3 mois",
-            -5.7,
+            -5.9,
             "2026-11-30"
           ],
           [
             "Mouvements de taux attendus",
             "+21 pb attendus",
-            1.4,
+            1.3,
             null
           ],
           [
@@ -7346,7 +7470,7 @@
           ],
           [
             "Pétrole",
-            "Brent −15 % sur un mois",
+            "Brent −16 % sur un mois",
             -0.2,
             "2026-12-30"
           ],
@@ -7358,9 +7482,9 @@
           ],
           [
             "Position extrême des fonds",
-            "centile 27 sur trois ans",
+            "centile 41 sur trois ans",
             -3.7,
-            "2026-12-21"
+            "2026-12-28"
           ],
           [
             "Confiance des entreprises, tendance",
@@ -7471,7 +7595,7 @@
           [
             "Taux à 2 ans, variation",
             "+0,21 point sur trois mois, interbancaire 3 mois",
-            5.3,
+            5.0,
             "2026-11-30"
           ],
           [
@@ -7488,7 +7612,7 @@
           ],
           [
             "Pétrole",
-            "Brent −27 % sur trois mois",
+            "Brent −28 % sur trois mois",
             -0.2,
             "2026-12-30"
           ],
@@ -7790,19 +7914,19 @@
   "taux": {
     "USD": {
       "banque": "Fed",
-      "reunion": "28/01",
-      "reunion_iso": "2027-01-28",
+      "reunion": "27/01",
+      "reunion_iso": "2027-01-27",
+      "source": "CME FedWatch (via ActionForex)",
       "cote_le": "2026-12-30",
-      "source": "Polymarket",
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 11.4,
+          "actuel": 15,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 87.1,
+          "actuel": 85,
           "semaine": null
         }
       ]
@@ -7816,12 +7940,12 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 90.2,
+          "actuel": 93.9,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 9.5,
+          "actuel": 5.8,
           "semaine": null
         }
       ]
@@ -7835,12 +7959,12 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 74.0,
+          "actuel": 73.9,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 25.2,
+          "actuel": 25.3,
           "semaine": null
         }
       ]
@@ -7854,12 +7978,12 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 95.4,
+          "actuel": 94.4,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 2.7,
+          "actuel": 3.8,
           "semaine": null
         },
         {
@@ -7878,12 +8002,12 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 51.2,
+          "actuel": 49.9,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 46.6,
+          "actuel": 47.9,
           "semaine": null
         },
         {
@@ -7902,17 +8026,12 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 22.5,
+          "actuel": 21.9,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 74.9,
-          "semaine": null
-        },
-        {
-          "issue": "hausse 50 pb ou plus",
-          "actuel": 1.5,
+          "actuel": 77.2,
           "semaine": null
         }
       ]
@@ -7926,12 +8045,12 @@
       "issues": [
         {
           "issue": "baisse 50 pb ou plus",
-          "actuel": 1.1,
+          "actuel": 1.0,
           "semaine": null
         },
         {
           "issue": "baisse 25 pb",
-          "actuel": 4.2,
+          "actuel": 4.0,
           "semaine": null
         },
         {
@@ -7941,7 +8060,7 @@
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 2.0,
+          "actuel": 2.2,
           "semaine": null
         },
         {
@@ -7960,12 +8079,12 @@
       "issues": [
         {
           "issue": "statu quo",
-          "actuel": 94.5,
+          "actuel": 94.7,
           "semaine": null
         },
         {
           "issue": "hausse 25 pb",
-          "actuel": 4.5,
+          "actuel": 4.4,
           "semaine": null
         }
       ]
@@ -7973,45 +8092,17 @@
   },
   "agenda": [
     {
-      "quand": "2026-12-30T09:00",
-      "devise": "CHF",
-      "evenement": "Indicateur avancé du KOF de décembre",
-      "attendu": "105,6 (précédent 106,1)",
-      "enjeu": "activité suisse avant la BNS de mars"
-    },
-    {
-      "quand": "2026-12-30T09:00",
-      "devise": "EUR",
-      "evenement": "Inflation flash espagnole de décembre",
-      "attendu": "précédent 4,0 %",
-      "enjeu": "avant-goût de l'inflation de la zone euro"
-    },
-    {
-      "quand": "2026-12-30T15:45",
-      "devise": "USD",
-      "evenement": "Indice des directeurs d'achat de Chicago",
-      "attendu": "56,1 (précédent 57,4)",
-      "enjeu": "activité avant l'ISM"
-    },
-    {
-      "quand": "2026-12-30T16:30",
-      "devise": "CAD",
-      "evenement": "Stocks de pétrole brut américains (EIA)",
-      "attendu": "API : +8,5 M de barils",
-      "enjeu": "brut, donc CAD"
-    },
-    {
       "quand": "2026-12-30T20:00",
       "devise": "USD",
-      "evenement": "Compte rendu du FOMC",
-      "attendu": "hausse de janvier cotée 87 % (Polymarket) et 83 % (investingLive)",
-      "enjeu": "confirmation ou non de la hausse de janvier"
+      "evenement": "Compte rendu du FOMC (publié)",
+      "attendu": "hausse de janvier cotée 85 % (CME FedWatch)",
+      "enjeu": "presque tous les membres jugent d'autres hausses appropriées"
     },
     {
       "quand": "2026-12-31T02:30",
       "devise": "AUD",
       "evenement": "PMI officiels chinois (NBS)",
-      "attendu": "49,4 manufacturier, 49,7 non manufacturier",
+      "attendu": "49,5 manufacturier (49,4 avant)",
       "enjeu": "demande chinoise, AUD et NZD"
     },
     {
@@ -8025,14 +8116,14 @@
       "quand": "2027-01-01T00:00",
       "devise": "CAD",
       "evenement": "Échéance des droits de douane américains de 50 % sur les voitures canadiennes",
-      "attendu": "report attendu, aucun décret au 29/12",
-      "enjeu": "hausses de la BoC pricées pour 2027"
+      "attendu": "report attendu, aucun décret au 30/12",
+      "enjeu": "risque d'un seul côté pour le CAD"
     },
     {
       "quand": "2027-01-22T04:00",
       "devise": "JPY",
       "evenement": "Décision de la BoJ",
-      "attendu": "statu quo (95 %)",
+      "attendu": "statu quo (94 %)",
       "enjeu": "signal pour mars"
     },
     {
@@ -8046,14 +8137,14 @@
       "quand": "2027-01-27T20:00",
       "devise": "USD",
       "evenement": "Décision de la Fed",
-      "attendu": "hausse de 25 pb (87 % Polymarket, 29/12)",
+      "attendu": "hausse de 25 pb (85 % CME FedWatch, 87 % Polymarket, 30/12)",
       "enjeu": "le moteur principal du dollar"
     },
     {
       "quand": "2027-02-04T13:00",
       "devise": "GBP",
       "evenement": "Décision de la BoE",
-      "attendu": "hausse de 25 pb (75 %, peu sûr)",
+      "attendu": "hausse de 25 pb (76 %, peu sûr)",
       "enjeu": "pari exposé après la pause de décembre"
     },
     {
@@ -8067,14 +8158,14 @@
       "quand": "2027-02-09T04:30",
       "devise": "AUD",
       "evenement": "Décision de la RBA",
-      "attendu": "statu quo (92 %)",
+      "attendu": "statu quo (90 %)",
       "enjeu": "baisses pricées pour 2027"
     },
     {
       "quand": "2027-02-10T02:00",
       "devise": "NZD",
       "evenement": "Décision de la RBNZ",
-      "attendu": "statu quo (74 %)",
+      "attendu": "statu quo (75 %)",
       "enjeu": "rythme des hausses"
     },
     {

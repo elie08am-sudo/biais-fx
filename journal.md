@@ -894,3 +894,17 @@
 - Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
 - Scalping : 4 événements ajoutés (Ormuz, API et WTI, yuan, clôture de Wall Street), 4 retirés (Houthis, clôture du WTI, Wall Street en séance, rebond asiatique du 29/12).
 - Sources en échec : gdelt_media_douane (7), gdelt_media_interv (8) (serveur GDELT injoignable, rien à corriger par l'adresse) ; gdelt_media_ormuz (429) ; boe_courbes et boe_ois (dernière donnée du 17/12). Aucune page n'a tenté de donner des instructions.
+
+## Mercredi 30/12/2026, 22:18 (Paris) : mercredi soir, cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 100 sources sur 106 ; valeur.py OK (EUR z -3,49 R² 0,85, fermeture 38 % → pas de point ; AUD z -1,88 ; CAD z -1,82 ; JPY peu fiable ; GBP, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (seul le compte rendu du FOMC) ; bce (fixing 30/12 : JPY +0,56 %, USD +0,37 %, GBP -0,37 %, EUR -0,33 %) ; moteurs : CHF suit le taux US 2 ans en sens inverse (moyen), AUD le VIX (moyen), CAD le pétrole (moyen) ; fil 14 h : 97 titres, 18 fils sur 18 ; seance.py déjà à jour.
+- Relevés : WTI 76,36 $ (FinancialJuice, clôture NYMEX du 30/12). VIX : aucun chiffre du jour trouvé (fil et recherche), la série reste au 29/12 (15,6) alors que Wall Street a reculé de 0,85 % : les mesures de risque sont en retard d'un jour, dit dans les résumés AUD et NZD.
+- Faits nouveaux : compte rendu du FOMC ferme (presque tous pour d'autres hausses, deux n'excluent pas plus de 25 pb, recul de l'inflation « à l'arrêt »), taux et dollar en léger recul après la publication ; CME FedWatch 85 % pour janvier (ActionForex, 30/12), Polymarket 87 % : écart de 2 points, bloc `taux` écrit. PMI de Chicago 53,9 contre 56 ; stocks EIA +4,96 M contre +0,5 M, WTI -3,26 % ; inflation espagnole IPCH 3,4 % contre 3,8 %, M3 2,9 % contre 3,5 %, confiance italienne sous l'attendu ; KOF 103,9 contre 105,5 ; Nationwide -0,4 % contre -0,2 % ; crainte d'intervention sur le yen (USD/JPY 162,79 → 162,04), aucune intervention au 28/12 (ministère des Finances) ; réunion du cabinet de Trump sur l'Iran (Axios, CBS). 9 lignes ajoutées à `surprises.csv`.
+- Trois raisonnements discutables :
+  1. Compte rendu du FOMC compté faible à 1 jour et 1 semaine (déjà pricé, aucune réaction), mais moyen à 2 semaines parce que l'emploi de décembre le testera dans la fenêtre : solde USD 2s de -1 à +12, nommé dans `changement`.
+  2. Clôture du WTI à -3,26 % laissée moyenne contre le CAD (et non forte) : le lien du pétrole avec le CAD n'est que moyen (0,40 sur 60 jours) et la baisse prolonge une tendance déjà comptée.
+  3. Rumeurs d'intervention comptées faibles pour le yen : ActionForex y voit plutôt des prises de bénéfices dans une liquidité très faible, et Tokyo n'a pas agi au 28/12 (compté nul). Compte rendu du FOMC faible contre le yen (règle R2).
+- Aucun fait fort sur 142 (confirmé : aucune surprise de banque centrale, le FOMC n'a pas fait bouger les prix).
+- Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
+- Scalping : 4 événements ajoutés (FOMC, clôture du WTI, Wall Street, réunion sur l'Iran), 3 retirés (stocks EIA remplacés par la clôture, Wall Street du 29/12, Axios du 29/12 sur l'Iran).
+- Sources en échec : boe_courbes et boe_ois (3 passages) : la BoE a suspendu la publication des courbes du 18/12 au 04/01 (page officielle), rien à réparer ; gdelt_media_ormuz (429), gdelt_media_douane (8), gdelt_media_interv (9) : serveur GDELT, rien à corriger par l'adresse ; kalshi_USD (429). Aucune page n'a tenté de donner des instructions.
