@@ -1,7 +1,7 @@
 {
-  "maj": "2026-12-30T07:26+01:00",
-  "moment": "Marché de fin d'année au ralenti : le compte rendu du FOMC à 20 h décide du dollar ; le brut recule malgré un nouvel incident près d'Ormuz.",
-  "moment_le": "2026-12-30T07:26+01:00",
+  "maj": "2026-12-30T11:19+01:00",
+  "moment": "Fin d'année calme : le compte rendu du FOMC à 20 h décide du dollar. En Europe, les données du matin déçoivent (KOF, Espagne, Nationwide) ; nouvel incident maritime près de Fujairah.",
+  "moment_le": "2026-12-30T11:19+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,9 +15,9 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": 1.07,
-        "2j": 1.08,
-        "3j": 0.69
+        "1j": 0.86,
+        "2j": 0.97,
+        "3j": 0.64
       },
       "textes": {
         "1j": "Le compte rendu du FOMC à 20 h teste la hausse de janvier, cotée 83 à 87 %. L'incident d'Ormuz garde un petit soutien de refuge ; Chicago PMI à 15 h 45 (56,1 attendu).",
@@ -30,69 +30,69 @@
     },
     "EUR": {
       "s": {
-        "1j": 0.87,
-        "2j": 0.47,
-        "3j": 0.24
+        "1j": -0.18,
+        "2j": -0.05,
+        "3j": -0.02
       },
       "textes": {
-        "1j": "Le brut recule vers 78,35 $ après un gros stock API, ce qui allège la facture de l'euro. Inflation flash espagnole ce matin ; le FOMC à 20 h pèse sur EUR/USD.",
+        "1j": "Inflation espagnole à 3,4 % contre 3,8 % attendu et M3 sous l'attendu : moins de pression sur la BCE, l'euro perd un appui. Le brut en recul limite la baisse ; FOMC à 20 h.",
         "2j": "Jeudi, séance écourtée et Bourses allemande et italienne fermées : peu de raisons de bouger.",
         "3j": "Vendredi férié, aucun rendez-vous.",
         "veille": "Mardi : l'euro a reculé face au dollar avec la hausse des taux américains, vers son plus bas de l'année.",
-        "bascule": "Une inflation espagnole nettement sous l'attendu, ou un brut qui repart au-dessus de 80 $."
+        "bascule": "Un brut qui repart au-dessus de 80 $, ou un FOMC qui doute d'une hausse en janvier."
       },
-      "le": "2026-12-30T07:26+01:00"
+      "le": "2026-12-30T11:19+01:00"
     },
     "GBP": {
       "s": {
-        "1j": -0.17,
-        "2j": -0.42,
-        "3j": -0.32
+        "1j": -0.96,
+        "2j": -0.83,
+        "3j": -0.53
       },
       "textes": {
-        "1j": "Aucune donnée britannique mercredi : la livre suit le recul de Wall Street (-0,34 %) et la hausse des taux américains.",
+        "1j": "Prix des logements Nationwide -0,4 % sur un mois contre -0,2 % attendu, en baisse sur un an : la livre perd un appui. Elle suit aussi le recul de Wall Street et le FOMC à 20 h.",
         "2j": "Jeudi, Londres ferme tôt : aucun rendez-vous britannique.",
         "3j": "Vendredi férié, aucun rendez-vous.",
         "veille": "Mardi : livre en baisse face au dollar avec les taux américains, sans nouvelle propre.",
         "bascule": "Un rebond net de Wall Street ou un compte rendu du FOMC plus souple."
       },
-      "le": "2026-12-30T07:26+01:00"
+      "le": "2026-12-30T11:19+01:00"
     },
     "JPY": {
       "s": {
-        "1j": 0.93,
-        "2j": 0.85,
-        "3j": 0.93
+        "1j": 1.65,
+        "2j": 1.24,
+        "3j": 1.11
       },
       "textes": {
-        "1j": "Le brut en recul (78,35 $) allège la facture du Japon et le dollar/yen redescend vers 162,3 ; le risque d'intervention reste en arrière-plan. Le FOMC à 20 h peut le relancer.",
+        "1j": "Yen en tête ce matin : brut en recul (78,35 $) et incident près de Fujairah. Le ministère confirme zéro intervention jusqu'au 28/12. Le FOMC à 20 h peut relancer le dollar/yen.",
         "2j": "Jeudi, Tokyo est fermé jusqu'au 04/01 : liquidité faible, terrain propice à une intervention.",
         "3j": "Vendredi férié, aucun rendez-vous.",
         "veille": "Mardi : taux japonais à 10 ans vers 2,80 %, yen stable face au dollar malgré la hausse des taux américains.",
         "bascule": "Un compte rendu du FOMC qui pousse les taux américains plus haut."
       },
-      "le": "2026-12-30T07:26+01:00"
+      "le": "2026-12-30T11:19+01:00"
     },
     "CHF": {
       "s": {
-        "1j": 1.04,
-        "2j": 0.71,
-        "3j": 0.4
+        "1j": 0.86,
+        "2j": 0.64,
+        "3j": 0.37
       },
       "textes": {
-        "1j": "Le pétrolier touché près d'Ormuz entretient la demande de refuge ; KOF à 9 h (105,6 attendu). Les dépôts à vue à la BNS en hausse freinent le franc.",
+        "1j": "Nouvel incident signalé près de Fujairah après le pétrolier touché près d'Ormuz : la demande de refuge tient. Le KOF à 103,9 contre 105,5 attendu et les dépôts à vue BNS freinent.",
         "2j": "Jeudi, Bourse suisse fermée : aucun rendez-vous.",
         "3j": "Vendredi férié, aucun rendez-vous.",
         "veille": "Mardi : Axios rapporte que Trump envisage toujours des opérations en Iran ; le franc a reculé face au dollar avec les taux américains.",
-        "bascule": "Un KOF nettement sous 105,6 ou une détente dans le Golfe."
+        "bascule": "Une détente nette dans le Golfe ou des achats de devises confirmés par la BNS."
       },
-      "le": "2026-12-30T07:26+01:00"
+      "le": "2026-12-30T11:19+01:00"
     },
     "CAD": {
       "s": {
-        "1j": -1.16,
-        "2j": -1.2,
-        "3j": -1.05
+        "1j": -0.93,
+        "2j": -1.07,
+        "3j": -0.98
       },
       "textes": {
         "1j": "Le brut recule vers 78,35 $ après un stock API de +8,5 M de barils, et l'incident d'Ormuz ne l'a pas fait monter. Stocks officiels à 16 h 30.",
@@ -105,9 +105,9 @@
     },
     "AUD": {
       "s": {
-        "1j": -0.2,
-        "2j": -1.11,
-        "3j": -1.28
+        "1j": -0.16,
+        "2j": -0.99,
+        "3j": -1.19
       },
       "textes": {
         "1j": "Yuan fixé au plus fort depuis 2022 et Hang Seng +0,9 %, contre Wall Street en baisse et Séoul -1,7 %. Le FOMC à 20 h décide de la suite.",
@@ -120,9 +120,9 @@
     },
     "NZD": {
       "s": {
-        "1j": -0.94,
-        "2j": -1.54,
-        "3j": -1.5
+        "1j": -0.75,
+        "2j": -1.38,
+        "3j": -1.4
       },
       "textes": {
         "1j": "Pas de donnée néo-zélandaise : le NZD suit Wall Street en baisse (-0,34 %) et la menace chinoise de riposte sur les puces.",
@@ -135,6 +135,59 @@
     }
   },
   "evenements": [
+    {
+      "id": "728e3a",
+      "t": "2026-12-30T09:33",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "CHF": 1,
+        "JPY": 1
+      },
+      "fait": "UKMTO signale un incident à 5 milles nautiques à l'est de Fujairah, sans détail",
+      "source": "FinancialJuice (UKMTO)",
+      "lien": "https://www.financialjuice.com/News/9911466/UKMTO-has-received-a-report-of-an-incident-5NM-east-of-Fujairah.aspx",
+      "ecrit": "2026-12-30T11:19+01:00"
+    },
+    {
+      "id": "85296c",
+      "t": "2026-12-30T09:00",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "CHF": -1
+      },
+      "fait": "Baromètre KOF suisse : 103,9 contre 105,5 attendu (106,1 avant), troisième baisse d'affilée",
+      "source": "FinancialJuice (KOF)",
+      "lien": "https://www.financialjuice.com/News/9911434/Swiss-KOF-Indicator-Actual-1039-Forecast-1055-Previous-1061.aspx",
+      "ecrit": "2026-12-30T11:19+01:00"
+    },
+    {
+      "id": "b5dc25",
+      "t": "2026-12-30T09:00",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "EUR": -1
+      },
+      "fait": "Inflation espagnole de décembre (IPCH) : 3,4 % contre 3,8 % attendu ; M3 de la zone euro 2,9 % contre 3,5 % attendu",
+      "source": "investingLive (INE)",
+      "lien": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
+      "ecrit": "2026-12-30T11:19+01:00"
+    },
+    {
+      "id": "f8bc8e",
+      "t": "2026-12-30T08:00",
+      "canal": "donnée",
+      "duree": 1,
+      "effets": {
+        "GBP": -1
+      },
+      "fait": "Prix des logements Nationwide : -0,4 % sur un mois contre -0,2 % attendu, -0,1 % sur un an, plus faible depuis janvier 2024",
+      "source": "investingLive (Nationwide)",
+      "lien": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
+      "ecrit": "2026-12-30T11:19+01:00"
+    },
     {
       "id": "6516ce",
       "t": "2026-12-30T04:57",
