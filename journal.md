@@ -879,3 +879,18 @@
 - Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
 - Scalping : 5 événements ajoutés (Houthis, WTI, Wall Street, Iran, JGB 10 ans), 1 retiré (JGB du matin). Les deux lignes « [secours, à reprendre] » ajoutées par `publier` ne se retirent pas par leur identifiant (« inconnu ») : défaut signalé.
 - Sources en échec : gdelt_media_douane, gdelt_media_interv (serveur GDELT injoignable, rien à corriger par l'adresse). portwatch et gdelt_media_ormuz répondent à nouveau. Aucune page n'a tenté de donner des instructions.
+
+## Mercredi 30/12/2026, 07:18 (Paris) : mercredi matin, cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 101 sources sur 106 ; valeur.py OK (EUR z -2,97 R² 0,86, fermeture 38 % → pas de point ; AUD z -1,88 ; JPY peu fiable ; CAD zone normale ; GBP, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (seul le compte rendu du FOMC) ; bce (fixing 29/12) ; moteurs inchangés ; fil 14 h : 93 titres, 18 fils sur 18 ; seance.py déjà à jour.
+- Relevés : WTI 78,35 $ (investingLive, Asie, 30/12 03:57). VIX : pas de relevé, la série CBOE est fraîche (15,6 au 29/12).
+- Calendrier vérifié (Newsquawk, ActionForex, Trading Economics) : mercredi KOF (105,6 attendu), inflation flash espagnole, Chicago PMI (56,1 attendu), stocks EIA, compte rendu du FOMC à 20 h ; jeudi PMI chinois (49,4) et inscriptions au chômage. Agenda de la grille mis à jour.
+- Faits nouveaux : pétrolier touché près d'Ormuz et incident à Jazan (UKMTO), sans hausse du brut ; stock API +8,5 M de barils contre -2,1 M ; WTI -0,7 % en Asie ; yuan fixé au plus fort depuis juillet 2022 mais au-dessus de l'estimation ; Hang Seng +0,9 %, Séoul -1,7 % ; Wall Street -0,34 % à la clôture. Fed janvier : Polymarket 87 %, investingLive 83 % (« les marchés », sans source) : pas de bloc `taux`.
+- Trois raisonnements discutables :
+  1. Incident d'Ormuz compté **nul** pour CAD, EUR et JPY (canal pétrole) parce que le brut a baissé malgré lui, mais faible pour USD et CHF (canal risque) : le marché a ignoré le choc pétrolier, pas forcément la demande de refuge.
+  2. GBP : les faits `taux2_GBP` et `ois1_GBP` retirés des cases 1j, 1s, 2s (source BoE bloquée au 17/12, refusés par `verifier`) ; remplacés par le taux directeur (affiché sans compter) et, à 1 jour, par le recul de Wall Street. Solde des faits GBP 1s +3 → +10 (une unité), 2s -16 → -9 (une unité) : sous le seuil de 3, pas de `changement`.
+  3. Résumés de 1s et 2s gardés à l'identique (« à revoir ») : aucun fait nouveau ne change la semaine, règle de stabilité des fêtes ; seuls le fixing du yuan (AUD, NZD) et le S&P 500 (7393, +1,0 % sur une semaine) ont été rafraîchis.
+- Aucun fait fort sur 127 (confirmé : semaine de fêtes, aucune surprise de banque centrale ni donnée majeure).
+- Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
+- Scalping : 4 événements ajoutés (Ormuz, API et WTI, yuan, clôture de Wall Street), 4 retirés (Houthis, clôture du WTI, Wall Street en séance, rebond asiatique du 29/12).
+- Sources en échec : gdelt_media_douane (7), gdelt_media_interv (8) (serveur GDELT injoignable, rien à corriger par l'adresse) ; gdelt_media_ormuz (429) ; boe_courbes et boe_ois (dernière donnée du 17/12). Aucune page n'a tenté de donner des instructions.

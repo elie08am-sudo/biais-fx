@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-29T22:25+01:00",
+  "maj": "2026-12-30T07:26+01:00",
   "echeances": [
     {
       "h": "1j",
@@ -149,11 +149,15 @@
   "controles": [
     [
       "chiffre inexact",
-      14
+      18
     ],
     [
       "aucun fait fort",
-      9
+      11
+    ],
+    [
+      "donnée absente de la collecte",
+      6
     ],
     [
       "avis présenté comme un fait",
@@ -167,11 +171,11 @@
   "pannes": [
     {
       "n": "GDELT, droits de douane",
-      "k": 5
+      "k": 7
     },
     {
       "n": "GDELT, intervention sur le yen",
-      "k": 6
+      "k": 8
     }
   ]
 }

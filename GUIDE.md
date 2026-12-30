@@ -1,4 +1,4 @@
-# GUIDE · 29/12/2026 22:25
+# GUIDE · 30/12/2026 07:26
 
 Refait par `scripts/guide.py` à chaque passage. Ne pas modifier à la main : ce serait effacé au passage suivant.
 
@@ -50,9 +50,10 @@ Là où l'intervalle contient 50 %, les mesures ne battent pas le hasard : un pe
 
 ## Erreurs relevées au contrôle, 7 jours
 
-- chiffre inexact : 14
-- aucun fait fort : 9
+- chiffre inexact : 18
+- aucun fait fort : 11
+- donnée absente de la collecte : 6
 - avis présenté comme un fait : 3
 - fait trop ancien : 1
 
-Sources en panne depuis trois passages ou plus : GDELT, droits de douane (5), GDELT, intervention sur le yen (6).
+Sources en panne depuis trois passages ou plus : GDELT, droits de douane (7), GDELT, intervention sur le yen (8).
