@@ -1,7 +1,7 @@
 {
-  "maj": "2026-12-30T18:19+01:00",
-  "moment": "Le brut perd plus de 2 % après des stocks américains gonflés, le yen mène la journée sur des rumeurs d'intervention. Le compte rendu du FOMC à 20 h décide du dollar.",
-  "moment_le": "2026-12-30T18:19+01:00",
+  "maj": "2026-12-31T07:28+01:00",
+  "moment": "Le compte rendu ferme du FOMC n'a pas fait monter les taux américains ; le pétrole rebondit en Asie sur les alertes du Golfe, et le yen garde la main sur la crainte d'une intervention.",
+  "moment_le": "2026-12-31T07:28+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,126 +15,223 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": -0.29,
-        "2j": 0.32,
-        "3j": 0.32
+        "1j": 0.13,
+        "2j": 0.59,
+        "3j": 0.81
       },
       "textes": {
-        "1j": "PMI de Chicago à 53,9 contre 56 attendu : le dollar perd un appui. Le compte rendu du FOMC à 20 h teste la hausse de janvier, cotée vers 85 %.",
-        "2j": "Jeudi, inscriptions au chômage à 14 h 30 dans une séance écourtée par le réveillon.",
-        "3j": "Vendredi férié : marchés fermés, aucun rendez-vous.",
-        "veille": "Mardi : taux à 10 ans au-dessus de 5 %, prix des logements FHFA -0,6 % contre +0,1 % attendu, adjudication à 7 ans mal servie. Le dollar a monté quand même.",
-        "bascule": "Un compte rendu qui doute d'une hausse en janvier."
+        "1j": "Le compte rendu du FOMC reste ferme (d'autres hausses jugées probables), mais le taux à 2 ans a reculé et le dollar a cédé face au yen. Inscriptions au chômage à 14 h 30 (189 000 attendues).",
+        "2j": "Marchés américains fermés le 01/01. Le dollar reste porté par une Fed qui veut monter encore, sans nouvelle donnée.",
+        "3j": "Retour vendredi 02/01 : le dollar suivra les taux et le climat dans le Golfe.",
+        "veille": "Mercredi : PMI de Chicago à 53,9 contre 56 attendu, puis compte rendu du FOMC ferme et Wall Street -0,84 %.",
+        "bascule": "Des inscriptions au chômage nettement au-dessus de 189 000."
       },
-      "le": "2026-12-30T18:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     },
     "EUR": {
       "s": {
-        "1j": -1.39,
-        "2j": -0.83,
-        "3j": -0.44
+        "1j": -1.43,
+        "2j": -1.01,
+        "3j": -0.57
       },
       "textes": {
-        "1j": "Inflation espagnole sous l'attendu et frappe russe qui coupe un temps le gaz via l'Ukraine : l'euro casse vers 1,0608. Le brut en baisse ne l'a pas aidé ; FOMC à 20 h.",
-        "2j": "Jeudi, séance écourtée et Bourses allemande et italienne fermées : peu de raisons de bouger.",
-        "3j": "Vendredi férié, aucun rendez-vous.",
-        "veille": "Mardi : l'euro a reculé face au dollar avec la hausse des taux américains, vers son plus bas de l'année.",
-        "bascule": "Un FOMC qui doute d'une hausse en janvier, ou une reprise nette du gaz."
+        "1j": "Le rebond du brut en Asie (+2,6 %) et l'inflation espagnole sous l'attendu pèsent sur l'euro ; aucune donnée de la zone euro aujourd'hui.",
+        "2j": "Jour férié le 01/01 : l'euro suivra le pétrole et le dollar.",
+        "3j": "Vendredi 02/01 : retour de la liquidité, sans rendez-vous européen majeur connu.",
+        "veille": "Mercredi : inflation espagnole à 3,4 % contre 3,8 % attendu, M3 sous l'attendu, frappe russe sur le transit du gaz.",
+        "bascule": "Un brut qui retombe sous 76 $ ou une avancée concrète sur l'Ukraine."
       },
-      "le": "2026-12-30T18:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     },
     "GBP": {
       "s": {
-        "1j": -0.64,
-        "2j": -0.68,
-        "3j": -0.46
+        "1j": -0.88,
+        "2j": -0.84,
+        "3j": -0.57
       },
       "textes": {
-        "1j": "Prix des logements Nationwide -0,4 % sur un mois contre -0,2 % attendu, en baisse sur un an : la livre perd un appui. Elle suit aussi le recul de Wall Street et le FOMC à 20 h.",
-        "2j": "Jeudi, Londres ferme tôt : aucun rendez-vous britannique.",
-        "3j": "Vendredi férié, aucun rendez-vous.",
-        "veille": "Mardi : livre en baisse face au dollar avec les taux américains, sans nouvelle propre.",
-        "bascule": "Un rebond net de Wall Street ou un compte rendu du FOMC plus souple."
+        "1j": "La baisse de Wall Street après le FOMC et des prix Nationwide sous l'attendu freinent la livre ; aucune donnée britannique aujourd'hui.",
+        "2j": "Jour férié le 01/01 : la livre suivra le climat de risque.",
+        "3j": "Vendredi 02/01 : pas de rendez-vous britannique majeur connu.",
+        "veille": "Mercredi : prix Nationwide -0,4 % sur un mois contre -0,2 % attendu, puis Wall Street -0,84 %.",
+        "bascule": "Un rebond net de Wall Street."
       },
-      "le": "2026-12-30T11:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     },
     "JPY": {
       "s": {
-        "1j": 2.23,
-        "2j": 2.03,
-        "3j": 1.48
+        "1j": 1.35,
+        "2j": 1.55,
+        "3j": 1.12
       },
       "textes": {
-        "1j": "Yen devise la plus forte du jour : USD/JPY tombé de 162,79 à 162,05 sur des rumeurs d'intervention non confirmées, et brut à plus de -2 %. FOMC à 20 h.",
-        "2j": "Jeudi, Tokyo est fermé jusqu'au 04/01 : liquidité faible, terrain propice à une intervention.",
-        "3j": "Vendredi férié, aucun rendez-vous.",
-        "veille": "Mardi : taux japonais à 10 ans vers 2,80 %, yen stable face au dollar malgré la hausse des taux américains.",
-        "bascule": "Un compte rendu du FOMC qui pousse les taux américains plus haut."
+        "1j": "Le yen garde l'avantage : seule devise en hausse face au dollar mercredi sur la crainte d'une intervention, et alertes iraniennes dans Ormuz ; le rebond du brut freine.",
+        "2j": "Fin d'année et jour férié du 01/01 : liquidité faible, terrain propice à une intervention surprise.",
+        "3j": "Même terrain vendredi : toute déclaration du ministère des Finances compterait double.",
+        "veille": "Mercredi : USD/JPY de 162,79 à 162,05 sur des craintes d'intervention, sans confirmation.",
+        "bascule": "USD/JPY qui repasse au-dessus de 163 sans réaction de Tokyo."
       },
-      "le": "2026-12-30T18:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     },
     "CHF": {
       "s": {
-        "1j": 0.57,
-        "2j": 0.53,
-        "3j": 0.32
+        "1j": 1.11,
+        "2j": 0.66,
+        "3j": 0.37
       },
       "textes": {
-        "1j": "Nouvel incident signalé près de Fujairah après le pétrolier touché près d'Ormuz : la demande de refuge tient. Le KOF à 103,9 contre 105,5 attendu et les dépôts à vue BNS freinent.",
-        "2j": "Jeudi, Bourse suisse fermée : aucun rendez-vous.",
-        "3j": "Vendredi férié, aucun rendez-vous.",
-        "veille": "Mardi : Axios rapporte que Trump envisage toujours des opérations en Iran ; le franc a reculé face au dollar avec les taux américains.",
-        "bascule": "Une détente nette dans le Golfe ou des achats de devises confirmés par la BNS."
+        "1j": "Les annonces iraniennes de mines dans Ormuz, non vérifiées, soutiennent un peu le franc refuge ; le KOF décevant de mercredi freine.",
+        "2j": "Jour férié le 01/01 : le franc suivra les nouvelles du Golfe.",
+        "3j": "Vendredi 02/01 : pas de rendez-vous suisse majeur connu.",
+        "veille": "Mercredi : KOF à 103,9 contre 105,5 attendu, troisième baisse, et incident signalé près de Fujairah.",
+        "bascule": "Un démenti clair des incidents d'Ormuz."
       },
-      "le": "2026-12-30T11:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     },
     "CAD": {
       "s": {
-        "1j": -1.96,
-        "2j": -2.44,
-        "3j": -1.63
+        "1j": 1.46,
+        "2j": 0.12,
+        "3j": -0.33
       },
       "textes": {
-        "1j": "Stocks de brut EIA +4,96 M de barils contre +0,5 M attendu, après l'API à +8,5 M : WTI vers 76,8 $, plus de -2 %. Le CAD perd son appui.",
-        "2j": "Jeudi, veille de l'échéance des droits de douane de 50 % sur les voitures canadiennes, toujours sans décret.",
-        "3j": "Vendredi 01/01, date d'entrée prévue des droits de douane automobiles ; marchés fermés.",
-        "veille": "Mardi : WTI clôturé à 78,93 $ (-1,20 %), quatrième baisse ; le CAD a reculé face au dollar.",
-        "bascule": "Un report des droits de douane annoncé, ou un brut qui repasse 80 $."
+        "1j": "Le brut rebondit de 2,6 % en Asie et Pékin prolonge ses exemptions sur les produits agricoles canadiens : soutien du jour pour le huard.",
+        "2j": "Les droits américains de 50 % sur les voitures canadiennes tombent le 01/01 sans report publié : le soutien du brut peut s'effacer.",
+        "3j": "Vendredi 02/01 : la réalité des droits sur les voitures et le brut décideront.",
+        "veille": "Mercredi : stocks EIA +4,96 M de barils contre +0,5 M attendu, WTI clôturé à 76,36 $ (-3,26 %).",
+        "bascule": "Un report officiel des droits sur les voitures, ou un brut retombé sous 76 $."
       },
-      "le": "2026-12-30T18:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     },
     "AUD": {
       "s": {
-        "1j": 0.71,
-        "2j": -0.36,
-        "3j": -0.8
+        "1j": 1.21,
+        "2j": 0.31,
+        "3j": -0.18
       },
       "textes": {
-        "1j": "Appel Trump-Poutine et discussions annoncées en janvier : léger apaisement. Le yuan fort aide, Wall Street en baisse freine. FOMC à 20 h.",
-        "2j": "Jeudi à 2 h 30, PMI officiels chinois (49,4 attendu) : premier test de la demande chinoise.",
-        "3j": "Vendredi férié, aucun rendez-vous.",
-        "veille": "Mardi : l'AUD a été la devise la plus forte au fixing de la BCE (+0,23 %), puis a reculé avec Wall Street.",
-        "bascule": "Un PMI chinois nettement sous 49,4 ou des contre-mesures chinoises datées sur les puces."
+        "1j": "PMI chinois un peu meilleurs dans les services et yuan au plus fort depuis 2022 soutiennent l'AUD, malgré la baisse de Wall Street après le compte rendu du FOMC.",
+        "2j": "Jour férié le 01/01 : l'AUD suivra la Bourse américaine et le cuivre, taxé à 15 % aux États-Unis dès le 01/01.",
+        "3j": "Vendredi 02/01 : retour de Wall Street, premier moteur de l'AUD en ce moment.",
+        "veille": "Mercredi : AUD la plus faible face au dollar, S&P 500 -0,84 % après le compte rendu du FOMC.",
+        "bascule": "Un rebond net de Wall Street."
       },
-      "le": "2026-12-30T18:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     },
     "NZD": {
       "s": {
-        "1j": 0.32,
-        "2j": -0.67,
-        "3j": -0.99
+        "1j": 0.47,
+        "2j": -0.12,
+        "3j": -0.4
       },
       "textes": {
-        "1j": "Pas de donnée néo-zélandaise : le NZD profite un peu de l'appel Trump-Poutine et des discussions annoncées en janvier. La menace chinoise sur les puces freine ; FOMC à 20 h.",
-        "2j": "Jeudi à 2 h 30, PMI officiels chinois (49,4 attendu).",
-        "3j": "Vendredi férié, aucun rendez-vous.",
-        "veille": "Mardi : NZD en baisse face au dollar avec les taux américains, sans nouvelle propre.",
-        "bascule": "Un rebond net de Wall Street ou un PMI chinois au-dessus de 50."
+        "1j": "Les PMI chinois soutiennent un peu le kiwi, mais la baisse de Wall Street après le FOMC pèse ; aucune donnée néo-zélandaise.",
+        "2j": "Jour férié le 01/01 : le kiwi suivra la Chine et la Bourse américaine.",
+        "3j": "Vendredi 02/01 : même logique, sans rendez-vous local.",
+        "veille": "Mercredi : Wall Street -0,84 % ; kiwi à peu près stable face au panier.",
+        "bascule": "Un rebond net de Wall Street ou une nouvelle mesure chinoise."
       },
-      "le": "2026-12-30T18:19+01:00"
+      "le": "2026-12-31T07:28+01:00"
     }
   },
   "evenements": [
+    {
+      "id": "f1f698",
+      "t": "2026-12-31T07:20",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "CHF": 1,
+        "JPY": 1
+      },
+      "fait": "L'armée iranienne affirme que 7 pétroliers ont pris feu sur des mines dans Ormuz depuis mercredi 23 h 30 ; non vérifié, Washington conteste",
+      "source": "FinancialJuice (médias d'État iraniens)",
+      "lien": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-23-30-on-Wednesday---State-media.aspx",
+      "ecrit": "2026-12-31T07:28+01:00"
+    },
+    {
+      "id": "b5ebe5",
+      "t": "2026-12-31T03:57",
+      "canal": "politique",
+      "duree": 2,
+      "effets": {
+        "CAD": 1
+      },
+      "fait": "Pékin prolonge jusqu'à fin 2028 la suspension de ses droits sur le colza et les pois canadiens et renonce à 25 % sur plusieurs produits de la mer",
+      "source": "FinancialJuice (ministère chinois des Finances)",
+      "lien": "https://www.financialjuice.com/News/9912461/China-finance-ministry-will-keep-suspending-100-tariffs-on-Canadian-rapeseed-meal-and-peas-from-Jan-1-2027-to-Dec-31-2028.aspx",
+      "ecrit": "2026-12-31T07:28+01:00"
+    },
+    {
+      "id": "f5f235",
+      "t": "2026-12-31T03:13",
+      "canal": "pétrole",
+      "duree": 1,
+      "effets": {
+        "CAD": 2,
+        "JPY": -1,
+        "EUR": -1
+      },
+      "fait": "Brut en hausse de plus de 2 % en Asie après une alerte houthie sur Riyad : WTI vers 78,30 $, Brent vers 86,40 $",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/commodities/oil-rises-more-than-2-as-riyadh-alert-puts-saudi-supply-risk-back-in-focus/",
+      "ecrit": "2026-12-31T07:28+01:00"
+    },
+    {
+      "id": "f4492c",
+      "t": "2026-12-31T02:30",
+      "canal": "Chine",
+      "duree": 1,
+      "effets": {
+        "AUD": 1,
+        "NZD": 1
+      },
+      "fait": "PMI officiels chinois : manufacturier 49,5 (49,4 avant), non manufacturier 50,0 contre 49,7 attendu",
+      "source": "investingLive (NBS)",
+      "lien": "https://investinglive.com/news/china-pmi-manufacturing-49-5-expected-49-5-services-50-0-prior-49-7/",
+      "ecrit": "2026-12-31T07:28+01:00"
+    },
+    {
+      "id": "8c3505",
+      "t": "2026-12-31T02:16",
+      "canal": "Chine",
+      "duree": 1,
+      "effets": {
+        "AUD": 1
+      },
+      "fait": "Yuan fixé à 6,6988, au plus fort depuis juillet 2022, mais nettement au-dessus de l'estimation de 6,6659",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6988-vs-estimate-at-6-6659/",
+      "ecrit": "2026-12-31T07:28+01:00"
+    },
+    {
+      "id": "2a0934",
+      "t": "2026-12-30T22:00",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "AUD": -1,
+        "NZD": -1,
+        "GBP": -1
+      },
+      "fait": "Wall Street en baisse après le compte rendu : S&P 500 -0,84 %, Nasdaq -0,83 % ; taux à 2 ans à 4,845 % (-1,9 pb)",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
+      "ecrit": "2026-12-31T07:28+01:00"
+    },
+    {
+      "id": "760f86",
+      "t": "2026-12-30T20:00",
+      "canal": "banque centrale",
+      "duree": 3,
+      "effets": {
+        "USD": 1
+      },
+      "fait": "Compte rendu du FOMC : hausse de décembre votée 12-0, presque tous jugent d'autres hausses probables, quelques-uns n'excluent pas plus de 25 pb",
+      "source": "Réserve fédérale",
+      "lien": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "ecrit": "2026-12-31T07:28+01:00"
+    },
     {
       "id": "36e434",
       "t": "2026-12-30T16:30",
@@ -256,47 +353,6 @@
       "ecrit": "2026-12-30T11:19+01:00"
     },
     {
-      "id": "87668d",
-      "t": "2026-12-30T02:16",
-      "canal": "Chine",
-      "duree": 1,
-      "effets": {
-        "AUD": 1
-      },
-      "fait": "Yuan fixé à 6,6998, au plus fort depuis juillet 2022 (mais au-dessus de l'estimation de 6,6802) ; panier CFETS au plus haut depuis mars 2022",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6998-vs-estimate-at-6-6802/",
-      "ecrit": "2026-12-30T07:26+01:00"
-    },
-    {
-      "id": "887cdd",
-      "t": "2026-12-29T23:02",
-      "canal": "risque",
-      "duree": 1,
-      "effets": {
-        "USD": 1,
-        "CHF": 1
-      },
-      "fait": "Pétrolier touché par un projectile près d'Ormuz, puis incident à la raffinerie saoudienne de Jazan ; le brut a baissé quand même",
-      "source": "FinancialJuice (UKMTO)",
-      "lien": "https://www.financialjuice.com/News/9910949/Ukmto-confirmed-source-says-tanker-hit-by-unknown-projectile-during-inbound-transit-crew-safe.aspx",
-      "ecrit": "2026-12-30T07:26+01:00"
-    },
-    {
-      "id": "456144",
-      "t": "2026-12-29T22:11",
-      "canal": "risque",
-      "duree": 1,
-      "effets": {
-        "AUD": -1,
-        "NZD": -1
-      },
-      "fait": "Wall Street clôture en baisse : S&P 500 -0,34 %, Nasdaq -0,61 %, taux à 10 ans à 5,068 % ; Séoul -1,7 % sur les puces mercredi",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
-      "ecrit": "2026-12-30T07:26+01:00"
-    },
-    {
       "id": "617f7e",
       "t": "2026-12-29T16:54",
       "canal": "politique",
@@ -321,20 +377,6 @@
       "fait": "Prix des logements américains (FHFA) : -0,6 % sur un mois contre +0,1 % attendu ; Case-Shiller 20 villes conforme (2,45 %)",
       "source": "FinancialJuice",
       "lien": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx?xy=rss",
-      "ecrit": "2026-12-29T15:19+01:00"
-    },
-    {
-      "id": "f57641",
-      "t": "2026-12-29T14:32",
-      "canal": "flux",
-      "duree": 1,
-      "effets": {
-        "USD": 1,
-        "JPY": -1
-      },
-      "fait": "Taux américains en hausse sur toute la courbe : 10 ans 5,08 % (+4,9 pb), 2 ans 4,89 % ; hausse de la Fed en janvier cotée vers 85 %",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
       "ecrit": "2026-12-29T15:19+01:00"
     },
     {
@@ -462,81 +504,9 @@
       "source": "ActionForex, CBOE",
       "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
       "ecrit": "2026-12-28T23:48+01:00"
-    },
-    {
-      "id": "0ec777",
-      "t": "2026-12-28T00:50",
-      "canal": "banque centrale",
-      "duree": 3,
-      "effets": {
-        "JPY": 1
-      },
-      "fait": "Résumé des opinions de la BoJ : un membre juge « considérable » le risque d'attendre, sans calendrier",
-      "source": "investingLive (Banque du Japon)",
-      "lien": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
-      "ecrit": "2026-12-28T23:48+01:00"
-    },
-    {
-      "id": "0b58a4",
-      "t": "2026-12-28T00:50",
-      "canal": "donnée",
-      "duree": 1,
-      "effets": {
-        "JPY": -1
-      },
-      "fait": "Japon : production industrielle +0,2 % contre +1,2 % attendu, ventes au détail +2,2 % contre +2,4 %",
-      "source": "investingLive (gouvernement japonais)",
-      "lien": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
-      "ecrit": "2026-12-28T23:48+01:00"
-    },
-    {
-      "id": "15f4d7",
-      "t": "2026-12-27",
-      "canal": "Chine",
-      "duree": 3,
-      "effets": {
-        "AUD": -1,
-        "NZD": -1
-      },
-      "fait": "Trump laisse entrer en vigueur la loi qui limite les ventes de puces d'IA à la Chine",
-      "source": "ActionForex",
-      "lien": "https://www.actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout/",
-      "ecrit": "2026-12-28T23:48+01:00"
     }
   ],
   "ev": [
-    {
-      "t": "2026-12-30T08:00Z",
-      "dev": "CHF",
-      "titre": "Indicateur avancé du KOF de décembre",
-      "fort": true,
-      "prevu": "105,6 (précédent 106,1)",
-      "prec": ""
-    },
-    {
-      "t": "2026-12-30T08:00Z",
-      "dev": "EUR",
-      "titre": "Inflation flash espagnole de décembre",
-      "fort": true,
-      "prevu": "précédent 4,0 %",
-      "prec": ""
-    },
-    {
-      "t": "2026-12-30T14:45Z",
-      "dev": "USD",
-      "titre": "Indice des directeurs d'achat de Chicago",
-      "fort": true,
-      "prevu": "56,1 (précédent 57,4)",
-      "prec": ""
-    },
-    {
-      "t": "2026-12-30T15:30Z",
-      "dev": "CAD",
-      "titre": "Stocks de pétrole brut américains (EIA)",
-      "fort": true,
-      "prevu": "API : +8,5 M de barils",
-      "prec": ""
-    },
     {
       "t": "2026-12-30T19:00Z",
       "dev": "USD",
@@ -546,19 +516,11 @@
       "prec": ""
     },
     {
-      "t": "2026-12-31T01:30Z",
-      "dev": "AUD",
-      "titre": "PMI officiels chinois (NBS)",
-      "fort": true,
-      "prevu": "49,4 manufacturier, 49,7 non manufacturier",
-      "prec": ""
-    },
-    {
       "t": "2026-12-31T13:30Z",
       "dev": "USD",
       "titre": "Inscriptions hebdomadaires au chômage",
       "fort": true,
-      "prevu": "précédent 181 milliers",
+      "prevu": "189 milliers (précédent 181 milliers)",
       "prec": ""
     },
     {
@@ -566,14 +528,14 @@
       "dev": "CAD",
       "titre": "Échéance des droits de douane américains de 50 % sur les voitures canadiennes",
       "fort": true,
-      "prevu": "report attendu, aucun décret au 29/12",
+      "prevu": "aucun décret ni report publié au 31/12",
       "prec": ""
     }
   ],
   "suivi": {
     "1j": {
-      "n": 0,
-      "bons": 0
+      "n": 14,
+      "bons": 10
     },
     "2j": {
       "n": 0,
@@ -682,6 +644,39 @@
         -1.05,
         -1.28,
         -1.5
+      ]
+    },
+    {
+      "le": "2026-12-31T07:28+01:00",
+      "1j": [
+        0.13,
+        -1.43,
+        -0.88,
+        1.35,
+        1.11,
+        1.46,
+        1.21,
+        0.47
+      ],
+      "2j": [
+        0.59,
+        -1.01,
+        -0.84,
+        1.55,
+        0.66,
+        0.12,
+        0.31,
+        -0.12
+      ],
+      "3j": [
+        0.81,
+        -0.57,
+        -0.57,
+        1.12,
+        0.37,
+        -0.33,
+        -0.18,
+        -0.4
       ]
     }
   ]
