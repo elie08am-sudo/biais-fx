@@ -1,7 +1,7 @@
 {
-  "maj": "2026-12-31T11:18+01:00",
-  "moment": "Le pétrole mène la dernière séance de l'année : WTI au-dessus de 80 $ (+5 %) après la menace de nouvelles frappes américaines sur l'Iran, dans une liquidité de fin d'année.",
-  "moment_le": "2026-12-31T11:18+01:00",
+  "maj": "2026-12-31T18:19+01:00",
+  "moment": "Le pétrole mène la dernière séance de l'année : Brent vers 89 $ (+4 %) sur la menace de frappes américaines contre l'Iran ; le taux à 10 ans américain monte et le dollar finit l'année fort.",
+  "moment_le": "2026-12-31T18:19+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,24 +15,24 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": -0.01,
-        "2j": 0.15,
-        "3j": 0.4
+        "1j": 0.83,
+        "2j": 0.63,
+        "3j": 0.64
       },
       "textes": {
-        "1j": "Le compte rendu du FOMC reste ferme (d'autres hausses jugées probables), mais le taux à 2 ans a reculé et le dollar a cédé face au yen. Inscriptions au chômage à 14 h 30 (189 000 attendues).",
+        "1j": "Le taux à 10 ans monte vers 5,15 % avec le brut et le dollar index gagne 0,18 % ; inscriptions au chômage conformes (188 000 contre 190 000).",
         "2j": "Marchés américains fermés le 01/01. Le dollar reste porté par une Fed qui veut monter encore, sans nouvelle donnée.",
         "3j": "Retour vendredi 02/01 : le dollar suivra les taux et le climat dans le Golfe.",
         "veille": "Mercredi : PMI de Chicago à 53,9 contre 56 attendu, puis compte rendu du FOMC ferme et Wall Street -0,84 %.",
-        "bascule": "Des inscriptions au chômage nettement au-dessus de 189 000."
+        "bascule": "Un brut qui retombe nettement et ramène le taux à 10 ans sous 5,10 %."
       },
-      "le": "2026-12-31T07:28+01:00"
+      "le": "2026-12-31T18:19+01:00"
     },
     "EUR": {
       "s": {
-        "1j": -1.46,
-        "2j": -1.48,
-        "3j": -0.81
+        "1j": -0.98,
+        "2j": -1.21,
+        "3j": -0.71
       },
       "textes": {
         "1j": "Le brut à plus de 80 $ (+5 %) et l'inflation espagnole sous l'attendu pèsent sur l'euro ; Bourse allemande fermée, aucune donnée de la zone euro.",
@@ -45,9 +45,9 @@
     },
     "GBP": {
       "s": {
-        "1j": -0.69,
-        "2j": -0.64,
-        "3j": -0.41
+        "1j": -0.45,
+        "2j": -0.46,
+        "3j": -0.3
       },
       "textes": {
         "1j": "La baisse de Wall Street après le FOMC et des prix Nationwide sous l'attendu freinent la livre ; aucune donnée britannique aujourd'hui.",
@@ -60,9 +60,9 @@
     },
     "JPY": {
       "s": {
-        "1j": 1.71,
-        "2j": 1.78,
-        "3j": 1.25
+        "1j": 1.13,
+        "2j": 1.35,
+        "3j": 0.87
       },
       "textes": {
         "1j": "Le yen reste soutenu par la crainte d'une intervention et la menace de frappes sur l'Iran ; le brut au-dessus de 80 $ freine, en tant que gros importateur.",
@@ -75,9 +75,9 @@
     },
     "CHF": {
       "s": {
-        "1j": 1.74,
-        "2j": 1.42,
-        "3j": 0.72
+        "1j": 1.16,
+        "2j": 1.16,
+        "3j": 0.63
       },
       "textes": {
         "1j": "La menace de nouvelles frappes américaines sur l'Iran et les mines annoncées dans Ormuz soutiennent le franc refuge ; le KOF décevant de mercredi freine.",
@@ -90,9 +90,9 @@
     },
     "CAD": {
       "s": {
-        "1j": 1.81,
-        "2j": 1.37,
-        "3j": 0.36
+        "1j": 1.21,
+        "2j": 1.12,
+        "3j": 0.32
       },
       "textes": {
         "1j": "Le WTI repasse au-dessus de 80 $ (+5 %) sur la menace de frappes américaines contre l'Iran, et Pékin prolonge ses exemptions agricoles : soutien net pour le huard aujourd'hui.",
@@ -105,24 +105,24 @@
     },
     "AUD": {
       "s": {
-        "1j": 0.06,
-        "2j": -0.46,
-        "3j": -0.41
+        "1j": 0.76,
+        "2j": 0.2,
+        "3j": 0.14
       },
       "textes": {
-        "1j": "Yuan au plus fort depuis 2022 et PMI chinois un peu meilleurs soutiennent l'AUD, mais la menace de frappes sur l'Iran et les futures américains à -0,4 % freinent.",
-        "2j": "Jour férié le 01/01 : l'AUD suivra la Bourse américaine et le cuivre, taxé à 15 % aux États-Unis dès le 01/01.",
+        "1j": "Le cuivre bondit (+11 % au COMEX) après les droits américains de 15 %, et le yuan reste fort : l'AUD tient mieux que le dollar malgré la menace de frappes sur l'Iran.",
+        "2j": "Jour férié le 01/01 : l'AUD suivra la Bourse américaine et le cuivre.",
         "3j": "Vendredi 02/01 : retour de Wall Street, premier moteur de l'AUD en ce moment.",
         "veille": "Mercredi : AUD la plus faible face au dollar, S&P 500 -0,84 % après le compte rendu du FOMC.",
-        "bascule": "Un rebond net de Wall Street."
+        "bascule": "Un cuivre qui rend son bond ou une frappe américaine sur l'Iran."
       },
-      "le": "2026-12-31T11:18+01:00"
+      "le": "2026-12-31T18:19+01:00"
     },
     "NZD": {
       "s": {
-        "1j": -0.53,
-        "2j": -0.84,
-        "3j": -0.62
+        "1j": -0.33,
+        "2j": -0.53,
+        "3j": -0.27
       },
       "textes": {
         "1j": "Les PMI chinois soutiennent un peu le kiwi, mais la menace de frappes sur l'Iran et la baisse des futures américains pèsent ; aucune donnée néo-zélandaise.",
@@ -135,6 +135,32 @@
     }
   },
   "evenements": [
+    {
+      "id": "41e2f7",
+      "t": "2026-12-31T14:57",
+      "canal": "flux",
+      "duree": 1,
+      "effets": {
+        "USD": 1
+      },
+      "fait": "Taux américain à 10 ans vers 5,154 % (contre 5,109 %) avec le brut ; dollar index +0,18 % à 107,17",
+      "source": "ActionForex",
+      "lien": "https://www.actionforex.com/action-insight/market-overview/665504-oil-jolt-revives-inflation-risks-lifts-yields-as-dollar-closes-a-strong-year/",
+      "ecrit": "2026-12-31T18:19+01:00"
+    },
+    {
+      "id": "a4ecfa",
+      "t": "2026-12-31",
+      "canal": "flux",
+      "duree": 1,
+      "effets": {
+        "AUD": 1
+      },
+      "fait": "Droits américains de 15 % sur le cuivre raffiné dès le 01/01 (30 % en 2028) : cuivre COMEX jusqu'à +18,6 %, encore +11 %",
+      "source": "investingLive",
+      "lien": "https://investinglive.com/commodities/what-trump-s-copper-tariffs-mean-for-the-market-and-why-he-s-doing-it/",
+      "ecrit": "2026-12-31T18:19+01:00"
+    },
     {
       "id": "4634b9",
       "t": "2026-12-31T10:15",
@@ -406,75 +432,6 @@
       "source": "ActionForex",
       "lien": "https://www.actionforex.com/action-insight/market-overview/665285-will-trumps-auto-tariffs-hit-canada-on-january-1-and-can-the-canadian-dollar-weather-the-shock/",
       "ecrit": "2026-12-29T07:25+01:00"
-    },
-    {
-      "id": "4f425c",
-      "t": "2026-12-28T16:30",
-      "canal": "donnée",
-      "duree": 1,
-      "effets": {
-        "USD": -1
-      },
-      "fait": "Indice manufacturier de la Fed de Dallas : -1,9 contre +5 attendu",
-      "source": "FinancialJuice (Fed de Dallas)",
-      "lien": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx",
-      "ecrit": "2026-12-28T23:48+01:00"
-    },
-    {
-      "id": "be816e",
-      "t": "2026-12-28T15:35",
-      "canal": "risque",
-      "duree": 1,
-      "effets": {
-        "USD": 1,
-        "AUD": -1,
-        "NZD": -1,
-        "GBP": -1
-      },
-      "fait": "Trump : il « pourrait y avoir » d'autres frappes contre Cuba",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/news/trump-says-there-could-be-more-strikes-against-cuba/",
-      "ecrit": "2026-12-28T23:48+01:00"
-    },
-    {
-      "id": "db3afd",
-      "t": "2026-12-28T14:30",
-      "canal": "donnée",
-      "duree": 1,
-      "effets": {
-        "USD": -1
-      },
-      "fait": "Déficit commercial américain des biens : 162,7 Md$ contre 147,2 Md$ attendu",
-      "source": "investingLive (Census Bureau)",
-      "lien": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/",
-      "ecrit": "2026-12-28T23:48+01:00"
-    },
-    {
-      "id": "ff605f",
-      "t": "2026-12-28T12:29",
-      "canal": "intervention",
-      "duree": 3,
-      "effets": {
-        "JPY": 1
-      },
-      "fait": "USD/JPY vers 162,70, au plus haut depuis cinq mois : Tokyo est intervenu trois fois au printemps, silence pour l'instant",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
-      "ecrit": "2026-12-28T23:48+01:00"
-    },
-    {
-      "id": "7618dc",
-      "t": "2026-12-28",
-      "canal": "Chine",
-      "duree": 3,
-      "effets": {
-        "AUD": -1,
-        "NZD": -1
-      },
-      "fait": "Pékin promet des « contre-mesures résolues » à la loi américaine sur les puces, sans mesure annoncée",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
-      "ecrit": "2026-12-28T23:48+01:00"
     }
   ],
   "ev": [
