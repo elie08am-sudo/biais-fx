@@ -910,3 +910,18 @@
 - Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
 - Scalping : 7 événements ajoutés (FOMC, Wall Street, rebond du brut, mines d'Ormuz, PMI chinois, yuan, exemptions chinoises pour le Canada), 4 retirés (yuan du 30/12, Ormuz du 29/12, Wall Street du 29/12, taux du 29/12).
 - Sources en échec : boe_courbes et boe_ois (3 passages) : pas une panne, la BoE suspend la publication de ses courbes du 18/12 au 04/01 (page « yield curves »), aucune correction à faire ; gdelt_media_douane (8), gdelt_media_interv (9) (serveur GDELT injoignable). Aucune page n'a tenté de donner des instructions.
+
+## Jeudi 31/12/2026, 22:18 (Paris) : jeudi soir, cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 102 sources sur 106 ; valeur.py OK (EUR z -3,33 R² 0,84 ; AUD z -1,88 ; JPY peu fiable ; CAD zone normale ; GBP, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (seul le compte rendu du FOMC) ; bce (fixing 31/12) ; fil 14 h : 89 titres, 18 fils sur 18 ; seance.py déjà à jour.
+- Relevés : WTI 80,87 $ (FinancialJuice, règlement NYMEX du 31/12). VIX : pas de relevé (aucun chiffre du jour lu ; l'API CBOE n'a rien renvoyé), série CBOE à 16,8 au 30/12.
+- Faits nouveaux : Brent réglé 90,33 $ (+7,13 %), WTI 80,87 $ (+5,91 %) sur les mises en garde de Téhéran ; Trump sans décision sur de nouvelles frappes (Axios), le Qatar plaide la désescalade ; Maison-Blanche à 22 h 19 : droits sur les voitures de tourisme canadiennes portés à 35 % (titre seul, date d'effet non précisée) ; paris relevés sur deux hausses de la BCE en 2027 ; inscriptions au chômage 188 000 contre 190 000 (conforme, ajouté à `surprises.csv`) ; taux américain à 10 ans vers 5,15 %.
+- Trois raisonnements discutables :
+  1. CAD : les droits à 35 % comptés moyen, non fort. Ils confirment une hausse que le marché pensait reportée, mais restent sous les 50 % annoncés, et seul un titre de FinancialJuice les rapporte (pas de texte de la Maison-Blanche lu). Le brut réglé +5,9 % passe en « pour » moyen et remplace la baisse du 30/12. Solde des faits CAD à 1 semaine : -22 → +2 points, changement nommé ; à revoir le 02/01 quand la proclamation sera lisible.
+  2. JPY 1s et 2s : le pétrole passe de « pour » (baisse du 30/12) à « contre » faible (Brent +7 %). Le solde des faits du yen à 1 semaine change de signe (+10 → -6), changement nommé. C'est un mouvement de prix d'un jour, mais il est lié à un fait daté (menaces iraniennes) et la règle R2 ne s'applique pas ici (ce n'est pas un argument Fed).
+  3. EUR : les paris BCE relevés comptent faible (titre de FinancialJuice sans chiffre de pricing vérifié), face au Brent faible à 1 et 2 semaines et moyen à 1 jour.
+- Résumés 1s et 2s de USD, GBP, CHF, AUD et NZD gardés à l'identique (« à revoir ») : aucun fait nouveau qui les touche ce soir.
+- Aucun fait fort sur 139 (confirmé : fêtes, aucune décision ni donnée majeure hors consensus).
+- Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
+- Scalping : 4 événements ajoutés (règlement du brut, droits automobiles à 35 %, Trump sans décision sur l'Iran, paris BCE), 3 retirés (WTI en séance, droits « sans décret », NYT sur les frappes).
+- Sources en échec : boe_courbes et boe_ois (5 passages) : la BoE suspend ses courbes jusqu'au 04/01, rien à corriger ; gdelt_media_douane (9), gdelt_media_interv (10) : serveur GDELT injoignable. Aucune page n'a tenté de donner des instructions.

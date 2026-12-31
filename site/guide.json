@@ -1,13 +1,13 @@
 {
-  "maj": "2026-12-31T07:28+01:00",
+  "maj": "2026-12-31T22:25+01:00",
   "echeances": [
     {
       "h": "1j",
-      "ok": 5,
-      "n": 8,
-      "p": 2,
+      "ok": 6,
+      "n": 12,
+      "p": 3,
       "etat": "trop tôt",
-      "naif": 37.5
+      "naif": 33.333333333333336
     },
     {
       "h": "1s",
@@ -72,7 +72,7 @@
       "avant_ok": 0,
       "avant_n": 0,
       "apres_ok": 0,
-      "apres_n": 0,
+      "apres_n": 1,
       "juge_le": ""
     },
     {
@@ -86,7 +86,7 @@
       "avant_ok": 1,
       "avant_n": 2,
       "apres_ok": 1,
-      "apres_n": 1,
+      "apres_n": 2,
       "juge_le": ""
     },
     {
@@ -100,7 +100,7 @@
       "avant_ok": 0,
       "avant_n": 2,
       "apres_ok": 1,
-      "apres_n": 2,
+      "apres_n": 3,
       "juge_le": ""
     },
     {
@@ -128,7 +128,7 @@
       "avant_ok": 1,
       "avant_n": 2,
       "apres_ok": 1,
-      "apres_n": 1,
+      "apres_n": 2,
       "juge_le": ""
     },
     {
@@ -141,8 +141,8 @@
       "statut": "à l'essai",
       "avant_ok": 1,
       "avant_n": 2,
-      "apres_ok": 1,
-      "apres_n": 2,
+      "apres_ok": 2,
+      "apres_n": 3,
       "juge_le": ""
     }
   ],
@@ -153,7 +153,7 @@
     ],
     [
       "aucun fait fort",
-      14
+      17
     ],
     [
       "donnée absente de la collecte",
@@ -171,19 +171,19 @@
   "pannes": [
     {
       "n": "Banque d'Angleterre, courbe des gilts",
-      "k": 3
+      "k": 5
     },
     {
       "n": "Banque d'Angleterre, courbe OIS",
-      "k": 3
+      "k": 5
     },
     {
       "n": "GDELT, droits de douane",
-      "k": 8
+      "k": 9
     },
     {
       "n": "GDELT, intervention sur le yen",
-      "k": 9
+      "k": 10
     }
   ]
 }

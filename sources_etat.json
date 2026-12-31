@@ -52,14 +52,14 @@
     "nom": "Banque d'Angleterre, courbe des gilts",
     "ok": false,
     "derniere_reussite": "2026-12-29",
-    "echecs_de_suite": 4,
+    "echecs_de_suite": 5,
     "erreur": "dernière donnée trop ancienne (2026-12-17)"
   },
   "boe_ois": {
     "nom": "Banque d'Angleterre, courbe OIS",
     "ok": false,
     "derniere_reussite": "2026-12-29",
-    "echecs_de_suite": 4,
+    "echecs_de_suite": 5,
     "erreur": "dernière donnée trop ancienne (2026-12-17)"
   },
   "fred_IR3TIB01USM156N": {
@@ -368,14 +368,14 @@
     "nom": "GDELT, droits de douane",
     "ok": false,
     "derniere_reussite": "2026-12-27",
-    "echecs_de_suite": 8,
+    "echecs_de_suite": 9,
     "erreur": "connexion impossible ([Errno 104] Connection reset by peer)"
   },
   "gdelt_media_interv": {
     "nom": "GDELT, intervention sur le yen",
     "ok": false,
     "derniere_reussite": null,
-    "echecs_de_suite": 9,
+    "echecs_de_suite": 10,
     "erreur": "api.gdeltproject.org ne répond pas (abandonné pour ce passage)"
   },
   "eurostat_ipch": {

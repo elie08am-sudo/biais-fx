@@ -1,7 +1,7 @@
 {
-  "maj": "2026-12-31T18:19+01:00",
-  "moment": "Le pétrole mène la dernière séance de l'année : Brent vers 89 $ (+4 %) sur la menace de frappes américaines contre l'Iran ; le taux à 10 ans américain monte et le dollar finit l'année fort.",
-  "moment_le": "2026-12-31T18:19+01:00",
+  "maj": "2026-12-31T22:25+01:00",
+  "moment": "Le pétrole finit l'année en flèche (Brent réglé +7 % à 90,33 $) sur l'Iran ; le soir, la Maison-Blanche porte à 35 % les droits sur les voitures canadiennes.",
+  "moment_le": "2026-12-31T22:25+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,126 +15,170 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": 0.83,
-        "2j": 0.63,
-        "3j": 0.64
+        "1j": 0.66,
+        "2j": 0.56,
+        "3j": 0.59
       },
       "textes": {
-        "1j": "Le taux à 10 ans monte vers 5,15 % avec le brut et le dollar index gagne 0,18 % ; inscriptions au chômage conformes (188 000 contre 190 000).",
-        "2j": "Marchés américains fermés le 01/01. Le dollar reste porté par une Fed qui veut monter encore, sans nouvelle donnée.",
-        "3j": "Retour vendredi 02/01 : le dollar suivra les taux et le climat dans le Golfe.",
-        "veille": "Mercredi : PMI de Chicago à 53,9 contre 56 attendu, puis compte rendu du FOMC ferme et Wall Street -0,84 %.",
-        "bascule": "Un brut qui retombe nettement et ramène le taux à 10 ans sous 5,10 %."
+        "1j": "Taux à 10 ans vers 5,15 % avec le brut et compte rendu du FOMC ferme ; inscriptions au chômage conformes (188 000). Le dollar finit l'année fort, sans nouvelle propre ce soir.",
+        "2j": "Marchés fermés le 01/01 ; vendredi 02/01, le dollar suivra le brut et l'Iran.",
+        "3j": "Lundi 05/01 : début de la semaine de l'emploi américain, qui décidera du chemin de la Fed.",
+        "veille": "Mercredi : compte rendu du FOMC ferme, mais PMI de Chicago à 53,9 contre 56 et Wall Street -0,84 %. Le soutien de la Fed joue encore.",
+        "bascule": "Une désescalade nette avec l'Iran qui fait retomber le brut et les taux longs."
       },
-      "le": "2026-12-31T18:19+01:00"
+      "le": "2026-12-31T22:25+01:00"
     },
     "EUR": {
       "s": {
-        "1j": -0.98,
-        "2j": -1.21,
-        "3j": -0.71
+        "1j": -0.62,
+        "2j": -0.58,
+        "3j": -0.33
       },
       "textes": {
-        "1j": "Le brut à plus de 80 $ (+5 %) et l'inflation espagnole sous l'attendu pèsent sur l'euro ; Bourse allemande fermée, aucune donnée de la zone euro.",
-        "2j": "Jour férié le 01/01 : l'euro suivra le pétrole et le dollar.",
-        "3j": "Vendredi 02/01 : retour de la liquidité, sans rendez-vous européen majeur connu.",
-        "veille": "Mercredi : inflation espagnole à 3,4 % contre 3,8 % attendu, M3 sous l'attendu, frappe russe sur le transit du gaz.",
-        "bascule": "Un brut qui retombe sous 76 $ ou une avancée concrète sur l'Ukraine."
+        "1j": "Brent réglé +7 % à 90,33 $ : la facture énergétique pèse sur l'euro, à peine compensée par des paris relevés sur deux hausses de la BCE en 2027.",
+        "2j": "Marchés fermés le 01/01 ; vendredi 02/01, l'euro suivra le brut.",
+        "3j": "Lundi 05/01 : le brut et la BCE restent les deux forces opposées.",
+        "veille": "Mercredi : inflation espagnole 3,4 % contre 3,8 % attendu et M3 sous l'attendu. Cela pèse encore sur les paris de mars.",
+        "bascule": "Un brut retombé sous 85 $ (Brent) sur une désescalade avec l'Iran."
       },
-      "le": "2026-12-31T11:18+01:00"
+      "le": "2026-12-31T22:25+01:00"
     },
     "GBP": {
       "s": {
-        "1j": -0.45,
-        "2j": -0.46,
-        "3j": -0.3
+        "1j": -0.35,
+        "2j": -0.41,
+        "3j": -0.28
       },
       "textes": {
-        "1j": "La baisse de Wall Street après le FOMC et des prix Nationwide sous l'attendu freinent la livre ; aucune donnée britannique aujourd'hui.",
-        "2j": "Jour férié le 01/01 : la livre suivra le climat de risque.",
-        "3j": "Vendredi 02/01 : pas de rendez-vous britannique majeur connu.",
-        "veille": "Mercredi : prix Nationwide -0,4 % sur un mois contre -0,2 % attendu, puis Wall Street -0,84 %.",
-        "bascule": "Un rebond net de Wall Street."
+        "1j": "Aucune nouvelle britannique ; la livre suit le climat de risque, alourdi par la tension avec l'Iran.",
+        "2j": "Marchés fermés le 01/01 ; vendredi 02/01, la livre suivra le climat de risque.",
+        "3j": "Lundi 05/01 : sans nouvelle propre, la livre reste suiveuse du risque.",
+        "veille": "Mercredi : prix Nationwide -0,4 % sur un mois contre -0,2 % attendu. Effet presque épuisé.",
+        "bascule": "Une Bourse américaine en net rebond le 02/01."
       },
-      "le": "2026-12-31T07:28+01:00"
+      "le": "2026-12-31T22:25+01:00"
     },
     "JPY": {
       "s": {
-        "1j": 1.13,
-        "2j": 1.35,
-        "3j": 0.87
+        "1j": 0.8,
+        "2j": 1.15,
+        "3j": 0.79
       },
       "textes": {
-        "1j": "Le yen reste soutenu par la crainte d'une intervention et la menace de frappes sur l'Iran ; le brut au-dessus de 80 $ freine, en tant que gros importateur.",
-        "2j": "Fin d'année et jour férié du 01/01 : liquidité faible, terrain propice à une intervention surprise.",
-        "3j": "Même terrain vendredi : toute déclaration du ministère des Finances compterait double.",
-        "veille": "Mercredi : USD/JPY de 162,79 à 162,05 sur des craintes d'intervention, sans confirmation.",
-        "bascule": "USD/JPY qui repasse au-dessus de 163 sans réaction de Tokyo."
+        "1j": "Menace de frappes sur l'Iran sans décision : soutien de refuge, freiné par un Brent réglé +7 %. Les craintes d'intervention du 30/12 jouent encore.",
+        "2j": "Marchés fermés le 01/01 ; en marché mince, le yen reste sensible à une intervention.",
+        "3j": "Lundi 05/01 : les autorités japonaises peuvent reparler du yen.",
+        "veille": "Mercredi : USD/JPY de 162,79 à 162,05 sur des rumeurs d'intervention, sans confirmation. La crainte reste présente.",
+        "bascule": "Un brut qui continue de monter, ou des autorités japonaises qui restent muettes."
       },
-      "le": "2026-12-31T11:18+01:00"
+      "le": "2026-12-31T22:25+01:00"
     },
     "CHF": {
       "s": {
-        "1j": 1.16,
-        "2j": 1.16,
-        "3j": 0.63
+        "1j": 1.24,
+        "2j": 1.23,
+        "3j": 0.66
       },
       "textes": {
-        "1j": "La menace de nouvelles frappes américaines sur l'Iran et les mines annoncées dans Ormuz soutiennent le franc refuge ; le KOF décevant de mercredi freine.",
-        "2j": "Jour férié le 01/01 : le franc suivra les nouvelles du Golfe.",
-        "3j": "Vendredi 02/01 : pas de rendez-vous suisse majeur connu.",
-        "veille": "Mercredi : KOF à 103,9 contre 105,5 attendu, troisième baisse, et incident signalé près de Fujairah.",
-        "bascule": "Un démenti clair des incidents d'Ormuz ou un apaisement entre Washington et Téhéran."
+        "1j": "Trump dit n'avoir pris aucune décision sur l'Iran et Téhéran menace de riposter : petit soutien de refuge pour le franc.",
+        "2j": "Marchés fermés le 01/01 ; vendredi 02/01, le franc suivra la tension au Moyen-Orient.",
+        "3j": "Lundi 05/01 : le franc suivra la tension au Moyen-Orient.",
+        "veille": "Mercredi : KOF à 103,9 contre 105,5 attendu, troisième baisse. Pèse peu face au risque.",
+        "bascule": "Une désescalade annoncée entre Washington et Téhéran."
       },
-      "le": "2026-12-31T11:18+01:00"
+      "le": "2026-12-31T22:25+01:00"
     },
     "CAD": {
       "s": {
-        "1j": 1.21,
-        "2j": 1.12,
-        "3j": 0.32
+        "1j": -0.19,
+        "2j": -0.35,
+        "3j": -1.24
       },
       "textes": {
-        "1j": "Le WTI repasse au-dessus de 80 $ (+5 %) sur la menace de frappes américaines contre l'Iran, et Pékin prolonge ses exemptions agricoles : soutien net pour le huard aujourd'hui.",
-        "2j": "Les droits américains de 50 % sur les voitures canadiennes tombent le 01/01 sans report publié : le soutien du brut peut s'effacer.",
-        "3j": "Vendredi 02/01 : la réalité des droits sur les voitures et le brut décideront.",
-        "veille": "Mercredi : stocks EIA +4,96 M de barils contre +0,5 M attendu, WTI clôturé à 76,36 $ (-3,26 %). Le rebond d'aujourd'hui efface cette baisse.",
-        "bascule": "Un report officiel des droits sur les voitures, ou un brut retombé sous 76 $."
+        "1j": "Deux chocs opposés : brut réglé +5,9 % (WTI 80,87 $) sur l'Iran, puis droits sur les voitures canadiennes portés à 35 % par la Maison-Blanche alors que le marché attendait un report.",
+        "2j": "Marchés fermés le 01/01 ; vendredi 02/01, première séance pour digérer les droits automobiles.",
+        "3j": "Lundi 05/01 : la date d'effet des droits et le brut décideront.",
+        "veille": "Mercredi : stocks EIA +4,96 M de barils, WTI -3,26 %. Le rebond du 31/12 a effacé cette baisse.",
+        "bascule": "Une date d'effet repoussée, ou un brut retombé sous 76 $."
       },
-      "le": "2026-12-31T11:18+01:00"
+      "le": "2026-12-31T22:25+01:00"
     },
     "AUD": {
       "s": {
-        "1j": 0.76,
-        "2j": 0.2,
-        "3j": 0.14
+        "1j": 0.28,
+        "2j": -0.02,
+        "3j": 0.06
       },
       "textes": {
-        "1j": "Le cuivre bondit (+11 % au COMEX) après les droits américains de 15 %, et le yuan reste fort : l'AUD tient mieux que le dollar malgré la menace de frappes sur l'Iran.",
-        "2j": "Jour férié le 01/01 : l'AUD suivra la Bourse américaine et le cuivre.",
-        "3j": "Vendredi 02/01 : retour de Wall Street, premier moteur de l'AUD en ce moment.",
-        "veille": "Mercredi : AUD la plus faible face au dollar, S&P 500 -0,84 % après le compte rendu du FOMC.",
-        "bascule": "Un cuivre qui rend son bond ou une frappe américaine sur l'Iran."
+        "1j": "La tension avec l'Iran pèse sur l'appétit pour le risque ; en face, PMI chinois des services à 50,0 contre 49,7 et cuivre en flèche après les droits américains.",
+        "2j": "Marchés fermés le 01/01 ; vendredi 02/01, l'AUD suivra la Chine et le risque.",
+        "3j": "Lundi 05/01 : la Chine et la Bourse américaine mèneront.",
+        "veille": "Mercredi : Wall Street -0,84 % après le FOMC. Effet presque épuisé.",
+        "bascule": "Un PMI Caixin nettement sous 50, ou une désescalade qui relance la Bourse."
       },
-      "le": "2026-12-31T18:19+01:00"
+      "le": "2026-12-31T22:25+01:00"
     },
     "NZD": {
       "s": {
-        "1j": -0.33,
-        "2j": -0.53,
-        "3j": -0.27
+        "1j": -0.58,
+        "2j": -0.67,
+        "3j": -0.32
       },
       "textes": {
-        "1j": "Les PMI chinois soutiennent un peu le kiwi, mais la menace de frappes sur l'Iran et la baisse des futures américains pèsent ; aucune donnée néo-zélandaise.",
-        "2j": "Jour férié le 01/01 : le kiwi suivra la Chine et la Bourse américaine.",
-        "3j": "Vendredi 02/01 : même logique, sans rendez-vous local.",
-        "veille": "Mercredi : Wall Street -0,84 % ; kiwi à peu près stable face au panier.",
-        "bascule": "Un rebond net de Wall Street ou une nouvelle mesure chinoise."
+        "1j": "Pas de nouvelle propre ; le kiwi suit le risque, alourdi par la tension avec l'Iran, avec un léger appui des PMI chinois.",
+        "2j": "Marchés fermés le 01/01 ; marché mince, le kiwi suivra le risque.",
+        "3j": "Lundi 05/01 : la Chine et le risque mèneront.",
+        "veille": "Mercredi : Wall Street -0,84 % après le FOMC. Effet presque épuisé.",
+        "bascule": "Une désescalade nette avec l'Iran."
       },
-      "le": "2026-12-31T11:18+01:00"
+      "le": "2026-12-31T22:25+01:00"
     }
   },
   "evenements": [
+    {
+      "id": "739eac",
+      "t": "2026-12-31T22:19",
+      "canal": "politique",
+      "duree": 3,
+      "effets": {
+        "CAD": -2
+      },
+      "fait": "Maison-Blanche : droits sur les voitures de tourisme canadiennes portés à 35 % (50 % annoncés le 24/08) ; le marché pariait sur un report",
+      "source": "FinancialJuice (Maison-Blanche)",
+      "lien": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx",
+      "ecrit": "2026-12-31T22:25+01:00"
+    },
+    {
+      "id": "329b3c",
+      "t": "2026-12-31T20:39",
+      "canal": "pétrole",
+      "duree": 2,
+      "effets": {
+        "CAD": 2,
+        "JPY": -1,
+        "EUR": -1
+      },
+      "fait": "Brent réglé à 90,33 $ (+7,13 %) et WTI à 80,87 $ (+5,91 %), après les mises en garde de Téhéran contre de nouvelles frappes américaines",
+      "source": "FinancialJuice (NYMEX)",
+      "lien": "https://www.financialjuice.com/News/9913245/Brent-crude-futures-settle-at-9033bbl-up-601-713.aspx",
+      "ecrit": "2026-12-31T22:25+01:00"
+    },
+    {
+      "id": "410d16",
+      "t": "2026-12-31T18:57",
+      "canal": "risque",
+      "duree": 2,
+      "effets": {
+        "CHF": 1,
+        "JPY": 1,
+        "AUD": -1,
+        "NZD": -1
+      },
+      "fait": "Trump dit n'avoir pris aucune décision sur de nouvelles frappes contre l'Iran ; le Qatar plaide auprès de lui la désescalade",
+      "source": "FinancialJuice (Axios)",
+      "lien": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx",
+      "ecrit": "2026-12-31T22:25+01:00"
+    },
     {
       "id": "41e2f7",
       "t": "2026-12-31T14:57",
@@ -149,6 +193,19 @@
       "ecrit": "2026-12-31T18:19+01:00"
     },
     {
+      "id": "5e20c9",
+      "t": "2026-12-31T12:09",
+      "canal": "banque centrale",
+      "duree": 2,
+      "effets": {
+        "EUR": 1
+      },
+      "fait": "Les marchés relèvent leurs paris sur la BCE et privilégient deux hausses de 25 pb de plus en 2027",
+      "source": "FinancialJuice",
+      "lien": "https://www.financialjuice.com/News/9912824/Traders-boost-ECB-rate-bets-favour-two-more-25bps-hikes-in-2027.aspx",
+      "ecrit": "2026-12-31T22:25+01:00"
+    },
+    {
       "id": "a4ecfa",
       "t": "2026-12-31",
       "canal": "flux",
@@ -160,37 +217,6 @@
       "source": "investingLive",
       "lien": "https://investinglive.com/commodities/what-trump-s-copper-tariffs-mean-for-the-market-and-why-he-s-doing-it/",
       "ecrit": "2026-12-31T18:19+01:00"
-    },
-    {
-      "id": "4634b9",
-      "t": "2026-12-31T10:15",
-      "canal": "pétrole",
-      "duree": 2,
-      "effets": {
-        "CAD": 2,
-        "JPY": -1,
-        "EUR": -1
-      },
-      "fait": "WTI à plus de 80 $, en hausse d'environ 5 % sur la journée, après les mises en garde de Téhéran contre de nouvelles frappes américaines",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
-      "ecrit": "2026-12-31T11:18+01:00"
-    },
-    {
-      "id": "69073c",
-      "t": "2026-12-31T10:15",
-      "canal": "risque",
-      "duree": 2,
-      "effets": {
-        "CHF": 1,
-        "JPY": 1,
-        "AUD": -1,
-        "NZD": -1
-      },
-      "fait": "New York Times : Trump envisage sérieusement de nouvelles frappes contre l'Iran, sans décision ; Téhéran se dit prêt à riposter",
-      "source": "investingLive (New York Times)",
-      "lien": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
-      "ecrit": "2026-12-31T11:18+01:00"
     },
     {
       "id": "f1f698",
@@ -419,19 +445,6 @@
       "source": "ActionForex",
       "lien": "https://www.actionforex.com/action-insight/market-overview/665337-global-bond-yields-climb-ahead-of-2027-borrowing-test-yen-weakness-stands-out/",
       "ecrit": "2026-12-29T22:25+01:00"
-    },
-    {
-      "id": "355133",
-      "t": "2026-12-29T05:46",
-      "canal": "politique",
-      "duree": 3,
-      "effets": {
-        "CAD": -1
-      },
-      "fait": "Droits de douane de 50 % sur les voitures canadiennes prévus le 01/01 : toujours aucun décret, le marché parie sur un report",
-      "source": "ActionForex",
-      "lien": "https://www.actionforex.com/action-insight/market-overview/665285-will-trumps-auto-tariffs-hit-canada-on-january-1-and-can-the-canadian-dollar-weather-the-shock/",
-      "ecrit": "2026-12-29T07:25+01:00"
     }
   ],
   "ev": [
@@ -454,12 +467,12 @@
   ],
   "suivi": {
     "1j": {
-      "n": 14,
-      "bons": 10
+      "n": 22,
+      "bons": 12
     },
     "2j": {
-      "n": 0,
-      "bons": 0
+      "n": 14,
+      "bons": 11
     },
     "3j": {
       "n": 0,
