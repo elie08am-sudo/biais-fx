@@ -925,3 +925,19 @@
 - Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
 - Scalping : 4 événements ajoutés (règlement du brut, droits automobiles à 35 %, Trump sans décision sur l'Iran, paris BCE), 3 retirés (WTI en séance, droits « sans décret », NYT sur les frappes).
 - Sources en échec : boe_courbes et boe_ois (5 passages) : la BoE suspend ses courbes jusqu'au 04/01, rien à corriger ; gdelt_media_douane (9), gdelt_media_interv (10) : serveur GDELT injoignable. Aucune page n'a tenté de donner des instructions.
+
+## Vendredi 01/01/2027, 07:18 (Paris) : vendredi matin (jour férié), cases 1j, 1s, 2s (24)
+
+- Scripts : collecte 101 sources sur 106 ; valeur.py OK (EUR z -3,32 R² 0,84 ; AUD z -1,88 ; JPY peu fiable ; CAD zone normale ; GBP, NZD, CHF indisponibles) ; calendrier : semaine suivante 404 (aucun rendez-vous du jour ; ActionForex : « New Year Holiday ») ; bce (fixing 31/12) ; moteurs : USD et AUD, le taux américain à 2 ans prend le dessus sur 20 jours ; fil 14 h : 68 titres, 18 fils sur 18 ; seance.py déjà à jour.
+- Relevés : aucun. Marchés fermés le 01/01 ; le WTI du 31/12 (80,87 $) est déjà relevé, le VIX n'a aucun chiffre du jour.
+- Faits nouveaux : Maison-Blanche (31/12, 22 h 38) : les droits à 35 % ne frappent que la part non américaine des voitures conformes à l'ACEUM ; Carney (01/01, 00 h 00) : mesures injustifiées, le Canada agira ; Trump (01/01, 02 h 55) : accord « probable » avec le Canada (titre seul de FinancialJuice, non recoupé) ; UKMTO (01/01, 01 h 10) : pétrolier touché par un projectile à 9 milles au nord de Sohar. Exportations coréennes +103 % non retenues (aucun canal direct sur le G8).
+- Trois raisonnements discutables :
+  1. CAD : la précision ACEUM réduit la portée des droits, mais le fait reste moyen ; Carney (contre) et Trump (pour) comptent faible chacun, ce dernier sur un titre sans texte. Solde des faits CAD 1s inchangé (-1), les mesures laissent le CAD dernier ou avant-dernier.
+  2. Incident de Sohar compté faible : pour CHF (risque) et CAD (pétrole) à 1 jour, contre JPY (pétrole). Aucun marché pétrolier ouvert pour confirmer ; à relire le 04/01.
+  3. Faits trop anciens retirés : résumé des opinions de la BoJ et production industrielle (JPY 1j, 28/12), pause de la BoE du 17/12 (GBP 2s, 15 jours), délibérations de la BoC (CAD 1s, 9 jours). Solde GBP 2s -3 → -1, sous le seuil. Les textes 1j parlaient d'une « séance du 02/01 », qui est un samedi : corrigé en séance du 04/01.
+- Résumés 1s et 2s de USD, EUR, GBP (1s), JPY, CHF, AUD et NZD gardés à l'identique (« à revoir ») : jour férié, aucun fait nouveau qui les touche.
+- Aucun fait fort sur 144 (confirmé : jour férié, aucune décision ni donnée).
+- Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
+- Scalping : 4 événements ajoutés (droits ACEUM, Carney, Trump sur un accord, Sohar), 1 retiré (droits du 31/12 22 h 19, remplacé).
+- Sources en échec : boe_courbes et boe_ois (6) : suspension de la BoE jusqu'au 04/01 ; gdelt_media_douane (10), gdelt_media_interv (11), gdelt_media_ormuz : serveur GDELT injoignable. Aucune page n'a tenté de donner des instructions.
+- Git : la branche `main` distante s'arrêtait au passage du 31/12 matin (768dea5) ; les commits suivants n'étaient que locaux.

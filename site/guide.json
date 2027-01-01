@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-31T22:25+01:00",
+  "maj": "2027-01-01T07:25+01:00",
   "echeances": [
     {
       "h": "1j",
@@ -148,42 +148,42 @@
   ],
   "controles": [
     [
-      "chiffre inexact",
-      19
+      "aucun fait fort",
+      21
     ],
     [
-      "aucun fait fort",
-      17
+      "chiffre inexact",
+      19
     ],
     [
       "donnée absente de la collecte",
       8
     ],
     [
-      "avis présenté comme un fait",
-      3
+      "fait trop ancien",
+      5
     ],
     [
-      "fait trop ancien",
-      1
+      "avis présenté comme un fait",
+      3
     ]
   ],
   "pannes": [
     {
       "n": "Banque d'Angleterre, courbe des gilts",
-      "k": 5
+      "k": 6
     },
     {
       "n": "Banque d'Angleterre, courbe OIS",
-      "k": 5
+      "k": 6
     },
     {
       "n": "GDELT, droits de douane",
-      "k": 9
+      "k": 10
     },
     {
       "n": "GDELT, intervention sur le yen",
-      "k": 10
+      "k": 11
     }
   ]
 }

@@ -1,4 +1,4 @@
-# GUIDE · 31/12/2026 22:25
+# GUIDE · 01/01/2027 07:25
 
 Refait par `scripts/guide.py` à chaque passage. Ne pas modifier à la main : ce serait effacé au passage suivant.
 
@@ -50,10 +50,10 @@ Là où l'intervalle contient 50 %, les mesures ne battent pas le hasard : un pe
 
 ## Erreurs relevées au contrôle, 7 jours
 
+- aucun fait fort : 21
 - chiffre inexact : 19
-- aucun fait fort : 17
 - donnée absente de la collecte : 8
+- fait trop ancien : 5
 - avis présenté comme un fait : 3
-- fait trop ancien : 1
 
-Sources en panne depuis trois passages ou plus : Banque d'Angleterre, courbe des gilts (5), Banque d'Angleterre, courbe OIS (5), GDELT, droits de douane (9), GDELT, intervention sur le yen (10).
+Sources en panne depuis trois passages ou plus : Banque d'Angleterre, courbe des gilts (6), Banque d'Angleterre, courbe OIS (6), GDELT, droits de douane (10), GDELT, intervention sur le yen (11).
