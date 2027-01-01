@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01T11:18+01:00",
+  "maj": "2027-01-01T15:18+01:00",
   "moment": "Jour férié, marchés presque fermés : le Golfe (pétrolier touché près de Sohar, Brent +7 % le 31/12) et les droits automobiles sur le Canada mènent jusqu'à la reprise du 04/01.",
   "moment_le": "2027-01-01T11:18+01:00",
   "ordre": [
@@ -15,9 +15,9 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": 0.31,
-        "2j": 0.39,
-        "3j": 0.46
+        "1j": 0.26,
+        "2j": 0.41,
+        "3j": 0.49
       },
       "textes": {
         "1j": "Pas de nouvelle américaine propre : le dollar garde l'appui du compte rendu ferme du FOMC et du taux à 10 ans vers 5,15 %. Marchés américains fermés aujourd'hui.",
@@ -30,9 +30,9 @@
     },
     "EUR": {
       "s": {
-        "1j": -0.3,
-        "2j": -0.4,
-        "3j": -0.26
+        "1j": -0.24,
+        "2j": -0.35,
+        "3j": -0.24
       },
       "textes": {
         "1j": "Brent à 90,33 $ après +7 % le 31/12 et pétrolier touché près de Sohar : le coût de l'énergie pèse sur l'euro ; les paris relevés sur la BCE freinent la baisse. Marchés fermés.",
@@ -45,9 +45,9 @@
     },
     "GBP": {
       "s": {
-        "1j": -0.17,
-        "2j": -0.28,
-        "3j": -0.21
+        "1j": -0.13,
+        "2j": -0.25,
+        "3j": -0.2
       },
       "textes": {
         "1j": "Aucune nouvelle britannique et Londres fermé : la livre suit le climat de risque, un peu freiné par la tension dans le Golfe, après l'indice Nationwide sous l'attendu.",
@@ -60,9 +60,9 @@
     },
     "JPY": {
       "s": {
-        "1j": 0.94,
-        "2j": 1.17,
-        "3j": 0.82
+        "1j": 0.73,
+        "2j": 0.98,
+        "3j": 0.7
       },
       "textes": {
         "1j": "Pétrolier touché près de Sohar et menaces iraniennes : le yen garde son rôle de refuge, avec la crainte d'intervention du 30/12 ; le brut cher le freine. Tokyo est fermé.",
@@ -75,9 +75,9 @@
     },
     "CHF": {
       "s": {
-        "1j": 1.15,
-        "2j": 1.22,
-        "3j": 0.72
+        "1j": 0.91,
+        "2j": 1.09,
+        "3j": 0.66
       },
       "textes": {
         "1j": "Un pétrolier touché près de Sohar dans la nuit s'ajoute aux menaces entre Washington et Téhéran : la demande de refuge soutient le franc, en séance très mince (jour férié).",
@@ -91,8 +91,8 @@
     "CAD": {
       "s": {
         "1j": -0.01,
-        "2j": -0.58,
-        "3j": -1.17
+        "2j": -0.52,
+        "3j": -1.08
       },
       "textes": {
         "1j": "Droits automobiles confirmés à 35 % mais seulement sur la part non américaine, Carney promet d'agir, Trump juge un accord « probable » : les trois se compensent ; le brut à 80,87 $ soutient.",
@@ -105,7 +105,7 @@
     },
     "AUD": {
       "s": {
-        "1j": 0.13,
+        "1j": 0.1,
         "2j": -0.01,
         "3j": 0.04
       },
@@ -120,9 +120,9 @@
     },
     "NZD": {
       "s": {
-        "1j": -0.28,
-        "2j": -0.46,
-        "3j": -0.25
+        "1j": -0.22,
+        "2j": -0.41,
+        "3j": -0.23
       },
       "textes": {
         "1j": "Aucune nouvelle néo-zélandaise : le NZD subit la tension dans le Golfe (pétrolier touché près de Sohar), les PMI chinois ne le soutiennent plus guère. Wellington fermé.",
@@ -459,44 +459,9 @@
       "source": "investingLive (Nationwide)",
       "lien": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
       "ecrit": "2026-12-30T11:19+01:00"
-    },
-    {
-      "id": "c34129",
-      "t": "2026-12-29T15:00",
-      "canal": "donnée",
-      "duree": 1,
-      "effets": {
-        "USD": -1
-      },
-      "fait": "Prix des logements américains (FHFA) : -0,6 % sur un mois contre +0,1 % attendu ; Case-Shiller 20 villes conforme (2,45 %)",
-      "source": "FinancialJuice",
-      "lien": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx?xy=rss",
-      "ecrit": "2026-12-29T15:19+01:00"
-    },
-    {
-      "id": "38aafb",
-      "t": "2026-12-29T13:43",
-      "canal": "banque centrale",
-      "duree": 1,
-      "effets": {
-        "JPY": 1
-      },
-      "fait": "Taux japonais à 10 ans vers 2,80 %, contre 2,506 % plus tôt dans le mois ; le yen reste la devise la plus faible de la semaine",
-      "source": "ActionForex",
-      "lien": "https://www.actionforex.com/action-insight/market-overview/665337-global-bond-yields-climb-ahead-of-2027-borrowing-test-yen-weakness-stands-out/",
-      "ecrit": "2026-12-29T22:25+01:00"
     }
   ],
-  "ev": [
-    {
-      "t": "2026-12-31T23:00Z",
-      "dev": "CAD",
-      "titre": "Échéance des droits de douane américains de 50 % sur les voitures canadiennes",
-      "fort": true,
-      "prevu": "aucun décret ni report publié au 31/12",
-      "prec": ""
-    }
-  ],
+  "ev": [],
   "suivi": {
     "1j": {
       "n": 22,
