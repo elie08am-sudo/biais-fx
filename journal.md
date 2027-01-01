@@ -940,4 +940,3 @@
 - Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
 - Scalping : 4 événements ajoutés (droits ACEUM, Carney, Trump sur un accord, Sohar), 1 retiré (droits du 31/12 22 h 19, remplacé).
 - Sources en échec : boe_courbes et boe_ois (6) : suspension de la BoE jusqu'au 04/01 ; gdelt_media_douane (10), gdelt_media_interv (11), gdelt_media_ormuz : serveur GDELT injoignable. Aucune page n'a tenté de donner des instructions.
-- Git : la branche `main` distante s'arrêtait au passage du 31/12 matin (768dea5) ; les commits suivants n'étaient que locaux.
