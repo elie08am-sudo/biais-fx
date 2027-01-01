@@ -496,20 +496,26 @@ def cmd_verifier():
 
 
 def cmd_releve():
-    """page.py releve <vix|wti> <valeur> <source> : dernier cours lu dans le fil, pour que les mesures courtes ne datent pas de plusieurs jours."""
+    """page.py releve <vix|wti> <valeur> [AAAA-MM-JJ] <source> : dernier cours lu dans le fil, pour que les mesures courtes ne datent pas de plusieurs jours."""
     if len(sys.argv) < 5 or sys.argv[2] not in ("vix", "wti"):
-        sys.exit("usage : python scripts/page.py releve <vix|wti> <valeur> <source>")
+        sys.exit("usage : python scripts/page.py releve <vix|wti> <valeur> [AAAA-MM-JJ, jour de la cotation] <source>")
     cle, v = sys.argv[2], float(sys.argv[3].replace(",", "."))
+    le = jour(sys.argv[4]) if re.fullmatch(r"\d{4}-\d\d-\d\d", sys.argv[4]) else None
+    source, le = " ".join(sys.argv[5 if le else 4:]), le or AUJ
+    if le > AUJ or not source:
+        sys.exit("refusé : date dans le futur, ou source absente")
     s = ((lire_json(os.path.join("donnees", "series.json"), {}) or {}).get("series") or {}).get(cle)
     if not s:
         sys.exit(f"{cle} : aucune série officielle à prolonger. Lance d'abord la collecte.")
     (j, avant), borne = s[-1], {"vix": .7, "wti": .3}[cle]
+    if le.toordinal() <= j:
+        sys.exit(f"inutile : la série officielle va déjà jusqu'au {dt.date.fromordinal(j).isoformat()}")
     if v <= 0 or abs(math.log(v / avant)) > borne:
         sys.exit(f"refusé : {v} contre {avant} le {dt.date.fromordinal(j).isoformat()}, écart invraisemblable. Vérifie l'unité et la source.")
     r = lire_json(os.path.join("donnees", "releves.json"), {}) or {}
-    r[cle] = {"v": v, "date": AUJ.isoformat(), "source": " ".join(sys.argv[4:])}
+    r[cle] = {"v": v, "date": le.isoformat(), "source": source}
     ecrire_json(os.path.join("donnees", "releves.json"), r)
-    print(f"{cle} : {v} le {AUJ.isoformat()} ({r[cle]['source']}), après {avant} le {dt.date.fromordinal(j).isoformat()}, soit {100 * (v / avant - 1):+.1f} %")
+    print(f"{cle} : {v} le {le.isoformat()} ({r[cle]['source']}), après {avant} le {dt.date.fromordinal(j).isoformat()}, soit {100 * (v / avant - 1):+.1f} %")
 
 
 def cmd_recalculer():

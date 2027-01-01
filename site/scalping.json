@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01T11:18+01:00",
+  "maj": "2027-01-01T15:56+01:00",
   "moment": "Jour férié, marchés presque fermés : le Golfe (pétrolier touché près de Sohar, Brent +7 % le 31/12) et les droits automobiles sur le Canada mènent jusqu'à la reprise du 04/01.",
   "moment_le": "2027-01-01T11:18+01:00",
   "ordre": [
@@ -15,24 +15,24 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": 0.31,
-        "2j": 0.39,
-        "3j": 0.46
+        "1j": 0.03,
+        "2j": 0.21,
+        "3j": 0.42
       },
       "textes": {
-        "1j": "Pas de nouvelle américaine propre : le dollar garde l'appui du compte rendu ferme du FOMC et du taux à 10 ans vers 5,15 %. Marchés américains fermés aujourd'hui.",
+        "1j": "Marchés américains fermés. Le ton ferme de la Fed reste compté, affaibli par des données ratées. Le bond du taux à 10 ans jeudi a déjà joué : il ne dit rien de lundi.",
         "2j": "Le soutien du FOMC reste ; les données d'activité décevantes (Chicago, FHFA) le limitent. Aucune annonce avant le 04/01.",
         "3j": "Le dollar suit le taux à 10 ans et le Golfe ; les premières données américaines de janvier seront le prochain test.",
-        "veille": "Le 31/12, le taux à 10 ans est monté vers 5,15 % avec le brut et les inscriptions au chômage sont sorties conformes (188 000).",
-        "bascule": "Un taux à 10 ans qui repasse sous 5 %, ou une désescalade qui fait retomber le brut."
+        "veille": "Jeudi, le taux à 10 ans a pris 14 points de base à 5,20 % : c'est lui qui a porté le dollar, la devise la plus forte de la semaine.",
+        "bascule": "Un taux à 10 ans qui repasse sous 5,05 % à la reprise, ou une désescalade qui fait retomber le brut."
       },
-      "le": "2027-01-01T07:24+01:00"
+      "le": "2027-01-01T15:56+01:00"
     },
     "EUR": {
       "s": {
-        "1j": -0.3,
-        "2j": -0.4,
-        "3j": -0.26
+        "1j": 0.27,
+        "2j": 0.37,
+        "3j": 0.15
       },
       "textes": {
         "1j": "Brent à 90,33 $ après +7 % le 31/12 et pétrolier touché près de Sohar : le coût de l'énergie pèse sur l'euro ; les paris relevés sur la BCE freinent la baisse. Marchés fermés.",
@@ -45,9 +45,9 @@
     },
     "GBP": {
       "s": {
-        "1j": -0.17,
-        "2j": -0.28,
-        "3j": -0.21
+        "1j": -0.11,
+        "2j": -0.16,
+        "3j": -0.12
       },
       "textes": {
         "1j": "Aucune nouvelle britannique et Londres fermé : la livre suit le climat de risque, un peu freiné par la tension dans le Golfe, après l'indice Nationwide sous l'attendu.",
@@ -60,24 +60,24 @@
     },
     "JPY": {
       "s": {
-        "1j": 0.94,
-        "2j": 1.17,
-        "3j": 0.82
+        "1j": 1.64,
+        "2j": 1.42,
+        "3j": 0.78
       },
       "textes": {
         "1j": "Pétrolier touché près de Sohar et menaces iraniennes : le yen garde son rôle de refuge, avec la crainte d'intervention du 30/12 ; le brut cher le freine. Tokyo est fermé.",
         "2j": "Le refuge et la crainte d'intervention prolongent le mouvement ; un brut qui continue de monter le couperait, le Japon important son énergie.",
         "3j": "Pas d'annonce japonaise avant la reprise ; le yen suit le Golfe et le brut.",
-        "veille": "Le 31/12, le Brent a pris 7 % à 90,33 $, ce qui pèse sur le yen, mais la tension géopolitique l'a soutenu comme refuge.",
+        "veille": "Jeudi, le bond du taux américain et du brut pesait sur le yen, la crainte d'une intervention le retenait : il a fini stable face aux autres.",
         "bascule": "Un brut en nette hausse à la reprise du 04/01, ou une désescalade dans le Golfe."
       },
-      "le": "2027-01-01T07:24+01:00"
+      "le": "2027-01-01T15:56+01:00"
     },
     "CHF": {
       "s": {
-        "1j": 1.15,
-        "2j": 1.22,
-        "3j": 0.72
+        "1j": 1.4,
+        "2j": 1.07,
+        "3j": 0.53
       },
       "textes": {
         "1j": "Un pétrolier touché près de Sohar dans la nuit s'ajoute aux menaces entre Washington et Téhéran : la demande de refuge soutient le franc, en séance très mince (jour férié).",
@@ -90,9 +90,9 @@
     },
     "CAD": {
       "s": {
-        "1j": -0.01,
-        "2j": -0.58,
-        "3j": -1.17
+        "1j": -1.29,
+        "2j": -1.65,
+        "3j": -1.76
       },
       "textes": {
         "1j": "Droits automobiles confirmés à 35 % mais seulement sur la part non américaine, Carney promet d'agir, Trump juge un accord « probable » : les trois se compensent ; le brut à 80,87 $ soutient.",
@@ -105,9 +105,9 @@
     },
     "AUD": {
       "s": {
-        "1j": 0.13,
-        "2j": -0.01,
-        "3j": 0.04
+        "1j": 0.35,
+        "2j": 0.09,
+        "3j": 0.13
       },
       "textes": {
         "1j": "Aucune nouvelle australienne : l'AUD garde l'appui des droits américains sur le cuivre (cours en flèche) et des PMI chinois, contre la tension dans le Golfe. Sydney fermé.",
@@ -120,9 +120,9 @@
     },
     "NZD": {
       "s": {
-        "1j": -0.28,
-        "2j": -0.46,
-        "3j": -0.25
+        "1j": -0.33,
+        "2j": -0.42,
+        "3j": -0.16
       },
       "textes": {
         "1j": "Aucune nouvelle néo-zélandaise : le NZD subit la tension dans le Golfe (pétrolier touché près de Sohar), les PMI chinois ne le soutiennent plus guère. Wellington fermé.",
@@ -189,19 +189,58 @@
       "ecrit": "2027-01-01T07:24+01:00"
     },
     {
-      "id": "329b3c",
-      "t": "2026-12-31T20:39",
+      "id": "m-bourse-1231",
+      "t": "2026-12-31T22:00",
+      "canal": "risque",
+      "duree": 1,
+      "effets": {
+        "AUD": -1,
+        "NZD": -1,
+        "CAD": -1,
+        "CHF": 1,
+        "JPY": 1
+      },
+      "moteur": "bourse",
+      "var": -0.9,
+      "valeur": "7 266",
+      "fait": "S&P 500 : 7 266, -0,9 % sur la séance",
+      "source": "Clôture de New York (Kavi Market Brief)",
+      "lien": "https://kavimarketbrief.substack.com/p/market-brief-dec-31-2026-priced-for",
+      "ecrit": "2027-01-01T15:56+01:00"
+    },
+    {
+      "id": "m-taux-1231",
+      "t": "2026-12-31T21:00",
+      "canal": "taux",
+      "duree": 1,
+      "effets": {
+        "USD": 2,
+        "JPY": -2
+      },
+      "moteur": "taux",
+      "var": 14.1,
+      "valeur": "5,20 %",
+      "fait": "Taux américain à 10 ans : 5,20 %, +14,1 pb sur la séance",
+      "source": "Tradeweb (Kavi Market Brief)",
+      "lien": "https://kavimarketbrief.substack.com/p/market-brief-dec-31-2026-priced-for",
+      "ecrit": "2027-01-01T15:56+01:00"
+    },
+    {
+      "id": "m-petrole-1231",
+      "t": "2026-12-31T20:30",
       "canal": "pétrole",
-      "duree": 2,
+      "duree": 1,
       "effets": {
         "CAD": 2,
-        "JPY": -1,
-        "EUR": -1
+        "JPY": -1
       },
-      "fait": "Brent réglé à 90,33 $ (+7,13 %) et WTI à 80,87 $ (+5,91 %), après les mises en garde de Téhéran contre de nouvelles frappes américaines",
+      "moteur": "petrole",
+      "var": 5.91,
+      "valeur": "80,87 $",
+      "fait": "WTI : 80,87 $, +5,9 % sur la séance",
       "source": "FinancialJuice (NYMEX)",
       "lien": "https://www.financialjuice.com/News/9913245/Brent-crude-futures-settle-at-9033bbl-up-601-713.aspx",
-      "ecrit": "2026-12-31T22:25+01:00"
+      "ecrit": "2027-01-01T15:56+01:00"
     },
     {
       "id": "410d16",
@@ -218,19 +257,6 @@
       "source": "FinancialJuice (Axios)",
       "lien": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx",
       "ecrit": "2026-12-31T22:25+01:00"
-    },
-    {
-      "id": "41e2f7",
-      "t": "2026-12-31T14:57",
-      "canal": "flux",
-      "duree": 1,
-      "effets": {
-        "USD": 1
-      },
-      "fait": "Taux américain à 10 ans vers 5,154 % (contre 5,109 %) avec le brut ; dollar index +0,18 % à 107,17",
-      "source": "ActionForex",
-      "lien": "https://www.actionforex.com/action-insight/market-overview/665504-oil-jolt-revives-inflation-risks-lifts-yields-as-dollar-closes-a-strong-year/",
-      "ecrit": "2026-12-31T18:19+01:00"
     },
     {
       "id": "5e20c9",
@@ -313,21 +339,6 @@
       "ecrit": "2026-12-31T07:28+01:00"
     },
     {
-      "id": "2a0934",
-      "t": "2026-12-30T22:00",
-      "canal": "risque",
-      "duree": 1,
-      "effets": {
-        "AUD": -1,
-        "NZD": -1,
-        "GBP": -1
-      },
-      "fait": "Wall Street en baisse après le compte rendu : S&P 500 -0,84 %, Nasdaq -0,83 % ; taux à 2 ans à 4,845 % (-1,9 pb)",
-      "source": "investingLive",
-      "lien": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/",
-      "ecrit": "2026-12-31T07:28+01:00"
-    },
-    {
       "id": "760f86",
       "t": "2026-12-30T20:00",
       "canal": "banque centrale",
@@ -339,20 +350,6 @@
       "source": "Réserve fédérale",
       "lien": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
       "ecrit": "2026-12-31T07:28+01:00"
-    },
-    {
-      "id": "36e434",
-      "t": "2026-12-30T16:30",
-      "canal": "pétrole",
-      "duree": 2,
-      "effets": {
-        "CAD": -2,
-        "JPY": 1
-      },
-      "fait": "Stocks de brut EIA : +4,96 M de barils contre +0,5 M attendu, après l'API à +8,5 M ; WTI vers 76,8 $ (plus de -2 %), Brent vers 85,1 $",
-      "source": "investingLive / ActionForex",
-      "lien": "https://investinglive.com/commodities/us-crude-oil-inventories-rise-4-960m-vs-2-100m-expected/",
-      "ecrit": "2026-12-30T18:19+01:00"
     },
     {
       "id": "e45661",
@@ -472,210 +469,54 @@
       "source": "FinancialJuice",
       "lien": "https://www.financialjuice.com/News/9910505/US-House-Price-Index-MoM-Actual--06-Forecast-01-Previous-00.aspx?xy=rss",
       "ecrit": "2026-12-29T15:19+01:00"
+    }
+  ],
+  "ev": [],
+  "ecartes": [
+    "329b3c",
+    "41e2f7",
+    "2a0934",
+    "36e434",
+    "38aafb"
+  ],
+  "absents": {},
+  "bilan": {
+    "depuis": "2026-12-28T23:48+01:00",
+    "matin": {
+      "n": 23,
+      "bons": 16,
+      "moy": 0.05,
+      "seances": 3
     },
-    {
-      "id": "38aafb",
-      "t": "2026-12-29T13:43",
-      "canal": "banque centrale",
-      "duree": 1,
-      "effets": {
-        "JPY": 1
-      },
-      "fait": "Taux japonais à 10 ans vers 2,80 %, contre 2,506 % plus tôt dans le mois ; le yen reste la devise la plus faible de la semaine",
-      "source": "ActionForex",
-      "lien": "https://www.actionforex.com/action-insight/market-overview/665337-global-bond-yields-climb-ahead-of-2027-borrowing-test-yen-weakness-stands-out/",
-      "ecrit": "2026-12-29T22:25+01:00"
-    }
-  ],
-  "ev": [
-    {
-      "t": "2026-12-31T23:00Z",
-      "dev": "CAD",
-      "titre": "Échéance des droits de douane américains de 50 % sur les voitures canadiennes",
-      "fort": true,
-      "prevu": "aucun décret ni report publié au 31/12",
-      "prec": ""
-    }
-  ],
-  "suivi": {
-    "1j": {
-      "n": 22,
-      "bons": 12
+    "tous": {
+      "n": 80,
+      "bons": 56,
+      "moy": 0.054,
+      "seances": 3
+    },
+    "fige": {
+      "n": 21,
+      "bons": 15,
+      "moy": 0.061,
+      "seances": 3
     },
     "2j": {
-      "n": 14,
-      "bons": 11
+      "n": 58,
+      "bons": 39,
+      "moy": 0.141,
+      "seances": 2
     },
     "3j": {
-      "n": 0,
-      "bons": 0
+      "n": 28,
+      "bons": 23,
+      "moy": 0.289,
+      "seances": 1
+    },
+    "w": {
+      "n": 17,
+      "bons": 11,
+      "moy": 0.089,
+      "seances": 3
     }
-  },
-  "mesure": [
-    {
-      "le": "2026-12-28T23:48+01:00",
-      "1j": [
-        0.22,
-        0.83,
-        -1.04,
-        1.35,
-        -0.03,
-        -1.84,
-        -2.21,
-        -2.21
-      ],
-      "2j": [
-        0.91,
-        0.91,
-        -1.04,
-        1.89,
-        -0.02,
-        -2.22,
-        -2.89,
-        -2.89
-      ],
-      "3j": [
-        0.54,
-        0.47,
-        -0.59,
-        1.76,
-        -0.01,
-        -1.16,
-        -2.38,
-        -2.38
-      ]
-    },
-    {
-      "le": "2026-12-29T07:25+01:00",
-      "1j": [
-        -0.74,
-        -0.89,
-        -0.67,
-        0.33,
-        -0.02,
-        -0.29,
-        -0.54,
-        -0.54
-      ],
-      "2j": [
-        0.26,
-        -0.94,
-        -0.84,
-        0.31,
-        -0.02,
-        -0.53,
-        -1.85,
-        -1.85
-      ],
-      "3j": [
-        0.22,
-        -0.48,
-        -0.51,
-        0.87,
-        -0.01,
-        -0.81,
-        -1.81,
-        -1.81
-      ]
-    },
-    {
-      "le": "2026-12-30T07:26+01:00",
-      "1j": [
-        1.07,
-        0.87,
-        -0.17,
-        0.93,
-        1.04,
-        -1.16,
-        -0.2,
-        -0.94
-      ],
-      "2j": [
-        1.08,
-        0.47,
-        -0.42,
-        0.85,
-        0.71,
-        -1.2,
-        -1.11,
-        -1.54
-      ],
-      "3j": [
-        0.69,
-        0.24,
-        -0.32,
-        0.93,
-        0.4,
-        -1.05,
-        -1.28,
-        -1.5
-      ]
-    },
-    {
-      "le": "2026-12-31T07:28+01:00",
-      "1j": [
-        0.13,
-        -1.43,
-        -0.88,
-        1.35,
-        1.11,
-        1.46,
-        1.21,
-        0.47
-      ],
-      "2j": [
-        0.59,
-        -1.01,
-        -0.84,
-        1.55,
-        0.66,
-        0.12,
-        0.31,
-        -0.12
-      ],
-      "3j": [
-        0.81,
-        -0.57,
-        -0.57,
-        1.12,
-        0.37,
-        -0.33,
-        -0.18,
-        -0.4
-      ]
-    },
-    {
-      "le": "2027-01-01T07:24+01:00",
-      "1j": [
-        0.39,
-        -0.37,
-        -0.21,
-        1.18,
-        1.44,
-        -0.02,
-        0.16,
-        -0.35
-      ],
-      "2j": [
-        0.43,
-        -0.44,
-        -0.32,
-        1.31,
-        1.37,
-        -0.65,
-        -0.02,
-        -0.52
-      ],
-      "3j": [
-        0.5,
-        -0.28,
-        -0.23,
-        0.88,
-        0.77,
-        -1.26,
-        0.05,
-        -0.27
-      ]
-    }
-  ]
+  }
 }

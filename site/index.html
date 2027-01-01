@@ -885,9 +885,9 @@ function peindreAgenda() {
   const fin = isoDe(T(localIso()) + (DUREE[S.h] || 30)*864e5);
   $("agenda").innerHTML = rdv().slice(0,6).map(e => `<li><button data-dev="${esc(e.devise)}" class="${e.quand.slice(0,10) > fin ? "loin" : ""}"><span class="hd">${esc(e.devise)}<strong>${dans(e.quand)}</strong></span><b>${esc(e.evenement)}</b><em>${qd(e.quand)}${e.attendu ? " · " + esc(e.attendu) : ""}</em></button></li>`).join("") || `<li class="rien">Aucun rendez-vous à venir.</li>`;
 }
-function manque() { // dernier passage prévu (7 h 17 et 22 h 17, heure de Paris) absent plus d'une heure après
+function manque() { // dernier passage prévu (vers 7 h et vers 22 h, heure de Paris) absent plus d'une heure après ; admis jusqu'à 1 h 30 plus tôt
   if (G.exemple) return null; const j = new Intl.DateTimeFormat("sv-SE", {timeZone:"Europe/Paris", dateStyle:"short"}).format(new Date()), hier = isoDe(T(j)-864e5);
-  const p = [[j,"22:17"],[j,"07:17"],[hier,"22:17"]].find(([a,b]) => parisMs(`${a}T${b}`) + 36e5 <= Date.now()); return p && new Date(G.maj) < parisMs(`${p[0]}T${p[1]}`) - 6e5 ? p[1].replace(":"," h ") : null;
+  const p = [[j,"22:17"],[j,"07:17"],[hier,"22:17"]].find(([a,b]) => parisMs(`${a}T${b}`) + 36e5 <= Date.now()); return p && new Date(G.maj) < parisMs(`${p[0]}T${p[1]}`) - 54e5 ? p[1].replace(":"," h ") : null;
 }
 function horloge() {
   $("places").innerHTML = [["Tokyo","Asia/Tokyo"],["Londres","Europe/London"],["New York","America/New_York"]].map(([n,z]) => {

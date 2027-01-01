@@ -13,7 +13,7 @@ const FILS = [
   ["RBNZ", "https://www.rbnz.govt.nz/feeds/news", 300],
 ];
 const DEV = {
-  USD: /\b(fed|fomc|federal reserve|powell|warsh|waller|jefferson|treasur(y|ies)|trump|white house|nonfarm|payrolls?|dollar|usd|washington|wall street|s&p|nasdaq)\b|\bU\.?S\.?\b/i,
+  USD: /\b(fed|fomc|federal reserve|powell|warsh|waller|jefferson|treasur(y|ies)|trump|white house|nonfarm|payrolls?|dollar|usd|washington|wall street|s&p|nasdaq|ism|jolts|adp|nfp|michigan|chicago pmi|philly fed|empire (state|manufacturing))\b|\bU\.?S\.?\b/i,
   EUR: /\b(ecb|lagarde|euro|eur|eurozone|euro[- ]area|german(y)?|france|french|ital(y|ian)|spain|bundesbank)\b/i,
   GBP: /\b(boe|bank of england|bailey|britain|british|sterling|gbp|gilts?)\b|\bU\.?K\.?\b/i,
   JPY: /\b(boj|bank of japan|ueda|japan(ese)?|yen|jpy|tokyo|takaichi|katayama)\b/i,
@@ -60,7 +60,8 @@ export function lireRss(xml, nom) {
     const dev = SOURCE[nom] ? [SOURCE[nom]] : Object.keys(DEV).filter(k => DEV[k].test(titre));
     if (nom === "investingLive" && BRUIT.test(titre)) return null;
     // « trade balance -162.7B vs -147.2B estimate » : la donnée publiée face à l'attendu, sans interprétation
-    const a = titre.match(/^(.*?)\s([-+]?\d[\d.,]*[%KMB]?)\s+(?:vs\.?|versus)\s+([-+]?\d[\d.,]*[%KMB]?)\s+(est|exp|forecast|consensus)/i);
+    const a = titre.match(/^(.*?)\s([-+]?\d[\d.,]*[%KMB]?)(?:\s+[ymq]\/[ymq])?\s+(?:vs\.?|versus)\s+([-+]?\d[\d.,]*[%KMB]?)\s+(est|exp|forecast|consensus)/i)
+      || titre.match(/^(.*?)\s([-+]?\d[\d.,]*[%KMB]?)(?:\s+[ymq]\/[ymq])?\s*[,(]?\s*(?:vs\.?\s+)?(?:expected|exp\.?|estimates?|est\.?|forecasts?|consensus)\s+(?:of\s+|at\s+)?([-+]?\d[\d.,]*[%KMB]?)/i);
     return { t: d.toISOString(), src: nom, titre: titre.slice(0, 260), lien: /^https?:\/\//.test(lien) ? lien : "", dev, chaud: CHAUD.test(titre), ...(a ? { pub: { nom: a[1].replace(/\s*[:\-–]\s*$/, ""), reel: a[2], prevu: a[3], sens: dev.length === 1 ? sensPub(a[1], a[2], a[3]) : 0 } } : {}) };
   }).filter(Boolean);
 }

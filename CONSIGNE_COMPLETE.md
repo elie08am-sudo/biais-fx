@@ -118,7 +118,7 @@ Un analyste n'est pas une source de fait. S'il avance un chiffre, va le vérifie
 
 ## 7 a. La page scalping
 
-Change d'état d'esprit : lis `CONSIGNE_COURTE.md` et fais ses étapes 1 à 4 (`scalp.py etat 14`, événements, textes des **huit** devises, `verifier`, `publier`). `etat` liste les faits récents de ta grille qui ne sont pas encore au registre : reprends seulement ceux qui jouent à 1, 2 ou 3 jours. Tu as déjà lu le fil et les sources : n'ouvre rien de plus, sauf pour une heure ou un lien manquant. Le samedi et le dimanche matin, `publier` seul suffit.
+Change d'état d'esprit : lis `CONSIGNE_COURTE.md` et fais ses étapes 1 à 5 (`scalp.py etat 14`, **moteurs du jour**, événements, textes des **huit** devises, `verifier`, `publier`). `etat` liste les faits récents de ta grille qui ne sont pas encore au registre : reprends seulement ceux qui jouent à 1, 2 ou 3 jours. Tu as déjà lu le fil et les sources : n'ouvre rien de plus, sauf pour une heure ou un lien manquant. Le samedi et le dimanche matin, `publier` seul suffit. Au passage du soir, copie dans le journal la ligne de résultats affichée par `publier`, et pour les deux plus grosses erreurs du jour (devise partie loin du biais), une ligne : le moteur ou la nouvelle que tu avais manqué.
 
 ## 7 bis. Expliquer les erreurs
 
