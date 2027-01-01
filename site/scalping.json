@@ -1,7 +1,7 @@
 {
-  "maj": "2027-01-01T07:24+01:00",
+  "maj": "2027-01-01T11:18+01:00",
   "moment": "Jour férié, marchés presque fermés : le Golfe (pétrolier touché près de Sohar, Brent +7 % le 31/12) et les droits automobiles sur le Canada mènent jusqu'à la reprise du 04/01.",
-  "moment_le": "2027-01-01T07:24+01:00",
+  "moment_le": "2027-01-01T11:18+01:00",
   "ordre": [
     "USD",
     "EUR",
@@ -15,9 +15,9 @@
   "devises": {
     "USD": {
       "s": {
-        "1j": 0.39,
-        "2j": 0.43,
-        "3j": 0.5
+        "1j": 0.31,
+        "2j": 0.39,
+        "3j": 0.46
       },
       "textes": {
         "1j": "Pas de nouvelle américaine propre : le dollar garde l'appui du compte rendu ferme du FOMC et du taux à 10 ans vers 5,15 %. Marchés américains fermés aujourd'hui.",
@@ -30,9 +30,9 @@
     },
     "EUR": {
       "s": {
-        "1j": -0.37,
-        "2j": -0.44,
-        "3j": -0.28
+        "1j": -0.3,
+        "2j": -0.4,
+        "3j": -0.26
       },
       "textes": {
         "1j": "Brent à 90,33 $ après +7 % le 31/12 et pétrolier touché près de Sohar : le coût de l'énergie pèse sur l'euro ; les paris relevés sur la BCE freinent la baisse. Marchés fermés.",
@@ -45,9 +45,9 @@
     },
     "GBP": {
       "s": {
-        "1j": -0.21,
-        "2j": -0.32,
-        "3j": -0.23
+        "1j": -0.17,
+        "2j": -0.28,
+        "3j": -0.21
       },
       "textes": {
         "1j": "Aucune nouvelle britannique et Londres fermé : la livre suit le climat de risque, un peu freiné par la tension dans le Golfe, après l'indice Nationwide sous l'attendu.",
@@ -60,9 +60,9 @@
     },
     "JPY": {
       "s": {
-        "1j": 1.18,
-        "2j": 1.31,
-        "3j": 0.88
+        "1j": 0.94,
+        "2j": 1.17,
+        "3j": 0.82
       },
       "textes": {
         "1j": "Pétrolier touché près de Sohar et menaces iraniennes : le yen garde son rôle de refuge, avec la crainte d'intervention du 30/12 ; le brut cher le freine. Tokyo est fermé.",
@@ -75,9 +75,9 @@
     },
     "CHF": {
       "s": {
-        "1j": 1.44,
-        "2j": 1.37,
-        "3j": 0.77
+        "1j": 1.15,
+        "2j": 1.22,
+        "3j": 0.72
       },
       "textes": {
         "1j": "Un pétrolier touché près de Sohar dans la nuit s'ajoute aux menaces entre Washington et Téhéran : la demande de refuge soutient le franc, en séance très mince (jour férié).",
@@ -90,9 +90,9 @@
     },
     "CAD": {
       "s": {
-        "1j": -0.02,
-        "2j": -0.65,
-        "3j": -1.26
+        "1j": -0.01,
+        "2j": -0.58,
+        "3j": -1.17
       },
       "textes": {
         "1j": "Droits automobiles confirmés à 35 % mais seulement sur la part non américaine, Carney promet d'agir, Trump juge un accord « probable » : les trois se compensent ; le brut à 80,87 $ soutient.",
@@ -105,9 +105,9 @@
     },
     "AUD": {
       "s": {
-        "1j": 0.16,
-        "2j": -0.02,
-        "3j": 0.05
+        "1j": 0.13,
+        "2j": -0.01,
+        "3j": 0.04
       },
       "textes": {
         "1j": "Aucune nouvelle australienne : l'AUD garde l'appui des droits américains sur le cuivre (cours en flèche) et des PMI chinois, contre la tension dans le Golfe. Sydney fermé.",
@@ -120,9 +120,9 @@
     },
     "NZD": {
       "s": {
-        "1j": -0.35,
-        "2j": -0.52,
-        "3j": -0.27
+        "1j": -0.28,
+        "2j": -0.46,
+        "3j": -0.25
       },
       "textes": {
         "1j": "Aucune nouvelle néo-zélandaise : le NZD subit la tension dans le Golfe (pétrolier touché près de Sohar), les PMI chinois ne le soutiennent plus guère. Wellington fermé.",
