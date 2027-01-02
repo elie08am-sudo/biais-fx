@@ -1,5 +1,5 @@
 {
-  "maj": "2027-01-01T07:24+01:00",
+  "maj": "2027-01-02T07:18+01:00",
   "horizons": [
     {
       "id": "1j",
@@ -155,8 +155,8 @@
             "date": "2026-12-31"
           }
         ],
-        "score": 16,
-        "mes": 8,
+        "score": 12,
+        "mes": 4,
         "fts": 8,
         "niveau": 1,
         "poids": [
@@ -165,27 +165,15 @@
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "−0,03 point sur une semaine",
-            -3.7,
-            "2026-12-30"
-          ],
-          [
             "Pricing de la banque centrale, variation",
             "+3 pb en une semaine",
-            3.7,
+            4.7,
             null
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            7.7,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ]
         ],
@@ -210,7 +198,7 @@
             "niveau": 1
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Compte rendu du FOMC ferme (d'autres hausses probables), mais Dallas, FHFA et Chicago PMI déçoivent : les deux camps s'annulent.",
@@ -305,8 +293,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 0,
-        "mes": 7,
+        "score": 4,
+        "mes": 11,
         "fts": -7,
         "niveau": 0,
         "poids": [
@@ -315,40 +303,22 @@
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "−0,03 point sur une semaine",
-            -3.5,
-            "2026-12-30"
-          ],
-          [
             "Pricing de la banque centrale, variation",
             "+3 pb en une semaine",
-            3.4,
+            4.4,
             null
           ],
           [
             "Taux directeur",
             "4,12 %",
-            4.9,
+            6.9,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            7.2,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
-          ],
-          [
-            "Écart à la juste valeur",
-            "face aux autres",
-            -3.3,
-            null
           ]
         ],
         "maj": "2027-01-01",
@@ -372,7 +342,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Compte rendu du FOMC ferme face à une activité qui déçoit (Dallas, Chicago, biens d'équipement) ; l'emploi de début janvier tranchera.",
@@ -380,6 +350,7 @@
         "pas_plus_haut": "Les fonds sont déjà acheteurs et la série de données décevantes peut entamer la hausse de mars.",
         "pas_plus_bas": "Le compte rendu ferme les portes d'une pause en janvier.",
         "bascule": "Un emploi de décembre négatif, ou une hausse de janvier repassée sous 75 %.",
+        "changement": "Position extrême des fonds :  (+2 points).",
         "moteurs": [
           {
             "nom": "Écart de taux à 2 ans",
@@ -466,10 +437,10 @@
             "date": "2026-12-30"
           }
         ],
-        "score": -1,
-        "mes": 2,
+        "score": 14,
+        "mes": 17,
         "fts": -3,
-        "niveau": 0,
+        "niveau": 1,
         "poids": [
           3,
           4
@@ -478,49 +449,37 @@
           [
             "Taux à 2 ans, variation",
             "+0,09 point sur un mois",
-            5.7,
+            6.7,
             "2026-12-30"
           ],
           [
             "Pricing de la banque centrale, variation",
             "+3 pb en une semaine",
-            3.3,
+            4.0,
             null
           ],
           [
             "Taux directeur",
             "4,12 %",
-            4.8,
+            6.3,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -0.9,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ],
           [
-            "Écart à la juste valeur",
-            "face aux autres",
-            -6.4,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 80 sur trois ans",
-            -2.1,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2026-12-30",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-05",
@@ -533,9 +492,13 @@
           {
             "date": "2026-12-30",
             "niveau": 0
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 1
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "La Fed seule à monter : +38 pb attendus à 3 mois et taux à 2 ans 4,85 %, contre une activité qui ralentit.",
@@ -620,8 +583,8 @@
             "mesure": 1
           }
         ],
-        "score": 14,
-        "mes": 12,
+        "score": 24,
+        "mes": 22,
         "fts": 2,
         "niveau": 1,
         "poids": [
@@ -632,32 +595,20 @@
           [
             "Taux à 2 ans, variation",
             "+0,09 point sur un mois",
-            5.1,
+            5.4,
             "2026-12-30"
           ],
           [
             "Mouvements de taux attendus",
             "+41 pb attendus",
-            7.6,
+            8.2,
             null
           ],
           [
             "Taux directeur",
             "4,12 %",
-            8.5,
+            10.1,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,93 point du taux directeur",
-            0.7,
-            "2026-12-30"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -0.8,
-            "2026-12-31"
           ],
           [
             "Pétrole",
@@ -672,27 +623,21 @@
             "2026-11-30"
           ],
           [
-            "Écart à la juste valeur",
-            "face aux autres",
-            -2.9,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 80 sur trois ans",
-            -3.7,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Chômage, tendance",
             "−0,1 point sur trois mois",
-            1.5,
+            1.6,
             "2026-11-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,15 sur trois mois",
-            -3.2,
+            -3.9,
             "2026-11-30"
           ]
         ],
@@ -785,8 +730,8 @@
             "donnee": "salaires_USD"
           }
         ],
-        "score": 12,
-        "mes": 28,
+        "score": 14,
+        "mes": 30,
         "fts": -16,
         "niveau": 1,
         "poids": [
@@ -797,26 +742,20 @@
           [
             "Taux à 2 ans, variation",
             "−0,05 point sur trois mois",
-            -0.2,
+            0.7,
             "2026-12-30"
           ],
           [
             "Mouvements de taux attendus",
             "+41 pb attendus",
-            15.5,
+            16.0,
             null
           ],
           [
             "Taux directeur",
             "4,12 %",
-            8.7,
+            9.8,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,93 point du taux directeur",
-            0.7,
-            "2026-12-30"
           ],
           [
             "Pétrole",
@@ -833,19 +772,19 @@
           [
             "Inflation sous-jacente",
             "2,9 % sur un an",
-            3.5,
+            3.7,
             "2026-11-30"
           ],
           [
             "Chômage, tendance",
             "−0,1 point sur trois mois",
-            1.5,
+            1.6,
             "2026-11-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,15 sur trois mois",
-            -3.2,
+            -3.8,
             "2026-11-30"
           ],
           [
@@ -945,8 +884,8 @@
             "donnee": "courant_USD"
           }
         ],
-        "score": 14,
-        "mes": 39,
+        "score": 15,
+        "mes": 40,
         "fts": -25,
         "niveau": 1,
         "poids": [
@@ -957,55 +896,49 @@
           [
             "Mouvements de taux attendus",
             "+59 pb attendus",
-            19.2,
+            19.7,
             null
           ],
           [
             "Taux directeur",
             "4,12 %",
-            8.3,
+            9.3,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,93 point du taux directeur",
-            0.6,
-            "2026-12-30"
           ],
           [
             "Inflation sous-jacente",
             "2,9 % sur un an",
-            3.4,
+            3.5,
             "2026-11-30"
           ],
           [
             "Chômage, tendance",
             "−0,1 point sur trois mois",
-            1.4,
+            1.5,
             "2026-11-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,15 sur trois mois",
-            -3.1,
+            -3.6,
             "2026-11-30"
           ],
           [
             "Indicateur avancé, tendance",
             "+0,07 sur trois mois",
-            1.1,
+            1.2,
             "2026-11-30"
           ],
           [
             "Croissance prévue",
             "2,3 %",
-            12.0,
+            12.3,
             null
           ],
           [
             "Change réel",
             "+6,4 % de sa moyenne de dix ans",
-            -4.2,
+            -4.3,
             "2026-11-30"
           ]
         ],
@@ -1099,8 +1032,8 @@
             "donnee": "courant_USD"
           }
         ],
-        "score": -20,
-        "mes": -1,
+        "score": -19,
+        "mes": 0,
         "fts": -19,
         "niveau": -1,
         "poids": [
@@ -1111,7 +1044,7 @@
           [
             "Taux directeur",
             "4,12 %",
-            4.9,
+            5.4,
             "2026-12-21"
           ],
           [
@@ -1220,8 +1153,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 1,
-        "mes": 9,
+        "score": -5,
+        "mes": 3,
         "fts": -8,
         "niveau": 0,
         "poids": [
@@ -1230,21 +1163,9 @@
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "+0,03 point sur une semaine",
-            4.8,
-            "2026-12-29"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            2.0,
-            "2026-12-31"
-          ],
-          [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            2.1,
+            2.7,
             "2026-12-29"
           ]
         ],
@@ -1257,7 +1178,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Fonds au plus vendeur d'euros (centile 0) et paris relevés sur la BCE, contre un Brent revenu à 90 $ et une inflation espagnole sous l'attendu.",
@@ -1265,6 +1186,7 @@
         "pas_plus_haut": "Aucun rendez-vous ne peut faire bouger la BCE, et le dollar capte la demande de refuge.",
         "pas_plus_bas": "Les fonds sont déjà très vendeurs et le marché remet des hausses de la BCE dans les prix.",
         "bascule": "Une inflation espagnole du 30/12 nettement hors consensus, ou un Brent revenu au-dessus de 90 $.",
+        "changement": "Les autres devises ont bougé.",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -1332,49 +1254,31 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 7,
-        "mes": 14,
+        "score": -5,
+        "mes": 2,
         "fts": -7,
-        "niveau": 1,
+        "niveau": 0,
         "poids": [
           2,
           3
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "+0,03 point sur une semaine",
-            4.4,
-            "2026-12-29"
-          ],
-          [
             "Taux directeur",
             "2,50 %",
-            -1.4,
+            -1.0,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            1.8,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            1.9,
+            2.5,
             "2026-12-29"
-          ],
-          [
-            "Écart à la juste valeur",
-            "−3,6 % face au dollar, z −3,3",
-            8.1,
-            null
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2026-12-29",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -1383,9 +1287,13 @@
           {
             "date": "2026-12-29",
             "niveau": 1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Euro sous sa juste valeur (z -3,3) et fonds au plus vendeur, contre un Brent revenu à 90 $ ; la BCE regagne des hausses pricées.",
@@ -1393,6 +1301,7 @@
         "pas_plus_haut": "La BCE ne bougera pas en février et le dollar garde l'écart de taux.",
         "pas_plus_bas": "Les fonds sont déjà très vendeurs et la BCE regagne des hausses pricées.",
         "bascule": "Une inflation flash de décembre au-dessus du consensus, ou une hausse de mars cotée au-dessus de 60 %.",
+        "changement": "Position extrême des fonds :  (−6 points).",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -1461,10 +1370,10 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 9,
-        "mes": 20,
+        "score": -10,
+        "mes": 1,
         "fts": -11,
-        "niveau": 1,
+        "niveau": -1,
         "poids": [
           1,
           3
@@ -1473,43 +1382,31 @@
           [
             "Taux à 2 ans, variation",
             "+0,01 point sur un mois",
-            -0.2,
+            -0.4,
             "2026-12-29"
           ],
           [
             "Taux directeur",
             "2,50 %",
-            -1.3,
+            -0.9,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -0.2,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            2.2,
+            2.6,
             "2026-12-29"
           ],
           [
-            "Écart à la juste valeur",
-            "−3,6 % face au dollar, z −3,3",
-            15.6,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 1 sur trois ans",
-            6.2,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2026-12-31",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -1522,9 +1419,13 @@
           {
             "date": "2026-12-31",
             "niveau": 1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": -1
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "BCE en pause en février pendant que la Fed monte ; inflation sous-jacente 2,4 %, la plus basse des 5 zones suivies.",
@@ -1532,7 +1433,7 @@
         "pas_plus_haut": "Les fonds sont déjà vendeurs extrêmes : un débouclage peut freiner la baisse.",
         "pas_plus_bas": "Le calendrier de la hausse suivante reste ouvert (mars-avril à pile ou face) et dépend d'une inflation qui ne pousse pas.",
         "bascule": "Une inflation sous-jacente de décembre au-dessus de 2,7 %, ou une hausse d'avril cotée au-delà de 75 %.",
-        "changement": "Écart à la juste valeur : −3,5 % face au dollar, z −3,6 (+7 points).",
+        "changement": "Position extrême des fonds :  (−11 points).",
         "moteurs": [
           {
             "nom": "Écart Fed-BCE",
@@ -1604,10 +1505,10 @@
             "donnee": "esi_EUR"
           }
         ],
-        "score": 0,
-        "mes": 14,
+        "score": -18,
+        "mes": -4,
         "fts": -14,
-        "niveau": 0,
+        "niveau": -1,
         "poids": [
           1,
           5
@@ -1616,37 +1517,25 @@
           [
             "Taux à 2 ans, variation",
             "+0,01 point sur un mois",
-            -0.2,
+            -0.3,
             "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
             "+14 pb attendus",
-            -1.1,
+            -1.2,
             null
           ],
           [
             "Taux directeur",
             "2,50 %",
-            -2.3,
+            -1.4,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,84 point du taux directeur",
-            1.6,
-            "2026-12-29"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -0.2,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            1.9,
+            2.1,
             "2026-12-29"
           ],
           [
@@ -1656,26 +1545,20 @@
             "2026-11-30"
           ],
           [
-            "Écart à la juste valeur",
-            "−3,6 % face au dollar, z −3,3",
-            7.0,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 1 sur trois ans",
-            11.1,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,12 sur trois mois",
-            -3.3,
+            -4.0,
             "2026-11-30"
           ]
         ],
         "maj": "2026-12-27",
-        "depuis": "2026-12-29",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -1684,6 +1567,10 @@
           {
             "date": "2026-12-29",
             "niveau": 0
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": -1
           }
         ],
         "perime": false
@@ -1776,32 +1663,26 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,18 point sur trois mois",
-            -2.9,
+            "−0,19 point sur trois mois",
+            -2.1,
             "2026-12-29"
           ],
           [
             "Mouvements de taux attendus",
             "+14 pb attendus",
-            -2.3,
+            -2.4,
             null
           ],
           [
             "Taux directeur",
             "2,50 %",
-            -2.4,
+            -1.3,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,84 point du taux directeur",
-            1.7,
-            "2026-12-29"
           ],
           [
             "Pétrole",
             "Brent −23 % sur trois mois",
-            2.4,
+            2.5,
             "2026-12-29"
           ],
           [
@@ -1813,19 +1694,19 @@
           [
             "Inflation sous-jacente",
             "2,4 % sur un an",
-            -7.1,
+            -7.3,
             "2026-11-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,12 sur trois mois",
-            -3.4,
+            -3.9,
             "2026-11-30"
           ],
           [
             "Indicateur avancé, tendance",
             "+0,10 sur trois mois",
-            1.6,
+            1.7,
             "2026-11-30"
           ]
         ],
@@ -1918,8 +1799,8 @@
             "mesure": 1
           }
         ],
-        "score": -5,
-        "mes": -20,
+        "score": -7,
+        "mes": -22,
         "fts": 15,
         "niveau": 0,
         "poids": [
@@ -1930,31 +1811,25 @@
           [
             "Mouvements de taux attendus",
             "+14 pb attendus",
-            -4.6,
+            -4.8,
             null
           ],
           [
             "Taux directeur",
             "2,50 %",
-            -2.3,
+            -1.3,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,84 point du taux directeur",
-            1.6,
-            "2026-12-29"
           ],
           [
             "Inflation sous-jacente",
             "2,4 % sur un an",
-            -6.7,
+            -6.9,
             "2026-11-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,12 sur trois mois",
-            -3.2,
+            -3.7,
             "2026-11-30"
           ],
           [
@@ -1966,7 +1841,7 @@
           [
             "Croissance prévue",
             "1,2 %",
-            -5.9,
+            -6.1,
             null
           ],
           [
@@ -2077,7 +1952,7 @@
           [
             "Taux directeur",
             "2,50 %",
-            -1.4,
+            -0.7,
             "2026-12-21"
           ],
           [
@@ -2161,8 +2036,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": -19,
-        "mes": -3,
+        "score": -15,
+        "mes": 1,
         "fts": -16,
         "niveau": -1,
         "poids": [
@@ -2173,19 +2048,13 @@
           [
             "Pricing de la banque centrale, variation",
             "+2 pb en une semaine",
-            0.7,
+            0.9,
             null
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -3.8,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ]
         ],
@@ -2202,7 +2071,7 @@
             "niveau": -1
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Hausse de février de la BoE cotée 77 % malgré la pause de décembre et prix Nationwide sous l'attendu ; fonds vendeurs (centile 2).",
@@ -2250,8 +2119,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 1,
-        "mes": 0,
+        "score": 2,
+        "mes": 1,
         "fts": 1,
         "niveau": 0,
         "poids": [
@@ -2262,25 +2131,13 @@
           [
             "Pricing de la banque centrale, variation",
             "+2 pb en une semaine",
-            0.7,
+            0.9,
             null
-          ],
-          [
-            "Taux directeur",
-            "4,00 %",
-            4.4,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -3.5,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ]
         ],
@@ -2297,7 +2154,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Hausse de février de la BoE cotée 77 % et exposée à une déception, prix Nationwide sous l'attendu ; fonds déjà vendeurs (centile 2).",
@@ -2346,8 +2203,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 5,
-        "mes": 8,
+        "score": -2,
+        "mes": 1,
         "fts": -3,
         "niveau": 0,
         "poids": [
@@ -2356,39 +2213,21 @@
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "+0,00 point sur un mois, taux directeur",
-            -0.9,
-            "2026-12-18"
-          ],
-          [
             "Pricing de la banque centrale, variation",
             "+2 pb en une semaine",
-            0.7,
+            0.8,
             null
-          ],
-          [
-            "Taux directeur",
-            "4,00 %",
-            4.3,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            0.4,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ],
           [
             "Position extrême des fonds",
-            "centile 3 sur trois ans",
-            6.2,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
@@ -2409,7 +2248,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "BoE en pause (5-4) mais hausse de février cotée 73 % : le pari est exposé, et les salaires ralentissent (3,4 %).",
@@ -2417,7 +2256,7 @@
         "pas_plus_haut": "Les fonds sont déjà vendeurs et le portage reste élevé.",
         "pas_plus_bas": "Une partie du pari de février a déjà été retirée.",
         "bascule": "Des salaires au-dessus de 4 % ou une inflation des services au-dessus de 4 % en janvier.",
-        "changement": "Taux à 2 ans, variation : +0,00 point sur un mois, taux directeur (+17 points).",
+        "changement": "Position extrême des fonds :  (−11 points).",
         "moteurs": [
           {
             "nom": "Pari sur la BoE de février",
@@ -2500,38 +2339,20 @@
             "donnee": "men_GBP"
           }
         ],
-        "score": 11,
-        "mes": 33,
+        "score": -6,
+        "mes": 16,
         "fts": -22,
-        "niveau": 1,
+        "niveau": 0,
         "poids": [
           0,
           5
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "+0,00 point sur un mois, taux directeur",
-            -0.8,
-            "2026-12-18"
-          ],
-          [
             "Mouvements de taux attendus",
             "+25 pb attendus",
-            2.3,
+            2.5,
             null
-          ],
-          [
-            "Taux directeur",
-            "4,00 %",
-            7.7,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            0.4,
-            "2026-12-31"
           ],
           [
             "Pétrole",
@@ -2547,25 +2368,25 @@
           ],
           [
             "Position extrême des fonds",
-            "centile 3 sur trois ans",
-            11.1,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Chômage, tendance",
             "−0,2 point sur trois mois",
-            3.9,
+            4.3,
             "2026-09-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+2,82 sur trois mois",
-            8.7,
+            8.5,
             "2026-11-30"
           ]
         ],
         "maj": "2026-12-27",
-        "depuis": "2026-12-30",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -2574,6 +2395,10 @@
           {
             "date": "2026-12-30",
             "niveau": 1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
         "perime": false
@@ -2666,8 +2491,8 @@
             "donnee": "men_GBP"
           }
         ],
-        "score": 25,
-        "mes": 33,
+        "score": 11,
+        "mes": 19,
         "fts": -8,
         "niveau": 1,
         "poids": [
@@ -2676,22 +2501,10 @@
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "+0,25 point sur trois mois, taux directeur",
-            5.9,
-            "2026-12-18"
-          ],
-          [
             "Mouvements de taux attendus",
             "+25 pb attendus",
-            4.8,
+            4.9,
             null
-          ],
-          [
-            "Taux directeur",
-            "4,00 %",
-            7.9,
-            "2026-12-18"
           ],
           [
             "Pétrole",
@@ -2714,13 +2527,13 @@
           [
             "Chômage, tendance",
             "−0,2 point sur trois mois",
-            4.0,
+            4.1,
             "2026-09-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+2,82 sur trois mois",
-            8.9,
+            8.3,
             "2026-11-30"
           ],
           [
@@ -2829,8 +2642,8 @@
             "date": "2026-12-17"
           }
         ],
-        "score": 3,
-        "mes": 12,
+        "score": -6,
+        "mes": 3,
         "fts": -9,
         "niveau": 0,
         "poids": [
@@ -2845,27 +2658,21 @@
             null
           ],
           [
-            "Taux directeur",
-            "4,00 %",
-            7.5,
-            "2026-12-18"
-          ],
-          [
             "Inflation sous-jacente",
             "2,8 % sur un an",
-            0.9,
+            1.0,
             "2026-11-30"
           ],
           [
             "Chômage, tendance",
             "−0,2 point sur trois mois",
-            3.8,
+            3.9,
             "2026-09-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+2,82 sur trois mois",
-            8.5,
+            7.8,
             "2026-11-30"
           ],
           [
@@ -2877,13 +2684,13 @@
           [
             "Croissance prévue",
             "1,2 %",
-            -5.9,
+            -6.1,
             null
           ],
           [
             "Change réel",
             "+8,5 % de sa moyenne de dix ans",
-            -5.3,
+            -5.5,
             "2026-11-30"
           ]
         ],
@@ -2987,8 +2794,8 @@
             "donnee": "men_GBP"
           }
         ],
-        "score": -5,
-        "mes": -10,
+        "score": -9,
+        "mes": -14,
         "fts": 5,
         "niveau": 0,
         "poids": [
@@ -2996,12 +2803,6 @@
           2
         ],
         "detail": [
-          [
-            "Taux directeur",
-            "4,00 %",
-            4.4,
-            "2026-12-18"
-          ],
           [
             "Chômage, tendance",
             "−0,2 point sur trois mois",
@@ -3051,6 +2852,7 @@
         "pas_plus_haut": "Aucune intervention confirmée et le brut remonte.",
         "pas_plus_bas": "Tokyo surveille un yen proche de ses plus bas de l'année.",
         "bascule": "Une intervention confirmée par Tokyo, ou un brut retombé sous 85 $ le 04/01.",
+        "changement": "Les autres devises ont bougé.",
         "moteurs": [
           {
             "nom": "Anticipations de la BoJ",
@@ -3097,43 +2899,31 @@
             "date": "2027-01-01"
           }
         ],
-        "score": 14,
-        "mes": 22,
+        "score": -4,
+        "mes": 4,
         "fts": -8,
-        "niveau": 1,
+        "niveau": 0,
         "poids": [
           2,
           3
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "+0,02 point sur une semaine",
-            4.2,
-            "2026-12-25"
-          ],
-          [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -0.5,
+            -0.6,
             null
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            14.9,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            3.2,
+            4.1,
             "2026-12-29"
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2026-12-30",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -3146,9 +2936,13 @@
           {
             "date": "2026-12-30",
             "niveau": 1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Risque d'intervention et BoJ de mars à 74 %, contre un Brent revenu à 90 $ le 31/12 ; le pétrole ne soutient plus le yen.",
@@ -3241,9 +3035,9 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 4,
-        "mes": 11,
-        "fts": -7,
+        "score": -10,
+        "mes": -2,
+        "fts": -8,
         "niveau": 0,
         "poids": [
           3,
@@ -3251,40 +3045,22 @@
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "+0,02 point sur une semaine",
-            3.9,
-            "2026-12-25"
-          ],
-          [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -0.5,
+            -0.6,
             null
           ],
           [
             "Taux directeur",
             "1,50 %",
-            -5.2,
+            -5.8,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            13.9,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            3.0,
+            3.8,
             "2026-12-29"
-          ],
-          [
-            "Écart à la juste valeur",
-            "−2,9 % face au dollar, z −2,2",
-            -3.3,
-            null
           ]
         ],
         "maj": "2027-01-01",
@@ -3300,7 +3076,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Rapatriements japonais et risque d'intervention, contre un écart de taux large, une BoJ sans date et un Brent revenu à 90 $.",
@@ -3413,8 +3189,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": -7,
-        "mes": -4,
+        "score": 8,
+        "mes": 11,
         "fts": -3,
         "niveau": 0,
         "poids": [
@@ -3425,43 +3201,31 @@
           [
             "Taux à 2 ans, variation",
             "+0,16 point sur un mois",
-            10.9,
+            13.0,
             "2026-12-25"
           ],
           [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -0.4,
+            -0.5,
             null
           ],
           [
             "Taux directeur",
             "1,50 %",
-            -5.0,
+            -5.2,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -1.7,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            3.3,
+            4.0,
             "2026-12-29"
           ],
           [
-            "Écart à la juste valeur",
-            "−2,9 % face au dollar, z −2,2",
-            -6.4,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 59 sur trois ans",
-            -2.1,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
@@ -3490,7 +3254,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "BoJ en cycle de hausses (+18 pb attendus à 3 mois) et rapatriements japonais, contre un écart de taux de -2,01.",
@@ -3579,8 +3343,8 @@
             "date": "2026-12-24"
           }
         ],
-        "score": 16,
-        "mes": -10,
+        "score": 29,
+        "mes": 3,
         "fts": 26,
         "niveau": 1,
         "poids": [
@@ -3591,7 +3355,7 @@
           [
             "Taux à 2 ans, variation",
             "+0,16 point sur un mois",
-            9.7,
+            10.4,
             "2026-12-25"
           ],
           [
@@ -3603,25 +3367,13 @@
           [
             "Taux directeur",
             "1,50 %",
-            -9.0,
+            -8.4,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +1,27 point du taux directeur",
-            -2.6,
-            "2026-12-25"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -1.5,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            3.0,
+            3.2,
             "2026-12-29"
           ],
           [
@@ -3631,27 +3383,21 @@
             "2026-11-30"
           ],
           [
-            "Écart à la juste valeur",
-            "−2,9 % face au dollar, z −2,2",
-            -2.9,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 59 sur trois ans",
-            -3.7,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Chômage, tendance",
             "+0,0 point sur trois mois",
-            -1.0,
+            -1.1,
             "2026-10-31"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,31 sur trois mois",
-            -2.4,
+            -3.2,
             "2026-09-30"
           ]
         ],
@@ -3745,8 +3491,8 @@
             "mesure": 1
           }
         ],
-        "score": 12,
-        "mes": -12,
+        "score": 16,
+        "mes": -8,
         "fts": 24,
         "niveau": 1,
         "poids": [
@@ -3757,7 +3503,7 @@
           [
             "Taux à 2 ans, variation",
             "−0,06 point sur trois mois",
-            -0.3,
+            0.6,
             "2026-12-25"
           ],
           [
@@ -3769,19 +3515,13 @@
           [
             "Taux directeur",
             "1,50 %",
-            -9.3,
+            -8.2,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +1,27 point du taux directeur",
-            -2.7,
-            "2026-12-25"
           ],
           [
             "Pétrole",
             "Brent −23 % sur trois mois",
-            3.7,
+            3.8,
             "2026-12-29"
           ],
           [
@@ -3799,7 +3539,7 @@
           [
             "Confiance des entreprises, tendance",
             "+0,31 sur trois mois",
-            -2.5,
+            -3.1,
             "2026-09-30"
           ],
           [
@@ -3900,8 +3640,8 @@
             "mesure": 1
           }
         ],
-        "score": 0,
-        "mes": -23,
+        "score": 3,
+        "mes": -20,
         "fts": 23,
         "niveau": 0,
         "poids": [
@@ -3912,20 +3652,14 @@
           [
             "Mouvements de taux attendus",
             "+20 pb attendus",
-            -1.3,
+            -1.4,
             null
           ],
           [
             "Taux directeur",
             "1,50 %",
-            -8.8,
+            -7.8,
             "2026-12-21"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +1,27 point du taux directeur",
-            -2.5,
-            "2026-12-25"
           ],
           [
             "Chômage, tendance",
@@ -3936,25 +3670,25 @@
           [
             "Confiance des entreprises, tendance",
             "+0,31 sur trois mois",
-            -2.4,
+            -2.9,
             "2026-09-30"
           ],
           [
             "Indicateur avancé, tendance",
             "−0,15 sur trois mois",
-            -2.4,
+            -2.5,
             "2026-11-30"
           ],
           [
             "Croissance prévue",
             "0,7 %",
-            -14.1,
+            -14.4,
             null
           ],
           [
             "Change réel",
             "−21,1 % de sa moyenne de dix ans",
-            9.6,
+            9.8,
             "2026-11-30"
           ]
         ],
@@ -4060,7 +3794,7 @@
           [
             "Taux directeur",
             "1,50 %",
-            -5.2,
+            -4.5,
             "2026-12-21"
           ],
           [
@@ -4169,8 +3903,8 @@
             "donnee": "depots_CHF"
           }
         ],
-        "score": 22,
-        "mes": 14,
+        "score": 12,
+        "mes": 4,
         "fts": 8,
         "niveau": 1,
         "poids": [
@@ -4181,19 +3915,13 @@
           [
             "Pricing de la banque centrale, variation",
             "+2 pb en une semaine",
-            2.0,
+            2.5,
             null
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            10.6,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            1.0,
+            1.3,
             "2026-12-29"
           ]
         ],
@@ -4214,7 +3942,7 @@
             "niveau": 1
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Risque géopolitique (Cuba, Golfe) contre des dépôts à vue à la BNS en hausse et un taux américain à 2 ans haut : rien ne tranche.",
@@ -4290,8 +4018,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": 17,
-        "mes": 0,
+        "score": 7,
+        "mes": -10,
         "fts": 17,
         "niveau": 1,
         "poids": [
@@ -4302,25 +4030,19 @@
           [
             "Pricing de la banque centrale, variation",
             "+2 pb en une semaine",
-            1.8,
+            2.3,
             null
           ],
           [
             "Taux directeur",
             "0,00 %",
-            -11.0,
+            -13.1,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            9.9,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            0.9,
+            1.2,
             "2026-12-29"
           ]
         ],
@@ -4341,7 +4063,7 @@
             "niveau": 1
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Taux américain à 2 ans haut et dépôts à vue en hausse, contre un risque géopolitique élevé et une hausse de mars cotée 47 % ; minutes de la BNS la semaine du 04/01.",
@@ -4429,8 +4151,8 @@
             "date": "2026-12-30"
           }
         ],
-        "score": -2,
-        "mes": -15,
+        "score": 3,
+        "mes": -10,
         "fts": 13,
         "niveau": 0,
         "poids": [
@@ -4441,37 +4163,31 @@
           [
             "Taux à 2 ans, variation",
             "−0,00 point sur un mois, interbancaire 3 mois",
-            -1.2,
+            -1.6,
             "2026-11-30"
           ],
           [
             "Pricing de la banque centrale, variation",
             "+2 pb en une semaine",
-            1.8,
+            2.1,
             null
           ],
           [
             "Taux directeur",
             "0,00 %",
-            -10.6,
+            -11.8,
             "2026-12-21"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -1.2,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            1.0,
+            1.2,
             "2026-12-29"
           ],
           [
             "Position extrême des fonds",
-            "centile 11 sur trois ans",
-            -2.1,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
@@ -4492,7 +4208,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "BNS à 0 % et pas pressée d'en sortir, contre +38 pb attendus pour la Fed : le franc finance les positions de portage.",
@@ -4583,8 +4299,8 @@
             "mesure": 1
           }
         ],
-        "score": -11,
-        "mes": -29,
+        "score": -6,
+        "mes": -24,
         "fts": 18,
         "niveau": -1,
         "poids": [
@@ -4595,13 +4311,13 @@
           [
             "Taux à 2 ans, variation",
             "−0,00 point sur un mois, interbancaire 3 mois",
-            -1.1,
+            -1.3,
             "2026-11-30"
           ],
           [
             "Mouvements de taux attendus",
             "+12 pb attendus",
-            -1.7,
+            -1.9,
             null
           ],
           [
@@ -4611,15 +4327,9 @@
             "2026-12-21"
           ],
           [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            -1.1,
-            "2026-12-31"
-          ],
-          [
             "Pétrole",
             "Brent −12 % sur un mois",
-            0.9,
+            1.0,
             "2026-12-29"
           ],
           [
@@ -4630,14 +4340,14 @@
           ],
           [
             "Position extrême des fonds",
-            "centile 11 sur trois ans",
-            -3.7,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,15 sur trois mois",
-            -3.1,
+            -3.9,
             "2026-11-30"
           ]
         ],
@@ -4728,8 +4438,8 @@
             "donnee": "vix"
           }
         ],
-        "score": -24,
-        "mes": -24,
+        "score": -22,
+        "mes": -22,
         "fts": 0,
         "niveau": -1,
         "poids": [
@@ -4739,26 +4449,26 @@
         "detail": [
           [
             "Taux à 2 ans, variation",
-            "−0,00 point sur trois mois, interbancaire 3 mois",
-            0.8,
+            "+0,00 point sur trois mois, interbancaire 3 mois",
+            1.7,
             "2026-11-30"
           ],
           [
             "Mouvements de taux attendus",
             "+12 pb attendus",
-            -3.6,
+            -3.7,
             null
           ],
           [
             "Taux directeur",
             "0,00 %",
-            -19.5,
+            -18.5,
             "2026-12-21"
           ],
           [
             "Pétrole",
             "Brent −23 % sur trois mois",
-            1.1,
+            1.2,
             "2026-12-29"
           ],
           [
@@ -4770,7 +4480,7 @@
           [
             "Confiance des entreprises, tendance",
             "+0,15 sur trois mois",
-            -3.2,
+            -3.8,
             "2026-11-30"
           ]
         ],
@@ -4876,25 +4586,25 @@
           [
             "Mouvements de taux attendus",
             "+31 pb attendus",
-            5.2,
+            5.3,
             null
           ],
           [
             "Taux directeur",
             "0,00 %",
-            -18.6,
+            -17.5,
             "2026-12-21"
           ],
           [
             "Confiance des entreprises, tendance",
             "+0,15 sur trois mois",
-            -3.1,
+            -3.6,
             "2026-11-30"
           ],
           [
             "Croissance prévue",
             "1,2 %",
-            -5.9,
+            -6.1,
             null
           ],
           [
@@ -4993,8 +4703,8 @@
             "donnee": "inflfmi_CHF"
           }
         ],
-        "score": -16,
-        "mes": -37,
+        "score": -15,
+        "mes": -36,
         "fts": 21,
         "niveau": -1,
         "poids": [
@@ -5005,7 +4715,7 @@
           [
             "Taux directeur",
             "0,00 %",
-            -11.0,
+            -10.1,
             "2026-12-21"
           ],
           [
@@ -5120,8 +4830,8 @@
             "mesure": 1
           }
         ],
-        "score": -2,
-        "mes": -18,
+        "score": 6,
+        "mes": -10,
         "fts": 16,
         "niveau": 0,
         "poids": [
@@ -5130,27 +4840,15 @@
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "−0,04 point sur une semaine",
-            -5.3,
-            "2026-12-30"
-          ],
-          [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -2.0,
+            -2.5,
             null
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -5.2,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -5.7,
+            -7.4,
             "2026-12-29"
           ]
         ],
@@ -5171,7 +4869,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Droits automobiles à 35 % (part non américaine seulement) et riposte promise par Carney, contre un brut au-dessus de 80 $ et un accord jugé « probable ».",
@@ -5179,6 +4877,7 @@
         "pas_plus_haut": "Droits automobiles confirmés et BoC à l'arrêt face à la Fed.",
         "pas_plus_bas": "Le brut est au-dessus de 80 $, les droits ne frappent que la part non américaine et Trump évoque un accord.",
         "bascule": "Une date d'effet repoussée ou un taux ramené sous 25 %, ou un WTI retombé sous 76 $.",
+        "changement": "Pétrole : Brent −5 % sur une semaine (−2 points).",
         "moteurs": [
           {
             "nom": "Pétrole",
@@ -5249,55 +4948,37 @@
             "mesure": 1
           }
         ],
-        "score": -8,
-        "mes": -17,
+        "score": -1,
+        "mes": -10,
         "fts": 9,
-        "niveau": -1,
+        "niveau": 0,
         "poids": [
           4,
           3
         ],
         "detail": [
           [
-            "Taux à 2 ans, variation",
-            "−0,04 point sur une semaine",
-            -4.9,
-            "2026-12-30"
-          ],
-          [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -1.8,
+            -2.3,
             null
           ],
           [
             "Taux directeur",
-            "2,75 %",
-            -0.4,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -4.9,
-            "2026-12-31"
+            "2,63 %",
+            -0.3,
+            "2026-11-30"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -5.3,
+            -6.9,
             "2026-12-29"
-          ],
-          [
-            "Écart à la juste valeur",
-            "−0,3 % face au dollar, z −0,8",
-            1.1,
-            null
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2027-01-01",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -5310,9 +4991,13 @@
           {
             "date": "2027-01-01",
             "niveau": -1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Droits automobiles à 35 % sur la part non américaine et riposte promise, contre un brut au-dessus de 80 $ ; emploi canadien la semaine du 04/01.",
@@ -5388,8 +5073,8 @@
             "date": "2026-12-23"
           }
         ],
-        "score": -11,
-        "mes": -16,
+        "score": -12,
+        "mes": -17,
         "fts": 5,
         "niveau": -1,
         "poids": [
@@ -5400,43 +5085,31 @@
           [
             "Taux à 2 ans, variation",
             "−0,07 point sur un mois",
-            -6.1,
+            -7.5,
             "2026-12-30"
           ],
           [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -1.8,
+            -2.1,
             null
           ],
           [
             "Taux directeur",
-            "2,75 %",
-            -0.4,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            0.6,
-            "2026-12-31"
+            "2,63 %",
+            -0.3,
+            "2026-11-30"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            -5.9,
+            -7.1,
             "2026-12-29"
           ],
           [
-            "Écart à la juste valeur",
-            "−0,3 % face au dollar, z −0,8",
-            2.2,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 67 sur trois ans",
-            -2.1,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
@@ -5477,7 +5150,7 @@
             "niveau": -1
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "BoC à l'arrêt après sa hausse du 09/12, inflation tronquée 1,7 % et chômage 6,4 %, contre un pétrole qui soutient.",
@@ -5561,8 +5234,8 @@
             "mesure": 1
           }
         ],
-        "score": -16,
-        "mes": -18,
+        "score": -15,
+        "mes": -17,
         "fts": 2,
         "niveau": -1,
         "poids": [
@@ -5573,37 +5246,25 @@
           [
             "Taux à 2 ans, variation",
             "−0,07 point sur un mois",
-            -5.4,
+            -6.0,
             "2026-12-30"
           ],
           [
             "Mouvements de taux attendus",
             "+8 pb attendus",
-            -3.1,
+            -3.3,
             null
           ],
           [
             "Taux directeur",
-            "2,75 %",
-            -0.7,
-            "2026-12-18"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,97 point du taux directeur",
-            0.3,
-            "2026-12-30"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            0.5,
-            "2026-12-31"
+            "2,63 %",
+            -0.5,
+            "2026-11-30"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            -5.3,
+            -5.7,
             "2026-12-29"
           ],
           [
@@ -5613,21 +5274,15 @@
             "2026-11-30"
           ],
           [
-            "Écart à la juste valeur",
-            "−0,3 % face au dollar, z −0,8",
-            1.0,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 67 sur trois ans",
-            -3.7,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Chômage, tendance",
             "+0,0 point sur trois mois",
-            -1.0,
+            -1.1,
             "2026-11-30"
           ]
         ],
@@ -5742,31 +5397,25 @@
           [
             "Taux à 2 ans, variation",
             "−0,14 point sur trois mois",
-            -2.0,
+            -1.2,
             "2026-12-30"
           ],
           [
             "Mouvements de taux attendus",
             "+8 pb attendus",
-            -6.3,
+            -6.4,
             null
           ],
           [
             "Taux directeur",
-            "2,75 %",
-            -0.7,
-            "2026-12-18"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,97 point du taux directeur",
-            0.3,
-            "2026-12-30"
+            "2,63 %",
+            -0.5,
+            "2026-11-30"
           ],
           [
             "Pétrole",
             "Brent −23 % sur trois mois",
-            -6.7,
+            -6.8,
             "2026-12-29"
           ],
           [
@@ -5778,7 +5427,7 @@
           [
             "Inflation sous-jacente",
             "2,4 % sur un an",
-            -7.9,
+            -8.1,
             "2026-11-30"
           ],
           [
@@ -5899,25 +5548,19 @@
           [
             "Mouvements de taux attendus",
             "+8 pb attendus",
-            -8.0,
+            -8.2,
             null
           ],
           [
             "Taux directeur",
-            "2,75 %",
-            -0.7,
-            "2026-12-18"
-          ],
-          [
-            "Pente de la courbe",
-            "10 ans à +0,97 point du taux directeur",
-            0.3,
-            "2026-12-30"
+            "2,63 %",
+            -0.4,
+            "2026-11-30"
           ],
           [
             "Inflation sous-jacente",
             "2,4 % sur un an",
-            -7.5,
+            -7.7,
             "2026-11-30"
           ],
           [
@@ -5929,13 +5572,13 @@
           [
             "Indicateur avancé, tendance",
             "−0,06 sur trois mois",
-            -1.0,
+            -1.1,
             "2026-11-30"
           ],
           [
             "Croissance prévue",
             "1,7 %",
-            2.2,
+            2.3,
             null
           ],
           [
@@ -6035,8 +5678,8 @@
           }
         ],
         "score": 4,
-        "mes": 7,
-        "fts": -3,
+        "mes": 8,
+        "fts": -4,
         "niveau": 0,
         "poids": [
           1,
@@ -6045,9 +5688,9 @@
         "detail": [
           [
             "Taux directeur",
-            "2,75 %",
-            -0.4,
-            "2026-12-18"
+            "2,63 %",
+            -0.2,
+            "2026-11-30"
           ],
           [
             "Chômage, tendance",
@@ -6098,7 +5741,7 @@
         "pas_plus_haut": "La Bourse américaine recule et l'AUD suit la Bourse en ce moment (règle R6).",
         "pas_plus_bas": "La Chine envoie des signaux de stabilisation.",
         "bascule": "Une baisse de plus de 2 % de la Bourse américaine lundi.",
-        "changement": "Climat de risque : VIX +19 % sur une semaine (−7 points).",
+        "changement": "Les autres devises ont bougé.",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -6156,10 +5799,10 @@
             "mesure": 1
           }
         ],
-        "score": -15,
-        "mes": -15,
+        "score": -2,
+        "mes": -2,
         "fts": 0,
-        "niveau": -1,
+        "niveau": 0,
         "poids": [
           2,
           2
@@ -6168,25 +5811,19 @@
           [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -1.2,
+            -1.6,
             null
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -13.9,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2027-01-01",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -6203,9 +5840,13 @@
           {
             "date": "2027-01-01",
             "niveau": -1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Choc de risque et menace chinoise de riposte sur les puces, contre un yuan au plus fort depuis 2022 ; PMI chinois le 31/12.",
@@ -6291,8 +5932,8 @@
             "mesure": 1
           }
         ],
-        "score": -7,
-        "mes": 0,
+        "score": 2,
+        "mes": 9,
         "fts": -7,
         "niveau": 0,
         "poids": [
@@ -6303,32 +5944,20 @@
           [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -1.1,
+            -1.5,
             null
           ],
           [
             "Taux directeur",
             "4,93 %",
-            8.0,
+            10.8,
             "2026-11-30"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -12.9,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
-          ],
-          [
-            "Écart à la juste valeur",
-            "−2,0 % face au dollar, z −1,9",
-            7.4,
-            null
           ]
         ],
         "maj": "2027-01-01",
@@ -6344,7 +5973,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Choc de risque, menace chinoise et RBA sans engagement, contre un yuan ferme ; IPC australien de novembre la semaine du 04/01.",
@@ -6352,6 +5981,7 @@
         "pas_plus_haut": "Les tensions sur les puces et des fonds déjà acheteurs.",
         "pas_plus_bas": "La Bourse américaine reste le moteur.",
         "bascule": "Un IPC de novembre au-dessus du consensus, ou des PMI chinois au-dessus de 50 le 31/12.",
+        "changement": "Position extrême des fonds :  (+2 points).",
         "moteurs": [
           {
             "nom": "Bourse américaine",
@@ -6440,10 +6070,10 @@
             "mesure": 1
           }
         ],
-        "score": 12,
-        "mes": 15,
+        "score": 2,
+        "mes": 5,
         "fts": -3,
-        "niveau": 1,
+        "niveau": 0,
         "poids": [
           2,
           3
@@ -6452,49 +6082,37 @@
           [
             "Taux à 2 ans, variation",
             "−0,03 point sur un mois",
-            -2.8,
+            -3.6,
             "2026-12-23"
           ],
           [
             "Pricing de la banque centrale, variation",
             "+1 pb en une semaine",
-            -1.1,
+            -1.3,
             null
           ],
           [
             "Taux directeur",
             "4,93 %",
-            7.8,
+            9.8,
             "2026-11-30"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            1.6,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ],
           [
-            "Écart à la juste valeur",
-            "−2,0 % face au dollar, z −1,9",
-            14.3,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 66 sur trois ans",
-            -2.1,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2026-12-29",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-05",
@@ -6515,9 +6133,13 @@
           {
             "date": "2026-12-29",
             "niveau": 1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "Seule banque centrale avec une baisse pricée (-2 pb à 3 mois) et Chine qui ralentit, contre une Bourse qui porte l'AUD.",
@@ -6609,8 +6231,8 @@
             "donnee": "men_AUD"
           }
         ],
-        "score": -8,
-        "mes": -2,
+        "score": -7,
+        "mes": -1,
         "fts": -6,
         "niveau": 0,
         "poids": [
@@ -6621,26 +6243,20 @@
           [
             "Taux à 2 ans, variation",
             "−0,03 point sur un mois",
-            -2.5,
+            -2.9,
             "2026-12-23"
           ],
           [
             "Mouvements de taux attendus",
             "−1 pb attendus",
-            -6.1,
+            -6.6,
             null
           ],
           [
             "Taux directeur",
             "4,93 %",
-            13.9,
+            15.8,
             "2026-11-30"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            1.4,
-            "2026-12-31"
           ],
           [
             "Pétrole",
@@ -6651,32 +6267,20 @@
           [
             "Métaux",
             "fer et cuivre −5 % sur un mois",
-            -3.2,
+            -3.5,
             "2026-11-30"
           ],
           [
-            "Écart à la juste valeur",
-            "−2,0 % face au dollar, z −1,9",
-            6.4,
-            null
-          ],
-          [
             "Position extrême des fonds",
-            "centile 66 sur trois ans",
-            -3.7,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Chômage, tendance",
             "+0,1 point sur trois mois",
-            -3.4,
+            -3.7,
             "2026-11-30"
-          ],
-          [
-            "Confiance des entreprises, tendance",
-            "+0,08 sur trois mois",
-            -3.4,
-            "2026-08-31"
           ]
         ],
         "maj": "2026-12-27",
@@ -6799,8 +6403,8 @@
             "donnee": "men_AUD"
           }
         ],
-        "score": 2,
-        "mes": 2,
+        "score": 8,
+        "mes": 8,
         "fts": 0,
         "niveau": 0,
         "poids": [
@@ -6811,19 +6415,19 @@
           [
             "Taux à 2 ans, variation",
             "−0,36 point sur trois mois",
-            -6.5,
+            -5.8,
             "2026-12-23"
           ],
           [
             "Mouvements de taux attendus",
             "−1 pb attendus",
-            -12.5,
+            -12.8,
             null
           ],
           [
             "Taux directeur",
             "4,93 %",
-            14.2,
+            15.3,
             "2026-11-30"
           ],
           [
@@ -6841,20 +6445,14 @@
           [
             "Inflation sous-jacente",
             "3,6 % sur un an",
-            16.5,
+            17.0,
             "2026-10-31"
           ],
           [
             "Chômage, tendance",
             "+0,1 point sur trois mois",
-            -3.5,
+            -3.6,
             "2026-11-30"
-          ],
-          [
-            "Confiance des entreprises, tendance",
-            "+0,08 sur trois mois",
-            -3.5,
-            "2026-08-31"
           ],
           [
             "Indicateur avancé, tendance",
@@ -6956,8 +6554,8 @@
             "mesure": 1
           }
         ],
-        "score": -2,
-        "mes": 7,
+        "score": 2,
+        "mes": 11,
         "fts": -9,
         "niveau": 0,
         "poids": [
@@ -6968,19 +6566,19 @@
           [
             "Mouvements de taux attendus",
             "−1 pb attendus",
-            -13.3,
+            -13.6,
             null
           ],
           [
             "Taux directeur",
             "4,93 %",
-            13.5,
+            14.5,
             "2026-11-30"
           ],
           [
             "Inflation sous-jacente",
             "3,6 % sur un an",
-            15.7,
+            16.1,
             "2026-10-31"
           ],
           [
@@ -6988,12 +6586,6 @@
             "+0,1 point sur trois mois",
             -3.4,
             "2026-11-30"
-          ],
-          [
-            "Confiance des entreprises, tendance",
-            "+0,08 sur trois mois",
-            -3.3,
-            "2026-08-31"
           ],
           [
             "Indicateur avancé, tendance",
@@ -7010,7 +6602,7 @@
           [
             "Change réel",
             "+5,8 % de sa moyenne de dix ans",
-            -3.9,
+            -4.0,
             "2026-11-30"
           ]
         ],
@@ -7104,8 +6696,8 @@
             "donnee": "cli_CHN"
           }
         ],
-        "score": -14,
-        "mes": -11,
+        "score": -13,
+        "mes": -10,
         "fts": -3,
         "niveau": -1,
         "poids": [
@@ -7116,7 +6708,7 @@
           [
             "Taux directeur",
             "4,93 %",
-            8.0,
+            8.4,
             "2026-11-30"
           ],
           [
@@ -7168,7 +6760,7 @@
         "pas_plus_haut": "Aucune donnée locale pour soutenir le kiwi.",
         "pas_plus_bas": "La baisse de Wall Street reste modérée.",
         "bascule": "Une baisse de plus de 2 % de la Bourse américaine lundi.",
-        "changement": "Climat de risque : VIX +19 % sur une semaine (−6 points).",
+        "changement": "Les autres devises ont bougé.",
         "moteurs": [
           {
             "nom": "Anticipations de la RBNZ",
@@ -7208,10 +6800,10 @@
             "mesure": 1
           }
         ],
-        "score": -15,
-        "mes": -15,
+        "score": -4,
+        "mes": -4,
         "fts": 0,
-        "niveau": -1,
+        "niveau": 0,
         "poids": [
           1,
           1
@@ -7220,25 +6812,19 @@
           [
             "Pricing de la banque centrale, variation",
             "+0 pb en une semaine",
-            -2.7,
+            -3.5,
             null
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -12.4,
-            "2026-12-31"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2027-01-01",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -7251,9 +6837,13 @@
           {
             "date": "2027-01-01",
             "niveau": -1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1s": {
         "court": "Fonds vendeurs (-15,5 %) contre choc de risque et menace chinoise sur les puces : petit désavantage au NZD.",
@@ -7261,7 +6851,7 @@
         "pas_plus_haut": "La RBNZ n'agira pas en février.",
         "pas_plus_bas": "Les fonds sont vendeurs et le risque reste porteur.",
         "bascule": "Des PMI chinois du 31/12 au-dessus de 50, ou une riposte chinoise datée.",
-        "changement": "Climat de risque : VIX +19 % sur une semaine (−6 points).",
+        "changement": "Taux directeur : 3,19 % (+2 points).",
         "moteurs": [
           {
             "nom": "Anticipations de la RBNZ",
@@ -7331,10 +6921,10 @@
             "mesure": 1
           }
         ],
-        "score": -14,
-        "mes": -15,
+        "score": 0,
+        "mes": -1,
         "fts": 1,
-        "niveau": -1,
+        "niveau": 0,
         "poids": [
           2,
           2
@@ -7343,31 +6933,25 @@
           [
             "Pricing de la banque centrale, variation",
             "+0 pb en une semaine",
-            -2.5,
+            -3.2,
             null
           ],
           [
             "Taux directeur",
-            "3,00 %",
-            0.6,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX +19 % sur une semaine",
-            -11.6,
-            "2026-12-31"
+            "3,19 %",
+            2.4,
+            "2026-11-30"
           ],
           [
             "Pétrole",
             "Brent −5 % sur une semaine",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ]
         ],
         "maj": "2027-01-01",
         "revu": "2027-01-01T07:24+01:00",
-        "depuis": "2027-01-01",
+        "depuis": "2027-01-02",
         "historique": [
           {
             "date": "2026-12-28",
@@ -7380,9 +6964,13 @@
           {
             "date": "2027-01-01",
             "niveau": -1
+          },
+          {
+            "date": "2027-01-02",
+            "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "2s": {
         "court": "Fonds vendeurs et yuan ferme, contre choc de risque et menace chinoise : équilibre.",
@@ -7469,8 +7057,8 @@
             "mesure": 1
           }
         ],
-        "score": -5,
-        "mes": -10,
+        "score": -3,
+        "mes": -8,
         "fts": 5,
         "niveau": 0,
         "poids": [
@@ -7481,37 +7069,31 @@
           [
             "Taux à 2 ans, variation",
             "−0,06 point sur un mois, interbancaire 3 mois",
-            -5.3,
+            -6.6,
             "2026-11-30"
           ],
           [
             "Pricing de la banque centrale, variation",
             "+0 pb en une semaine",
-            -2.4,
+            -2.9,
             null
           ],
           [
             "Taux directeur",
-            "3,00 %",
-            0.6,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            1.4,
-            "2026-12-31"
+            "3,19 %",
+            2.2,
+            "2026-11-30"
           ],
           [
             "Pétrole",
             "Brent −12 % sur un mois",
-            -0.1,
+            -0.2,
             "2026-12-29"
           ],
           [
             "Position extrême des fonds",
-            "centile 41 sur trois ans",
-            -2.1,
+            "",
+            0.0,
             "2026-12-28"
           ]
         ],
@@ -7528,7 +7110,7 @@
             "niveau": 0
           }
         ],
-        "perime": false
+        "perime": true
       },
       "1m": {
         "court": "RBNZ en cycle (+21 pb attendus à 3 mois) et fonds vendeurs, contre une Chine qui ralentit : solde d'un point.",
@@ -7608,8 +7190,8 @@
             "donnee": "core_NZD"
           }
         ],
-        "score": -5,
-        "mes": 1,
+        "score": 0,
+        "mes": 6,
         "fts": -6,
         "niveau": 0,
         "poids": [
@@ -7620,26 +7202,20 @@
           [
             "Taux à 2 ans, variation",
             "−0,06 point sur un mois, interbancaire 3 mois",
-            -4.8,
+            -5.3,
             "2026-11-30"
           ],
           [
             "Mouvements de taux attendus",
             "+22 pb attendus",
-            1.3,
+            1.4,
             null
           ],
           [
             "Taux directeur",
-            "3,00 %",
-            1.0,
-            "2026-12-18"
-          ],
-          [
-            "Climat de risque",
-            "VIX −7 % sur un mois",
-            1.3,
-            "2026-12-31"
+            "3,19 %",
+            3.5,
+            "2026-11-30"
           ],
           [
             "Pétrole",
@@ -7655,14 +7231,14 @@
           ],
           [
             "Position extrême des fonds",
-            "centile 41 sur trois ans",
-            -3.7,
+            "",
+            0.0,
             "2026-12-28"
           ],
           [
             "Confiance des entreprises, tendance",
             "+2,39 sur trois mois",
-            6.8,
+            6.5,
             "2026-09-30"
           ]
         ],
@@ -7756,8 +7332,8 @@
             "mesure": 1
           }
         ],
-        "score": 18,
-        "mes": 10,
+        "score": 20,
+        "mes": 12,
         "fts": 8,
         "niveau": 1,
         "poids": [
@@ -7768,20 +7344,20 @@
           [
             "Taux à 2 ans, variation",
             "+0,21 point sur trois mois, interbancaire 3 mois",
-            5.1,
+            6.1,
             "2026-11-30"
           ],
           [
             "Mouvements de taux attendus",
             "+22 pb attendus",
-            2.7,
+            2.8,
             null
           ],
           [
             "Taux directeur",
-            "3,00 %",
-            1.0,
-            "2026-12-18"
+            "3,19 %",
+            3.4,
+            "2026-11-30"
           ],
           [
             "Pétrole",
@@ -7798,13 +7374,13 @@
           [
             "Inflation sous-jacente",
             "2,5 % sur un an",
-            -6.0,
+            -6.3,
             "2026-09-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+2,39 sur trois mois",
-            6.9,
+            6.3,
             "2026-09-30"
           ]
         ],
@@ -7898,8 +7474,8 @@
             "donnee": "cli_CHN"
           }
         ],
-        "score": 12,
-        "mes": 21,
+        "score": 14,
+        "mes": 23,
         "fts": -9,
         "niveau": 1,
         "poids": [
@@ -7910,37 +7486,37 @@
           [
             "Mouvements de taux attendus",
             "+22 pb attendus",
-            -0.3,
+            -0.4,
             null
           ],
           [
             "Taux directeur",
-            "3,00 %",
-            1.0,
-            "2026-12-18"
+            "3,19 %",
+            3.2,
+            "2026-11-30"
           ],
           [
             "Inflation sous-jacente",
             "2,5 % sur un an",
-            -5.7,
+            -5.9,
             "2026-09-30"
           ],
           [
             "Confiance des entreprises, tendance",
             "+2,39 sur trois mois",
-            6.6,
+            6.0,
             "2026-09-30"
           ],
           [
             "Croissance prévue",
             "2,6 %",
-            16.9,
+            17.3,
             null
           ],
           [
             "Change réel",
             "−6,5 % de sa moyenne de dix ans",
-            2.6,
+            2.7,
             "2026-11-30"
           ]
         ],
@@ -8033,9 +7609,9 @@
             "donnee": "budget_NZD"
           }
         ],
-        "score": 19,
-        "mes": 30,
-        "fts": -11,
+        "score": 20,
+        "mes": 32,
+        "fts": -12,
         "niveau": 1,
         "poids": [
           1,
@@ -8044,9 +7620,9 @@
         "detail": [
           [
             "Taux directeur",
-            "3,00 %",
-            0.6,
-            "2026-12-18"
+            "3,19 %",
+            1.9,
+            "2026-11-30"
           ],
           [
             "Croissance prévue",
@@ -8089,7 +7665,7 @@
       "banque": "Fed",
       "reunion": "28/01",
       "reunion_iso": "2027-01-28",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8113,7 +7689,7 @@
       "banque": "BoC",
       "reunion": "27/01",
       "reunion_iso": "2027-01-27",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8132,7 +7708,7 @@
       "banque": "RBNZ",
       "reunion": "10/02",
       "reunion_iso": "2027-02-10",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8151,7 +7727,7 @@
       "banque": "BoJ",
       "reunion": "22/01",
       "reunion_iso": "2027-01-22",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8170,7 +7746,7 @@
       "banque": "BNS",
       "reunion": "18/03",
       "reunion_iso": "2027-03-18",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8194,7 +7770,7 @@
       "banque": "BoE",
       "reunion": "04/02",
       "reunion_iso": "2027-02-04",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8213,7 +7789,7 @@
       "banque": "RBA",
       "reunion": "09/02",
       "reunion_iso": "2027-02-09",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8242,7 +7818,7 @@
       "banque": "BCE",
       "reunion": "04/02",
       "reunion_iso": "2027-02-04",
-      "cote_le": "2027-01-01",
+      "cote_le": "2027-01-02",
       "source": "Polymarket",
       "issues": [
         {
@@ -8269,13 +7845,6 @@
     }
   },
   "agenda": [
-    {
-      "quand": "2027-01-01T00:00",
-      "devise": "CAD",
-      "evenement": "Échéance des droits de douane américains de 50 % sur les voitures canadiennes",
-      "attendu": "aucun décret ni report publié au 31/12",
-      "enjeu": "hausses de la BoC pricées pour 2027"
-    },
     {
       "quand": "2027-01-22T04:00",
       "devise": "JPY",

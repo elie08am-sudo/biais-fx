@@ -940,3 +940,13 @@
 - Revue : rien à expliquer. Guide : aucune erreur répétée sans règle.
 - Scalping : 4 événements ajoutés (droits ACEUM, Carney, Trump sur un accord, Sohar), 1 retiré (droits du 31/12 22 h 19, remplacé).
 - Sources en échec : boe_courbes et boe_ois (6) : suspension de la BoE jusqu'au 04/01 ; gdelt_media_douane (10), gdelt_media_interv (11), gdelt_media_ormuz : serveur GDELT injoignable. Aucune page n'a tenté de donner des instructions.
+
+## Samedi 02/01/2027, 07:18 (Paris) : samedi matin, bilan de la semaine et du mois, aucune case
+
+- Passage du samedi : aucune case (CONSIGNE §1). `recalculer` : 56 scores recalculés, 0 vide ; cours à jour. Pas de collecte (non prévue le samedi).
+- Bilan : 1 jour 6/12 (50 %, 3 périodes, référence naïve 33 %) ; 2 semaines 2/7 (29 %, 2 périodes, référence naïve 14 %). Trop tôt : aucune conclusion. Canaux : matières premières 3/8, risque 4/7, écart de taux 1/5, activité 2/5.
+- Revue : rien à expliquer. Guide : aucune erreur répétée sans règle ; R1 à R6 toujours à l'essai.
+- Bilan mensuel écrit : `bilans/2026-12.md` (trois plus grosses erreurs : GBP 2s pause surprise de la BoE du 17/12, CAD 2s pétrole +11,5 % jusqu'au 22/12, USD 2s hausse de la Fed du 09/12).
+- Trois raisonnements discutables : aucun nouveau (pas de case). Points à reprendre au passage suivant : droits automobiles canadiens (proclamation à lire), incident de Sohar (marché pétrolier fermé depuis), reprise des courbes de la BoE le 04/01.
+- Scalping : `publier` seul (samedi) ; résultats sur 3 séances : matin 16/23, premier biais de la semaine 15/21, watchlist 11/17.
+- Sources en échec : boe_courbes et boe_ois (6) : suspension de la BoE jusqu'au 04/01 ; gdelt_media_douane (10), gdelt_media_interv (11) : serveur GDELT injoignable. 101 sources sur 109 sans échec en cours.
